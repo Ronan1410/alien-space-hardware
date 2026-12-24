@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A transparent runtime framework for Partitioned Global Address Space (PGAS) programs that automatically schedules nonblocking data transfers to overlap communication with computation, thereby hiding communication latency without manual programmer intervention.",
+      "rationale": "This idea describes a high-level objective and a general approach (overlapping communication and computation) but lacks the specific technical details of how the scheduling is achieved. Furthermore, it is redundant as the second idea provides the specific mechanism used to implement this framework.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for optimizing communication in PGAS environments that aggressively reorders and aggregates remote 'put' and 'get' operations, utilizing runtime conflict detection and temporary buffering to ensure data correctness during automated scheduling.",
+      "rationale": "This is a concrete technical mechanism. It specifies the exact methods used to optimize communication (reordering and aggregation) and the means to ensure correctness (conflict detection and temporary buffering), making it a standalone, identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ChenBIY07",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing communication-computation overlap in cluster architectures via a runtime framework for PGAS languages, which directly impacts how software-level communication interacts with hardware interconnects and memory models to hide latency.",
+    "title": "Automatic nonblocking communication for partitioned global address space programs",
+    "conference": "ICS",
+    "venue_year": 2007,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wei-Yu Chen",
+        "display_name": "Wei-Yu Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dan Bonachea",
+        "display_name": "Dan Bonachea",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Costin Iancu",
+        "display_name": "Costin Iancu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Katherine A. Yelick",
+        "display_name": "Katherine A. Yelick",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

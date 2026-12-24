@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel matrix multiplication approach designed for master-worker architectures that utilizes a centralized data model, where a single master node manages all input/output and distributes both data and computations to workers.",
+      "rationale": "Technical Mechanism. This is a generic description of a standard master-worker design pattern. It describes a high-level system architecture rather than a specific, novel technical contribution or mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-constrained matrix multiplication strategy that manages limited worker memory by employing a fixed number of square-block buffers, specifically sized to allow the use of Level 3 BLAS routines.",
+      "rationale": "Technical Mechanism. This is a strong contribution because it identifies a specific technical problem (memory constraints) and a concrete mechanism to solve it (fixed square-block buffers sized for L3 BLAS), making it understandable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Algorithmic mechanisms for resource selection (deciding which workers to enroll) and communication ordering (optimizing the sequence of input and result messages) tailored for master-worker parallel environments.",
+      "rationale": "Technical Mechanism. While it identifies specific technical targets (resource selection and communication ordering), it is underspecified as it does not explain the actual logic or method used to perform the selection or optimization.",
+      "quality": "medium",
+      "revised_idea": "Algorithmic mechanisms for optimizing master-worker parallel environments through specific worker resource selection and optimized communication ordering of input and result messages."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__DongarraPRSV07",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing parallel algorithms by addressing specific hardware and architectural constraints, including the master-worker topology, centralized data management, and limited local memory per processing node.",
+    "title": "Revisiting Matrix Product on Master-Worker Platforms",
+    "conference": "IPPS",
+    "venue_year": 2007,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jean-Francois Pineau",
+        "display_name": "Jean-Francois Pineau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yves Robert",
+        "display_name": "Yves Robert",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhiao Shi",
+        "display_name": "Zhiao Shi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Frédéric Vivien",
+        "display_name": "Frédéric Vivien",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

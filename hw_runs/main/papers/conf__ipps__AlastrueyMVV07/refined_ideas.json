@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Speculative renaming policy involving the speculative omission of physical register allocation and the speculative early release of physical registers to optimize register file resource usage in out-of-order processors.",
+      "rationale": "This is a technical mechanism (an optimization policy) that defines a specific approach to register renaming through two distinct operations: omission of allocation and early release of registers.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An auxiliary register file (XRF) located outside the processor core that serves as a low-ported, higher-latency backup storage for register operands that are speculatively omitted from the primary physical register file (PRF).",
+      "rationale": "This is a technical mechanism describing a specific hardware structure (XRF) with clearly defined architectural properties (location, porting, latency) and a specific functional role.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of virtual registers to track and manage the location of register operands across a hierarchical storage system consisting of a primary physical register file (PRF) and an auxiliary register file (XRF).",
+      "rationale": "This is a technical mechanism (a management/mapping method) that explains how to maintain operand location across a specific hierarchical storage architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based last-use predictor used to drive both the speculative omission of physical register allocation and the speculative early release of physical registers.",
+      "rationale": "This is a technical mechanism (a hardware predictor/algorithm) that provides the control logic required to implement the speculative renaming policy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__AlastrueyMVV07",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific processor microarchitecture modification for out-of-order processors, including a new register file structure (XRF), a mapping mechanism (virtual registers), and a hardware predictor to manage register renaming.",
+    "title": "Microarchitectural Support for Speculative Register Renaming",
+    "conference": "IPPS",
+    "venue_year": 2007,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jesús Alastruey-Benedé",
+        "display_name": "Jesús Alastruey-Benedé",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Teresa Monreal Arnal",
+        "display_name": "Teresa Monreal Arnal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Víctor Viñals",
+        "display_name": "Víctor Viñals",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
