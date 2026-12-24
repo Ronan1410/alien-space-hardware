@@ -1,0 +1,103 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU-initiated storage access mechanism that removes the host CPU from the storage control path, allowing GPUs to directly issue I/O requests to bypass CPU-GPU synchronization overheads and long latencies.",
+      "rationale": "This describes a clear technical mechanism (an architectural change to the I/O path). It is specific enough to identify the functional shift from CPU-mediated I/O to direct GPU-initiated I/O.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained software cache designed to coalesce data storage requests from massively concurrent GPU threads while minimizing I/O traffic amplification.",
+      "rationale": "This identifies a technical mechanism (a cache architecture). It describes the specific purpose (coalescing requests) and the design goal (reducing traffic amplification) clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-throughput queue communication interface between the software cache and the storage system, enabling concurrent GPU threads to make high-rate I/O requests that saturate storage devices and system interconnects.",
+      "rationale": "This describes a communication interface, which is a technical mechanism. However, it is closely coupled with the previous two ideas and describes the 'result' of the system integration rather than a distinct, standalone architectural innovation. It is functionally redundant to the system described in the first two ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__QureshiMGMMPXNV23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a novel systems architecture (BaM) and software stack designed to modify how Graphics Processing Units (GPUs) interact with storage systems, addressing hardware-level bottlenecks such as CPU-GPU synchronization overheads and interconnect/storage utilization.",
+    "title": "GPU-Initiated On-Demand High-Throughput Storage Access in the BaM System Architecture",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zaid Qureshi",
+        "display_name": "Zaid Qureshi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vikram S. Mailthody",
+        "display_name": "Vikram S. Mailthody",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Isaac Gelado",
+        "display_name": "Isaac Gelado",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Seungwon Min",
+        "display_name": "Seungwon Min",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Amna Masood",
+        "display_name": "Amna Masood",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jeongmin Brian Park",
+        "display_name": "Jeongmin Brian Park",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jinjun Xiong",
+        "display_name": "Jinjun Xiong",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Chris J. Newburn",
+        "display_name": "Chris J. Newburn",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Dmitri Vainbrand",
+        "display_name": "Dmitri Vainbrand",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:I-Hsin Chung",
+        "display_name": "I-Hsin Chung",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Michael Garland",
+        "display_name": "Michael Garland",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:William J. Dally",
+        "display_name": "William J. Dally",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Wen-Mei W. Hwu",
+        "display_name": "Wen-Mei W. Hwu",
+        "position": 12
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

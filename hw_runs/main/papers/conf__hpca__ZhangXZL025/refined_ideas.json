@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An opportunistic operating system context switch mechanism that triggers context switches upon detecting long access delays from CXL-attached flash memory to prevent host processor stalls.",
+      "rationale": "This is a strong technical mechanism (Category A). It identifies a specific hardware-software interaction (CXL-attached flash latency) and proposes a concrete trigger-action pair (latency detection leading to an OS context switch) to solve a clear problem (processor stalls).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An SSD controller internal DRAM architecture partitioned into a cacheline-level write log and a page-level data cache, using data coalescing during log cleaning to bridge the granularity mismatch between byte-addressable CXL memory transactions and page-granular flash writes.",
+      "rationale": "This is a strong technical mechanism (Category A). It describes a specific hardware architecture with internal components (write log and data cache) and a functional process (coalescing during log cleaning) to address a well-defined technical challenge (granularity mismatch).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive page migration scheme for tiered memory systems that identifies and promotes frequently accessed (hot) pages from CXL-based SSD storage to fast host DRAM.",
+      "rationale": "This is a technical mechanism (Category A), but it is rated medium because it describes a general objective of tiered memory management rather than a specific novel algorithm or logic for identifying 'hotness' or performing the 'adaptive' migration.",
+      "quality": "medium",
+      "revised_idea": "An adaptive page migration scheme for CXL-tiered memory systems that monitors page access frequency to trigger the promotion of hot data from high-latency SSD-backed CXL memory to host DRAM, addressing the latency gap in heterogeneous memory hierarchies."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__ZhangXZL025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an SSD controller architecture and memory-semantic CXL-SSD hardware co-designed with the host OS to manage memory stalls and access granularity mismatches.",
+    "title": "SkyByte: Architecting an Efficient Memory-Semantic CXL-based SSD with OS and Hardware Co-design",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haoyang Zhang",
+        "display_name": "Haoyang Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuqi Xue",
+        "display_name": "Yuqi Xue",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yirui Eric Zhou",
+        "display_name": "Yirui Eric Zhou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shaobo Li 0005",
+        "display_name": "Shaobo Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jian Huang 0006",
+        "display_name": "Jian Huang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

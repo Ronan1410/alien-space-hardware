@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "Learned Virtual Memory (LVM) index model: A page table architecture that dynamically adapts the address translation procedure based on the specific characteristics of an application’s virtual address space to enable near-single-access address translation.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a concrete architectural concept—a page table architecture using learned models to adapt address translation based on application address space characteristics. However, it remains slightly high-level regarding the exact structural or algorithmic implementation of the learning index, making it a solid candidate for a medium rating due to some underspecification of the mechanism itself.",
+      "quality": "medium",
+      "revised_idea": "Learned Virtual Memory (LVM) index model: A page table architecture utilizing application-specific virtual address space characteristics to adapt address translation and achieve near-single-access latency."
+    },
+    {
+      "idea": "LVM architectural design requirements: A memory translation structure designed to operate using simple fixed-point arithmetic, minimal physical contiguity, and high cacheability within the MMU while natively supporting multiple page sizes.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea details specific constraints and architectural properties (fixed-point arithmetic, minimal contiguity, high cacheability, multi-page support) required to implement the LVM translation structure. It is closely related to the first idea as it describes the structural requirements of the same underlying mechanism. However, it provides distinct architectural design parameters. Because it outlines concrete implementation constraints for the MMU, it qualifies as a strong technical contribution alongside the core model.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__0002CXSHVA025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel page table structure (Learned Virtual Memory) that modifies memory management unit (MMU) address translation mechanisms and integrates with hardware-level simulation and synthesis, directly impacting memory architecture.",
+    "title": "Learning to Walk: Architecting Learned Virtual Memory Translation",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kaiyang Zhao 0002",
+        "display_name": "Kaiyang Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuang Chen",
+        "display_name": "Yuang Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xenia Xu",
+        "display_name": "Xenia Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Schatzberg",
+        "display_name": "Dan Schatzberg",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nastaran Hajinaza",
+        "display_name": "Nastaran Hajinaza",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rupin Vakharwala",
+        "display_name": "Rupin Vakharwala",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Andy Anderson",
+        "display_name": "Andy Anderson",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dimitrios Skarlatos 0002",
+        "display_name": "Dimitrios Skarlatos",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

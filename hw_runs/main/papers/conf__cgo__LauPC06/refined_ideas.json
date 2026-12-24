@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated profiling approach that builds a combined hierarchical procedure call and loop graph—annotated with execution variability metrics on paths—to identify specific code locations (software phase markers) whose executions correlate with program phase changes.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, reproducible algorithmic process for identifying phase markers. It is the core mechanism that enables the subsequent ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A software-based phase detection methodology that enables the partitioning of program execution into units of repeating homogeneous behavior (measured via execution cycles and data cache hits) across different inputs without requiring dedicated hardware support.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined methodological approach for phase detection. While related to the first idea, it focuses on the detection outcome (partitioning) rather than the graph-building mechanism, and provides a distinct, reusable methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A code transition partitioning technique using software phase markers to select simulation points for SimPoint that can be reused across different inputs, compiler optimizations, and instruction set architectures for the same source code.",
+      "rationale": "Category A (Technical Mechanism). This describes a novel application of the previously defined phase markers to a standard architectural simulation tool (SimPoint). It is a distinct technical technique that extends existing simulation methodologies.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__LauPC06",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents an automated profiling approach and code structure analysis method to identify software phase markers without hardware support, which are used to guide program execution partitioning, data cache reconfiguration, and simulation points (SimPoint) across different inputs and instruction set architectures.",
+    "title": "Selecting Software Phase Markers with Code Structure Analysis",
+    "conference": "CGO",
+    "venue_year": 2006,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jeremy Lau",
+        "display_name": "Jeremy Lau",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Erez Perelman",
+        "display_name": "Erez Perelman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brad Calder",
+        "display_name": "Brad Calder",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A redundancy-free parallelism framework for DGNNs that eliminates data redundancy between graph snapshots by optimizing the strategy for mapping computations to hardware, thereby minimizing communication complexity.",
+      "rationale": "This idea describes a technical mechanism (mapping strategy/parallelism framework). It is strong because it identifies a specific problem (data redundancy in snapshots) and a specific technical approach (computational mapping optimization) that provides a reusable methodology for hardware-software co-design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A workload balance optimization mechanism for DGNN models that enhances hardware resource utilization and eliminates synchronization overhead between processing graph snapshots.",
+      "rationale": "This describes a technical mechanism. However, it is rated medium because it lacks detail on *how* the balance is achieved (e.g., dynamic task stealing, static scheduling, partitioning). It is essentially a statement of a design objective rather than a concrete mechanism.",
+      "quality": "medium",
+      "revised_idea": "A workload balance optimization mechanism for DGNN models that partitions graph snapshot computations to minimize synchronization overhead and maximize hardware resource utilization."
+    },
+    {
+      "idea": "A reconfigurable accelerator architecture featuring a flexible interconnect designed to support various DGNN dataflows dynamically.",
+      "rationale": "This describes a technical mechanism (reconfigurable architecture). It is strong because it defines a specific hardware structure (flexible interconnect) tailored to a specific class of algorithms (DGNN dataflows), which is a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__Yang0L25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator architecture (DiTile-DGNN) featuring a reconfigurable design and specific strategies for dataflow management, workload balancing, and communication optimization for DGNN inference.",
+    "title": "DiTile-DGNN: An Efficient Accelerator for Distributed Dynamic Graph Neural Network Inference",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiaqi Yang",
+        "display_name": "Jiaqi Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hao Zheng 0005",
+        "display_name": "Hao Zheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ahmed Louri",
+        "display_name": "Ahmed Louri",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

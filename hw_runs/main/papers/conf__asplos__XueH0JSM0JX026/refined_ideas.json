@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "Modality-aware pipeline segmentation: A strategy that separates computational tasks of different modalities into dedicated pipeline segments to mitigate workload imbalance caused by heterogeneous model architectures.",
+      "rationale": "This is a technical mechanism (Category A) describing a structural design principle for pipeline parallelism. It is specific enough to be understood as a distinct architectural approach for hardware-aware software scheduling.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic sub-microbatch scheduling: A mechanism that partitions input data into finer-grained, modality-specific sub-microbatches to balance workloads dynamically across pipeline segments.",
+      "rationale": "This is a technical mechanism (Category A) representing a scheduling algorithm. While related to the first idea, it describes a specific data-partitioning method rather than the architectural segmentation itself, making it a distinct contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Asynchronous pipeline schedule generation: An orchestration technique that utilizes idle CPU resources during training to compute and generate dynamic pipeline schedules, allowing the system to adapt to fluctuating multimodal workloads without stalling the training pipeline.",
+      "rationale": "This is a technical mechanism (Category A) that proposes an offloading/orchestration technique to hide latency. It provides a clear, actionable method for optimizing resource utilization in heterogeneous systems.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__XueH0JSM0JX026",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on system-level scheduling and resource orchestration for large multimodal model training, addressing hardware utilization and load balancing across heterogeneous pipeline stages.",
+    "title": "DIP: Efficient Large Multimodal Model Training with Dynamic Interleaved Pipeline",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhenliang Xue",
+        "display_name": "Zhenliang Xue",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hanpeng Hu",
+        "display_name": "Hanpeng Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xing Chen 0009",
+        "display_name": "Xing Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yimin Jiang",
+        "display_name": "Yimin Jiang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yixin Song 0003",
+        "display_name": "Yixin Song",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zeyu Mi",
+        "display_name": "Zeyu Mi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yibo Zhu 0001",
+        "display_name": "Yibo Zhu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Daxin Jiang",
+        "display_name": "Daxin Jiang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yubin Xia",
+        "display_name": "Yubin Xia",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Haibo Chen 0001",
+        "display_name": "Haibo Chen",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

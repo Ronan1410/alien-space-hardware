@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A CPU-GPU-I/O pipelining schedule utilizing paged weights (designated as CGOPipe) designed to achieve high resource utilization for Mixture of Experts model inference under memory constraints.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific architectural scheduling strategy (CGOPipe) that addresses a well-defined bottleneck (memory constraints in MoE inference). It is sufficiently specific to be considered a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance modeling approach based on a Hierarchical Roofline Model (designated as HRM) used to derive execution and offloading policies that maximize inference throughput.",
+      "rationale": "This is an Analytical Contribution (B). It describes an adaptation of a known analytical framework (Roofline Model) into a hierarchical structure to solve a specific system-level optimization problem. It provides a reusable methodology for performance modeling.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__CaoLGSL0GZS25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on batch inference systems for large language models on memory-constrained GPUs, explicitly addressing hardware resource utilization, memory bounds, model offloading between CPU and GPU, and CPU-GPU-I/O execution pipelines.",
+    "title": "MoE-Lightning: High-Throughput MoE Inference on Memory-constrained GPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shiyi Cao",
+        "display_name": "Shiyi Cao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shu Liu",
+        "display_name": "Shu Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tyler Griggs",
+        "display_name": "Tyler Griggs",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peter Schafhalter",
+        "display_name": "Peter Schafhalter",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaoxuan Liu",
+        "display_name": "Xiaoxuan Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ying Sheng 0007",
+        "display_name": "Ying Sheng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Joseph Gonzalez 0001",
+        "display_name": "Joseph Gonzalez",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Matei Zaharia",
+        "display_name": "Matei Zaharia",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Ion Stoica",
+        "display_name": "Ion Stoica",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An affinity-based optimization approach for Fully Homomorphic Encryption over the Torus (TFHE) on Processing-in-DRAM systems, designed to minimize remote data accesses and leverage high internal memory bandwidth.",
+      "rationale": "This describes a technical mechanism (Category A) for data orchestration in Processing-in-DRAM architectures. It provides a specific, actionable strategy (affinity-based mapping) to solve a concrete hardware limitation (remote memory bottleneck).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An offline scheduling strategy that analyzes affinity patterns across TFHE sub-tasks to find optimal scheduling configurations that minimize remote data access while preserving sufficient parallel execution.",
+      "rationale": "This is redundant with the first idea (Category A). The first idea introduces the optimization approach; this second idea describes the methodology for implementing that approach. As the core technical contribution is already captured, this is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware device design derived from an existing Processing-in-DRAM HBM (High Bandwidth Memory) architecture with minimal hardware modifications, evaluated on an FPGA-based Processing-in-DRAM system.",
+      "rationale": "This is primarily an experimental procedure (Category D) and setup description. It describes applying a method to a specific platform (FPGA) and using existing hardware (HBM), which does not constitute a reusable technical architecture or mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__NamJOP25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents hardware-level architecture and optimization techniques for Processing-in-DRAM (PIM) systems, including a hardware device variant based on PIM-HBM, evaluation on a real FPGA-based PIM system, and algorithmic/scheduling techniques to address remote data access constraints in hardware accelerators.",
+    "title": "Affinity-based Optimizations for TFHE on Processing-in-DRAM",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kevin Nam",
+        "display_name": "Kevin Nam",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Heon Hui Jung",
+        "display_name": "Heon Hui Jung",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyunyoung Oh",
+        "display_name": "Hyunyoung Oh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yunheung Paek",
+        "display_name": "Yunheung Paek",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Temporal Coherence Rendering Algorithm (S^2): An algorithmic optimization for 3D Gaussian Splatting that reduces computational overhead by exploiting temporal coherence across frames in neural rendering.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Although it outlines an algorithmic optimization for neural rendering, it lacks specific details on *how* temporal coherence is exploited (e.g., specific caching, warping, or filtering strategies), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "Temporal Coherence Rendering Algorithm (S^2): An algorithmic optimization for 3D Gaussian Splatting that reduces computational overhead by exploiting temporal coherence across frames in neural rendering via frame-to-frame data reuse."
+    },
+    {
+      "idea": "Radiance Caching Mechanism (RC): A caching technique that leverages the color integration process within 3D Gaussian Splatting to reduce the frequency of intensive rasterization operations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It defines a specific caching technique tied to the color integration process of 3D Gaussian Splatting, but the exact eviction, lookup, or storage policy is not described.",
+      "quality": "medium",
+      "revised_idea": "Radiance Caching Mechanism (RC): A caching technique that stores intermediate color integration results within 3D Gaussian Splatting to reduce the frequency of intensive rasterization operations."
+    },
+    {
+      "idea": "LuminCore Accelerator Architecture: A custom hardware accelerator designed to accelerate cache lookups and address rasterization inefficiencies specific to the demands of real-time neural rendering on mobile platforms.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This names a custom hardware accelerator targeting cache lookups and rasterization for neural rendering, but provides no architectural details regarding dataflow, execution units, or memory hierarchy to be considered a strong, standalone design contribution.",
+      "quality": "medium",
+      "revised_idea": "LuminCore Accelerator Architecture: A custom hardware accelerator designed with specialized structures to accelerate cache lookups and address rasterization inefficiencies for real-time neural rendering on mobile platforms."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__0007LCLLG0S025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-algorithm co-design system, including a custom accelerator architecture (LuminCore) specifically designed to address bottlenecks in neural rendering for mobile SoCs.",
+    "title": "Lumina: Real-Time Neural Rendering by Exploiting Computational Redundancy",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu Feng 0007",
+        "display_name": "Yu Feng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weikai Lin",
+        "display_name": "Weikai Lin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuge Cheng",
+        "display_name": "Yuge Cheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zihan Liu 0002",
+        "display_name": "Zihan Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chen Chen 0067",
+        "display_name": "Chen Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shixuan Sun 0001",
+        "display_name": "Shixuan Sun",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yuhao Zhu 0001",
+        "display_name": "Yuhao Zhu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

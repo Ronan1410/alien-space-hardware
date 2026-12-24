@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A domain-specific language (DSL) and compiler framework that automates the mapping of stencil computations onto short-vector SIMD architectures by abstracting loop and data layout optimizations.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a clear, reusable contribution—a DSL/compiler framework—that provides a specific solution (automated mapping and abstraction of layout/loop optimizations) for a concrete problem (stencil computation on SIMD). It is self-contained and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compilation strategy that integrates loop transformations—designed to enhance data locality—with data layout transformations to simultaneously enable effective SIMD vectorization and load-balanced multi-core parallel execution.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). However, it is redundant with the first idea. The first idea describes a framework that automates these exact optimizations (loop/layout). While this idea provides more detail on the specific goal (load balancing), it falls under the same umbrella as the compiler framework defined in the first idea. It is rated weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__HenrettyVFPRS13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-driven optimizations (loop and data layout transformations) specifically designed to leverage short-vector SIMD instruction sets and multi-core parallel architectures for stencil computations.",
+    "title": "A stencil compiler for short-vector SIMD architectures",
+    "conference": "ICS",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thomas Henretty",
+        "display_name": "Thomas Henretty",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Richard Veras",
+        "display_name": "Richard Veras",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Franz Franchetti",
+        "display_name": "Franz Franchetti",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Louis-Noël Pouchet",
+        "display_name": "Louis-Noël Pouchet",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:J. Ramanujam",
+        "display_name": "J. Ramanujam",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:P. Sadayappan",
+        "display_name": "P. Sadayappan",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

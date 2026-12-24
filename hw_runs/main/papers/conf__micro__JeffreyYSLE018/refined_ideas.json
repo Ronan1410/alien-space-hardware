@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A task-based execution model for ordered parallelism that provides a framework for coordinating concurrent speculative and non-speculative tasks, enabling them to share data and dynamically generate new tasks of either type.",
+      "rationale": "This is a technical mechanism (execution model). It represents a genuine contribution to task coordination in parallel systems, but it is rated medium because it is underspecified; it describes the capabilities of the framework without explaining the underlying mechanism used to enforce the 'ordered' nature of the parallelism or how coordination is managed.",
+      "quality": "medium",
+      "revised_idea": "A task-based execution model for ordered parallelism that coordinates concurrent speculative and non-speculative tasks through a shared data framework, supporting the dynamic generation of subsequent tasks of either type."
+    },
+    {
+      "idea": "A hardware mechanism that allows speculative tasks to invoke software-managed speculative actions, enabling the execution of irrevocable operations (such as parallel I/O) by bypassing hardware-level version management and conflict detection for those specific actions.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware-level problem (handling irrevocable operations during speculation) and provides a clear, identifiable solution (a mechanism to bypass hardware versioning/conflict detection in favor of software management).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__JeffreyYSLE018",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific architectural mechanisms for hardware transactional memory and task-based execution models within multi-core processor architectures.",
+    "title": "Harmonizing Speculative and Non-Speculative Execution in Architectures for Ordered Parallelism",
+    "conference": "MICRO",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mark C. Jeffrey",
+        "display_name": "Mark C. Jeffrey",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Victor A. Ying",
+        "display_name": "Victor A. Ying",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Suvinay Subramanian",
+        "display_name": "Suvinay Subramanian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hyun Ryong Lee",
+        "display_name": "Hyun Ryong Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Daniel Sánchez 0003",
+        "display_name": "Daniel Sánchez",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

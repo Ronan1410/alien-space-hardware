@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Hypercolumn sparsification via k-WTA (winner-take-all) inhibition: A technique applied to stacks of feature maps in CNN layers where neurons at each spatial location compete through mutual inhibition, ensuring only maximally activated neurons persist. This process generates sparse feature vectors, intended to support probabilistic learning with low-precision weights and activations.",
+      "rationale": "This idea represents a technical mechanism (Type A) describing a specific neural competition method (k-WTA inhibition across feature map hypercolumns) to generate sparse representations for low-precision hardware. It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Sparsification-based connection pruning: A mechanism that leverages competitive neural activation (k-WTA) to inherently prune network connections, potentially reducing the computational density and memory footprint of CNNs for hardware-constrained environments.",
+      "rationale": "This idea is redundant with the first idea, as it describes the downstream structural consequence (connection pruning / reduced computational density) of the exact same underlying k-WTA sparsification mechanism introduced in the first idea. Following the redundancy check guidelines, it must be marked weak due to substantial overlap.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__PillySLPS19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a specific algorithmic mechanism, 'hypercolumn sparsification,' to enable low-precision computation in CNNs, explicitly positioning it as a method for facilitating energy-efficient hardware implementations and network pruning.",
+    "title": "Hypercolumn Sparsification for Low-Power Convolutional Neural Networks",
+    "conference": "JETC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Praveen K. Pilly",
+        "display_name": "Praveen K. Pilly",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nigel Stepp",
+        "display_name": "Nigel Stepp",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yannis Liapis",
+        "display_name": "Yannis Liapis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David W. Payton",
+        "display_name": "David W. Payton",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Narayan Srinivasa",
+        "display_name": "Narayan Srinivasa",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

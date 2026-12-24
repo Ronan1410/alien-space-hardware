@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A Mixed-Integer Quadratic Programming (MIQP) formulation for scheduling neural network operators across heterogeneous compute devices (e.g., CPUs and GPUs) to optimize end-to-end execution time while adhering to per-device memory capacity constraints.",
+      "rationale": "This is a strong contribution (Category B/A). It provides a concrete mathematical formulation (MIQP) that can be reused for solving resource-constrained scheduling problems in heterogeneous systems. It defines both the objective (execution time) and the constraints (memory capacity) clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tensor rematerialization strategy that dynamically determines optimal checkpoints (forward tensors to discard and recompute) during backpropagation to enable training on hardware with restricted memory that would otherwise be unable to accommodate the full computational graph.",
+      "rationale": "This is a strong contribution (Category A). It identifies a specific algorithmic technique (dynamic tensor rematerialization) for solving a known hardware bottleneck (memory capacity in backpropagation). The mechanism is sufficiently described as a decision process for discarding and recomputing tensors.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SchulerMS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses memory constraints and operator scheduling in heterogeneous computing environments (CPU/GPU systems) by optimizing the trade-off between tensor storage and recomputation, which is a direct optimization problem concerning physical hardware resource utilization.",
+    "title": "XEngine: Optimal Tensor Rematerialization for Neural Networks in Heterogeneous Environments",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Manuela Schuler",
+        "display_name": "Manuela Schuler",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Richard Membarth",
+        "display_name": "Richard Membarth",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Philipp Slusallek",
+        "display_name": "Philipp Slusallek",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

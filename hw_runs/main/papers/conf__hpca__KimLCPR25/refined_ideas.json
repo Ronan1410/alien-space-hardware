@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A difference processing algorithm (Ditto) that exploits temporal value similarity across adjacent time steps in diffusion models, performing full bit-width operations for the initial step and processing subsequent steps using reduced bit-width or zero temporal differences combined with quantization.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific algorithmic approach for approximating diffusion model inference by leveraging temporal redundancy and quantization. It is a clear, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An execution flow optimization designed to mitigate the memory overhead associated with temporal difference processing in diffusion models.",
+      "rationale": "Category A (Technical Mechanism). While this identifies a problem (memory overhead), it lacks sufficient technical detail regarding *how* the execution flow is optimized to be a standalone contribution. It is underspecified.",
+      "quality": "medium",
+      "revised_idea": "An execution flow optimization for diffusion models that minimizes memory footprint by scheduling the storage and retrieval of temporal difference values to exploit locality and reuse."
+    },
+    {
+      "idea": "A specialized hardware accelerator (Ditto hardware) designed to exploit the dynamic characteristics of temporal difference processing, quantized diffusion operations, and distributive properties of layer operations to achieve execution speedups and energy savings.",
+      "rationale": "Category A (Technical Mechanism). This describes the hardware realization of the algorithm mentioned in the first idea. It is distinct because it incorporates distributive properties and hardware-level exploitation of the aforementioned algorithm. However, it is slightly broad regarding the specific architecture implementation.",
+      "quality": "medium",
+      "revised_idea": "A specialized hardware accelerator architecture optimized for temporal difference processing in diffusion models, featuring logic for quantized difference computation and hardware-level support for the distributive properties of diffusion layers."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__KimLCPR25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specialized hardware accelerator (Ditto hardware) and an execution flow optimization designed to improve the efficiency and energy consumption of quantized diffusion models.",
+    "title": "Ditto: Accelerating Diffusion Model via Temporal Value Similarity",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sungbin Kim",
+        "display_name": "Sungbin Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyunwuk Lee",
+        "display_name": "Hyunwuk Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wonho Cho",
+        "display_name": "Wonho Cho",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mincheol Park",
+        "display_name": "Mincheol Park",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Won Woo Ro",
+        "display_name": "Won Woo Ro",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "Performance Impact-Guided Memory Allocation (PIMA): A management mechanism for hybrid memory systems that samples runtime application behavior to estimate the performance impact of placing heap objects in either DRAM or Optane memory, thereby optimizing memory utilization.",
+      "rationale": "Classified as A (TECHNICAL MECHANISM). This idea describes a specific, identifiable mechanism (runtime sampling and performance impact estimation for placement policy) that is distinct and reusable. It provides enough detail to understand the core technical approach without being a mere experimental procedure.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Performance-Aware Heap Partitioning: A strategy that utilizes performance metrics to dynamically divide application heaps between DRAM and non-volatile memory (Optane) to mitigate performance degradation and garbage collection overheads observed in scale-out Java workloads.",
+      "rationale": "Classified as A (TECHNICAL MECHANISM). This idea is redundant with PIMA as both describe runtime-guided placement policies for hybrid memory systems. Since PIMA offers a more explicit description of the underlying mechanism (sampling and estimation), this candidate is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__Akram21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the interaction between software (managed Java workloads/garbage collection) and the physical memory architecture (Intel Optane non-volatile memory and DRAM), specifically addressing hardware-software co-design for hybrid memory systems.",
+    "title": "Performance Evaluation of Intel Optane Memory for Managed Workloads",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shoaib Akram 0001",
+        "display_name": "Shoaib Akram",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

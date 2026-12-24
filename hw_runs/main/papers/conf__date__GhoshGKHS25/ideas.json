@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on automating the transistor sizing of analog operational transconductance amplifier (OTA) circuits, a core task in physical circuit design and EDA methodologies.",
+  "ideas": [
+    "A mapping framework that converts OTA circuit topologies and design specifications into sequential data using Driving-Point Signal Flow Graphs (DP-SFG) for transformer-based processing.",
+    "A specialized tokenization scheme designed to represent analog circuit structures as sequential data, enabling transformer models to train across diverse OTA topologies and performance specifications.",
+    "A two-stage sizing methodology that uses a trained transformer model to predict DP-SFG parameters for a target specification, followed by a precomputed look-up table based on the gm/Id methodology to translate these parameters into physical transistor sizes.",
+    "A design optimization workflow that shifts the computational burden of SPICE-based simulation from the iterative optimization loop to a one-time model training phase, utilizing inference to generate sizing solutions with minimal validation simulations."
+  ]
+}

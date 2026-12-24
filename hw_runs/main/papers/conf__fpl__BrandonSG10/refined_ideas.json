@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-software interface for reconfigurable acceleration that utilizes standard system calls for accelerator invocation, rather than ISA extensions, to offload software functions to an FPGA.",
+      "rationale": "This describes a concrete technical mechanism (A) for FPGA-software communication. It is specific, distinguishes itself from ISA-based approaches, and defines a reusable interface method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory management mechanism for reconfigurable devices that enables direct access to the host's virtual address space, incorporating hardware-level address translation, memory protection, and paging logic within the FPGA.",
+      "rationale": "This is a strong technical mechanism (A). It defines a specific architectural capability (IOMMU-like functionality within the FPGA fabric) and clearly lists the necessary components (translation, protection, paging) to be a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache coherence management strategy for FPGA-based accelerators that uses a host-side device driver to synchronize shared data, ensuring consistency between the host memory and the accelerator's DMA-based accesses.",
+      "rationale": "This is rated as medium because the reliance on a host-side driver for cache coherence is a common but often high-latency approach. While it is a technical mechanism (A), it lacks detail on the specific synchronization protocol or triggers used to ensure consistency, which is critical for a 'coherence strategy.'",
+      "quality": "medium",
+      "revised_idea": "A cache coherence management strategy for FPGA-based accelerators that employs host-side driver-mediated synchronization to manage consistency between host memory and accelerator DMA buffers, defining the triggering mechanism for invalidation and flushing."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__BrandonSG10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a hardware-based system architecture involving a reconfigurable FPGA, a HyperTransport bus, and the implementation of hardware-level mechanisms such as DMA, virtual address translation, and memory protection within an accelerator.",
+    "title": "General Purpose Computing with Reconfigurable Acceleration",
+    "conference": "FPL",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Anthony Brandon",
+        "display_name": "Anthony Brandon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ioannis Sourdis",
+        "display_name": "Ioannis Sourdis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Georgi Gaydadjiev",
+        "display_name": "Georgi Gaydadjiev",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

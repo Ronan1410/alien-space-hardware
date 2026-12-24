@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "Multiscale hierarchical transformer architecture designed to reduce input sequence length from billions to millions of grid points for processing extreme-resolution scientific data.",
+      "rationale": "Category A (Technical Mechanism). The idea describes a concrete architectural approach (multiscale hierarchical transformer) for reducing input sequence length to handle extreme-resolution data. However, it lacks specific details on the hierarchical mechanism, token merging, or attention routing strategies to make it fully reproducible or distinct beyond a high-level design goal, making it Medium.",
+      "quality": "medium",
+      "revised_idea": "A multiscale hierarchical transformer architecture that processes extreme-resolution scientific data by recursively reducing input sequence length from billions down to millions of grid points."
+    },
+    {
+      "idea": "RingX sequence parallelism: A distributed execution strategy designed to enable long-context learning at scale, facilitating the mapping of high-resolution turbulence models onto massive GPU clusters (e.g., 32,768 GPUs).",
+      "rationale": "Category A (Technical Mechanism). This introduces a specific named distributed execution strategy ('RingX sequence parallelism') designed for long-context learning at scale. While it specifies the target application and scale (turbulence models on 32,768 GPUs), it does not detail the communication schedule, ring topology adaptation, or tensor partitioning mechanics required to evaluate it as a fully specified technical mechanism, placing it in Medium.",
+      "quality": "medium",
+      "revised_idea": "RingX sequence parallelism: A distributed execution strategy for long-context learning that maps high-resolution turbulence models across massive GPU clusters."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__YinPLMGKWSZ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper introduces specific algorithmic techniques—a hierarchical transformer architecture and a sequence parallelism approach (RingX)—to enable exascale computing workloads on GPU-accelerated supercomputers.",
+    "title": "Pixel-Resolved Long-Context Learning for Turbulence at Exascale: Resolving Small-scale Eddies Toward the Viscous Limit",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junqi Yin",
+        "display_name": "Junqi Yin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mijanur Palash",
+        "display_name": "Mijanur Palash",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:M. Paul Laiu",
+        "display_name": "M. Paul Laiu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Muralikrishnan Gopalakrishnan Meena",
+        "display_name": "Muralikrishnan Gopalakrishnan Meena",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:John Gounley",
+        "display_name": "John Gounley",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Stephen de Bruyn Kops",
+        "display_name": "Stephen de Bruyn Kops",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Feiyi Wang",
+        "display_name": "Feiyi Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ramanan Sankaran",
+        "display_name": "Ramanan Sankaran",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Pei Zhang",
+        "display_name": "Pei Zhang",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Transparent page-table replication across NUMA nodes: A mechanism that allows page-tables to be replicated across sockets to reduce remote memory access latency and bandwidth contention during hardware page-table walks.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific architectural mechanism (page-table replication across NUMA sockets) and its direct purpose (reducing remote memory access latency and bandwidth contention during hardware walks). It is clear, distinct, and represents a reusable technical contribution. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cross-socket page-table migration: A mechanism for moving page-table structures between NUMA nodes in response to process migration, mitigating the performance degradation caused by remote access to thread-local metadata.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea outlines a concrete mechanism (cross-socket page-table migration triggered by process migration) aimed at mitigating remote access overhead for thread-local metadata. It is distinct from the replication mechanism in the first idea and sufficiently specific. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__AchermannPBRG20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on OS-level page-table management strategies (replication and migration) specifically designed to address physical hardware constraints in multi-socket NUMA (Non-Uniform Memory Access) memory architectures.",
+    "title": "Mitosis: Transparently Self-Replicating Page-Tables for Large-Memory Machines",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Reto Achermann",
+        "display_name": "Reto Achermann",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ashish Panwar",
+        "display_name": "Ashish Panwar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Abhishek Bhattacharjee",
+        "display_name": "Abhishek Bhattacharjee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Timothy Roscoe",
+        "display_name": "Timothy Roscoe",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jayneel Gandhi",
+        "display_name": "Jayneel Gandhi",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

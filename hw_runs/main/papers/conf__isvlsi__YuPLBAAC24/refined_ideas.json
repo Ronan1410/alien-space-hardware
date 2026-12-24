@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic Bitwidth-Frequency Scaling (DBFS) for shift-add architectures: A mechanism that leverages the correlation between operand bitwidth and the critical path timing of shift-add hardware to dynamically increase operating frequency at runtime based on the precision of the quantized workloads.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a clear, actionable relationship between architectural state (bitwidth) and hardware control (dynamic frequency scaling) to improve performance. It is specific, non-redundant, and describes a complete conceptual approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Heterogeneous quantization in shift-add SIMD: A data-level-parallel architecture design that replaces area-intensive combinational multipliers with iterative shift-add logic, enabling fine-grained, run-time control of operand bitwidths to optimize performance and energy efficiency for quantized CNN inference.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). While it describes a design approach, it overlaps significantly with the first idea by focusing on the same hardware optimization (shift-add) and bitwidth control to achieve runtime benefits. It essentially describes the underlying architectural platform for the DBFS mechanism. Given the strict redundancy criteria, this is marked weak as it serves as the context for the more specific control mechanism (DBFS).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isvlsi__YuPLBAAC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel architectural technique (Dynamic Bitwidth-Frequency Scaling) for SIMD hardware, specifically targeting shift-add based compute units to optimize frequency and energy efficiency in hardware design.",
+    "title": "DBFS: Dynamic Bitwidth-Frequency Scaling for Efficient Software-defined SIMD",
+    "conference": "ISVLSI",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pengbo Yu",
+        "display_name": "Pengbo Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Flavio Ponzina",
+        "display_name": "Flavio Ponzina",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexandre Levisse",
+        "display_name": "Alexandre Levisse",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dwaipayan Biswas",
+        "display_name": "Dwaipayan Biswas",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Giovanni Ansaloni",
+        "display_name": "Giovanni Ansaloni",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David Atienza 0001",
+        "display_name": "David Atienza",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Francky Catthoor",
+        "display_name": "Francky Catthoor",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

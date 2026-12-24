@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical memory allocation architecture that combines a single global heap with per-processor heaps to reduce synchronization overhead and minimize false sharing in multithreaded applications.",
+      "rationale": "This is a strong Technical Mechanism. It clearly describes the structural approach (hierarchical architecture using global and per-processor heaps) and the specific technical problems it addresses (synchronization overhead and false sharing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory management discipline that provides provable bounds on memory consumption to prevent the unbounded memory growth often associated with producer-consumer patterns of object allocation and freeing.",
+      "rationale": "This is an Analytical Contribution. While it identifies a specific problem (producer-consumer memory growth) and a technical outcome (provable bounds), it is underspecified because it does not explain the mechanism or formal method used to derive these bounds.",
+      "quality": "medium",
+      "revised_idea": "A memory management discipline for producer-consumer object allocation and freeing patterns that establishes provable bounds on memory consumption to prevent unbounded growth."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__BergerMBW00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a memory allocator specifically designed to address hardware-level performance bottlenecks in multiprocessor systems, explicitly targeting synchronization costs and false sharing (a cache coherence issue).",
+    "title": "Hoard: A Scalable Memory Allocator for Multithreaded Applications",
+    "conference": "ASPLOS",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Emery D. Berger",
+        "display_name": "Emery D. Berger",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kathryn S. McKinley",
+        "display_name": "Kathryn S. McKinley",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Robert D. Blumofe",
+        "display_name": "Robert D. Blumofe",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Paul R. Wilson 0001",
+        "display_name": "Paul R. Wilson",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

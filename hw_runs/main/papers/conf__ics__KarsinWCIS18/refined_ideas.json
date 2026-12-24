@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An analytical formula relating GPU hardware parameters (memory accesses, bank conflicts, thread multiplicity, and instruction-level parallelism) with asymptotic memory access analysis for comparison-based sorting algorithms.",
+      "rationale": "Contribution Type: B (Analytical Contribution). The idea proposes a specific analytical framework and formula linking hardware parameters to asymptotic memory access bounds for sorting algorithms. It is sufficiently specific, provides a reusable analytical contribution, and is not redundant with the other algorithmic idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "GPU-MMS: a GPU-efficient multiway merge-sort algorithm designed to minimize performance bottlenecks such as memory access overhead and bank conflicts while balancing limiting hardware factors across specific GPU architectures.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a concrete algorithm (GPU-MMS) aimed at optimizing memory access overhead and bank conflicts. However, as stated, it relies heavily on high-level goals (\"designed to minimize performance bottlenecks... balancing limiting hardware factors\") without detailing the algorithmic mechanism or dataflow structure itself. It represents a genuine technical mechanism but is underspecified.",
+      "quality": "medium",
+      "revised_idea": "GPU-MMS: a multiway merge-sort algorithm structured to reduce memory access overhead and bank conflicts by co-optimizing thread multiplicity and memory access patterns across GPU architectures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__KarsinWCIS18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates the interplay between hardware-specific performance parameters on Graphics Processing Units (GPUs)—such as memory accesses, bank conflicts, thread multiplicity (over-subscription), and instruction-level parallelism—and proposes a GPU-efficient sorting algorithm designed to balance these physical hardware limiting factors.",
+    "title": "Analysis-driven Engineering of Comparison-based Sorting Algorithms on GPUs",
+    "conference": "ICS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Benjamin Karsin",
+        "display_name": "Benjamin Karsin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Volker Weichert",
+        "display_name": "Volker Weichert",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Henri Casanova",
+        "display_name": "Henri Casanova",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:John Iacono",
+        "display_name": "John Iacono",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nodari Sitchinava",
+        "display_name": "Nodari Sitchinava",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

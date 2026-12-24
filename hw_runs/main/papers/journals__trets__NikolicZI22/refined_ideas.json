@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An Integer Linear Programming (ILP)-based detailed placer designed for FPGA architectures featuring direct connections between LUTs, which selectively repositions a subset of LUTs to align user circuit connections with physical direct interconnects and reduce critical path delay.",
+      "rationale": "Technical Mechanism. This idea describes a concrete optimization technique (ILP-based placement) tailored to a specific hardware architectural feature (direct LUT-to-LUT interconnects). It clearly identifies the mechanism, the target architecture, and the optimization objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A node selection and formulation methodology that enables the simultaneous movement of multiple LUTs across numerous candidate positions within minutes by carefully choosing movable nodes and formulating efficient integer programs for timing-driven FPGA placement.",
+      "rationale": "Technical Mechanism. It describes a methodology for improving the scalability and efficiency of the ILP placement process. However, it is rated medium because the selection criteria ('carefully choosing') and the specific formulation techniques that achieve 'efficiency' are underspecified, making it difficult to reuse without the original paper's details.",
+      "quality": "medium",
+      "revised_idea": "A node selection and ILP formulation methodology for timing-driven FPGA placement that enables the simultaneous movement of multiple LUTs by identifying subsets of movable nodes to optimize placement across multiple candidate positions while maintaining computational efficiency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__NikolicZI22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on computer-aided design (CAD) support, placement algorithms, and timing optimization for Field Programmable Gate Arrays (FPGAs) with dedicated lookup-table (LUT) level interconnects.",
+    "title": "Detailed Placement for Dedicated LUT-Level FPGA Interconnect",
+    "conference": "TRETS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Stefan Nikolic 0001",
+        "display_name": "Stefan Nikolic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Grace Zgheib",
+        "display_name": "Grace Zgheib",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Paolo Ienne",
+        "display_name": "Paolo Ienne",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

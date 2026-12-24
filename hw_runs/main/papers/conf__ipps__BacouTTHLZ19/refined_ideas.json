@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Pattern-based workload consolidation: A mechanism that identifies virtual machines with synchronized sporadic computation and idle patterns to colocate them on the same physical server.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a specific mechanism for identifying and colocating virtual machines based on synchronized sporadic and idle patterns. However, it lacks sufficient architectural or algorithmic detail regarding how the pattern identification and consolidation are performed. It functions more as a high-level system concept rather than a fully specified technical mechanism. Therefore, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "Pattern-based workload consolidation: A mechanism that profiles virtual machine sporadic computation and idle patterns to identify synchronized workloads and colocate them onto the same physical server."
+    },
+    {
+      "idea": "Hardware-level idle state exploitation: A power management strategy that synchronizes colocated virtual machine idle periods to trigger low-power hardware states (specifically suspend-to-RAM) on the host server between computation intervals.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a concrete power management strategy that leverages synchronized idle periods across VMs to transition host hardware into a low-power state (suspend-to-RAM). It clearly identifies the mechanism (synchronization of idle periods for host power state triggering) and the specific hardware state targeted. It provides enough technical specificity to be understandable and distinct. Therefore, it is rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BacouTTHLZ19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a power management system (Drowsy-DC) that directly interfaces with server power states (suspend-to-RAM) to reduce energy consumption in virtualized data center environments, establishing a connection between workload scheduling and hardware power management.",
+    "title": "Drowsy-DC: Data Center Power Management System",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mathieu Bacou",
+        "display_name": "Mathieu Bacou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Grégoire Todeschi",
+        "display_name": "Grégoire Todeschi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alain Tchana",
+        "display_name": "Alain Tchana",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Daniel Hagimont",
+        "display_name": "Daniel Hagimont",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Baptiste Lepers",
+        "display_name": "Baptiste Lepers",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Willy Zwaenepoel",
+        "display_name": "Willy Zwaenepoel",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

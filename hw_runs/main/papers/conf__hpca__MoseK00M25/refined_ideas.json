@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified TAGE-based predictor architecture (Mascot) designed to perform both memory-dependence prediction and speculative memory bypassing by simultaneously learning patterns of both dependencies and non-dependencies.",
+      "rationale": "Classification: A (Technical Mechanism). This idea presents a concrete, identifiable hardware architecture (Mascot) combining TAGE-based prediction for two distinct tasks (memory-dependence prediction and speculative memory bypassing) via simultaneous pattern learning of dependencies and non-dependencies. It is specific, actionable, and represents a strong, standalone technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory dependence predictor implementation that improves accuracy over prior TAGE-based approaches by explicitly training the predictor on non-dependence contexts to reduce both false negative and false positive rates.",
+      "rationale": "Classification: A (Technical Mechanism). This idea substantially overlaps with the first idea (\"Mascot\"), which already covers the mechanism of learning patterns of both dependencies and non-dependencies using a TAGE-based predictor. Per the redundancy check, this represents a redundant restatement of the same underlying mechanism and must be marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource-optimized predictor variant (Mascot-opt) that achieves competitive predictive performance for memory-dependence and speculative bypassing while minimizing hardware area requirements.",
+      "rationale": "Classification: A (Technical Mechanism). While it references a specific design variant (Mascot-opt), the description is too generic regarding *how* the resource optimization or area minimization is achieved. It states a high-level goal and performance outcome rather than detailing the specific architectural or circuit-level mechanism used to save area, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A resource-optimized predictor variant (Mascot-opt) designed to minimize hardware area requirements while maintaining predictive performance for memory-dependence and speculative bypassing."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__MoseK00M25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel predictor architecture (Mascot) for processor microarchitecture, specifically targeting memory-dependence prediction (MDP) and speculative memory bypassing (SMB) to improve instruction-level parallelism.",
+    "title": "Mascot: Predicting Memory Dependencies and Opportunities for Speculative Memory Bypassing",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Karl H. Mose",
+        "display_name": "Karl H. Mose",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sebastian S. Kim",
+        "display_name": "Sebastian S. Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alberto Ros 0001",
+        "display_name": "Alberto Ros",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Timothy M. Jones 0001",
+        "display_name": "Timothy M. Jones",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Robert Mullins 0001",
+        "display_name": "Robert Mullins",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

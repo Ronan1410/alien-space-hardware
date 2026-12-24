@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "The Large Predictor (LP) is a micro-architectural mechanism that distinguishes between regular and irregular memory accesses by observing strides between memory requests triggered by instructions with the same Program Counter (PC).",
+      "rationale": "Technical mechanism. The idea presents a hardware classification mechanism based on PC-indexed stride tracking. However, it is underspecified because it omits key operational details, such as the specific tracking structure, confidence counters, state transitions, or thresholds required to differentiate regular from irregular accesses.",
+      "quality": "medium",
+      "revised_idea": "The Large Predictor (LP) is a micro-architectural classification mechanism that distinguishes between regular and irregular memory accesses by tracking address strides across consecutive memory requests issued by instructions sharing the same Program Counter (PC)."
+    },
+    {
+      "idea": "The Side Data Cache (SDC) is a private, per-core, set-associative cache architecture that serves as a dedicated storage for memory accesses classified as irregular by the Large Predictor, preventing cache pollution in the standard L2 and Last Level Cache (LLC) hierarchy.",
+      "rationale": "Technical mechanism. The idea proposes a dedicated auxiliary cache structure designed to prevent cache pollution by isolating irregular memory accesses from the conventional L2/LLC hierarchy. While the architectural intent and high-level structure are clear, it is underspecified regarding its exact placement relative to the L1 cache, interface protocols, miss handling, and cache coherence.",
+      "quality": "medium",
+      "revised_idea": "The Side Data Cache (SDC) is a private, per-core, set-associative cache architecture that serves as dedicated storage for irregular memory accesses, routing them away from the standard L2 and Last Level Cache (LLC) hierarchy to mitigate cache pollution."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__JametVJAC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new micro-architectural predictor and a secondary cache structure (Side Data Cache) designed to modify the memory hierarchy and handle irregular memory access patterns in graph-processing workloads.",
+    "title": "Practically Tackling Memory Bottlenecks of Graph-Processing Workloads",
+    "conference": "IPPS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alexandre Valentin Jamet",
+        "display_name": "Alexandre Valentin Jamet",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Georgios Vavouliotis",
+        "display_name": "Georgios Vavouliotis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniel A. Jiménez",
+        "display_name": "Daniel A. Jiménez",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lluc Alvarez",
+        "display_name": "Lluc Alvarez",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Marc Casas",
+        "display_name": "Marc Casas",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

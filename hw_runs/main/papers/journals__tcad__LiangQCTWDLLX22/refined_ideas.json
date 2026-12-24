@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Look-up table (LUT)-based processing elements for forward and weight update engines that exploit binary spike-based computation to make accumulations implicit and fuse computations across multiple input points.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific architectural mechanism (LUT-based processing elements leveraging binary spike computation for implicit accumulation and computation fusion) that is concrete, identifiable, and technically distinct. It provides enough detail about the hardware method to stand as a reusable contribution without requiring the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual-sparsity-aware backward engine designed to exploit both input and output sparsity characteristics during the backward pass of spiking neural network learning.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea outlines a specific hardware block (a dual-sparsity-aware backward engine) designed to target a precise optimization objective (leveraging input and output sparsity during SNN backpropagation). While concise, it defines an identifiable architectural module and technique.",
+      "quality": "medium",
+      "revised_idea": "A dual-sparsity-aware backward hardware engine configured to exploit both input and output sparsity characteristics during the backward pass of spiking neural network learning."
+    },
+    {
+      "idea": "An end-to-end pipeline optimization implemented between different hardware processing engines to support backpropagation through time learning in spiking neural networks.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a system-level design approach (end-to-end pipeline optimization across processing engines for backpropagation through time). However, it is somewhat broad and lacks specific implementation details on how the pipeline optimization is achieved, making it underspecified as a standalone mechanism.",
+      "quality": "medium",
+      "revised_idea": "An end-to-end pipelined dataflow optimization implemented across distinct hardware processing engines to support backpropagation through time learning in spiking neural networks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__LiangQCTWDLLX22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes H2Learn, a novel hardware architecture and accelerator designed specifically for backpropagation through time (BPTT) learning in spiking neural networks, incorporating custom processing elements, backward engines, and pipeline optimizations.",
+    "title": "H2Learn: High-Efficiency Learning Accelerator for High-Accuracy Spiking Neural Networks",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ling Liang 0003",
+        "display_name": "Ling Liang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zheng Qu 0002",
+        "display_name": "Zheng Qu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhaodong Chen 0001",
+        "display_name": "Zhaodong Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Fengbin Tu",
+        "display_name": "Fengbin Tu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yujie Wu 0002",
+        "display_name": "Yujie Wu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lei Deng 0003",
+        "display_name": "Lei Deng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Guoqi Li 0002",
+        "display_name": "Guoqi Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Peng Li 0001",
+        "display_name": "Peng Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

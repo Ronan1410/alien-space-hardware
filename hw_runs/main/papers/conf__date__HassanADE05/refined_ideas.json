@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A connection-based FPGA packing algorithm that groups logic blocks based on their physical proximity to facilitate targeted placement of sleep transistors.",
+      "rationale": "This idea represents a technical mechanism (Algorithm A). However, it is partially underspecified regarding the exact heuristic or metric used for 'physical proximity' combined with connection data, making it a strong candidate for a medium rating because it defines a clear technical direction and method.",
+      "quality": "medium",
+      "revised_idea": "A connection-based FPGA packing algorithm that clusters logic blocks based on physical proximity and netlist connectivity to guide the targeted placement of sleep transistors."
+    },
+    {
+      "idea": "A logic-based FPGA packing algorithm that clusters logic blocks by calculating the weighted Hamming distance between their activity profiles to consolidate blocks with similar switching patterns.",
+      "rationale": "This is a strong technical mechanism (Algorithm A). It specifies a concrete metric (weighted Hamming distance) applied to a specific target (activity profiles) for a clear architectural purpose (consolidating blocks with similar switching patterns). It is self-contained and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An MTCMOS-based FPGA power management strategy that utilizes activity profile-aware packing to group blocks with similar temporal characteristics, allowing for efficient placement of sleep transistors to mitigate leakage power.",
+      "rationale": "This idea describes the high-level system integration and strategy that directly overlaps with the technical mechanisms defined in the previous ideas (particularly the activity-profile-aware packing for sleep transistor placement). It is largely redundant with the more specific algorithmic contributions already listed, rendering it a weak contribution as a standalone mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__HassanADE05",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on physical design optimization (packing) for FPGA architectures specifically targeting leakage power mitigation via MTCMOS (Multi-Threshold CMOS) circuitry.",
+    "title": "Activity Packing in FPGAs for Leakage Power Reduction",
+    "conference": "DATE",
+    "venue_year": 2005,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hassan Hassan 0001",
+        "display_name": "Hassan Hassan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohab Anis",
+        "display_name": "Mohab Anis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antoine El Daher",
+        "display_name": "Antoine El Daher",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mohamed I. Elmasry",
+        "display_name": "Mohamed I. Elmasry",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

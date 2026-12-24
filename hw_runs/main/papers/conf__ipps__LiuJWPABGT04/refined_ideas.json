@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of an MPICH2 communication channel that maps high-level MPI primitives to InfiniBand Remote Direct Memory Access (RDMA) operations, utilizing the architecture-dependent RDMA channel interface to encapsulate communication functionalities.",
+      "rationale": "This is a technical mechanism (Category A). It describes a concrete software-to-hardware mapping strategy. It is specific enough to define the scope of the contribution (MPI-to-RDMA translation via a channel interface).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A zero-copy communication design for MPI, which optimizes data transfer by bypassing intermediate memory buffers to directly access InfiniBand hardware transmit/receive queues.",
+      "rationale": "This is a technical mechanism (Category A). It describes a clear optimization technique (zero-copy) for a specific hardware target (InfiniBand). While closely related to the first idea, it describes a specific design pattern (buffer bypassing) that distinguishes it as a technical feature rather than just an implementation choice.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__LiuJWPABGT04",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing low-level communication protocols (MPI) for InfiniBand hardware, specifically leveraging hardware-level RDMA capabilities to reduce communication overhead and achieve high-performance data transfer.",
+    "title": "Design and Implementation of MPICH2 over InfiniBand with RDMA Support",
+    "conference": "IPPS",
+    "venue_year": 2004,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiuxing Liu",
+        "display_name": "Jiuxing Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weihang Jiang",
+        "display_name": "Weihang Jiang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pete Wyckoff",
+        "display_name": "Pete Wyckoff",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dhabaleswar K. Panda 0001",
+        "display_name": "Dhabaleswar K. Panda",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:David Ashton",
+        "display_name": "David Ashton",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Darius Buntinas",
+        "display_name": "Darius Buntinas",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:William Gropp",
+        "display_name": "William Gropp",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Brian R. Toonen",
+        "display_name": "Brian R. Toonen",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

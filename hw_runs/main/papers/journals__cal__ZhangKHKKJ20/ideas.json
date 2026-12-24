@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a co-design of the OS kernel and flash firmware (FTL) to manage hardware storage buffer overflows and page victimizations in NVMe storage stacks, directly addressing hardware-software interaction and storage device constraints.",
+  "ideas": [
+    "A speculative flash firmware scrubbing mechanism that detects near-future page victimizations to clear SSD internal buffer space ahead of incoming requests.",
+    "An OS kernel traffic-control mechanism for page victimizations that monitors target device buffer status to mitigate the risk of buffer overflows.",
+    "A latency-aware Flash Translation Layer (FTL) technique that directs the dumping of dirty data specifically to fast flash pages to secure additional buffer space."
+  ]
+}

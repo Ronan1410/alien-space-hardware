@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a novel computer architecture (digital SRAM-PIM) and associated hardware components (IPU, DBMUs, CSD-based adder trees) specifically designed to address memory bottleneck and sparsity constraints in neural network accelerators.",
+  "ideas": [
+    "Dyadic Block PIM (DB-PIM) architecture: A co-design framework that integrates customized digital SRAM-PIM macros to execute neural network computations by specifically skipping structured weight zeros, unstructured bit-level zeros, and block-wise zero-valued input columns.",
+    "Hybrid-grained sparsity management: An algorithmic approach that utilizes a specific sparsity pattern to prune models at both value-level and bit-level, allowing hardware to bypass unnecessary computations in digital SRAM-PIM macros.",
+    "Hardware-level sparse processing units: A set of customized components comprising an input pre-processing unit (IPU) for input feature management, dyadic block multiply units (DBMUs) for sparse weight multiplication, and Canonical Signed Digit (CSD)-based adder trees to improve computational efficiency during sparse operations."
+  ]
+}

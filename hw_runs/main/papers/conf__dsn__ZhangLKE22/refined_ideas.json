@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Per-entity BPU data customization: A mechanism that isolates software entities by modifying the data representation within the branch predictor, preventing cross-entity branch instruction collisions.",
+      "rationale": "This describes a concrete technical mechanism (Type A) for architectural isolation. It is specific, clearly defined, and represents a reusable hardware design concept for mitigating side-channel vulnerabilities in branch predictors.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic BPU re-randomization: A reactive security mechanism that monitors prediction-related events and preemptively changes BPU data representation to thwart brute-force attempts at triggering malicious branch collisions.",
+      "rationale": "This is a technical mechanism (Type A). However, it relies on the underlying 'data representation modification' established in the first idea. While the reactive/dynamic aspect adds a layer, it is closely coupled with the first idea. It is rated as medium because the trigger mechanism ('monitors prediction-related events') is underspecified, making the contribution incomplete as a standalone implementation.",
+      "quality": "medium",
+      "revised_idea": "A reactive hardware mechanism that triggers a re-randomization of BPU data representation based on the detection of suspicious branch prediction event patterns to thwart brute-force collision attacks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsn__ZhangLKE22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to the Branch Prediction Unit (BPU) within a processor to enhance security against transient execution attacks.",
+    "title": "STBPU: A Reasonably Secure Branch Prediction Unit",
+    "conference": "DSN",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tao Zhang 0059",
+        "display_name": "Tao Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Timothy Lesch",
+        "display_name": "Timothy Lesch",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kenneth Koltermann",
+        "display_name": "Kenneth Koltermann",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dmitry Evtyushkin",
+        "display_name": "Dmitry Evtyushkin",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

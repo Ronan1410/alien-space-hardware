@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A thermal-aware SoC test scheduling technique that uses test set partitioning to divide test sequences and insert cooling spans, preventing cores under test from exceeding temperature limits.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a concrete technical mechanism (test set partitioning combined with cooling span insertion) for thermal-aware SoC test scheduling. It is specific, actionable, and clearly outlines the method's purpose and operation without being a mere experimental setup.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A test scheduling mechanism that interleaves test sequences from different test sets to simultaneously utilize cooling spans and test bus bandwidth for efficient test data transportation and test time reduction.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This introduces a distinct technical mechanism—interleaving test sequences across different test sets to optimize bus bandwidth utilization during cooling spans. Although it shares the domain of thermal-aware test scheduling with the first idea, it represents a separate optimization/scheduling strategy (interleaving versus simple partitioning/cooling insertion).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A combinatorial optimization approach using constraint logic programming to formulate and solve the thermal-aware test scheduling and test set interleaving problem for optimal test time minimization.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / B (Analytical Contribution). The idea specifies the algorithmic framework (constraint logic programming) used to solve the previously described scheduling and interleaving problems. While closely related to the other ideas, it specifies the formulation method/tool. However, it heavily overlaps with the core problem definitions of the first two ideas regarding thermal-aware test scheduling, making it partially redundant in terms of standalone technical novelty unless viewed strictly as the solver framework. Rated medium due to the overlap and slightly abstract framing, but it contains a clear methodological approach.",
+      "quality": "medium",
+      "revised_idea": "A constraint logic programming-based combinatorial optimization formulation for solving thermal-aware test scheduling and test set interleaving problems to minimize test time."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dft__HePERA06",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on system-on-chip (SoC) testing, test scheduling, thermal management, and test bus bandwidth optimization, which fall directly under physical design, testing, and hardware reliability.",
+    "title": "Thermal-Aware SoC Test Scheduling with Test Set Partitioning and Interleaving",
+    "conference": "DFT",
+    "venue_year": 2006,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhiyuan He 0002",
+        "display_name": "Zhiyuan He",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zebo Peng",
+        "display_name": "Zebo Peng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Petru Eles",
+        "display_name": "Petru Eles",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Paul M. Rosinger",
+        "display_name": "Paul M. Rosinger",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bashir M. Al-Hashimi",
+        "display_name": "Bashir M. Al-Hashimi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

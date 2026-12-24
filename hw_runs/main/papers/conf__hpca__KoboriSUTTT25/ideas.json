@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a new floorplan strategy and memory architecture (Load/Store Quantum Computer Architecture) for fault-tolerant quantum computing hardware, specifically addressing qubit connectivity and physical memory density.",
+  "ideas": [
+    "Load/Store Quantum Computer Architecture (LSQCA): A floorplan strategy that partitions quantum memory into two distinct regions: high-density Scan-Access Memory (SAM) for storage and Computational Registers (CR) for logical operations, mimicking classical load/store CPU architectures.",
+    "Decoupling Memory Density from Random Access Speed: Replacing the conventional requirement for unit-time random access to logical qubits with a variable-latency access model, which allows memory overhead to be reduced from 50% to nearly 0% in fault-tolerant designs.",
+    "Latency-Hiding in Quantum Memory Access: A mechanism to conceal the increased latency of high-density Scan-Access Memory by overlapping memory movements with existing bottlenecks in the quantum execution pipeline, such as gate operation or error correction cycles.",
+    "Point-SAM and Line-SAM Layout Designs: Specific concrete floorplan configurations for arranging Scan-Access Memory and Computational Registers to balance hardware resource constraints with physical qubit connectivity.",
+    "Locality-Aware Quantum Memory Optimization: Using static analysis of quantum programs to identify memory access locality and reference timestamps, enabling optimized scheduling of data transfers between high-density storage and computational spaces."
+  ]
+}

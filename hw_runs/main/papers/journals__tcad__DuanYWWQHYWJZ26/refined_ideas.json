@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "Dyadic Block PIM (DB-PIM) architecture: A co-design framework that integrates customized digital SRAM-PIM macros to execute neural network computations by specifically skipping structured weight zeros, unstructured bit-level zeros, and block-wise zero-valued input columns.",
+      "rationale": "This is a technical mechanism (Category A) that proposes a concrete architectural approach for PIM. It defines the specific multi-level sparsity handling (structured, unstructured, and block-wise) which distinguishes it as a substantive architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hybrid-grained sparsity management: An algorithmic approach that utilizes a specific sparsity pattern to prune models at both value-level and bit-level, allowing hardware to bypass unnecessary computations in digital SRAM-PIM macros.",
+      "rationale": "This describes an algorithmic component (Category A) of the overall architecture. While it is a distinct technical method, it is heavily coupled with the DB-PIM architecture described in the first idea. It is rated medium because it lacks detail on the 'specific sparsity pattern' mentioned, making the mechanism somewhat underspecified, but it is a distinct algorithmic contribution.",
+      "quality": "medium",
+      "revised_idea": "Hybrid-grained sparsity management: An algorithmic approach that prunes neural network models at both value-level and bit-level to enable hardware-based computation skipping in digital SRAM-PIM macros."
+    },
+    {
+      "idea": "Hardware-level sparse processing units: A set of customized components comprising an input pre-processing unit (IPU) for input feature management, dyadic block multiply units (DBMUs) for sparse weight multiplication, and Canonical Signed Digit (CSD)-based adder trees to improve computational efficiency during sparse operations.",
+      "rationale": "This describes the physical implementation mechanism (Category A) for the DB-PIM architecture. It specifies the actual hardware blocks (IPU, DBMUs, CSD adder trees). While it is technically a detailed component of the DB-PIM, it provides the necessary hardware-level implementation detail that differentiates it from the system-level architecture idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__DuanYWWQHYWJZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel computer architecture (digital SRAM-PIM) and associated hardware components (IPU, DBMUs, CSD-based adder trees) specifically designed to address memory bottleneck and sparsity constraints in neural network accelerators.",
+    "title": "Efficient SRAM-PIM Co-Design by Joint Exploration of Value-Level and Bit-Level Sparsity",
+    "conference": "TCAD",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Cenlin Duan",
+        "display_name": "Cenlin Duan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianlei Yang 0001",
+        "display_name": "Jianlei Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yikun Wang",
+        "display_name": "Yikun Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yiou Wang 0002",
+        "display_name": "Yiou Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yingjie Qi",
+        "display_name": "Yingjie Qi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaolin He",
+        "display_name": "Xiaolin He",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bonan Yan",
+        "display_name": "Bonan Yan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xueyan Wang",
+        "display_name": "Xueyan Wang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiaotao Jia",
+        "display_name": "Xiaotao Jia",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Weisheng Zhao 0001",
+        "display_name": "Weisheng Zhao",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

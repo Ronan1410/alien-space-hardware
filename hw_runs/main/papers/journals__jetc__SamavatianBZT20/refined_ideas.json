@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware accelerator architecture (RNNFast) for recurrent neural networks that leverages domain-wall memory (DWM) to exploit its high density and low read/write energy, taking advantage of the sequential nature of RNN input and weight processing to accommodate DWM's linear data access time.",
+      "rationale": "This is a technical mechanism (Category A) that describes a high-level architectural strategy. It effectively identifies the mapping of the sequential data access pattern of RNNs to the physical constraints of DWM, making it a distinct and strong architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fundamental RNN processing element (PE) that incorporates custom domain-wall memory-based multiplication, sigmoid, and tanh units to achieve high density and low energy consumption.",
+      "rationale": "This is a technical mechanism (Category A) describing a specific circuit-level implementation. It is distinct from the high-level architecture in the first idea, as it focuses on the specific functional units (MAC, activation) within the PE.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scalable accelerator design featuring flexible mapping of logical neurons to RNN hardware blocks while minimizing data movement through the close integration of domain-wall memory storage and computation.",
+      "rationale": "This idea is redundant (Category A). It overlaps significantly with the first idea regarding the accelerator architecture and the use of DWM. The 'flexible mapping' aspect is underspecified and lacks the technical depth required to distinguish it as a standalone contribution from the architecture described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__SamavatianBZT20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware accelerator (RNNFast) for recurrent neural networks that leverages domain-wall memory (DWM), custom processing elements, and specific arithmetic units, falling directly under hardware accelerators and memory technologies.",
+    "title": "RNNFast: An Accelerator for Recurrent Neural Networks Using Domain-Wall Memory",
+    "conference": "JETC",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammad Hossein Samavatian",
+        "display_name": "Mohammad Hossein Samavatian",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anys Bacha",
+        "display_name": "Anys Bacha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Li Zhou 0012",
+        "display_name": "Li Zhou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Radu Teodorescu",
+        "display_name": "Radu Teodorescu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

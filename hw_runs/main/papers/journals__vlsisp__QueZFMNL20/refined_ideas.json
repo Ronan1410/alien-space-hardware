@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware architecture designed to overcome data dependencies when executing Long-Short Term Memory (LSTM) models on Field-Programmable Gate Arrays (FPGAs).",
+      "rationale": "This idea represents a broad research goal and topic rather than a specific technical mechanism. It identifies the problem (data dependencies in LSTM on FPGAs) and the domain (hardware architecture), but lacks any description of *how* the architecture overcomes these dependencies. It falls under contribution type A (Technical Mechanism) conceptually, but is underspecified as a contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A blocking-batching strategy that reuses LSTM weights fetched from off-chip memory to optimize system performance under size-limited on-chip memory constraints.",
+      "rationale": "This is a strong technical mechanism (Contribution Type A). It clearly identifies a specific algorithmic and data-management strategy (blocking-batching) aimed at a well-defined hardware constraint (size-limited on-chip memory vs. off-chip memory bandwidth) and explains its core principle (weight reuse to optimize performance). It is sufficiently specific to be distinguished as a reusable hardware/system optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__QueZFMNL20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on designing a novel hardware architecture and blocking-batching strategy to map large LSTM models to Field-Programmable Gate Arrays (FPGAs) to optimize off-chip memory bandwidth and on-chip memory utilization.",
+    "title": "Mapping Large LSTMs to FPGAs with Weight Reuse",
+    "conference": "VLSISP",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhiqiang Que",
+        "display_name": "Zhiqiang Que",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yongxin Zhu 0001",
+        "display_name": "Yongxin Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hongxiang Fan",
+        "display_name": "Hongxiang Fan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiuxi Meng",
+        "display_name": "Jiuxi Meng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xinyu Niu",
+        "display_name": "Xinyu Niu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wayne Luk",
+        "display_name": "Wayne Luk",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

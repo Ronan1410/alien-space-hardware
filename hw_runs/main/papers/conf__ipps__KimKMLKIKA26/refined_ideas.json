@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "Selective recomputation of precomputed embeddings, which reuses precomputed computation subgraphs while selectively recomputing a small fraction of nodes to balance accuracy and latency during graph neural network inference.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). The idea presents a concrete algorithmic/architectural optimization technique (selective recomputation of specific nodes while reusing subgraphs) that is sufficiently specific, understandable, and distinct. It addresses a clear trade-off in GNN inference hardware/systems. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Computation graph parallelism, a distributed execution technique that parallelizes the creation and execution of computation graphs across multiple machines to reduce communication overhead in large-scale graph serving.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). The idea describes a distributed execution and parallelization technique for computation graphs to mitigate communication overhead. While broad, it identifies a specific architectural/system-level mechanism for large-scale graph serving. Rated medium due to lacking lower-level execution details, but represents a genuine technical concept.",
+      "quality": "medium",
+      "revised_idea": "Computation graph parallelism: a distributed execution technique that partitions and parallelizes both the construction and execution phases of computation graphs across multiple machines to minimize communication overhead in large-scale graph serving."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KimKMLKIKA26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses distributed graph processing and serving systems, focusing on reducing communication, computation, and memory overheads across machines in a distributed network environment, which directly impacts systems and distributed computing performance.",
+    "title": "Reforge: Low-Latency Distributed GNN Serving with Selective Embedding Recomputation",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Geon-Woo Kim",
+        "display_name": "Geon-Woo Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Donghyun Kim 0002",
+        "display_name": "Donghyun Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jeongyoon Moon",
+        "display_name": "Jeongyoon Moon",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Henry Liu",
+        "display_name": "Henry Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tarannum Khan",
+        "display_name": "Tarannum Khan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Anand Iyer",
+        "display_name": "Anand Iyer",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Daehyeok Kim",
+        "display_name": "Daehyeok Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Aditya Akella",
+        "display_name": "Aditya Akella",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

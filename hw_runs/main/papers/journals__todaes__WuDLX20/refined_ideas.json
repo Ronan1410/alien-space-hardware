@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A reinforcement learning-based approach for optimizing core placement in multi-chip many-core neural network systems, specifically designed to address the hierarchical, non-uniform nature of on-chip and off-chip communication.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea describes a high-level application of reinforcement learning for core placement in multi-chip systems. However, it remains broad and functions more as a research objective and problem formulation than a fully specified technical mechanism. It lacks the specific algorithmic details, state/action space definitions, or reward functions needed to be considered a strong, standalone contribution. Rated medium due to underspecification.",
+      "quality": "medium",
+      "revised_idea": "A reinforcement learning-based core placement framework for multi-chip many-core neural network systems that formulates on-chip and off-chip hierarchical communication costs into the environment's reward function to optimize layout topology."
+    },
+    {
+      "idea": "A methodology that utilizes Deep Deterministic Policy Gradient (DDPG) agents to navigate high-dimensional core placement search spaces, incorporating convolutional neural networks to extract and represent spatial features of candidate system placements.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea provides specific technical components—utilizing DDPG agents combined with convolutional neural networks to process spatial features for high-dimensional hardware placement search spaces. It outlines a concrete algorithmic mechanism and architecture interaction that can be understood and reused. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A topology-agnostic placement optimization framework that adapts to varying multi-chip system configurations by treating the hardware layout as an environment for iterative reinforcement learning trials.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea overlaps significantly with the first idea by describing the overarching reinforcement learning framework for multi-chip systems, but frames it around topology-agnostic adaptation. However, because it describes the same underlying reinforcement learning environment abstraction as the first idea without introducing a distinct algorithmic mechanism beyond what is covered by the DDPG/CNN methodology in the second idea, it is largely redundant and describes a high-level system property rather than a unique concrete mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__WuDLX20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on physical core placement optimization in multi-chip many-core hardware systems to mitigate communication latency, which is a core problem in physical design and computer architecture.",
+    "title": "Core Placement Optimization for Multi-chip Many-core Neural Network Systems with Reinforcement Learning",
+    "conference": "TODAES",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nan Wu 0009",
+        "display_name": "Nan Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lei Deng 0003",
+        "display_name": "Lei Deng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guoqi Li 0002",
+        "display_name": "Guoqi Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

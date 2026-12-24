@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel processing-in-memory (PIM) architecture designed to exploit parallelism for workloads characterized by random memory accesses, such as sparse matrix-vector multiplications.",
+      "rationale": "This is a WEAK idea. It describes a broad research objective (a PIM architecture for sparse workloads) rather than a specific, reproducible technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A remote accumulation dispatching mechanism that offloads remote accumulation operations to processing units adjacent to the destination memory segments, eliminating idle time caused by remote memory accesses.",
+      "rationale": "This is a STRONG idea. It describes an identifiable technical mechanism (remote accumulation dispatching) and its specific operational logic (offloading to units adjacent to destination memory) to solve a stated hardware bottleneck.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid partitioning technique and associated hardware support that replaces remote read accesses with broadcasting for shared data, reduces the total number of remote accumulations, and balances computational load across memory segments.",
+      "rationale": "This is a MEDIUM idea. It proposes a specific optimization (replacing remote reads with broadcasting) but the 'hybrid partitioning' mechanism is underspecified. It describes the desired outcome rather than the architectural method for achieving it.",
+      "quality": "medium",
+      "revised_idea": "A hybrid partitioning technique using a hardware-based data broadcasting mechanism for shared memory segments to replace remote read operations and balance computational load."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LenjaniASS22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator architecture (Gearbox) utilizing processing-in-memory (PIM), SIMD units, accumulation dispatching mechanisms, and hybrid memory partitioning hardware support to accelerate sparse matrix computations.",
+    "title": "Gearbox: a case for supporting accumulation dispatching and hybrid partitioning in PIM-based accelerators",
+    "conference": "ISCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Marzieh Lenjani",
+        "display_name": "Marzieh Lenjani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alif Ahmed",
+        "display_name": "Alif Ahmed",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mircea R. Stan",
+        "display_name": "Mircea R. Stan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kevin Skadron",
+        "display_name": "Kevin Skadron",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

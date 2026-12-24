@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Inexpensive, generalized detection checks for GMRES iterative solvers designed to identify the effects of silent data corruption (SDC) using a model that accounts for broader fault types than simple single-bit flips.",
+      "rationale": "Classified as a TECHNICAL MECHANISM. It describes a specific approach to error detection in a known algorithm. It is strong because it defines a distinct functional block (detection checks) that is reusable across GMRES-based hardware implementations, targeting a specific failure model (beyond single-bit flips) without being tied to a specific experiment.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault-tolerant inner-outer iteration architecture for the GMRES solver that enables the algorithm to maintain progress ('run through') and converge to the correct solution despite silent data corruption occurring during the computationally intensive orthogonalization phase, eliminating the need for state roll-back.",
+      "rationale": "Classified as a TECHNICAL MECHANISM. It proposes an architectural solution (inner-outer iteration) to handle SDC by avoiding checkpoint/rollback. It is distinct from the first idea as it focuses on fault recovery/mitigation (algorithmic resilience) rather than just detection. It is well-defined and identifies a specific hardware/algorithmic trade-off.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ElliottHM14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the impact of Silent Data Corruption (SDC) stemming from hardware constraints—such as increasing transistor density and peak power limits—and proposes algorithmic mechanisms to detect and mitigate these hardware-level transient faults within iterative solvers.",
+    "title": "Evaluating the Impact of SDC on the GMRES Iterative Solver",
+    "conference": "IPPS",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:James Elliott",
+        "display_name": "James Elliott",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mark Hoemmen",
+        "display_name": "Mark Hoemmen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Frank Mueller 0001",
+        "display_name": "Frank Mueller",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A layer-replacement technique for deep neural network upscaling layers that maps them onto existing hardware-supported operations such as depthwise convolutions and maximum pooling.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). The idea specifies a concrete mapping technique (layer-replacement) targeting specific hardware-supported primitives (depthwise convolutions and max pooling) for DNN upscaling layers. It is sufficiently specific, understandable standalone, and represents a reusable architectural/mapping mechanism. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An efficient layer number reduction algorithm designed to minimize the number of replacement layers needed when mapping upscaling operations onto hardware accelerators.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes an algorithmic optimization technique to minimize replacement layer overhead during hardware mapping. While technically sound, it heavily overlaps and is coupled with the first idea's layer-replacement mechanism, representing a specific metric/objective optimization sub-task of the broader mapping flow. Under redundancy checks, it lacks independent depth without the primary replacement mechanism. Rated weak due to redundancy and overlapping scope with the primary mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__VranjkovicTS25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses hardware accelerators for deep learning by introducing a layer-replacement technique to process upscaling layers using existing hardware-supported operations (depthwise convolutions and maximum pooling) on FPGA hardware.",
+    "title": "Upscale Layer Acceleration on Existing AI Hardware",
+    "conference": "TVLSI",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Vuk Vranjkovic",
+        "display_name": "Vuk Vranjkovic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Predrag Teodorovic",
+        "display_name": "Predrag Teodorovic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rastislav J. R. Struharik",
+        "display_name": "Rastislav J. R. Struharik",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

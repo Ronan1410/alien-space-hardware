@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed inference framework for terabyte-scale recommendation models that partitions large embedding tables across multiple servers to overcome the memory limitations of single-server architectures.",
+      "rationale": "Contribution type: A (Technical Mechanism). This describes a system-level architecture and partitioning technique for handling large embedding tables, but it remains a high-level system concept and deployment strategy rather than a detailed, uniquely specified hardware/software mechanism (e.g., specific communication protocols, precise partitioning algorithms, or custom hardware blocks) that can be clearly distinguished from standard distributed model parallelism. Rated medium.",
+      "quality": "medium",
+      "revised_idea": "A distributed inference framework for terabyte-scale recommendation models that partitions large embedding tables across multiple servers to overcome memory limitations, utilizing specific table-mapping strategies to manage memory distribution."
+    },
+    {
+      "idea": "A methodological framework for evaluating latency-bounded distributed inference, utilizing specific embedding table mapping strategies to characterize the impact of input sparsity and infrastructure compute overhead on end-to-end P99 latency.",
+      "rationale": "Contribution type: D (Experimental Procedure) / B (Analytical Contribution). While framed as a methodological framework, the core essence of this idea is an evaluation procedure and characterization setup used to measure P99 latency under various input sparsities and compute overheads, rather than presenting a reusable technical mechanism or formal analytical model. Rated weak due to its focus on experimental characterization and evaluation methodology.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispass__LuiYOZTWH21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on the system-level design space for distributed neural recommendation inference, specifically addressing how embedding table mapping strategies and data-center serving infrastructure influence latency and resource efficiency.",
+    "title": "Understanding Capacity-Driven Scale-Out Neural Recommendation Inference",
+    "conference": "ISPASS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Lui",
+        "display_name": "Michael Lui",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yavuz Yetim",
+        "display_name": "Yavuz Yetim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Özgür Özkan",
+        "display_name": "Özgür Özkan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhuoran Zhao",
+        "display_name": "Zhuoran Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shin-Yeh Tsai",
+        "display_name": "Shin-Yeh Tsai",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Carole-Jean Wu",
+        "display_name": "Carole-Jean Wu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mark Hempstead",
+        "display_name": "Mark Hempstead",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

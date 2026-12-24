@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A renewables-driven core architecture that dynamically switches server CPU cores between real-time and low-power profiles to match fluctuating renewable energy availability.",
+      "rationale": "This describes a technical mechanism for power-aware architecture management. It is clear, identifiable, and defines the core control logic (switching profiles based on energy input). It is classified as Type A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Virtual Machine Execution Model that guarantees running virtual machines are allocated to cores operating in the real-time power profile, utilizing criticality-aware virtual machine evictions when such cores are insufficient.",
+      "rationale": "This represents a technical mechanism for task/VM scheduling based on hardware power states. While it interacts with the first idea, the management of virtual machine life cycles and eviction policies under energy constraints constitutes a distinct architectural control method. It is classified as Type A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Virtual Machine Packing Algorithm that incorporates a server inventory attribute converting renewable energy usage into a schedulable metric, jointly optimizing renewable energy utilization and minimizing eviction incidents.",
+      "rationale": "This describes an algorithmic contribution (Type A/B). It provides a specific mechanism (converting energy to a schedulable metric) for a resource allocation problem. It is technically distinct from the execution model and core switching architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__HewageIRB25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on cloud resource management, specifically dynamic CPU core power profile switching (real-time versus low-power profiles) to align with renewable energy availability, connecting cloud operating systems and workload scheduling to underlying physical server hardware states.",
+    "title": "A Framework for Carbon-Aware Real-Time Workload Management in Clouds Using Renewables-Driven Cores",
+    "conference": "TC",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Tharindu B. Hewage",
+        "display_name": "Tharindu B. Hewage",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shashikant Ilager",
+        "display_name": "Shashikant Ilager",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Maria Rodriguez Read",
+        "display_name": "Maria Rodriguez Read",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rajkumar Buyya",
+        "display_name": "Rajkumar Buyya",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

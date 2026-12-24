@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper develops a sparse matrix storage format and a distributed execution strategy specifically optimized for GPU memory constraints, bandwidth bottlenecks, and communication-computation overlap on GPGPU clusters (specifically NVIDIA Fermi).",
+  "ideas": [
+    "Padded Jagged Diagonals Storage (pJDS), a sparse matrix storage format for GPGPUs that substantially decreases memory footprint overhead relative to ELLPACK-R while remaining agnostic to the underlying matrix sparsity pattern.",
+    "A node-level performance modeling approach for GPU-based sparse matrix-vector multiplication that identifies hardware bottlenecks associated with specific sparsity patterns to determine their viability for multi-GPU scaling.",
+    "A hybrid MPI-GPGPU distributed parallelization scheme for sparse matrix-vector multiplication that achieves scalability by explicitly overlapping inter-node communication with GPU computation."
+  ]
+}

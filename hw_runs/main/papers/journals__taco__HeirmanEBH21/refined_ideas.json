@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "The Instruction Spatial Locality Estimator (ISLE) is a hardware-based detection mechanism that identifies specific instructions causing sparse, isolated memory accesses within large data structures.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a specific hardware detection structure (ISLE) with an identifiable function (identifying instructions causing sparse, isolated memory accesses). It is sufficiently specific, understandable on its own, and represents a concrete architectural mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic memory access control mechanism that converts identified sparse memory accesses into uncached 'subline' accesses (fetching only the required word rather than an entire cache line) while maintaining standard cached access for regular, high-locality memory requests.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This defines a concrete microarchitectural optimization technique (subline access conversion vs. cached access) based on locality. It is clear, actionable, and represents a distinct hardware control mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive control logic that autonomously shifts between cached and subline memory access modes based on real-time environmental factors such as input data characteristics and system bandwidth availability, without requiring binary or source code modifications.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes an adaptive control policy and logic for mode-switching. While closely related to the previous idea, it introduces a distinct runtime adaptation layer based on environmental factors (bandwidth, data characteristics). However, it partially overlaps with the operational domain of idea 2. Still, it contains enough distinct control-logic behavior to stand as a medium-to-strong technical contribution, though it shares strong conceptual synergy with the second idea. Rated strong as a standalone control loop mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HeirmanEBH21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-level mechanism (ISLE) integrated into the processor architecture to modify memory access patterns and cache behavior, which falls under memory architecture and processor architecture.",
+    "title": "Automatic Sublining for Efficient Sparse Memory Accesses",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wim Heirman",
+        "display_name": "Wim Heirman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stijn Eyerman",
+        "display_name": "Stijn Eyerman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kristof Du Bois",
+        "display_name": "Kristof Du Bois",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ibrahim Hur",
+        "display_name": "Ibrahim Hur",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

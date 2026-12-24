@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "Strictness Ordering constraint system: A mechanism designed to eliminate transient side channel execution vulnerabilities while permitting complex speculative execution and data forwarding between speculative instructions.",
+      "rationale": "This describes a high-level technical mechanism. While the specific hardware implementation details are abstracted, it defines a clear functional constraint system to solve transient execution vulnerabilities. It is classified as Category A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "GhostMinion cache architecture: A modified cache design incorporating specialized techniques to enforce strictness ordering constraints during speculative execution.",
+      "rationale": "This idea describes the specific hardware implementation (the cache structure) of the previously mentioned conceptual framework. While it is technically a distinct mechanism, it is inherently coupled with the 'Strictness Ordering' system. It is classified as Category A but is slightly underspecified regarding the 'specialized techniques'. It is retained as a medium candidate due to its dependency on the primary mechanism.",
+      "quality": "medium",
+      "revised_idea": "GhostMinion cache architecture: A modified cache design that integrates hardware tracking mechanisms to enforce Strictness Ordering constraints on speculative memory operations, preventing unauthorized data propagation during transient execution."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Ainsworth21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses processor microarchitecture security, specifically focusing on out-of-order speculation vulnerabilities (Spectre/Meltdown) and proposing a hardware cache modification system (GhostMinion) based on strictness ordering.",
+    "title": "GhostMinion: A Strictness-Ordered Cache System for Spectre Mitigation",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sam Ainsworth 0001",
+        "display_name": "Sam Ainsworth",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

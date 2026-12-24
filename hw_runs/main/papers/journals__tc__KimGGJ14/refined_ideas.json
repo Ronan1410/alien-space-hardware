@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A spatial locality predictor for memory subsystem traffic that identifies and transmits only useful words within flits to reduce network-on-chip load and link switching activity.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a concrete microarchitectural mechanism (a spatial locality predictor) with a clear function (identifying and transmitting useful words within flits) and a specific target objective (reducing NoC load and link switching activity). It is sufficiently specific and understandable on its own. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Microarchitectural mechanisms designed to inhibit datapath switching activity for unused words within individual flits to further lower network-on-chip energy consumption.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a complementary microarchitectural mechanism (inhibiting datapath switching for unused words). However, when compared to the first idea, it covers a closely related optimization within the same flit-granular framework for the same target (NoC energy/switching reduction). While it is a distinct circuit/logic-level concern from the predictor, as a standalone high-level idea it borders on redundancy or underspecification of the mechanism itself. Treating it as a medium-to-weak redundancy, it overlaps heavily with the first concept's focus on unused words within flits. Due to the lack of specific control or gating details, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "Microarchitectural gating mechanisms designed to inhibit datapath switching activity for unused words within individual flits to further lower network-on-chip energy consumption."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__KimGGJ14",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses hardware-level interconnects (Networks-on-Chip) in chip-multiprocessors, focusing on router-level and link-level switching activity, microarchitectural datapath support, and network energy reduction.",
+    "title": "Spatial Locality Speculation to Reduce Energy in Chip-Multiprocessor Networks-on-Chip",
+    "conference": "TC",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hyungjun Kim",
+        "display_name": "Hyungjun Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Boris Grot",
+        "display_name": "Boris Grot",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Paul Gratz",
+        "display_name": "Paul Gratz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Daniel A. Jiménez",
+        "display_name": "Daniel A. Jiménez",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "ratings": [
+    {
+      "idea": "Load/Store Quantum Computer Architecture (LSQCA): A floorplan strategy that partitions quantum memory into two distinct regions: high-density Scan-Access Memory (SAM) for storage and Computational Registers (CR) for logical operations, mimicking classical load/store CPU architectures.",
+      "rationale": "Classified as A (Technical Mechanism). It proposes a concrete architectural floorplan strategy partitioning quantum memory into SAM and CR, offering a clear and distinct hardware organization mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Decoupling Memory Density from Random Access Speed: Replacing the conventional requirement for unit-time random access to logical qubits with a variable-latency access model, which allows memory overhead to be reduced from 50% to nearly 0% in fault-tolerant designs.",
+      "rationale": "Classified as A (Technical Mechanism). It defines a specific architectural design principle (variable-latency access model) replacing unit-time random access to achieve a clear hardware trade-off and overhead reduction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Latency-Hiding in Quantum Memory Access: A mechanism to conceal the increased latency of high-density Scan-Access Memory by overlapping memory movements with existing bottlenecks in the quantum execution pipeline, such as gate operation or error correction cycles.",
+      "rationale": "Classified as A (Technical Mechanism). It details a concrete execution-overlap mechanism to hide memory latency using existing pipeline bottlenecks, analogous to classical latency-hiding techniques.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Point-SAM and Line-SAM Layout Designs: Specific concrete floorplan configurations for arranging Scan-Access Memory and Computational Registers to balance hardware resource constraints with physical qubit connectivity.",
+      "rationale": "Classified as A (Technical Mechanism). It describes specific concrete layout configurations (Point-SAM and Line-SAM) for physical qubit connectivity and resource balancing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Locality-Aware Quantum Memory Optimization: Using static analysis of quantum programs to identify memory access locality and reference timestamps, enabling optimized scheduling of data transfers between high-density storage and computational spaces.",
+      "rationale": "Classified as A (Technical Mechanism). It introduces a specific algorithmic optimization approach using static analysis of quantum programs for data transfer scheduling based on access locality.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__KoboriSUTTT25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new floorplan strategy and memory architecture (Load/Store Quantum Computer Architecture) for fault-tolerant quantum computing hardware, specifically addressing qubit connectivity and physical memory density.",
+    "title": "LSQCA: Resource-Efficient Load/Store Architecture for Limited-Scale Fault-Tolerant Quantum Computing",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Takumi Kobori",
+        "display_name": "Takumi Kobori",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yasunari Suzuki",
+        "display_name": "Yasunari Suzuki",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yosuke Ueno",
+        "display_name": "Yosuke Ueno",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Teruo Tanimoto",
+        "display_name": "Teruo Tanimoto",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Synge Todo",
+        "display_name": "Synge Todo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yuuki Tokunaga",
+        "display_name": "Yuuki Tokunaga",
+        "position": 5
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

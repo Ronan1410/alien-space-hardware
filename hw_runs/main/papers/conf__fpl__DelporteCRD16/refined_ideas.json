@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated compilation and execution flow operating at the LLVM Intermediate Representation (IR) level that enables language-agnostic code mapping onto heterogeneous platforms without requiring source code modifications or manual pragma annotations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific compilation and execution flow at the LLVM IR level for language-agnostic code mapping without source modifications. However, it lacks enough concrete algorithmic or architectural detail regarding *how* the automated mapping is achieved, making it underspecified as a standalone mechanism. It sits on the border between a general research objective and a technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "An automated compilation and execution flow operating at the LLVM Intermediate Representation (IR) level that maps code onto heterogeneous platforms by analyzing IR structures to perform code partitioning and mapping without source code modifications or manual pragma annotations."
+    },
+    {
+      "idea": "A dynamic runtime system that identifies parallelizable and computationally-intensive code fragments and dispatches them on-the-fly to a data flow overlay architecture implemented on top of a fixed FPGA bitstream, adapting behavior to current system workloads and available data.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a concrete technical mechanism encompassing a dynamic runtime profiling/identification system coupled with an on-the-fly dispatch mechanism to a dataflow overlay on a fixed FPGA bitstream. It clearly defines the input (workload/code fragments), the processing entity (runtime system), and the target substrate (data flow overlay on a fixed bitstream), satisfying all criteria for a strong, reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__DelporteCRD16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on an automated hardware-software flow utilizing a fixed FPGA bitstream, a data flow overlay architecture built on top of the FPGA, and dynamic on-the-fly reconfiguration to execute code fragments on heterogeneous platforms.",
+    "title": "Transparent FPGA flow",
+    "conference": "FPL",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Baptiste Delporte",
+        "display_name": "Baptiste Delporte",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anthony Convers",
+        "display_name": "Anthony Convers",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Roberto Rigamonti",
+        "display_name": "Roberto Rigamonti",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alberto Dassatti",
+        "display_name": "Alberto Dassatti",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

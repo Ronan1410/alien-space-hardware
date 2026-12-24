@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An online vertex-update message partitioning mechanism that groups messages by destination vertex ID after active edges are processed, designed to mitigate performance degradation in large-scale graph processing by improving read bandwidth utilization without requiring offline graph slicing.",
+      "rationale": "This describes a specific technical mechanism (A) for optimizing memory access patterns in graph processing. It defines the 'what' (message partitioning by destination ID) and the 'why' (read bandwidth utilization) with sufficient specificity to be evaluated as a distinct architecture-level contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A HBM-enabled FPGA graph processing framework that dynamically handles vertex property data staging to overcome the capacity limitations of on-chip BRAM when processing graphs that exceed local memory constraints.",
+      "rationale": "This describes a system-level architectural approach (A). While it identifies a mechanism (dynamic staging) to address a hardware constraint (BRAM capacity via HBM), it is slightly high-level. However, it represents a concrete, reusable architectural design strategy for memory-bound FPGA applications.",
+      "quality": "medium",
+      "revised_idea": "A HBM-enabled FPGA graph processing framework that implements a dynamic staging controller to manage vertex property data migration between HBM and on-chip BRAM, enabling the processing of graphs exceeding local memory capacity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__JaiyeobaECS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an FPGA-based hardware accelerator architecture designed to optimize memory bandwidth utilization and data processing for large-scale graph workloads using High-Bandwidth Memory (HBM).",
+    "title": "ACTS: A Near-Memory FPGA Graph Processing Framework",
+    "conference": "FPGA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wole Jaiyeoba",
+        "display_name": "Wole Jaiyeoba",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nima Elyasi",
+        "display_name": "Nima Elyasi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changho Choi",
+        "display_name": "Changho Choi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kevin Skadron",
+        "display_name": "Kevin Skadron",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

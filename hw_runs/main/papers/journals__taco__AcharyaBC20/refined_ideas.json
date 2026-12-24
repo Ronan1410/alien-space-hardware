@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Fusion Conflict Graph (FCG): A data structure designed to represent and model loop fusion dependencies, allowing for the integration of fusion decisions with other affine loop transformations in a computationally efficient manner.",
+      "rationale": "Contribution Type: A (Technical Mechanism / Analytical Contribution). The idea introduces a specific, identifiable data structure (Fusion Conflict Graph) designed for modeling loop fusion dependencies and integrating them into affine transformations. It is sufficiently specific and reusable as a technical component in compiler and loop optimization frameworks.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Clustering-based Fusion Heuristics: A methodology for grouping vertices in a Fusion Conflict Graph to enable the application of polynomial-time greedy fusion algorithms (maximal, typed, and hybrid fusion) as an alternative to computationally expensive Integer Linear Programming formulations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It specifies a concrete heuristic methodology (vertex clustering on the FCG) to replace exponential ILP formulations with polynomial-time greedy algorithms. It provides a clear technical approach that is understandable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hybrid Fusion Optimization Strategy: A greedy algorithm that combines clustering-based fusion heuristics with traditional cost functions to balance loop fusion, parallelism, and memory locality within an affine transformation framework.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea heavily overlaps with the previous entry (Clustering-based Fusion Heuristics), as it describes the same algorithmic mechanism (greedy fusion using clustering and cost functions). Under the redundancy check, since it describes the same underlying optimization strategy, it is marked weak due to redundancy with the preceding stronger idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AcharyaBC20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing polyhedral compilation for loop transformations, which directly impacts the efficiency of mapping computational workloads onto hardware architectures by maximizing parallelism and locality.",
+    "title": "Effective Loop Fusion in Polyhedral Compilation Using Fusion Conflict Graphs",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aravind Acharya",
+        "display_name": "Aravind Acharya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Uday Bondhugula",
+        "display_name": "Uday Bondhugula",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Albert Cohen 0001",
+        "display_name": "Albert Cohen",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

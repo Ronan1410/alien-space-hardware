@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a novel systems architecture (BaM) and software stack designed to modify how Graphics Processing Units (GPUs) interact with storage systems, addressing hardware-level bottlenecks such as CPU-GPU synchronization overheads and interconnect/storage utilization.",
+  "ideas": [
+    "A GPU-initiated storage access mechanism that removes the host CPU from the storage control path, allowing GPUs to directly issue I/O requests to bypass CPU-GPU synchronization overheads and long latencies.",
+    "A fine-grained software cache designed to coalesce data storage requests from massively concurrent GPU threads while minimizing I/O traffic amplification.",
+    "A high-throughput queue communication interface between the software cache and the storage system, enabling concurrent GPU threads to make high-rate I/O requests that saturate storage devices and system interconnects."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ratings": [
+    {
+      "idea": "A NUMA-aware adaptation of the irregular chunk adaptive self-scheduling loop scheduler (termed NiCh) designed to handle shared-memory architectures with strong non-uniform memory access effects, particularly when the thread count exceeds the core count.",
+      "rationale": "This idea represents a Technical Mechanism (Category A). It identifies a specific algorithmic adaptation (NUMA-awareness) applied to an existing scheduling technique (irregular chunk adaptive self-scheduling) to address a concrete system-level challenge (NUMA effects under over-subscription). The proposal is sufficiently specific to be a reusable contribution, though it lacks details on the exact scheduling heuristic used for chunk distribution.",
+      "quality": "medium",
+      "revised_idea": "A NUMA-aware loop scheduler (NiCh) that adapts irregular chunk adaptive self-scheduling by incorporating memory topology awareness to optimize work distribution in shared-memory systems, specifically addressing performance degradation under thread over-subscription."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BoothL24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper modifies a loop scheduler (iCh) to account for non-uniform memory access (NUMA) effects in modern chiplet-based processors with high core counts and segmented caches, bridging parallel loop scheduling algorithms with underlying physical memory architectures.",
+    "title": "A NUMA-Aware Version of an Adaptive Self-Scheduling Loop Scheduler",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Joshua Dennis Booth",
+        "display_name": "Joshua Dennis Booth",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Phillip Allen Lane",
+        "display_name": "Phillip Allen Lane",
+        "position": 1
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

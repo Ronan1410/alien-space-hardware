@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A thermal- and power-aware scheduling framework that orchestrates GPU workload placement and request routing by leveraging millisecond-scale execution profiles and historical telemetry data to mitigate thermal and power throttling.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific scheduling framework using millisecond-scale execution profiles and telemetry for GPU workload placement and routing. However, it remains somewhat high-level regarding the exact scheduling algorithms or control loops used, placing it at the boundary. Given its identifiable technical mechanism for power/thermal mitigation, it qualifies as a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "A thermal- and power-aware scheduling framework that orchestrates GPU workload placement and request routing by using millisecond-scale execution profiles and historical telemetry data to dynamically mitigate thermal and power throttling."
+    },
+    {
+      "idea": "A cross-layer resource management strategy that reconfigures SaaS VM parameters—including model parallelism, model size, and quantization—to dynamically adjust power and thermal footprints in response to load spikes and infrastructure emergencies.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear cross-layer resource management strategy specifying the exact parameters to reconfigure (model parallelism, size, quantization) and the triggers (load spikes, infrastructure emergencies). It outlines a concrete technical approach, making it strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A holistic datacenter power and cooling management mechanism that enables oversubscription by integrating workload scheduling with the adaptive configuration of co-located SaaS/IaaS workloads to maintain physical hardware constraints while reducing total cost of ownership.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea heavily overlaps with the operational scope of the first two ideas (workload scheduling, power/thermal management, SaaS/IaaS resource configuration) and acts as a higher-level system objective or redundant summary of datacenter-wide oversubscription mechanisms rather than a distinct, standalone technical method. Therefore, it is evaluated as weak due to redundancy and breadth.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__StojkovicZGCQFT25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on system-level scheduling and resource orchestration for GPU clusters, directly addressing physical constraints like thermal and power limits in cloud infrastructure.",
+    "title": "TAPAS: Thermal- and Power-Aware Scheduling for LLM Inference in Cloud Platforms",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jovan Stojkovic",
+        "display_name": "Jovan Stojkovic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chaojie Zhang 0001",
+        "display_name": "Chaojie Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Íñigo Goiri",
+        "display_name": "Íñigo Goiri",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Esha Choukse",
+        "display_name": "Esha Choukse",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haoran Qiu",
+        "display_name": "Haoran Qiu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rodrigo Fonseca",
+        "display_name": "Rodrigo Fonseca",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ricardo Bianchini",
+        "display_name": "Ricardo Bianchini",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

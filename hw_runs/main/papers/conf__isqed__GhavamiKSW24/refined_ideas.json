@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Post-Training Intra-Layer Multi-Precision Quantization (PTILMPQ): A technique for model compression that reduces memory footprint by assigning different bit-widths to individual layers and channels within a neural network without requiring re-training.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a specific optimization technique (intra-layer multi-precision quantization applied post-training) with a clear mechanism (assigning different bit-widths to layers and channels) and objective (memory reduction without retraining). It is sufficiently specific to be a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Layer and Channel Importance Estimation for Bit Allocation: A methodological approach that evaluates the significance of specific neural network components to inform precise, non-uniform bit-width allocation during quantization, thereby balancing memory resource usage against model accuracy.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a methodological mechanism for evaluating component significance to guide non-uniform bit allocation. It is closely related to the first idea but focuses specifically on the importance estimation phase of the quantization framework. However, it significantly overlaps with the broader mechanism described in idea 1 and acts as its sub-component. Under the redundancy check, since idea 1 encompasses the overall quantization and allocation scheme, this idea is partially redundant, but it can stand as a medium-quality component method. Let us rate it medium due to slight overlap and high-level description of the importance estimation algorithm.",
+      "quality": "medium",
+      "revised_idea": "Layer and Channel Importance Estimation for Bit Allocation: An evaluation approach that scores the significance of neural network components to drive non-uniform bit-width allocation during post-training quantization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isqed__GhavamiKSW24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on model compression techniques (quantization) specifically designed to optimize DNN deployment on resource-constrained edge hardware, addressing physical memory footprint limitations.",
+    "title": "DNN Memory Footprint Reduction via Post-Training Intra-Layer Multi-Precision Quantization",
+    "conference": "ISQED",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Behnam Ghavami",
+        "display_name": "Behnam Ghavami",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amin Kamjoo",
+        "display_name": "Amin Kamjoo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lesley Shannon",
+        "display_name": "Lesley Shannon",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Steve Wilton",
+        "display_name": "Steve Wilton",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

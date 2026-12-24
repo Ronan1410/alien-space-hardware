@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A sensitivity analysis methodology for deep neural networks that identifies the most vulnerable layers to dynamic random-access memory (DRAM) fault-injection bit-flip attacks.",
+      "rationale": "Contribution Type: D (Experimental Procedure) / C (Experimental Finding). Rationale: This idea describes an evaluation methodology and analysis procedure used to identify vulnerabilities rather than introducing a reusable hardware or algorithmic mechanism. While sensitivity analyses can sometimes be analytical contributions, this is framed purely as an evaluation flow/procedure applied to a specific threat model (DRAM fault-injection), making it weak as a standalone technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A signature-based model integrity and inference output verification mechanism that encodes the weights of vulnerable deep neural network layers using a low-collision hash function prior to deployment.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This is a concrete technical mechanism (a signature-based model integrity and output verification scheme using low-collision hashing on vulnerable weights). It is specific, clearly describes an architectural/algorithmic protection method against weight attacks, and stands alone as a reusable contribution without relying on the surrounding evaluation context.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized field-programmable gate array (FPGA) compute core designed to execute online hash generation in parallel with deep neural network inference for real-time fault detection on embedded platforms.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This represents a distinct hardware architecture (a specialized FPGA compute core) featuring a concrete architectural technique (parallel online hash generation with DNN inference). It is a well-defined hardware-level contribution that is distinct from the software-level hashing in the second idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__JavaheripiCK23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software framework (AccHashtag) featuring a specialized compute core on field-programmable gate arrays (FPGAs) to detect fault-injection attacks (bit flips in DRAM) on embedded neural networks during runtime.",
+    "title": "AccHashtag: Accelerated Hashing for Detecting Fault-Injection Attacks on Embedded Neural Networks",
+    "conference": "JETC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mojan Javaheripi",
+        "display_name": "Mojan Javaheripi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jung-Woo Chang",
+        "display_name": "Jung-Woo Chang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Farinaz Koushanfar",
+        "display_name": "Farinaz Koushanfar",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

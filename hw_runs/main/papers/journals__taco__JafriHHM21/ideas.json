@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes specific modifications to DRAM memory controllers and refresh logic (Refresh Triggered Transfer and Partial Array Auto-Refresh) to improve the energy efficiency of hardware CNN accelerators.",
+  "ideas": [
+    "Refresh Triggered Transfer (RTT): A DRAM management mechanism that tracks application-level read and write accesses during CNN execution and suppresses scheduled refresh operations for memory regions that have been inherently refreshed by those accesses.",
+    "Partial Array Auto-Refresh (PAAR): A power-saving technique for DRAM subsystems that identifies memory regions not currently containing data and disables refresh operations for those specific regions to eliminate unnecessary energy consumption.",
+    "Refresh Triggered Computation (RTC) Framework: An architectural approach that exploits the deterministic and recurring memory access patterns of neural networks to synchronize application-level data transfers with DRAM refresh cycles, treating standard data movement as a functional substitute for dedicated refresh commands.",
+    "Multi-level DRAM Customization Strategy: A design methodology that offers a trade-off between energy efficiency and hardware complexity by defining different levels of integration (min, mid, and full) with the DRAM subsystem for refresh-aware computation."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "Vector masking-aware clock gating for Fused Multiply-Add (FMA) units, which utilizes architectural mask bits to disable switching in execution logic for vector elements marked as inactive.",
+      "rationale": "Classified as a technical mechanism. The approach is concrete, identifiable, and technically clear: architectural mask bits are used as clock-enable conditions to dynamically gate execution logic for inactive elements in vector FMA pipelines.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Vector multilane-aware clock gating, a technique that dynamically disables entire physical hardware lanes of a vector unit when they are not required by the current vector configuration or operation.",
+      "rationale": "Classified as a technical mechanism. It presents a clear coarse-grained clock-gating technique operating at the physical lane level based on runtime vector configuration (such as active vector length), distinct from element-level masking.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Vector instruction-based clock gating, which leverages instruction decode information to selectively gate internal sub-components of the FMA unit that are not necessary for specific floating-point operation types.",
+      "rationale": "Classified as a technical mechanism. It describes a concrete microarchitectural technique targeting intra-unit power reduction by using decoded operation types to gate unused functional stages or paths within the FMA.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parameterizable and automated design methodology for identifying and integrating fine-grained clock-gating logic into vector functional units (VFUs) during the hardware synthesis or design process.",
+      "rationale": "Classified as a technical mechanism/methodology. However, it states a high-level goal and general framework without specifying the actual algorithm, heuristics, or analysis method used to identify gating opportunities or perform integration. As stated, it functions as an abstract research topic.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__RatkovicPSUCV18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on circuit-level power optimization (clock gating) for specific hardware functional units (vector Fused Multiply-Add) within a processor architecture.",
+    "title": "Vector Processing-Aware Advanced Clock-Gating Techniques for Low-Power Fused Multiply-Add",
+    "conference": "TVLSI",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ivan Ratkovic",
+        "display_name": "Ivan Ratkovic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oscar Palomar",
+        "display_name": "Oscar Palomar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Milan Stanic",
+        "display_name": "Milan Stanic",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Osman S. Unsal",
+        "display_name": "Osman S. Unsal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Adrián Cristal",
+        "display_name": "Adrián Cristal",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

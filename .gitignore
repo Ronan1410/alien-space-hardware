@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.tmp
+
+# Large raw corpus files stay local (GitHub refuses files over 100 MB).
+# Only the prepared metadata the GitHub Actions workflow needs is tracked.
+hw_corpus/*
+!hw_corpus/prepared/
+hw_corpus/prepared/*
+!hw_corpus/prepared/papers_metadata.jsonl
+!hw_corpus/prepared/prep_report.json
+
+# Pipeline runs stay local, except the atomized papers the workflow produces.
+hw_runs/*
+!hw_runs/main/
+hw_runs/main/*
+!hw_runs/main/papers/
+hw_runs/main/papers/*.log
+
+# Local-only material
+_archive/

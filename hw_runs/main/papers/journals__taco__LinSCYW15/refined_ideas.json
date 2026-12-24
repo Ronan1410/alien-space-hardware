@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A selective error correction framework for DRAM that targets only leakage-prone memory cells for correction rather than applying uniform error correction across all cells. This approach manages retention errors induced by extended refresh intervals by isolating and correcting only those bits that fail within the chosen refresh period.",
+      "rationale": "Classified as A (Technical Mechanism). The idea describes a concrete architectural framework for selective error correction in DRAM under extended refresh intervals. However, it is rated medium because it outlines the high-level concept and objective without detailing the specific tracking structures, metadata storage, or correction circuitry required to implement the isolation and correction mechanism.",
+      "quality": "medium",
+      "revised_idea": "A selective error correction framework for DRAM that isolates and corrects only leakage-prone memory cells susceptible to retention errors under extended refresh intervals, avoiding uniform error correction across all cells."
+    },
+    {
+      "idea": "A dual-phase memory management methodology consisting of an offline identification phase to detect cells with specific retention error characteristics and a hardware-level selective correction mechanism that selectively allocates error correction resources to identified leaky cells.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a more specific structural breakdown of the memory management approach (offline identification combined with hardware-level selective correction). However, it substantially overlaps with the first idea regarding the core concept of targeting leaky cells for selective correction, making it redundant. Furthermore, it lacks specific details on how the offline phase communicates with the hardware mechanism. Evaluated as redundant and weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LinSCYW15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific framework for DRAM memory architecture modification to address refresh power consumption via error correction optimization.",
+    "title": "SECRET: A Selective Error Correction Framework for Refresh Energy Reduction in DRAMs",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chung-Hsiang Lin",
+        "display_name": "Chung-Hsiang Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:De-Yu Shen",
+        "display_name": "De-Yu Shen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yi-Jung Chen",
+        "display_name": "Yi-Jung Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chia-Lin Yang",
+        "display_name": "Chia-Lin Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cheng-Yuan Michael Wang",
+        "display_name": "Cheng-Yuan Michael Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

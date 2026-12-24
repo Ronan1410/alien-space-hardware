@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed training framework for graph transformers that automatically selects and optimizes parallelization strategies based on both graph structure and hardware system configurations like bandwidth and memory capacity.",
+      "rationale": "This describes a technical mechanism (a framework/controller) for automated decision-making in parallel system design. It identifies the input variables (graph structure, hardware topology) and the output (parallelization strategy). It is a clear, reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An implementation of distributed sparse operations designed to accelerate sparse graph attention and reduce memory consumption in multi-GPU environments.",
+      "rationale": "This idea describes a technical mechanism (a specialized set of sparse kernels). While it is somewhat generic, it represents a specific class of implementation (distributed sparse operations for attention) that is distinct from the high-level framework control described in the first idea. It is a genuine technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A library of distributed sparse tensor operations optimized for multi-GPU memory hierarchies, specifically tailored to reduce communication and memory overheads in sparse graph attention layers."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LinMK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a distributed training framework and sparse operations for graph transformers that automatically adapt to hardware configurations (such as GPU bandwidth and memory capacity) and system scaling, establishing a direct connection to hardware performance and distributed execution constraints.",
+    "title": "Scalable and Adaptive Parallel Training of Graph Transformer on Large Graphs",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jun-Liang Lin",
+        "display_name": "Jun-Liang Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kamesh Madduri",
+        "display_name": "Kamesh Madduri",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

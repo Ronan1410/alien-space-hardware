@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-core reuse distance analysis technique for parallel applications that leverages existing hardware features in commodity CPUs, specifically performance monitoring units and debug registers, to profile data locality while accounting for cache-coherence effects and multi-threaded interactions.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific, actionable approach (using PMUs and debug registers) to solve a complex problem (reuse distance in multi-core systems). It is specific enough to be understood as a distinct contribution to performance analysis tools.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-assisted performance profiling methodology that guides code refactoring by detecting spatial reuses in shared caches that manifest as false sharing, and predicts the potential benefits of adjacent cache line prefetch optimizations.",
+      "rationale": "This is a medium-rated contribution. While it describes a methodology (Category A/D), it is less a concrete mechanism and more a functional description of a profiling system. It borders on an experimental procedure or a high-level tool objective. It is useful but lacks the specific architectural depth of the first idea.",
+      "quality": "medium",
+      "revised_idea": "A hardware-assisted profiling method that monitors shared cache access patterns to identify false sharing and calculates potential performance gains from adjacent cache line prefetchers based on observed spatial reuse statistics."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SasongkoCBU22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on developing a reuse distance analyzer for multi-core processors and multi-threaded programs that leverages commodity CPU hardware features—specifically performance monitoring units and debug registers—while accounting for cache-coherence effects and shared cache spatial reuse.",
+    "title": "ReuseTracker: Fast Yet Accurate Multicore Reuse Distance Analyzer",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Muhammad Aditya Sasongko",
+        "display_name": "Muhammad Aditya Sasongko",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Milind Chabbi",
+        "display_name": "Milind Chabbi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mandana Bagheri-Marzijarani",
+        "display_name": "Mandana Bagheri-Marzijarani",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Didem Unat",
+        "display_name": "Didem Unat",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

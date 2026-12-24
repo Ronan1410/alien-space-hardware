@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A reconfigurable multiplication unit (MU) architecture that supports multiple floating-point (FP8-E4M3, FP8-E5M2, FP16, FP32) and fixed-point (FIX8) formats within a single hardware structure.",
+      "rationale": "Classified as A (Technical Mechanism). This describes the structural foundation of the work—a specific multi-precision hardware architecture. It identifies the scope of formats supported and the central objective of the design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Low-Precision-Combination (LPC) and vectorization design methodology that enables the multiplication unit to maintain 100% hardware resource utilization across different supported precisions by dynamically reconfiguring parallel execution paths.",
+      "rationale": "Classified as A (Technical Mechanism). This provides the specific logic/methodology (LPC and vectorization) that enables the performance claims of the architecture. It is sufficiently specific to be a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified multiplier dataflow that enables simultaneous execution of four FP8 multiplications or eight FIX8 multiplications in a single cycle, allowing for flexible precision mixing tailored to deep learning computational requirements.",
+      "rationale": "Classified as A (Technical Mechanism). However, this is largely redundant with the first two ideas; it describes the specific functional throughput (dataflow) achieved by the previously defined architecture and methodology. It adds little novel technical information beyond the prior descriptions.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__ZhangHTYZY23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design of a novel multiple-precision multiplication unit (MU) architecture for deep learning, focusing on circuit-level implementation, precision support, and resource utilization.",
+    "title": "Low-Cost Multiple-Precision Multiplication Unit Design For Deep Learning",
+    "conference": "GLVLSI",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jing Zhang",
+        "display_name": "Jing Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Libo Huang 0002",
+        "display_name": "Libo Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hongbing Tan",
+        "display_name": "Hongbing Tan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ling Yang 0008",
+        "display_name": "Ling Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhong Zheng",
+        "display_name": "Zhong Zheng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Qianming Yang",
+        "display_name": "Qianming Yang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

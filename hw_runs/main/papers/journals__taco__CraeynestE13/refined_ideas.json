@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A linear-time analytical performance model for exploring the design space of homogeneous and heterogeneous multicore architectures, enabling evaluation across variations in core types, cache sizes, and off-chip bandwidth constraints.",
+      "rationale": "Category: B (Analytical Contribution). This describes a reusable methodology and formal approach for design space exploration. It provides a specific, actionable, and algorithmic utility for architects, qualifying it as a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodological insight that for single-ISA heterogeneous multicore processors, the marginal benefit of adding core types diminishes significantly after two types, indicating that complexity scaling beyond two core types provides minimal additional performance returns.",
+      "rationale": "Category: C (Experimental Finding). This is a high-level heuristic or 'rule of thumb' derived from observation. While useful for architectural decision-making, it lacks the depth of a formal model or mechanism. It is classified as medium due to its value as a reusable architectural trade-off.",
+      "quality": "medium",
+      "revised_idea": "For single-ISA heterogeneous multicore processors, the marginal performance gain from increasing core diversity diminishes significantly beyond two core types, establishing a heuristic for limiting complexity in heterogeneous design."
+    },
+    {
+      "idea": "A design constraint observation establishing that restricted off-chip bandwidth necessitates larger on-chip cache capacities to sustain throughput, and that in such bandwidth-constrained environments, per-program performance degradation is disproportionately higher than the impact on total chip throughput.",
+      "rationale": "Category: C (Experimental Finding). This describes empirical relationships between memory constraints and performance metrics. It provides valuable insight but does not constitute a technical mechanism or an analytical framework; it is a descriptive observation of system behavior.",
+      "quality": "medium",
+      "revised_idea": "In bandwidth-constrained multicore systems, limited off-chip bandwidth necessitates increased on-chip cache capacity to maintain throughput, characterized by a higher sensitivity of individual program performance compared to aggregate chip throughput."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__CraeynestE13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the design space exploration of single-ISA heterogeneous multicore processor architectures, specifically analyzing the interaction between core types, cache sizes, and off-chip bandwidth.",
+    "title": "Understanding fundamental design choices in single-ISA heterogeneous multicore architectures",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kenzo Van Craeynest",
+        "display_name": "Kenzo Van Craeynest",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

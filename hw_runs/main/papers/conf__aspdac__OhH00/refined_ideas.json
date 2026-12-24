@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory minimization strategy for non-primitive data types in synchronous dataflow (SDF) programs that separates memory into global data buffers and local pointer buffers.",
+      "rationale": "This describes the core technical mechanism of the proposed memory management scheme. It is a specific architectural/design contribution (Category A) that is well-defined as a reusable strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-phase buffer management approach consisting of allocating minimum-size global buffers followed by binding local buffers to these global buffers using pointer references.",
+      "rationale": "This is a detailed procedural expansion of the first idea. Because the first idea covers the strategy of separating global data and local pointers, this idea acts as a specific execution mechanism (Category A). However, it is slightly redundant with the high-level strategy. It provides necessary implementation detail to make the strategy concrete.",
+      "quality": "medium",
+      "revised_idea": "A two-phase buffer management method for SDF programs: first, allocate global data buffers to their minimum required size, and second, map local buffer references to these global buffers using pointer indirection."
+    },
+    {
+      "idea": "The implementation of static and dynamic binding techniques to map local buffer references to shared global memory spaces to reduce overall buffer memory footprint.",
+      "rationale": "This idea describes the 'how' behind the binding process mentioned in the second idea. While it contains a technical mechanism (binding techniques), it is partially redundant with the pointer-reference binding already described. It is considered weak because the core contribution is already captured by the more specific two-phase management strategy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__OhH00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses software synthesis techniques for optimizing memory usage in dataflow models, which directly impacts the memory architecture and hardware resource requirements of embedded multimedia systems.",
+    "title": "Data memory minimization by sharing large size buffers",
+    "conference": "ASPDAC",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunok Oh",
+        "display_name": "Hyunok Oh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Soonhoi Ha",
+        "display_name": "Soonhoi Ha",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

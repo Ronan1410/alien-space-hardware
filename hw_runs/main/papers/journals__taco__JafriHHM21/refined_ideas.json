@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Refresh Triggered Transfer (RTT): A DRAM management mechanism that tracks application-level read and write accesses during CNN execution and suppresses scheduled refresh operations for memory regions that have been inherently refreshed by those accesses.",
+      "rationale": "Category A (Technical Mechanism). This idea presents a clear, self-contained DRAM management mechanism that tracks memory accesses during CNN execution to suppress redundant refresh cycles. The approach is specific and fully understandable without needing the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Partial Array Auto-Refresh (PAAR): A power-saving technique for DRAM subsystems that identifies memory regions not currently containing data and disables refresh operations for those specific regions to eliminate unnecessary energy consumption.",
+      "rationale": "Category A (Technical Mechanism). Disabling refreshes for unused memory regions is a valid hardware mechanism, but the description is underspecified as it omits how the subsystem tracks or determines which memory regions contain active data.",
+      "quality": "medium",
+      "revised_idea": "A DRAM power-saving mechanism that tracks unallocated memory regions and selectively disables refresh operations for those specific unused regions to eliminate unnecessary refresh energy consumption."
+    },
+    {
+      "idea": "Refresh Triggered Computation (RTC) Framework: An architectural approach that exploits the deterministic and recurring memory access patterns of neural networks to synchronize application-level data transfers with DRAM refresh cycles, treating standard data movement as a functional substitute for dedicated refresh commands.",
+      "rationale": "Category A (Technical Mechanism). This idea describes a clear architectural framework that leverages deterministic neural network access patterns to proactively schedule data transfers concurrently with refresh timing, replacing dedicated refresh commands. It is fully detailed and distinct from RTT.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Multi-level DRAM Customization Strategy: A design methodology that offers a trade-off between energy efficiency and hardware complexity by defining different levels of integration (min, mid, and full) with the DRAM subsystem for refresh-aware computation.",
+      "rationale": "Category A (Technical Mechanism / Design Methodology). While introducing a design trade-off methodology, the description is underspecified because it does not elaborate on what hardware structures or controller features comprise the minimal, intermediate, and full integration levels.",
+      "quality": "medium",
+      "revised_idea": "A design methodology for refresh-aware memory systems that establishes defined hardware integration tiers (minimal, intermediate, and full) with the DRAM subsystem to systematically navigate the trade-off between implementation complexity and refresh energy reduction."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JafriHHM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific modifications to DRAM memory controllers and refresh logic (Refresh Triggered Transfer and Partial Array Auto-Refresh) to improve the energy efficiency of hardware CNN accelerators.",
+    "title": "Refresh Triggered Computation: Improving the Energy Efficiency of Convolutional Neural Network Accelerators",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Syed M. A. H. Jafri",
+        "display_name": "Syed M. A. H. Jafri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ahmed Hemani",
+        "display_name": "Ahmed Hemani",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

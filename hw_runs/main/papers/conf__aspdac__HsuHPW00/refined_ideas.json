@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A VLSI architecture for CMAC (Cerebellar Model Articulation Controller) neural networks that utilizes an embedded Content Addressable Memory (CAM) to accelerate address lookups and dynamically store missing addresses in vacant cells to maximize memory utilization.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific architectural approach to solving the lookup and storage bottleneck in CMAC networks. It is sufficiently specific to be reproducible as a hardware design strategy and is not merely an experimental procedure.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A control performance optimization mechanism consisting of a mask function that is automatically triggered when the embedded CAM reaches full capacity.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). However, it is functionally dependent on the architecture proposed in the first idea. While it describes a specific logic function (masking) to handle overflow, it is a sub-mechanism of the broader architecture. It is rated medium because it lacks the necessary context to define how the mask function interacts with the rest of the memory system to maintain correctness or performance.",
+      "quality": "medium",
+      "revised_idea": "A hardware-level mask function integrated into a CAM-based CMAC architecture that triggers upon capacity exhaustion to manage address overflow and maintain controller stability."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__HsuHPW00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific VLSI architecture (CCMAC) and its physical implementation as an ASIC chip using CMOS technology, focusing on the integration of Content Addressable Memory (CAM) and power/performance trade-offs.",
+    "title": "A new CMAC neural network architecture and its ASIC realization",
+    "conference": "ASPDAC",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuan-Bao Hsu",
+        "display_name": "Yuan-Bao Hsu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kao-Shing Hwang",
+        "display_name": "Kao-Shing Hwang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chien-Yuan Pao",
+        "display_name": "Chien-Yuan Pao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinn-Shyan Wang",
+        "display_name": "Jinn-Shyan Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

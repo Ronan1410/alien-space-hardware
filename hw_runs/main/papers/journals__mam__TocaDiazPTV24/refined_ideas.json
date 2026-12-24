@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A low-cost microarchitectural technique named 'Flip-and-Patch' designed to mitigate permanent faults in on-chip activation memories of CNN accelerators caused by operating at aggressive low supply voltages below the safe threshold voltage.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This idea proposes a specific, named microarchitectural technique ('Flip-and-Patch') aimed at addressing a concrete hardware reliability challenge (permanent faults in CNN activation memories under low-voltage operation). Although the high-level mechanism is stated, it lacks sufficient lower-level operational detail regarding *how* the flipping and patching are implemented to be fully evaluated as a complete, standalone design. Therefore, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "A microarchitectural technique ('Flip-and-Patch') that mitigates permanent faults in on-chip activation memories of CNN accelerators operating at low supply voltages by detecting and correcting faulty bits or routing around defective memory cells."
+    },
+    {
+      "idea": "A fault-tolerant memory management approach based on characterization of fault patterns that remains transparent to the programmer and independent of specific application characteristics while maintaining original CNN inference accuracy.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM (overlapping with the first idea). This idea describes a fault-tolerant memory management approach that relies on fault pattern characterization. However, it largely overlaps with the 'Flip-and-Patch' technique described in the first idea, representing a high-level system-level restatement of the same underlying mitigation strategy without introducing a distinct, independent technical mechanism. Per the redundancy check, it must be marked weak due to substantial overlap and lack of distinct operational details.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__mam__TocaDiazPTV24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly focuses on hardware-level fault tolerance, microarchitectural techniques for on-chip memories, and energy efficiency in CNN hardware accelerators operating at low supply voltages.",
+    "title": "Flip-and-Patch: A fault-tolerant technique for on-chip memories of CNN accelerators at low supply voltage",
+    "conference": "MAM",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yamilka Toca-Díaz",
+        "display_name": "Yamilka Toca-Díaz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Reynier Hernández Palacios",
+        "display_name": "Reynier Hernández Palacios",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rubén Gran Tejero",
+        "display_name": "Rubén Gran Tejero",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alejandro Valero",
+        "display_name": "Alejandro Valero",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

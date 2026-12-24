@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "Two-level ciphertext batching mechanism for Programmable Bootstrapping (PBS) in TFHE, designed to overcome the blind rotation fragmentation bottleneck in GPU-based acceleration.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, identifiable technique to solve a known bottleneck in TFHE acceleration. It is sufficiently specific and actionable as a hardware/algorithm optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Streaming and fully-pipelined hardware architecture tailored for TFHE, utilizing specialized units to maintain high throughput for continuous ciphertext processing.",
+      "rationale": "Category A (Technical Mechanism). While sound, it is framed at a high level. It lacks the specificity of the mechanism used to achieve the pipelining or the nature of the 'specialized units'. It borders on a design goal.",
+      "quality": "medium",
+      "revised_idea": "Fully-pipelined streaming hardware architecture for TFHE, utilizing specialized functional units to decouple ciphertext processing stages and maintain constant throughput for continuous data streams."
+    },
+    {
+      "idea": "Decomposition microarchitecture designed for TFHE, optimized for the high-throughput processing of streaming encrypted data.",
+      "rationale": "Category A (Technical Mechanism). This is highly underspecified. 'Decomposition' in TFHE could refer to several mathematical stages (e.g., digit decomposition). Without describing the structural contribution of this microarchitecture, it is too vague.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Folded, fully-pipelined Fast Fourier Transform (FFT) microarchitecture designed to mitigate memory access bottlenecks, improving throughput and reducing silicon area requirements.",
+      "rationale": "Category A (Technical Mechanism). This describes a concrete architectural implementation (folded, fully-pipelined FFT) addressing a specific hardware constraint (memory bottlenecks). It is a standard, reusable hardware optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__PutraPCK023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a custom hardware accelerator (Strix) for Fully Homomorphic Encryption, featuring a specific microarchitecture for ciphertext processing, decomposition, and FFT operations.",
+    "title": "Strix: An End-to-End Streaming Architecture with Two-Level Ciphertext Batching for Fully Homomorphic Encryption with Programmable Bootstrapping",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Adiwena Putra",
+        "display_name": "Adiwena Putra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Prasetiyo",
+        "display_name": "Prasetiyo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yi Chen 0035",
+        "display_name": "Yi Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:John Kim 0001",
+        "display_name": "John Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

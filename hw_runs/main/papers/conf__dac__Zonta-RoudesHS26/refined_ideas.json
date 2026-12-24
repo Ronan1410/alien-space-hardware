@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An assertion-guided automated patching framework (Stitch) that leverages large language models to synthesize hardware design patches from violated verification assertions and counterexamples.",
+      "rationale": "This describes a concrete technical mechanism (a framework/pipeline) for automated hardware repair. It identifies the core components: LLM-based synthesis, assertion-based triggers, and counterexample-driven guidance. It qualifies as a strong contribution type A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A patch improvement methodology for hardware implementations that incorporates patch localization, violation-specific context extraction (including the cone of influence and counterexamples), and iterative feedback derived from model checker outputs on candidate patches.",
+      "rationale": "This idea describes the 'how' behind the synthesis process (patch localization and iterative verification). However, it is largely redundant with the first idea, as the framework described in the first idea implicitly relies on these steps to function. It is categorized as a weak/redundant description of the mechanism already defined.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__Zonta-RoudesHS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the verification and patching of on-chip hardware communication protocols (such as AXI, AHB, APB, Wishbone, and TileLink) using assertion violations, simulation, and hardware validation.",
+    "title": "Stitch: Assertion-Guided Patching of On-Chip Protocol Implementations using LLMs",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Melisande Zonta-Roudes",
+        "display_name": "Melisande Zonta-Roudes",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nora Hinderling",
+        "display_name": "Nora Hinderling",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shweta Shinde",
+        "display_name": "Shweta Shinde",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained block-based pruning scheme designed to be universally applicable across different DNN layer types (including convolutional layers with various kernel sizes, fully connected layers, and 3D convolutions) to induce model sparsity.",
+      "rationale": "This idea describes a concrete technical mechanism (a pruning scheme across diverse layer types), but it lacks specific algorithmic details such as block partitioning rules, pruning criteria, or indexing structures required to render it fully reusable on its own.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained block-based weight pruning scheme applicable across diverse DNN layer types, including 2D/3D convolutional layers and fully connected layers, that partitions weight tensors into fine-grained blocks to induce hardware-friendly model sparsity."
+    },
+    {
+      "idea": "A unified real-time mobile deep neural network inference acceleration framework that combines hardware-friendly structured model compression with mobile-targeted compiler optimizations to exploit fine-grained block-based sparsity for hardware execution.",
+      "rationale": "This idea is a high-level framework description and research objective combining model compression and compiler optimizations. It lacks specific technical mechanisms for the compiler optimizations or hardware mapping, and it substantially overlaps with the block-based sparsity concept in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__LiYNCSLRLW21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on a mobile DNN inference acceleration framework that integrates hardware-friendly structured model compression with mobile-targeted compiler optimizations to achieve real-time performance on smartphone hardware.",
+    "title": "Real-Time Mobile Acceleration of DNNs: From Computer Vision to Medical Applications",
+    "conference": "ASPDAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hongjia Li 0003",
+        "display_name": "Hongjia Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Geng Yuan",
+        "display_name": "Geng Yuan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wei Niu 0002",
+        "display_name": "Wei Niu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuxuan Cai 0001",
+        "display_name": "Yuxuan Cai",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mengshu Sun",
+        "display_name": "Mengshu Sun",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhengang Li 0001",
+        "display_name": "Zhengang Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bin Ren 0002",
+        "display_name": "Bin Ren",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xue Lin 0001",
+        "display_name": "Xue Lin",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

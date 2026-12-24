@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel 2-way merge algorithm (FLiMS) utilizing a distributed selector stage designed to minimize comparator count and redundant logic for FPGA-based sorting architectures.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, identifiable architectural technique (a distributed selector stage) aimed at solving a clear hardware constraint (comparator count). It is the most substantive contribution in the list.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-efficient merger architecture optimized for interfacing with banked and wide memory systems to improve throughput in parallel merge tree implementations.",
+      "rationale": "Category A (Technical Mechanism). While technically a mechanism, the description is too generic (e.g., 'optimized for... to improve throughput'). It lacks the specific architectural detail required to distinguish it from a general design goal.",
+      "quality": "medium",
+      "revised_idea": "A merger architecture using specific interface logic to support high-bandwidth access to banked/wide memory, facilitating throughput in parallel merge trees."
+    },
+    {
+      "idea": "Specialized algorithmic variations of the FLiMS merger designed to optimize throughput for skewed datasets, enable stable sorting, and reduce the consumption of dequeue control signals in hardware implementations.",
+      "rationale": "Category A (Technical Mechanism). These are variations of the primary contribution (FLiMS). While useful, they are essentially secondary refinements of the core mechanism. They are distinct enough from the first idea to be retained but lack the foundational depth of the primary mechanism.",
+      "quality": "medium",
+      "revised_idea": "Algorithmic variations of the FLiMS merger to handle skewed data, provide stable sorting, and reduce dequeue control signal logic overhead."
+    },
+    {
+      "idea": "A parallel merge logic implementation that is cross-platform capable, demonstrating suitability for SIMD-based software execution on modern CPUs as well as FPGA-based hardware.",
+      "rationale": "Category A/C (Technical/Experimental). This is primarily a description of an implementation's portability. Portability is a property, not a distinct technical mechanism or contribution. It overlaps with the previous ideas regarding merge logic.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__PapaphilippouLB22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific parallel algorithm (FLiMS) designed for FPGA implementation, explicitly focusing on hardware resource optimization, comparator reduction, and memory architecture interfacing (banked/wide memory).",
+    "title": "FLiMS: A Fast Lightweight 2-Way Merger for Sorting",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Philippos Papaphilippou",
+        "display_name": "Philippos Papaphilippou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wayne Luk",
+        "display_name": "Wayne Luk",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chris Brooks",
+        "display_name": "Chris Brooks",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

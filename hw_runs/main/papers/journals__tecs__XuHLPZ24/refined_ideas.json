@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Optimization of parallel Number Theoretic Transform (NTT) implementations by reducing the overhead of shuffle operations and decreasing the number of required memory load instructions for precomputed constants.",
+      "rationale": "Category: A (Technical Mechanism). This idea states a high-level goal and general approach (reducing shuffle overhead and memory loads for NTT), but lacks specific details on the actual mechanism, dataflow, or architectural technique used to achieve these reductions. It is underspecified as a standalone technical contribution.",
+      "quality": "medium",
+      "revised_idea": "An optimization technique for parallel Number Theoretic Transform (NTT) implementations that reduces shuffle operation overhead and minimizes memory load instructions for precomputed constants through dedicated dataflow restructuring."
+    },
+    {
+      "idea": "A register-based coefficient sampling and bit-packing technique for polynomial coefficients that enables processing twice the number of coefficients per register, specifically targeting secret key polynomial sampling for AVX2 and AVX-512 architectures.",
+      "rationale": "Category: A (Technical Mechanism). This idea describes a specific, identifiable technical mechanism (a register-based coefficient sampling and bit-packing technique) targeting concrete architectures (AVX2 and AVX-512) with a clear, measurable design objective (processing twice the number of coefficients per register for secret key polynomial sampling). It is sufficiently specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__XuHLPZ24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing cryptographic algorithm performance through specific exploitation of AVX2 and AVX-512 SIMD (Single Instruction, Multiple Data) instruction sets, directly linking algorithmic implementation to hardware-level execution efficiency.",
+    "title": "Optimizing Dilithium Implementation with AVX2/-512",
+    "conference": "TECS",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Runqing Xu",
+        "display_name": "Runqing Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Debiao He",
+        "display_name": "Debiao He",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Min Luo 0002",
+        "display_name": "Min Luo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cong Peng 0005",
+        "display_name": "Cong Peng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiangyong Zeng",
+        "display_name": "Xiangyong Zeng",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

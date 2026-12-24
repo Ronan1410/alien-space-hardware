@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A third-order analytical delay calculation method for RC-class circuits that utilizes moment-based approximation to predict on-chip interconnect signal delay without requiring time-intensive numerical simulations.",
+      "rationale": "This represents an ANALYTICAL CONTRIBUTION. It describes a defined methodology for delay calculation that is reusable and distinct from standard simulation. It provides a clear, high-level technical approach without relying on redundant implementation details.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A moment-matching algorithm for third-order delay approximation that employs 7 moments to provide high-accuracy timing estimates for interconnect analysis.",
+      "rationale": "This is a redundant refinement of the first idea. While it specifies the number of moments (7), it is fundamentally the same analytical approach as the first idea. It is marked weak to avoid over-segmenting the technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computationally efficient third-order delay approximation algorithm using 5 moments, designed to reduce evaluation time for RC circuit interconnect analysis while maintaining numerical stability.",
+      "rationale": "This describes a specific implementation variant of the core analytical method (using 5 moments instead of 7 for efficiency). While closely related to the first idea, it offers a distinct trade-off (efficiency/stability vs. raw accuracy) that constitutes a reusable mechanism. It is classified as a MEDIUM contribution because it identifies a specific configuration as a performance-oriented technical choice.",
+      "quality": "medium",
+      "revised_idea": "A computationally efficient 5-moment variant of the third-order delay approximation algorithm, optimized for reduced evaluation time and numerical stability in RC interconnect analysis."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__KalK00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on analytical modeling of RC interconnect delay for on-chip circuits, which is a fundamental aspect of physical design, timing analysis, and VLSI circuit verification.",
+    "title": "An analytic calculation method for delay time of RC-class interconnects",
+    "conference": "ASPDAC",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:W. K. Kal",
+        "display_name": "W. K. Kal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:S. Y. Kim",
+        "display_name": "S. Y. Kim",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

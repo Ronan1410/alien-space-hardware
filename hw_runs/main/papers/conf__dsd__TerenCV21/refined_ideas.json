@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for decomposing global transition systems into sets of synchronizing state machines (SMs) based on the theory of regions, where each SM is a Petri net with transitions having single incoming/outgoing arcs and single-token markings.",
+      "rationale": "Contribution type: Technical Mechanism / Analytical Contribution. It describes a concrete formal decomposition method and clearly specifies the target Petri net structure for the state machines based on the theory of regions. However, it does not explain how regions are computed, grouped, or synchronized to perform the decomposition, leaving the mechanism underspecified without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A method for decomposing global transition systems into sets of synchronizing state machines (SMs) based on the theory of regions, where each SM is a Petri net with transitions having single incoming/outgoing arcs and single-token markings."
+    },
+    {
+      "idea": "The identification of 'excitation-closure' as a sufficient formal property of regions to guarantee reachability equivalence between an original transition system and its decomposed state machine representation.",
+      "rationale": "Contribution type: Analytical Contribution. It states a reusable formal sufficiency condition linking region properties to reachability equivalence in decomposed state machines. However, 'excitation-closure' is named without being defined, so the mathematical property itself cannot be understood without consulting the original paper.",
+      "quality": "medium",
+      "revised_idea": "The identification of 'excitation-closure' as a sufficient formal property of regions to guarantee reachability equivalence between an original transition system and its decomposed state machine representation."
+    },
+    {
+      "idea": "An algorithmic approach to model extraction that reduces the selection of a minimal set of irredundant state machines to the maximal independent set problem.",
+      "rationale": "Contribution type: Technical Mechanism. It identifies a specific algorithmic problem reduction (to the maximal independent set problem) for selecting a minimal set of irredundant state machines. However, it omits how the graph vertices, edges, and irredundancy/minimality conditions are formulated in the reduction, making it incomplete as a standalone mechanism.",
+      "quality": "medium",
+      "revised_idea": "An algorithmic approach to model extraction that reduces the selection of a minimal set of irredundant state machines to the maximal independent set problem."
+    },
+    {
+      "idea": "A technique for merging individual state machine components into a system model by reducing the merging constraints to a satisfiability (SAT) problem.",
+      "rationale": "Contribution type: Technical Mechanism. It describes a distinct SAT-based algorithmic approach for merging state machine components into a unified system model. However, it does not specify what the merging constraints are or how they are encoded as a SAT instance, leaving the mechanism underspecified without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A technique for merging individual state machine components into a system model by reducing the merging constraints to a satisfiability (SAT) problem."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__TerenCV21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on Petri nets and transition systems, which are fundamental formalisms used in the synthesis, verification, and modeling of asynchronous digital circuits and concurrent systems, particularly within the context of the Digital System Design (DSD) venue.",
+    "title": "Decomposition of transition systems into sets of synchronizing state machines",
+    "conference": "DSD",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Viktor Teren",
+        "display_name": "Viktor Teren",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jordi Cortadella",
+        "display_name": "Jordi Cortadella",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tiziano Villa",
+        "display_name": "Tiziano Villa",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

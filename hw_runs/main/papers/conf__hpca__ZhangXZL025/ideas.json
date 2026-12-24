@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents an SSD controller architecture and memory-semantic CXL-SSD hardware co-designed with the host OS to manage memory stalls and access granularity mismatches.",
+  "ideas": [
+    "An opportunistic operating system context switch mechanism that triggers context switches upon detecting long access delays from CXL-attached flash memory to prevent host processor stalls.",
+    "An SSD controller internal DRAM architecture partitioned into a cacheline-level write log and a page-level data cache, using data coalescing during log cleaning to bridge the granularity mismatch between byte-addressable CXL memory transactions and page-granular flash writes.",
+    "An adaptive page migration scheme for tiered memory systems that identifies and promotes frequently accessed (hot) pages from CXL-based SSD storage to fast host DRAM."
+  ]
+}

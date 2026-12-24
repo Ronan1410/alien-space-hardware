@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A Trusted Execution Environment (TEE)-friendly framework (MirrorNet) for secure on-device deep neural network inference that partitions a model to meet the computation and storage constraints of secure hardware environments.",
+      "rationale": "This idea describes the high-level objective and the general concept of the framework. It is categorized as a Technical Mechanism, but because it functions as a summary of the entire paper's motivation rather than the specific mechanism itself, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "A model partitioning framework for secure on-device deep neural network inference that distributes model layers across a TEE and a normal execution environment to satisfy the memory and compute limitations of secure hardware."
+    },
+    {
+      "idea": "A model partitioning architecture comprising a backbone model in the normal execution world (optimized for low storage/computation with lower accuracy) and a lightweight mirrored branch (Companion Partial Monitor) in the secure world that monitors intermediate results and rectifies classification outputs.",
+      "rationale": "This is a Technical Mechanism that defines the core contribution. It describes the specific interaction between the untrusted backbone and the trusted monitor. It is sufficiently specific to be considered a strong, reusable architectural concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A protection strategy generation and emulation module that estimates performance across different strategy options to select optimal configurations for balancing security guarantees and hardware-constrained computation latency.",
+      "rationale": "This describes a design methodology or tool. It represents a Technical Mechanism (an optimization/design flow). While it borders on an experimental procedure, it is defined as a module for generating optimal security-latency configurations, making it a reusable design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LiuLDZX23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses secure on-device deep neural network inference using Trusted Execution Environments (TEEs), connecting model confidentiality architectures with hardware-based secure execution constraints.",
+    "title": "MirrorNet: A TEE-Friendly Framework for Secure On-Device DNN Inference",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ziyu Liu",
+        "display_name": "Ziyu Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yukui Luo",
+        "display_name": "Yukui Luo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shijin Duan",
+        "display_name": "Shijin Duan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tong Zhou 0002",
+        "display_name": "Tong Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaolin Xu 0001",
+        "display_name": "Xiaolin Xu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

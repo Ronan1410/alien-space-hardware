@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamically Allocated Way Guard (DAWG): A hardware-based mechanism that enables secure way partitioning in set-associative memory structures (such as caches) by assigning protection domains to specific cache ways.",
+      "rationale": "This is a strong contribution. It describes a specific hardware mechanism (DAWG) for cache partitioning, explains its purpose (secure partitioning), and identifies the scope of the architectural structure (set-associative memory). It is a concrete, reusable architectural technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level Cache Isolation for Side-Channel Mitigation: A mechanism designed to eliminate the cache state covert channel by fully isolating hits, misses, and metadata updates across defined protection domains, ensuring that speculative execution does not leak information through cache timing patterns.",
+      "rationale": "This idea is rated as weak due to redundancy. It describes the goal and desired outcome of the DAWG mechanism mentioned in the first idea. It does not provide a distinct technical method from the first entry; it is a higher-level description of the security property achieved by mechanisms like DAWG.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Non-interference enforcement in hardware: The implementation of a security property at the hardware architecture level that is orthogonal to speculative execution, preventing unauthorized cross-domain influence in set-associative structures.",
+      "rationale": "This is a weak contribution. It describes a high-level security objective or formal property rather than a specific hardware mechanism or analytical method. It lacks the implementation detail necessary to be a reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KirianskyLADE18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific hardware-level modifications to processor cache architectures to enforce security policies and mitigate side-channel vulnerabilities.",
+    "title": "DAWG: A Defense Against Cache Timing Attacks in Speculative Execution Processors",
+    "conference": "MICRO",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vladimir Kiriansky",
+        "display_name": "Vladimir Kiriansky",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ilia A. Lebedev",
+        "display_name": "Ilia A. Lebedev",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Saman P. Amarasinghe",
+        "display_name": "Saman P. Amarasinghe",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Srini Devadas",
+        "display_name": "Srini Devadas",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

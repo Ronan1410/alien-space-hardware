@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "VSR Sort: A non-comparative, vectorized sorting algorithm based on radix sort, optimized for SIMD execution on future microprocessor architectures.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific algorithmic approach (a vectorized, radix-based non-comparative sorting algorithm optimized for SIMD). However, it lacks concrete details on the exact vectorization strategy or algorithmic flow, making it underspecified as a standalone mechanism.",
+      "quality": "medium",
+      "revised_idea": "VSR Sort: A non-comparative, vectorized sorting algorithm based on radix sort, structured for SIMD execution by mapping digit-extraction and permutation steps directly to parallel vector lanes."
+    },
+    {
+      "idea": "Instruction Set Extension: The definition of two specialized SIMD instructions designed to facilitate the execution of the VSR sorting algorithm.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea proposes ISA extensions (two specialized SIMD instructions) tailored for sorting, but it provides zero operational details about what these instructions compute, their operands, or how they interact with the datapath.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dedicated Hardware Acceleration Structure: A proposed hardware component specifically designed to execute the custom SIMD instructions defined for VSR sort, integrated into the microprocessor architecture.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a hardware accelerator structure for custom instructions, but it is extremely high-level, lacking any microarchitectural description, datapath organization, or functional specification.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__HayesPUCV15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes new SIMD instructions and a corresponding hardware structure for microprocessors, which are core topics in processor architecture.",
+    "title": "VSR sort: A novel vectorised sorting algorithm & architecture extensions for future microprocessors",
+    "conference": "HPCA",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Timothy Hayes 0001",
+        "display_name": "Timothy Hayes",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oscar Palomar",
+        "display_name": "Oscar Palomar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Osman S. Unsal",
+        "display_name": "Osman S. Unsal",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Adrián Cristal",
+        "display_name": "Adrián Cristal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

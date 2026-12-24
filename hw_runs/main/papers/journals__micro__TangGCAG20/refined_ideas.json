@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A high-level architecture description language that enables customization of FPGA architectures down to circuit-level details.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a concrete technical mechanism (a high-level architecture description language for circuit-level FPGA customization). However, it lacks specific architectural details on how the language bridges high-level descriptions to circuit-level primitives. It represents a genuine technical concept but is somewhat underspecified in its implementation details.",
+      "quality": "medium",
+      "revised_idea": "A high-level architecture description language providing constructs to specify and customize FPGA architecture parameters down to circuit-level details."
+    },
+    {
+      "idea": "An automated mechanism for generating Verilog netlists from high-level architectural descriptions to facilitate the use of backend physical design flows for production-ready layouts.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a technical translation mechanism (generating Verilog netlists from architectural descriptions for backend design flows). While it identifies a clear automation flow, it reads somewhat like a high-level system objective and lacks details on the translation algorithm or mapping strategy, making it incomplete as a standalone technical contribution.",
+      "quality": "medium",
+      "revised_idea": "An automated translation mechanism that converts high-level architectural descriptions into structural Verilog netlists compatible with standard backend physical design flows."
+    },
+    {
+      "idea": "A generic Verilog-to-Bitstream generator that allows practical applications to be implemented on various customizable FPGA fabrics.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a compilation or generation flow (Verilog-to-bitstream). However, it substantially overlaps with the second idea's backend integration flow and remains very broad (\"various customizable FPGA fabrics\"), functioning more as a tool objective or integration goal rather than a specific, well-defined technical mechanism. It is also somewhat redundant with the netlist generation flow for end-to-end realization.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__TangGCAG20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a framework for designing, customizing, and prototyping FPGA architectures, including circuit-level description, Verilog netlist generation, and bitstream generation.",
+    "title": "OpenFPGA: An Open-Source Framework for Agile Prototyping Customizable FPGAs",
+    "conference": "MICRO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xifan Tang",
+        "display_name": "Xifan Tang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Edouard Giacomin",
+        "display_name": "Edouard Giacomin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Baudouin Chauviere",
+        "display_name": "Baudouin Chauviere",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Aurélien Alacchi",
+        "display_name": "Aurélien Alacchi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pierre-Emmanuel Gaillardon",
+        "display_name": "Pierre-Emmanuel Gaillardon",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

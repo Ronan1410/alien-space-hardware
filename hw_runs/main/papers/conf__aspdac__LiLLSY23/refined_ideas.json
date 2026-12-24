@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Subtree-based scheduling algorithm for ILU factorization and forward/backward substitution: A parallel scheduling method designed to improve load balancing and data locality for solving sparse linear equations in circuit simulation by replacing traditional levelization-based scheduling.",
+      "rationale": "Category A (Technical Mechanism). The idea identifies a genuine algorithmic contribution—replacing levelization-based scheduling with subtree-based scheduling for ILU factorization and triangular substitutions—but is underspecified because it does not explain how subtrees are constructed, partitioned, or synchronized to achieve load balancing and data locality.",
+      "quality": "medium",
+      "revised_idea": "Subtree-based scheduling algorithm for ILU factorization and forward/backward substitution: A parallel scheduling method designed to improve load balancing and data locality for solving sparse linear equations in circuit simulation by replacing traditional levelization-based scheduling."
+    },
+    {
+      "idea": "Parallel ILU-preconditioned GMRES solver: A computational solver architecture optimized for fixed-structure sparse linear systems that leverages the proposed subtree-based scheduling to enhance parallel performance across multiple threads in transient circuit simulation.",
+      "rationale": "Category A (Technical Mechanism), rated weak due to redundancy and lack of an independent mechanism. Applying ILU-preconditioned GMRES to fixed-structure sparse systems is standard, and the stated optimization relies directly on the subtree-based scheduling mechanism from the first idea without specifying a genuinely distinct technical method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__LiLLSY23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper develops parallel scheduling algorithms for linear solvers specifically to improve computational performance in circuit simulation, which is a critical workload in electronic design automation (EDA) and hardware verification.",
+    "title": "Parallel Incomplete LU Factorization Based Iterative Solver for Fixed-Structure Linear Equations in Circuit Simulation",
+    "conference": "ASPDAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lingjie Li",
+        "display_name": "Lingjie Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhiqiang Liu",
+        "display_name": "Zhiqiang Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kan Liu",
+        "display_name": "Kan Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shan Shen",
+        "display_name": "Shan Shen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wenjian Yu",
+        "display_name": "Wenjian Yu",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

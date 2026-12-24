@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Padded Jagged Diagonals Storage (pJDS), a sparse matrix storage format for GPGPUs that substantially decreases memory footprint overhead relative to ELLPACK-R while remaining agnostic to the underlying matrix sparsity pattern.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It proposes a specific data structure and storage format for sparse matrices with a clear objective (memory footprint reduction) and a defined point of comparison. It is distinct and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A node-level performance modeling approach for GPU-based sparse matrix-vector multiplication that identifies hardware bottlenecks associated with specific sparsity patterns to determine their viability for multi-GPU scaling.",
+      "rationale": "This is a Category B (Analytical Contribution). It provides a methodology/framework for identifying performance bottlenecks. While it borders on an experimental procedure, it is defined as a 'modeling approach', which implies a reusable analytical framework rather than just a set of measurements.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid MPI-GPGPU distributed parallelization scheme for sparse matrix-vector multiplication that achieves scalability by explicitly overlapping inter-node communication with GPU computation.",
+      "rationale": "This is a Category A (Technical Mechanism). It describes a specific parallelization strategy involving communication-computation overlapping in a distributed system. It is a reusable technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KreutzerHWFBB12",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper develops a sparse matrix storage format and a distributed execution strategy specifically optimized for GPU memory constraints, bandwidth bottlenecks, and communication-computation overlap on GPGPU clusters (specifically NVIDIA Fermi).",
+    "title": "Sparse Matrix-vector Multiplication on GPGPU Clusters: A New Storage Format and a Scalable Implementation",
+    "conference": "IPPS",
+    "venue_year": 2012,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Moritz Kreutzer",
+        "display_name": "Moritz Kreutzer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Georg Hager",
+        "display_name": "Georg Hager",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gerhard Wellein",
+        "display_name": "Gerhard Wellein",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Holger Fehske",
+        "display_name": "Holger Fehske",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Achim Basermann",
+        "display_name": "Achim Basermann",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Alan R. Bishop",
+        "display_name": "Alan R. Bishop",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

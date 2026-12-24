@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid power-gating architecture (DarkGates) that bypasses on-chip power-gates using package-level resources to mitigate power-delivery impedance and voltage guardband penalties, thereby improving maximum attainable CPU frequency and performance in frequency-constrained systems.",
+      "rationale": "Type A (Technical Mechanism). This idea introduces a specific architectural mechanism (DarkGates hybrid power-gating using package-level resources to bypass on-chip power-gates) with a clear technical approach and objective (mitigating impedance and voltage guardbands to improve CPU frequency). It is specific, actionable, and represents a genuine standalone hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A power management firmware extension designed to support dynamic operation switching between normal power-gated mode and a package-level bypass mode.",
+      "rationale": "Type A (Technical Mechanism). While related to the DarkGates architecture, this describes a distinct implementation component (a firmware extension for dynamic mode switching). However, it heavily overlaps with the core architecture and acts as a secondary control mechanism that is dependent on the primary hardware proposal. Treated as redundant/subordinate to the main architecture idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of deeper idle power states within a processor power management scheme to complement package-level power-gate bypassing and maintain energy efficiency standards.",
+      "rationale": "Type A / C (Technical Mechanism / Objective). This represents a system-level power management extension or policy goal. It lacks sufficient technical specificity regarding how the deeper idle states are integrated or how they interact with the bypass mode, making it a broad system objective rather than a distinct, rigorous hardware contribution.",
+      "quality": "medium",
+      "revised_idea": "A processor power management scheme integrating deeper idle power states specifically designed to complement package-level power-gate bypassing while preserving energy efficiency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__Haj-YahyaKYPRSM22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hybrid power-gating architecture (DarkGates) implemented directly on a physical microprocessor (Intel Skylake) to mitigate power-delivery impedance and voltage guardband limits caused by on-chip power-gates.",
+    "title": "DarkGates: A Hybrid Power-Gating Architecture to Mitigate the Performance Impact of Dark-Silicon in High Performance Processors",
+    "conference": "HPCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jawad Haj-Yahya",
+        "display_name": "Jawad Haj-Yahya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jisung Park 0001",
+        "display_name": "Jisung Park",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Efraim Rotem",
+        "display_name": "Efraim Rotem",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yiannakis Sazeides",
+        "display_name": "Yiannakis Sazeides",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

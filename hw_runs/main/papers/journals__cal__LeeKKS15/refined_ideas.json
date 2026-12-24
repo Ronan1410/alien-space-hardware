@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Synchronous Independent Write (SIW) algorithm: A RAID controller write cache scheduling mechanism designed to account for the specific performance variance characteristics of individual SSDs, rather than treating them as uniform storage devices.",
+      "rationale": "This idea represents a technical mechanism (a cache scheduling algorithm for RAID controllers). However, it is underspecified because it does not explain the concrete scheduling logic or how performance variance is measured and acted upon.",
+      "quality": "medium",
+      "revised_idea": "A RAID controller write cache scheduling algorithm (Synchronous Independent Write) that manages write request flushing by explicitly accounting for individual SSD performance variance and latency characteristics rather than assuming uniform device behavior."
+    },
+    {
+      "idea": "Pre-parity-computation technique: A RAID data management approach that calculates parity blocks in advance of storing write requests in the RAID controller's cache, specifically designed to optimize the write-heavy performance of SSD arrays by reducing parity computation overhead during the write process.",
+      "rationale": "This idea describes a technical mechanism (decoupling parity calculation from the standard write path). It is rated medium because it lacks sufficient detail explaining how parity can be pre-calculated before write requests are stored in the cache.",
+      "quality": "medium",
+      "revised_idea": "A RAID data management technique for SSD arrays that calculates parity blocks prior to placing write requests into the controller's write cache, removing parity computation overhead from the critical write path."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__LeeKKS15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes specific algorithmic scheduling and data processing techniques (SIW and pre-parity-computation) for RAID controller caches to mitigate latency variability inherent in SSD hardware (garbage collection).",
+    "title": "Synchronous I/O Scheduling of Independent Write Caches for an Array of SSDs",
+    "conference": "CAL",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Junghee Lee 0004",
+        "display_name": "Junghee Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Youngjae Kim 0001",
+        "display_name": "Youngjae Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jongman Kim",
+        "display_name": "Jongman Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Galen M. Shipman",
+        "display_name": "Galen M. Shipman",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Preordered transactions mechanism for transactional memory that enforces a deterministic serial execution order to eliminate nondeterminism in multithreaded programs.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific architectural mechanism (a preordered transactions mechanism) that enforces a deterministic serial execution order to address nondeterminism in transactional memory. It is sufficiently specific, identifiable, and stands as a core technical contribution without redundancy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Concurrency control protocol that uses the enforced serialization order to differentiate between fast and speculative transaction execution modes, mitigating the overhead associated with deterministic execution.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a concrete concurrency control protocol that leverages the serialization order from the first mechanism to divide execution into fast and speculative modes, specifically targeting the mitigation of deterministic execution overhead. It is distinct from the first mechanism and represents a valid, reusable technical protocol.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Prototyping methodology integrating deterministic preordered transactional execution with off-the-shelf hardware transactional memory (HTM) systems.",
+      "rationale": "Classified as D (Experimental Procedure) / Evaluation methodology. While it describes how the system was prototyped and integrated with existing HTM hardware, it reads more as an experimental integration setup and validation methodology rather than a novel, reusable circuit, hardware structure, or algorithmic contribution. Furthermore, it tightly couples with the concepts already captured in the first two ideas, making it primarily a description of the evaluation framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ValeSDL16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper deals with transactional memory, multithreaded execution, and concurrency control protocols utilizing both software (STM) and off-the-shelf hardware transactional memory (HTM), establishing a direct connection to processor architecture execution modes and parallel hardware performance.",
+    "title": "Pot: Deterministic Transactional Execution",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Tiago M. Vale",
+        "display_name": "Tiago M. Vale",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:João A. Silva",
+        "display_name": "João A. Silva",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ricardo J. Dias",
+        "display_name": "Ricardo J. Dias",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:João Lourenço",
+        "display_name": "João Lourenço",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

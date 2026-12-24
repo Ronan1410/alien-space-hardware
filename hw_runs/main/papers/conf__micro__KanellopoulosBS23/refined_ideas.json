@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid virtual-to-physical address mapping scheme that combines restrictive hash-based address mapping segments with conventional fully-flexible address mapping segments to balance address translation efficiency and memory allocation flexibility.",
+      "rationale": "Type A (Technical Mechanism). This idea clearly describes a specific architectural mechanism—a hybrid virtual-to-physical address mapping scheme combining hash-based restrictive segments with fully-flexible segments. It is specific, understandable on its own, represents a concrete design approach, and is not redundant with the others (it serves as the overarching architectural concept).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A physical memory management approach utilizing restrictive segments that map virtual addresses to a specific set of physical addresses using compact translation structures to reduce address translation latency and memory hierarchy interference.",
+      "rationale": "Type A (Technical Mechanism). This idea details a specific component of the hybrid scheme—the restrictive segments utilizing compact translation structures for direct mapping. However, it substantially overlaps with the core hybrid mapping mechanism described in the first idea while focusing on a specific sub-mechanism. While it describes a technical mechanism, it overlaps heavily with the primary hybrid concept. Rated medium due to redundancy with the overarching scheme.",
+      "quality": "medium",
+      "revised_idea": "A physical memory management approach utilizing restrictive segments that map virtual addresses to a specific set of physical addresses using compact translation structures to reduce address translation latency and memory hierarchy interference."
+    },
+    {
+      "idea": "A fallback mechanism using conventional fully-flexible address mapping segments to support standard virtual memory features like data sharing and to prevent unnecessary data swapping when program data exceeds the capacity of restrictive memory segments.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific supporting architectural mechanism (the fallback mechanism) necessary to handle the limitations of the restrictive segments within the hybrid system. It provides a distinct functional role (handling data sharing and overflow swapping) that complements the main mapping scheme, making it a strong standalone technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KanellopoulosBS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software memory architecture and address translation mechanism (Utopia) that impacts processor memory hierarchies, translation lookaside buffers (TLBs), and incurs specific hardware area and power overheads.",
+    "title": "Utopia: Fast and Efficient Address Translation via Hybrid Restrictive & Flexible Virtual-to-Physical Address Mappings",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kosta Stojiljkovic",
+        "display_name": "Kosta Stojiljkovic",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Can Firtina",
+        "display_name": "Can Firtina",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rachata Ausavarungnirun",
+        "display_name": "Rachata Ausavarungnirun",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Rakesh Kumar 0003",
+        "display_name": "Rakesh Kumar",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Nastaran Hajinazar",
+        "display_name": "Nastaran Hajinazar",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Nandita Vijaykumar",
+        "display_name": "Nandita Vijaykumar",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

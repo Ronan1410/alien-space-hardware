@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "An extension to Linux memory management enabling the subdivision of NUMA memory nodes to improve resource partitioning among processes running on the same compute node.",
+      "rationale": "Classified as A (Technical Mechanism). The idea describes a specific OS-level modification (subdivision of NUMA memory nodes) to achieve better resource partitioning, but it lacks sufficient architectural or algorithmic details on how the subdivision and mapping are actually implemented. It remains underspecified.",
+      "quality": "medium",
+      "revised_idea": "An extension to Linux memory management that introduces node subdivision primitives to partition NUMA memory among co-located processes."
+    },
+    {
+      "idea": "Kernel-level support for memory-mapped access to node-local, PCIe-attached NVRAM (persistent memory) devices.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a system-level feature (kernel support for memory-mapped NVRAM) rather than a novel, reusable technical mechanism, algorithm, or hardware architecture. It reads more like a system capability or implementation requirement.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scheduling class designed for parallel runtimes to support user-level load balancing within an operating system kernel.",
+      "rationale": "Classified as A (Technical Mechanism). The concept of introducing a specific scheduling class for parallel runtimes to enable user-level load balancing inside the kernel is identifiable, but it is too broad and lacks details on the scheduling policies or interaction mechanisms used.",
+      "quality": "medium",
+      "revised_idea": "A dedicated operating system scheduling class that interfaces with parallel runtimes to execute user-level load balancing policies within the kernel."
+    },
+    {
+      "idea": "A compute containerization approach that unifies kernel resource management interfaces to provide modern HPC applications with dynamic control over hardware resources.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a high-level system framework or containerization strategy. While it targets resource management, the description is high-level and generic, lacking the specific technical implementation details required for a strong research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__PerarnauZDEGIGY17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on operating system kernel modifications (Linux) for exascale hardware architectures, specifically addressing NUMA memory partitioning, persistent memory (NVRAM) access, and scheduling for parallel runtimes.",
+    "title": "Argo NodeOS: Toward Unified Resource Management for Exascale",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Swann Perarnau",
+        "display_name": "Swann Perarnau",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Judicael A. Zounmevo",
+        "display_name": "Judicael A. Zounmevo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Matthieu Dreher",
+        "display_name": "Matthieu Dreher",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Brian Van Essen",
+        "display_name": "Brian Van Essen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Roberto Gioiosa",
+        "display_name": "Roberto Gioiosa",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kamil Iskra",
+        "display_name": "Kamil Iskra",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Maya B. Gokhale",
+        "display_name": "Maya B. Gokhale",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kazutomo Yoshii",
+        "display_name": "Kazutomo Yoshii",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Pete Beckman",
+        "display_name": "Pete Beckman",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
