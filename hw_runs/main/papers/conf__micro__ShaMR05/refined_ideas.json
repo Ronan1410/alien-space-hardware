@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Speculative indexed access for store-load forwarding that replaces power-intensive and high-latency associative searches in the Store Queue (SQ) with a predictor that identifies the single most likely SQ entry for a dynamic load.",
+      "rationale": "This is a technical mechanism (Type A) that proposes a specific architectural optimization—replacing associative search with a predictor-based indexed access. It is specific and identifies the central approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A misprediction detection and recovery mechanism for speculative forwarding that uses pre-commit filtered load reexecution to verify address matches and trigger a pipeline flush if the predicted SQ entry is incorrect.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific recovery method (pre-commit filtered load reexecution). While it supports the first idea, it is a distinct and identifiable mechanism for error handling.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A secondary predictor for 'difficult' loads that cannot be reliably mapped to a single SQ entry, which delays load execution until all but the youngest of their candidate stores have committed to avoid pipeline flushes.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific strategy for handling edge cases (ambiguous loads) via a combination of a secondary predictor and a commitment-based delay.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ShaMR05",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific microarchitectural mechanisms (predictors, store queue access methods, and recovery logic) to improve the scalability of store-load forwarding in high-performance processors.",
+    "title": "Scalable Store-Load Forwarding via Store Queue Index Prediction",
+    "conference": "MICRO",
+    "venue_year": 2005,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tingting Sha",
+        "display_name": "Tingting Sha",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Milo M. K. Martin",
+        "display_name": "Milo M. K. Martin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amir Roth",
+        "display_name": "Amir Roth",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A taxonomy of approaches for buffering and managing multiversion speculative memory state in multiprocessors, providing a systematic classification of how multiple versions of the same variable are handled across distributed caches and buffers.",
+      "rationale": "This is an analytical contribution in the form of a taxonomy (classification). While it organizes knowledge, it does not represent a new technical mechanism, algorithm, or model that can be implemented or applied to a design.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural strategy for Thread-Level Speculation (TLS) that prioritizes buffering the state of multiple speculative tasks and versions per processor as a more complexity-effective alternative to lazily merging speculative state with main memory.",
+      "rationale": "This is a technical contribution (architectural strategy), but it is rated medium because it is formulated more as a design motivation and comparison than a concrete mechanism. It lacks specific details on the hardware structure or method used to perform the buffering.",
+      "quality": "medium",
+      "revised_idea": "An architectural strategy for Thread-Level Speculation (TLS) that buffers multiple speculative task versions locally within the processor to reduce the complexity of merging speculative state with main memory."
+    },
+    {
+      "idea": "A mechanism for storing speculative 'future state' in main memory to mitigate performance degradation when local buffers are under pressure, with the associated tradeoff of increased overhead during speculative squashes (state rollbacks).",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware technique (storing speculative state in main memory), the specific problem it solves (local buffer pressure), and the explicit technical tradeoff involved (squash overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__GarzaranPLVRT05",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on processor architecture, specifically the management of memory state and distributed caching for Thread-Level Speculation (TLS) in multiprocessor systems.",
+    "title": "Tradeoffs in buffering speculative memory state for thread-level speculation in multiprocessors",
+    "conference": "TACO",
+    "venue_year": 2005,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:María Jesús Garzarán",
+        "display_name": "María Jesús Garzarán",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Milos Prvulovic",
+        "display_name": "Milos Prvulovic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:José María Llabería",
+        "display_name": "José María Llabería",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Víctor Viñals",
+        "display_name": "Víctor Viñals",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lawrence Rauchwerger",
+        "display_name": "Lawrence Rauchwerger",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
