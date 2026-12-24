@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes specific microarchitectural mechanisms (predictors, store queue access methods, and recovery logic) to improve the scalability of store-load forwarding in high-performance processors.",
+  "ideas": [
+    "Speculative indexed access for store-load forwarding that replaces power-intensive and high-latency associative searches in the Store Queue (SQ) with a predictor that identifies the single most likely SQ entry for a dynamic load.",
+    "A misprediction detection and recovery mechanism for speculative forwarding that uses pre-commit filtered load reexecution to verify address matches and trigger a pipeline flush if the predicted SQ entry is incorrect.",
+    "A secondary predictor for 'difficult' loads that cannot be reliably mapped to a single SQ entry, which delays load execution until all but the youngest of their candidate stores have committed to avoid pipeline flushes."
+  ]
+}
