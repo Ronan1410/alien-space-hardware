@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Introduction of the LU elimination forest to characterize matrix factors ($L$ and $U$), providing a compact storage scheme for both the sparse matrix structure and the corresponding task dependence graph.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific data structure and storage scheme that serves a clear purpose in sparse matrix computation. It is sufficiently specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Application of a postorder traversal to the LU elimination forest to obtain larger supernodes, thereby improving the utilization of Basic Linear Algebra Subprograms (BLAS) in numerical factorization.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific algorithmic transformation (postorder traversal) applied to the structure defined in the first idea to achieve a measurable optimization (BLAS utilization). It is distinct and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Construction of an optimized task dependence graph containing only the necessary dependencies to expose higher task parallelism for sparse matrix computations.",
+      "rationale": "This is weak. It describes an objective (exposing higher parallelism) rather than a specific technical mechanism. It overlaps significantly with the mechanisms described in the first two ideas, effectively summarizing their intent rather than providing a new, distinct methodology.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__CosnardG00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on parallel sparse LU factorization methods, task parallelism, and scheduling/traversal strategies evaluated on a multiprocessor architecture (SGI Origin2000), making it relevant to parallel computing architectures and execution scheduling.",
+    "title": "Using Postordering and Static Symbolic Factorization for Parallel Sparse LU",
+    "conference": "IPPS",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michel Cosnard",
+        "display_name": "Michel Cosnard",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Laura Grigori",
+        "display_name": "Laura Grigori",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

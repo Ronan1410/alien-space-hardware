@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A power-reduction technique for out-of-order issue queues that partitions the queue into multiple FIFO buffers and restricts issue requests to only the instructions at the head of each FIFO, thereby reducing power dissipation in the wakeup and arbitration loop.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural modification (FIFO partitioning) and a specific operational constraint (head-of-FIFO issue) to solve a well-defined problem (power in wakeup/arbitration), making it a complete and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic reconfiguration mechanism for the issue queue that monitors processor utilization to adjust the number and/or size of FIFO partitions, allowing the hardware to scale its resources based on the application's needs.",
+      "rationale": "This is a Technical Mechanism. It introduces a control loop for resource scaling, but it is slightly underspecified regarding the actual implementation of the monitoring and adjustment logic.",
+      "quality": "medium",
+      "revised_idea": "A dynamic reconfiguration mechanism for a partitioned issue queue that monitors processor utilization to adjust the number and size of FIFO partitions, scaling hardware resources based on application demands."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BaiB04",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific architectural modification to the issue queue of an out-of-order superscalar processor to reduce power dissipation in the wakeup and arbitration hardware.",
+    "title": "A low-power in-order/out-of-order issue queue",
+    "conference": "TACO",
+    "venue_year": 2004,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yu Bai 0001",
+        "display_name": "Yu Bai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:R. Iris Bahar",
+        "display_name": "R. Iris Bahar",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

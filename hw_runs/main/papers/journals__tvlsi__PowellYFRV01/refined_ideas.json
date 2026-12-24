@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamically Resizable Instruction Cache (DRI i-cache): An architectural mechanism that monitors cache utilization and dynamically adjusts the active cache size by adapting to an application's specific footprint requirements.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a clear architectural control loop for power/performance optimization. It is sufficiently specific and actionable as an architectural design pattern.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Gated-Vdd Power Control: A circuit-level technique that uses a wide NMOS dual-Vt transistor to disconnect the supply voltage from specific SRAM cache banks, effectively eliminating subthreshold leakage in unused cache sections.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies a specific circuit implementation (wide NMOS dual-Vt transistor) to achieve a well-defined hardware goal (leakage suppression in cache banks).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integrated Charge Pump Gating: A circuit implementation strategy using a charge pump to drive the gated-Vdd transistor, facilitating efficient voltage cutoff in SRAM cells with minimal impact on read time and area overhead.",
+      "rationale": "This is a Technical Mechanism (Category A), but it is essentially a refinement or component of the 'Gated-Vdd Power Control' idea. It describes how to drive the gate of the switch mentioned in the second idea. As it lacks a distinct architectural function independent of the gating mechanism, it is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__PowellYFRV01",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific architectural and circuit-level modifications to SRAM-based instruction caches to address subthreshold leakage in deep-submicron CMOS processes.",
+    "title": "Reducing leakage in a high-performance deep-submicron instruction cache",
+    "conference": "TVLSI",
+    "venue_year": 2001,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Michael D. Powell",
+        "display_name": "Michael D. Powell",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Se-Hyun Yang",
+        "display_name": "Se-Hyun Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kaushik Roy 0001",
+        "display_name": "Kaushik Roy",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:T. N. Vijaykumar",
+        "display_name": "T. N. Vijaykumar",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

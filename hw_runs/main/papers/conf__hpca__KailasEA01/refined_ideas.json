@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified code generation framework for clustered ILP processors that integrates cluster assignment, register allocation, and instruction scheduling into a single phase to avoid the inefficiencies of traditional phase-ordered approaches.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (phase-ordering inefficiencies in clustered ILP processors) and proposes a clear structural solution (integrating three specific compiler phases into a single phase).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource-constrained scheduling algorithm that accounts for cluster-specific resource limits during every step of the scheduling process to minimize register spilling and eliminate the need for iterative re-scheduling.",
+      "rationale": "This is a strong technical mechanism. It describes a specific algorithmic approach (per-step resource limit accounting) and the technical objective it achieves (minimizing spilling and removing iterative re-scheduling).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An on-the-fly register allocation scheme designed to operate concurrently with cluster assignment and instruction scheduling within a unified framework.",
+      "rationale": "This idea is redundant. It describes the register allocation component of the unified framework already established in the first idea. It provides no additional technical detail on how the 'on-the-fly' mechanism differs from the 'integration' mentioned in the first contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__KailasEA01",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on code generation (compilation) techniques specifically tailored to the architectural constraints of clustered instruction-level parallelism (ILP) processors, establishing a direct link between compiler logic and hardware resource management.",
+    "title": "CARS: A New Code Generation Framework for Clustered ILP Processors",
+    "conference": "HPCA",
+    "venue_year": 2001,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Krishnan Kailas",
+        "display_name": "Krishnan Kailas",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kemal Ebcioglu",
+        "display_name": "Kemal Ebcioglu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ashok K. Agrawala",
+        "display_name": "Ashok K. Agrawala",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

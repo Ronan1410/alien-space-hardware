@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A conservative compiler-directed strategy for reducing instruction cache leakage energy that transitions a cache line into a low-leakage mode only when the compiler can guarantee that the current instruction within that line is dead.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete compiler-directed approach (guaranteeing an instruction is dead) to trigger a specific hardware state change (low-leakage mode) to achieve a goal (reducing leakage energy). The mechanism is clear and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimistic compiler-directed strategy for reducing instruction cache leakage energy that transitions a cache line into a low-leakage mode if the compiler detects that the next access to the instructions in that line will occur only after a long gap.",
+      "rationale": "This is a Technical Mechanism. It describes a distinct approach from the first idea—using a gap detection heuristic rather than a death guarantee—to manage the low-leakage state of the cache. It is specific and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhangHDKVI04",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes compiler-based strategies to control hardware power states (specifically leakage energy in instruction caches), establishing a direct connection between compiler optimization and hardware physical constraints.",
+    "title": "Reducing instruction cache energy consumption using a compiler-based strategy",
+    "conference": "TACO",
+    "venue_year": 2004,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wei Zhang 0002",
+        "display_name": "Wei Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jie S. Hu",
+        "display_name": "Jie S. Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vijay Degalahal",
+        "display_name": "Vijay Degalahal",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Narayanan Vijaykrishnan",
+        "display_name": "Narayanan Vijaykrishnan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mary Jane Irwin",
+        "display_name": "Mary Jane Irwin",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

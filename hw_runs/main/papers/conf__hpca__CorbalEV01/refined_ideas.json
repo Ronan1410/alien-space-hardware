@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Utilizing Simultaneous Multithreading (SMT) to overlap vector (SIMD) execution with integer execution to mitigate performance bottlenecks in the integer unit.",
+      "rationale": "This describes a technical mechanism (Category A) where SMT is applied to resource contention issues. However, it is rated medium because it lacks the specific scheduling or arbitration logic necessary to implement the overlap, appearing more as a high-level architectural objective than a concrete, implementable design.",
+      "quality": "medium",
+      "revised_idea": "An SMT-based microarchitecture design that schedules vector (SIMD) execution threads to overlap with integer-intensive threads to hide latency and mitigate integer unit bottlenecks."
+    },
+    {
+      "idea": "Employing long streaming vector SIMD instructions to reduce pressure on instruction fetch bandwidth and issue width, while providing latency tolerance to enable decoupled cache hierarchies.",
+      "rationale": "This represents a technical mechanism (Category A) proposing a specific ISA/hardware interaction. It is rated medium because, while it identifies the mechanism (streaming instructions) and the intended benefits, it does not specify how the 'decoupled cache hierarchy' or the instruction handling mechanism actually functions at a structural level.",
+      "quality": "medium",
+      "revised_idea": "The use of long streaming SIMD instructions as a mechanism to reduce front-end instruction pressure and provide latency tolerance for decoupled memory/cache hierarchies."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__CorbalEV01",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific architectural mechanisms for a processor, including Simultaneous Multithreading (SMT) and SIMD instruction sets, to optimize for specific workload constraints (issue width, fetch bandwidth, and cache hierarchy).",
+    "title": "DLP + TLP Processors for the Next Generation of Media Workloads",
+    "conference": "HPCA",
+    "venue_year": 2001,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jesús Corbal",
+        "display_name": "Jesús Corbal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Roger Espasa",
+        "display_name": "Roger Espasa",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Indirect Index Cache (IIC): A hardware-based, fully associative secondary cache structure designed to manage DRAM access latencies by providing a practical alternative to conventional cache organizations.",
+      "rationale": "This describes a technical mechanism (Category A). While it identifies the intent (managing DRAM latency) and the structure (fully associative), it lacks sufficient detail on the 'Indirect' mechanism—the core technical innovation that differentiates it from standard cache designs. It is underspecified.",
+      "quality": "medium",
+      "revised_idea": "Indirect Index Cache (IIC): A hardware-based, fully associative secondary cache structure that decouples the cache indexing from physical address bits using an indirection mapping to manage DRAM access latencies."
+    },
+    {
+      "idea": "Generational Replacement Algorithm: A cache replacement policy specifically designed for the Indirect Index Cache that operates transparently to the operating system and applications to manage cache line eviction.",
+      "rationale": "This is a technical mechanism (Category A). However, it is underspecified as it describes a policy ('Generational') without identifying the criteria or logic for the generations (e.g., temporal age, access frequency, or indirection-level). It is a concept rather than an implementation-ready mechanism.",
+      "quality": "medium",
+      "revised_idea": "Generational Replacement Algorithm: A cache replacement policy for the Indirect Index Cache that organizes cache lines into logical generations based on access history to manage eviction, operating transparently to the OS and applications."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__HallnorR00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific computer architecture design (the Indirect Index Cache) and a cache replacement algorithm for memory hierarchy management, which are fundamental components of processor and memory architecture.",
+    "title": "A fully associative software-managed cache design",
+    "conference": "ISCA",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Erik G. Hallnor",
+        "display_name": "Erik G. Hallnor",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steven K. Reinhardt",
+        "display_name": "Steven K. Reinhardt",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

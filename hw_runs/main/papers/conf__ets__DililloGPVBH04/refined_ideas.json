@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "The concept of Read Equivalent Stress (RES), a mechanism where read or write operations on a specific SRAM cell exert stress on other cells within the same word line, simulating the electrical effect of a read operation to trigger dynamic Read Destructive Faults (dRDFs).",
+      "rationale": "This is a Technical Mechanism. It describes a specific electrical phenomenon in SRAM hardware (inter-cell stress on a word line) and its causal link to a specific fault type (dRDFs). It is sufficiently detailed to be understood as a standalone concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A modified March C- memory testing algorithm that employs a specific addressing order designed to maximize the generation of Read Equivalent Stress (RES), enabling the detection of dRDFs without increasing the algorithmic complexity or reducing the coverage of existing target faults.",
+      "rationale": "This is a Technical Mechanism (algorithm). While it identifies the baseline (March C-) and the objective (maximize RES for dRDF detection), it is underspecified because it does not describe the actual 'specific addressing order' used to achieve the result. It is a genuine contribution but lacks implementation detail.",
+      "quality": "medium",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ets__DililloGPVBH04",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper addresses semiconductor-level defects (resistive-open) in SRAM memory cells and proposes a hardware fault detection algorithm (a modification of the March C- test) to identify specific dynamic faults.",
+    "title": "Dynamic read destructive fault in embedded-SRAMs: analysis and march test solution",
+    "conference": "ETS",
+    "venue_year": 2004,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Luigi Dilillo",
+        "display_name": "Luigi Dilillo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Patrick Girard 0001",
+        "display_name": "Patrick Girard",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Serge Pravossoudovitch",
+        "display_name": "Serge Pravossoudovitch",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arnaud Virazel",
+        "display_name": "Arnaud Virazel",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Simone Borri",
+        "display_name": "Simone Borri",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Magali Bastian",
+        "display_name": "Magali Bastian",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

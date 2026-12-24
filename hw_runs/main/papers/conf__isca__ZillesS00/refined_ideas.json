@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Analysis of dynamic instruction backward slices leading up to performance-grading instructions (such as branch mispredictions and L2 cache misses) to identify operations needed for early execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific microarchitectural technique (analyzing dynamic instruction backward slices for performance-degrading events to enable early execution). However, it is stated somewhat as an objective or high-level concept rather than a fully detailed mechanism, making it incomplete as a standalone contribution. It qualifies as MEDIUM.",
+      "quality": "medium",
+      "revised_idea": "Analysis of dynamic instruction backward slices leading up to performance-grading instructions (such as branch mispredictions and L2 cache misses) to identify and execute required operations early."
+    },
+    {
+      "idea": "Application of speculation to backward slices (speculative slices) to overcome conservative dependence assumptions that would otherwise result in overly large instruction slices.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This introduces a concrete optimization (applying speculation to instruction backward slices) to mitigate conservative dependence constraints in pre-execution. It has a clear technical approach and identifiable purpose, distinguishing it sufficiently as a strong architectural mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Utilization of memory dependence prediction and control independence techniques to reduce the dynamic size of instruction backward slices for pre-execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes specific microarchitectural techniques (memory dependence prediction and control independence) applied to shrink instruction backward slices. It represents a distinct, reusable technical method complementing speculative slicing and satisfies all criteria for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ZillesS00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on processor architecture performance issues, specifically analyzing branch mispredictions, L2 data cache misses, backward slices of performance-grading instructions, and pre-execution techniques to hide latency in processor execution streams.",
+    "title": "Understanding the backward slices of performance degrading instructions",
+    "conference": "ISCA",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Craig B. Zilles",
+        "display_name": "Craig B. Zilles",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gurindar S. Sohi",
+        "display_name": "Gurindar S. Sohi",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

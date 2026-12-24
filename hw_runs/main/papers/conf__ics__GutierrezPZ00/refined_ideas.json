@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler parallelization method for irregular reductions of arrays with subscripted subscripts on shared memory multiprocessors, which groups loop iterations into sets that update different entries in the reduction array to ensure a conflict-free write distribution.",
+      "rationale": "This describes a concrete algorithmic mechanism for parallelization (Category A). It identifies the specific problem (irregular reductions), the context (shared memory multiprocessors), and the technical strategy (iteration grouping to enforce conflict-free writes). It is a complete, standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A loop-index prefetching data structure technique that reorders loop iterations to set up conflict-free iteration groups for parallel execution without requiring memory overhead that scales with the number of processors.",
+      "rationale": "This idea describes the same core mechanism as the first idea (iteration grouping for conflict-free writes) but frames it as a 'loop-index prefetching' technique. Because it relies on the same fundamental principle of reordering iterations for conflict-free execution as the first idea, it is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A superset-based resolution mechanism for multiple indirection arrays that defines conflict-free supersets to handle writes on the reduction array affecting different iteration sets.",
+      "rationale": "This describes a refinement or an implementation detail of the grouping mechanism described in the first idea (Category A). It provides sufficient technical detail (superset-based resolution) to be considered a distinct, specialized optimization for complex indirection, though it is closely related to the primary method.",
+      "quality": "medium",
+      "revised_idea": "A superset-based resolution mechanism for handling multiple indirection arrays during irregular reductions, which defines conflict-free supersets to manage writes to shared reduction arrays across different iteration sets."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__GutierrezPZ00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a compiler parallelization method for executing irregular reductions on scalable shared memory multiprocessors, directly addressing memory overhead and parallel execution strategies on hardware architectures.",
+    "title": "A compiler method for the parallel execution of irregular reductions in scalable shared memory multiprocessors",
+    "conference": "ICS",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Eladio Gutiérrez",
+        "display_name": "Eladio Gutiérrez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oscar G. Plata",
+        "display_name": "Oscar G. Plata",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Emilio L. Zapata",
+        "display_name": "Emilio L. Zapata",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

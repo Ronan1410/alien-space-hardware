@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache-based job splitting strategy that organizes data-intensive tasks to exploit the reuse of data segments across multiple jobs, thereby increasing cluster utilization and reducing response times.",
+      "rationale": "Technical Mechanism. This is a broad statement of a strategy and a goal. It is redundant with the more specific implementation details provided in the third idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An out-of-order scheduling mechanism that prioritizes the execution of jobs based on the real-time availability of required data segments within the disk caches of the cluster nodes.",
+      "rationale": "Technical Mechanism. It describes a specific, identifiable scheduling logic (out-of-order priority based on real-time disk cache state) that is distinct and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A delayed scheduling policy that accumulates job requests over a defined time period, subdivides them into parameterized subjobs, and schedules them according to data availability in node disk caches to maximize the cluster's sustainable load.",
+      "rationale": "Technical Mechanism. This provides a concrete and detailed methodology: a time-window for accumulation, a specific transformation (parameterized subjobs), and a data-aware scheduling criterion.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive delay scheduling approach that dynamically adjusts the duration of the request accumulation window based on current system load to balance the trade-off between average response times and maximum sustainable cluster throughput.",
+      "rationale": "Technical Mechanism. This is a distinct technical contribution that adds a dynamic control loop (load-based window adjustment) to the scheduling policy to optimize performance trade-offs.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__PonceH04",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes scheduling and parallelization strategies that explicitly rely on the physical constraints and properties of hardware, specifically node disk caches in a PC cluster, to optimize data-intensive workloads.",
+    "title": "Parallelization and Scheduling of Data Intensive Particle Physics Analysis Jobs on Clusters of PCs",
+    "conference": "IPPS",
+    "venue_year": 2004,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sébastien Ponce",
+        "display_name": "Sébastien Ponce",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Roger D. Hersch",
+        "display_name": "Roger D. Hersch",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

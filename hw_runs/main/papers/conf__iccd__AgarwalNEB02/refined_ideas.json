@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical application scheduling method that decomposes code into decision trees, which are further partitioned into execution traces, to facilitate speculative instruction scheduling on VLIW processors.",
+      "rationale": "This describes a technical mechanism (Category A). It identifies a clear, two-stage structural transformation (code to decision trees, then to execution traces) applied to a specific architectural context (VLIW). It is sufficiently specific to be considered a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-integrated scheduling strategy that utilizes dynamic branch prediction data to determine execution probabilities, enabling the speculative scheduling of traces to maximize throughput on statically scheduled VLIW architectures.",
+      "rationale": "This describes a technical mechanism (Category A), but it is essentially a refinement or application of the hierarchical scheduling method described in the first idea. It overlaps significantly in its focus on trace scheduling for VLIW processors. Since the first idea defines the structural mechanism and this one defines the policy, they are highly redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The 'SpliTree' tool, an automated mechanism for partitioning application code into decision trees and traces to support probability-based speculative scheduling in VLIW compiler flows.",
+      "rationale": "This identifies a specific implementation/tool (Category A). It provides the concrete mechanism for the hierarchical approach mentioned in the first idea. While 'SpliTree' is the implementation vehicle, the contribution is effectively the same as the method described in the first idea. I am marking this weak to avoid redundant contributions.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__AgarwalNEB02",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-driven scheduling techniques (trace scheduling) specifically designed to optimize the performance of VLIW (Very Long Instruction Word) processor architectures.",
+    "title": "Speculative Trace Scheduling in VLIW Processors",
+    "conference": "ICCD",
+    "venue_year": 2002,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Manvi Agarwal",
+        "display_name": "Manvi Agarwal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:S. K. Nandy 0001",
+        "display_name": "S. K. Nandy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jos T. J. van Eijndhoven",
+        "display_name": "Jos T. J. van Eijndhoven",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Srinivasan Balakrishnan",
+        "display_name": "Srinivasan Balakrishnan",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

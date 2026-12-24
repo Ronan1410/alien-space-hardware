@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Integration of low-latency L0 buffers within each cluster of a clustered VLIW processor to mitigate the performance degradation caused by increasing L1 data cache latency and wire delays.",
+      "rationale": "This idea describes an architectural configuration and its motivation, but it functions more as a research objective or a high-level design goal. It lacks a specific, identifiable technical mechanism for how the integration is implemented or managed, which places it in the medium category.",
+      "quality": "medium",
+      "revised_idea": "A clustered VLIW architecture that incorporates low-latency L0 buffers within each cluster to mitigate L1 data cache latency and wire delays."
+    },
+    {
+      "idea": "A flexible data mapping mechanism for transferring data from a centralized L1 cache to cluster-specific L0 buffers, facilitated by the small entry count of the L0 buffers.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific technique (flexible data mapping) applied to a specific problem (L1 to cluster-specific L0 transfer) under a specific constraint (small entry count).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-managed orchestration framework for L0 buffers that combines the selection of memory instructions to use the buffers with specialized instruction scheduling to maximize buffer exploitation.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete software-based contribution (orchestration framework) and details the specific algorithmic components used (instruction selection and specialized scheduling).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GibertSG03",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific architectural modification to clustered VLIW processors by introducing L0 buffers and defining how they interact with the L1 cache and the compiler.",
+    "title": "Flexible Compiler-Managed L0 Buffers for Clustered VLIW Processors",
+    "conference": "MICRO",
+    "venue_year": 2003,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Enric Gibert",
+        "display_name": "Enric Gibert",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:F. Jesús Sánchez",
+        "display_name": "F. Jesús Sánchez",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "ratings": [
+    {
+      "idea": "Use of inline caches to optimize virtual method calls by translating an indirect jump requiring multiple memory loads into a simpler sequence consisting of a single comparison followed by a direct jump.",
+      "rationale": "Category A (Technical Mechanism). This describes a clear, reusable optimization technique for reducing the overhead of virtual method dispatch. It is specific, actionable, and provides a clear benefit over the baseline mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Combination of type feedback and adaptive compilation to enable method inlining, where the compiler inserts checking code to verify the target method's identity before executing the inlined code.",
+      "rationale": "Category A (Technical Mechanism). This describes a concrete implementation of speculative optimization. While closely related to the first idea (as both optimize dynamic dispatch), it describes a distinct mechanism involving profile-guided compilation and guard insertion, which constitutes a separate technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__sigarch__LeeYKEALCLLM00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on just-in-time (JIT) compiler optimizations designed to reduce the architectural overhead of virtual method calls by replacing expensive indirect jumps and memory loads with simpler hardware operations (comparisons and direct jumps). It was published in SIGARCH, a computer architecture venue.",
+    "title": "Reducing virtual call overheads in a Java VM just-in-time compiler",
+    "conference": "SIGARCH",
+    "venue_year": 2000,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Junpyo Lee",
+        "display_name": "Junpyo Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Byung-Sun Yang",
+        "display_name": "Byung-Sun Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Suhyun Kim 0001",
+        "display_name": "Suhyun Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kemal Ebcioglu",
+        "display_name": "Kemal Ebcioglu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Erik R. Altman",
+        "display_name": "Erik R. Altman",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:SeungIl Lee",
+        "display_name": "SeungIl Lee",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yoo C. Chung",
+        "display_name": "Yoo C. Chung",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Heungbok Lee",
+        "display_name": "Heungbok Lee",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Je-Hyung Lee",
+        "display_name": "Je-Hyung Lee",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Soo-Mook Moon",
+        "display_name": "Soo-Mook Moon",
+        "position": 9
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

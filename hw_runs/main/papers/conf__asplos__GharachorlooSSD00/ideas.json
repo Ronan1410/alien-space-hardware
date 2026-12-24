@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper details the architectural design of a cache-coherent NUMA multiprocessor system, focusing on directory-based coherence protocols and memory consistency implementation techniques.",
+  "ideas": [
+    "A directory-based cache coherence protocol designed to mitigate protocol races by separating rare race-handling logic from common transaction flows, resulting in reduced occupancy and message counts for 3-hop transactions.",
+    "A memory consistency implementation technique that generates commit events for transaction ordering independently of, and in advance of, transaction reply formulation, allowing time-critical replies to bypass inbound requests without violating ordering constraints."
+  ]
+}

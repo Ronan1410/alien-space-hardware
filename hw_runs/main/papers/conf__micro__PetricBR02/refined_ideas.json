@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "General instruction reuse mechanism: An extension to register integration that decouples output registers from specific instruction instances, allowing multiple instructions to share a single physical register to increase the reuse of computed results.",
+      "rationale": "Category A (Technical Mechanism). This describes a novel architectural modification to register management. It is specific, actionable, and represents a clear design contribution that moves beyond general instruction reuse.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Opcode-based integration indexing: A scheme that replaces PC-indexing with opcode-based indexing for integration entries, increasing the hit rate by allowing a broader range of instructions to match integration opportunities.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined architectural optimization (indexing policy). It is distinct from the register decoupling mechanism and provides a clear technical alternative to standard PC-based schemes.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Reverse integration for speculative operation inverses: A mechanism that proactively creates integration entries for the mathematical inverses of operations (e.g., creating a subtract entry when renaming an add). This allows the hardware to speculatively reuse results for operations that have not yet been executed.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, innovative microarchitectural technique (proactive inverse mapping) that creates new functional possibilities for instruction reuse.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Speculative memory bypassing via inverse operations: An application of reverse integration that specifically targets stack-pointer based loads (register fills and restores) to bypass memory execution by leveraging computed inverse values.",
+      "rationale": "Category A (Technical Mechanism). This is essentially an application-specific optimization of the previously defined 'Reverse Integration' mechanism. While it describes a concrete use case, it is highly dependent on the mechanism introduced in the previous point. I am classifying it as medium because it demonstrates a specific implementation target for the aforementioned mechanism.",
+      "quality": "medium",
+      "revised_idea": "A hardware optimization using reverse integration to perform speculative memory bypassing for stack-pointer based loads, by computing and reusing inverse values to eliminate explicit memory fill/restore operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__PetricBR02",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes specific architectural modifications to the register renaming and instruction execution logic of a superscalar processor to improve instruction reuse and throughput.",
+    "title": "Three extensions to register integration",
+    "conference": "MICRO",
+    "venue_year": 2002,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vlad Petric",
+        "display_name": "Vlad Petric",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anne Bracy",
+        "display_name": "Anne Bracy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amir Roth",
+        "display_name": "Amir Roth",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

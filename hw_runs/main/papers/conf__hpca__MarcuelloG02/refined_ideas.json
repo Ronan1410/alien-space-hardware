@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A profile-based thread partitioning mechanism that identifies code regions suitable for speculative multithreading by analyzing program features, as an alternative to heuristic-based spawning (e.g., loops or subroutines).",
+      "rationale": "This is a Technical Mechanism. It proposes a specific alternative to heuristic-based thread spawning by using profile-guided analysis of program features. It is rated medium because while the approach is clear, the specific 'program features' used for analysis are not defined, leaving the mechanism slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A thread partitioning mechanism that employs profile-guided analysis of program features to identify code regions suitable for speculative multithreading, serving as a replacement for traditional heuristic-based spawning methods such as those based on loops or subroutines."
+    },
+    {
+      "idea": "Application of profile-guided program analysis to dynamically determine optimal thread spawn points on a Clustered Speculative Multithreaded Processor to improve thread-level parallelism.",
+      "rationale": "This idea is redundant. It describes the same core contribution as the first idea—using profile-guided analysis to determine spawn points (partitioning)—but frames it as an application to a specific processor architecture.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__MarcuelloG02",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural methodology for partitioning program code into threads for execution on a Clustered Speculative Multithreaded Processor, directly addressing processor architecture and thread-level parallelism.",
+    "title": "Thread-Spawning Schemes for Speculative Multithreading",
+    "conference": "HPCA",
+    "venue_year": 2002,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pedro Marcuello",
+        "display_name": "Pedro Marcuello",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

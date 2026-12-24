@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Control-Generated Clocking: A power minimization technique for sequential circuits that utilizes control signals from existing state machines as the clock source for datapath registers, reducing the power overhead typically associated with dedicated clock drivers.",
+      "rationale": "This is a strong technical mechanism. It defines a specific circuit-level architectural change (using control signals as clock sources for datapath registers) and clearly identifies the motivation (reduction of clock driver power). It is standalone and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Automated Synthesis Algorithm for Control-Generated Clocks: A methodological contribution providing a procedure to automatically synthesize clock signals derived from state machine control logic, enabling the application of the control-generated clocking scheme to complex circuit designs while maintaining adherence to register data-loading cycle boundaries.",
+      "rationale": "This is a strong technical contribution (algorithmic/methodological). It provides the necessary design automation component to make the mechanism in the first idea practical for non-trivial designs. It is distinct from the mechanism itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Static Timing Analysis Simplification: The use of control-generated clocks serves as an alternative to traditional clock gating; this approach maintains original cycle boundaries, which simplifies static timing analysis and enables the reuse of existing functional test cases for the modified design.",
+      "rationale": "This is weak because it describes an incidental benefit or an observation regarding the workflow of the previously defined mechanism, rather than a novel technical mechanism or analytical contribution. It does not introduce a new method for timing analysis; it simply notes that the proposed method is compatible with existing ones.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__RaoN00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on low-power VLSI design, specifically targeting power minimization in datapath registers and clock drivers within sequential circuits through architectural circuit modifications.",
+    "title": "Power minimization using control generated clocks",
+    "conference": "DAC",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:M. Srikanth Rao",
+        "display_name": "M. Srikanth Rao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:S. K. Nandy 0001",
+        "display_name": "S. K. Nandy",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

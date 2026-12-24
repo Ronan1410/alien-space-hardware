@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific hardware architectural modification—the addition of a filtering structure to the L2 cache interface—to optimize cache coherence traffic and power consumption in multiprocessor systems.",
+  "ideas": [
+    "Implementation of a 'JETTY' structure as an intermediate cache-like filter positioned between the system bus and the L2 cache backside, designed to intercept and filter snoop requests that are guaranteed not to hit in the local cache.",
+    "A snooping optimization mechanism that reduces energy consumption in SMP systems by preventing unnecessary lookups in energy-intensive L2 cache tag arrays when the snoop-filtering structure indicates a local miss."
+  ]
+}

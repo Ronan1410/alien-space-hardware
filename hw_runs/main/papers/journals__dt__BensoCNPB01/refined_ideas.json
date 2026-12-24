@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A built-in self-test (BIST) architecture for SRAM IP cores that integrates both online and offline testing modes to maintain hardware reliability.",
+      "rationale": "Classification: A (Technical Mechanism). This describes a specific architectural capability (dual-mode BIST) for a defined target (SRAM IP). It is a clear, reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A code-based fault detection mechanism integrated into an SRAM architecture to identify hardware faults.",
+      "rationale": "Classification: A (Technical Mechanism). While technically a mechanism, the description is too generic ('code-based fault detection'). It lacks the necessary detail to distinguish it from standard ECC/parity implementations, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "An SRAM-integrated fault detection mechanism utilizing error-correcting codes to identify hardware faults within the memory array."
+    },
+    {
+      "idea": "An architecture-based fault avoidance mechanism within an SRAM core designed to bypass or mitigate the impact of detected hardware faults.",
+      "rationale": "Classification: A (Technical Mechanism). This overlaps significantly with the concepts of fault detection and BIST. As a standalone contribution, it is vague regarding how the 'avoidance' is implemented (e.g., remapping, redundancy, or circuit-level disabling). It functions as a functional objective rather than a concrete technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__dt__BensoCNPB01",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a built-in self-test (BIST) architecture implemented as an SRAM intellectual-property (IP) core, which directly involves memory architecture and hardware fault tolerance.",
+    "title": "Online and Offline BIST in IP-Core Design",
+    "conference": "DT",
+    "venue_year": 2001,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Alfredo Benso",
+        "display_name": "Alfredo Benso",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Silvia Chiusano",
+        "display_name": "Silvia Chiusano",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Giorgio Di Natale",
+        "display_name": "Giorgio Di Natale",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Paolo Prinetto",
+        "display_name": "Paolo Prinetto",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Monica Lobetti Bodoni",
+        "display_name": "Monica Lobetti Bodoni",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

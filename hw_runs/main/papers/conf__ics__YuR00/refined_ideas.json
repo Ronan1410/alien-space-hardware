@@ -1,0 +1,60 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for the runtime validation of reduction operations in loops when validation is not possible at compile time, enabling the safe application of parallel transformations.",
+      "rationale": "Classified as A (Technical Mechanism). It defines a specific functional objective and method for validating parallel reductions dynamically, which is a clear and reusable technical concept for parallel architectures and compilers.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for the dynamic characterization of memory reference patterns during program execution to select the most efficient parallel reduction algorithm based on the specific input data and current program phase.",
+      "rationale": "Classified as A (Technical Mechanism). It presents a concrete methodology for runtime memory pattern profiling to drive algorithm selection, representing a valid and distinct architectural/software optimization mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A library of parallel reduction algorithms specialized for different classes of memory access behaviors, where each algorithm is optimized for specific reference pattern characteristics.",
+      "rationale": "Classified as A (Technical Mechanism) / Artifact. While the underlying concept of specialized algorithms is technical, a 'library' as described here overlaps significantly with the decision scheme and customization approach (Ideas 4 and 5) and acts more as a software engineering container rather than a novel hardware/system mechanism on its own.",
+      "quality": "medium",
+      "revised_idea": "A collection of specialized parallel reduction algorithms tailored to distinct classes of memory access behaviors to match varying runtime reference patterns."
+    },
+    {
+      "idea": "A decision-tree based selection scheme used to match measured runtime reference pattern characteristics to the most appropriate specialized parallel reduction algorithm.",
+      "rationale": "Classified as A (Technical Mechanism). It specifies a concrete implementation detail (a decision-tree based selection scheme) that bridges dynamic profiling and algorithm execution, serving as a reusable design technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A general optimization approach for irregular applications termed 'Characteristic based customization,' which adapts parallelizing transformations based on the dynamic characteristics of the workload.",
+      "rationale": "Classified as A (Technical Mechanism). This is a broad framing statement that essentially summarizes the combination of Ideas 1, 2, and 4. It acts more as a high-level concept or branding for the overarching approach rather than a distinct, granular technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__YuR00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on loop parallelization and memory reference patterns for irregular applications. These are critical for optimizing the utilization of parallel hardware architectures and managing memory access overhead, which directly impacts hardware performance.",
+    "title": "Adaptive reduction parallelization techniques",
+    "conference": "ICS",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hao Yu 0008",
+        "display_name": "Hao Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lawrence Rauchwerger",
+        "display_name": "Lawrence Rauchwerger",
+        "position": 1
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A directory-based cache coherence protocol designed to mitigate protocol races by separating rare race-handling logic from common transaction flows, resulting in reduced occupancy and message counts for 3-hop transactions.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific architectural optimization (decoupling race-handling logic from the critical path) to solve a concrete problem in coherence protocols. It is sufficiently specific and actionable as a design pattern.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory consistency implementation technique that generates commit events for transaction ordering independently of, and in advance of, transaction reply formulation, allowing time-critical replies to bypass inbound requests without violating ordering constraints.",
+      "rationale": "This is a Technical Mechanism (A). It proposes a decoupled flow control mechanism for memory consistency. The mechanism is clearly defined: decoupling commit generation from reply formulation to facilitate request-reply reordering, which is a reusable and distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GharachorlooSSD00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper details the architectural design of a cache-coherent NUMA multiprocessor system, focusing on directory-based coherence protocols and memory consistency implementation techniques.",
+    "title": "Architecture and design of AlphaServer GS320",
+    "conference": "ASPLOS",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kourosh Gharachorloo",
+        "display_name": "Kourosh Gharachorloo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Madhu Sharma",
+        "display_name": "Madhu Sharma",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Simon Steely",
+        "display_name": "Simon Steely",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Stephen Van Doren",
+        "display_name": "Stephen Van Doren",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

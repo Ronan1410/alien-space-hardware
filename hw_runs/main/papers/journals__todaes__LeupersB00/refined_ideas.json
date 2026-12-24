@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A data-flow graph-based code selection technique for media processors that maps intermediate code to SIMD instructions, enabling the utilization of hardware-specific parallelism that is not accessible via traditional tree-based parsing.",
+      "rationale": "This describes a concrete technical mechanism (A) for code selection. It identifies the core approach (data-flow graph mapping) and explains the technical justification (overcoming limitations of tree-based parsing). It is specific enough to be understood as a distinct compiler optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data-flow graph-based code selection technique for fixed-point digital signal processors (DSPs) designed to accommodate irregular data paths, shifting the focus from compilation speed to maximizing code quality through more accurate representation of hardware connectivity.",
+      "rationale": "This describes a technical mechanism (A) but overlaps significantly with the first idea (both describe DFG-based code selection). Because this idea focuses on a specific application domain (fixed-point DSPs) and a specific design objective (irregular data paths vs. code quality), it is distinct enough in context but redundant in its underlying core method. It is rated medium because while it identifies a technique, the description emphasizes the design goal (maximizing quality) over the specific mechanism used to achieve it.",
+      "quality": "medium",
+      "revised_idea": "A data-flow graph-based code selection technique for fixed-point DSPs that models hardware connectivity to accommodate irregular data paths, prioritizing code quality over compilation speed."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__LeupersB00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-level code selection techniques specifically tailored to address the unique constraints of embedded hardware architectures, such as irregular data paths in DSPs and SIMD instruction sets in media processors.",
+    "title": "Graph-based code selection techniques for embedded processors",
+    "conference": "TODAES",
+    "venue_year": 2000,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Rainer Leupers",
+        "display_name": "Rainer Leupers",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steven Bashford",
+        "display_name": "Steven Bashford",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A custom system-on-chip communication architecture methodology utilizing a supplementary circuit layer, termed the Communication Architecture Tuner (CAT), wrapped around existing communication topologies to enhance adaptability to changing data transfer needs.",
+      "rationale": "Type A (Technical Mechanism). The idea proposes a specific architectural concept—a supplementary circuit layer (CAT) wrapped around existing communication topologies—to add adaptability. However, it remains somewhat high-level regarding the internal implementation details of the wrapper layer, making it a solid candidate for a medium rating as an architectural approach.",
+      "quality": "medium",
+      "revised_idea": "A custom system-on-chip communication architecture methodology utilizing a supplementary circuit layer, termed the Communication Architecture Tuner (CAT), wrapped around existing communication topologies to dynamically adapt communication settings to changing data transfer needs."
+    },
+    {
+      "idea": "A hardware monitoring and prediction mechanism within the Communication Architecture Tuner that tracks internal states and communication transactions to assess the relative importance and system-level impact of individual data transfers.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific sub-mechanism (monitoring and prediction) within the CAT framework that tracks states and transactions to evaluate data transfer importance. It provides a clear functional role within the hardware, though specific algorithmic details are omitted. It is sufficiently distinct from the architectural wrapper and the reconfiguration technique.",
+      "quality": "medium",
+      "revised_idea": "A hardware monitoring and prediction mechanism within the Communication Architecture Tuner that tracks internal states and communication transactions to assess the relative importance and system-level impact of individual data transfers for runtime decision-making."
+    },
+    {
+      "idea": "A dynamic protocol parameter reconfiguration technique that automatically adjusts underlying communication architecture settings (such as priorities and DMA modes) based on runtime transaction analysis to optimize performance metrics like latency and deadline misses.",
+      "rationale": "Type A (Technical Mechanism). This specifies a concrete optimization technique—runtime parameter reconfiguration (priorities, DMA modes) based on transaction analysis to minimize latency and deadline misses. It clearly outlines the input, action, and target metrics of the mechanism, making it a strong, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LahiriRLD00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the design methodology, architecture, and protocol parameter tuning of custom system-on-chip (SoC) communication architectures and interconnects.",
+    "title": "Communication architecture tuners: a methodology for the design of high-performance communication architectures for systems-on-chips",
+    "conference": "DAC",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kanishka Lahiri",
+        "display_name": "Kanishka Lahiri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anand Raghunathan",
+        "display_name": "Anand Raghunathan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ganesh Lakshminarayana",
+        "display_name": "Ganesh Lakshminarayana",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sujit Dey",
+        "display_name": "Sujit Dey",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

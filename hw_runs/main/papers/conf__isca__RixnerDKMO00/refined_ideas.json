@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Memory access scheduling, a technique that reorders memory references within a controller to exploit locality in the bank-row-column 3-D DRAM structure, thereby minimizing latency and maximizing available bandwidth.",
+      "rationale": "This is a broad, high-level description of a research objective or general concept rather than a specific technical mechanism. It functions as a category header rather than a concrete contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Conservative memory access reordering, a scheduling strategy that prioritizes the first ready memory reference in a sequence to reduce wait times for data already accessible within the currently open DRAM row.",
+      "rationale": "Identifies a specific scheduling heuristic (prioritizing 'first ready' requests to exploit row buffers). While simple, it represents a concrete technical mechanism for controlling DRAM request queues.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Aggressive memory access reordering, a scheduling strategy that dynamically reorders a queue of memory requests specifically to maximize DRAM bank-level parallelism and row-buffer hits, prioritizing bandwidth optimization over original request sequence.",
+      "rationale": "Describes a distinct technical mechanism (dynamic reordering to optimize bank-level parallelism) that contrasts with the conservative approach. It is a reusable architectural optimization strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__RixnerDKMO00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural mechanism (memory access scheduling) designed to optimize the performance of memory systems by accounting for the physical 3-D structure of DRAM banks, rows, and columns.",
+    "title": "Memory access scheduling",
+    "conference": "ISCA",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Scott Rixner",
+        "display_name": "Scott Rixner",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:William J. Dally",
+        "display_name": "William J. Dally",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ujval J. Kapasi",
+        "display_name": "Ujval J. Kapasi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peter R. Mattson",
+        "display_name": "Peter R. Mattson",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:John D. Owens",
+        "display_name": "John D. Owens",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

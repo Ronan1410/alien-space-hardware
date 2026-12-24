@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "History-based tag-comparison (HBTC) mechanism: An instruction-cache architecture that records and stores previous tag-comparison results within an extended branch target buffer (BTB) to predict the hit-way for subsequent accesses.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, actionable architectural modification. It provides a clear method (storing hit-way information in the BTB) to address the performance overhead of set-associative cache tag comparisons. It is specific, novel, and complete as a conceptual contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Selective way activation: A power-saving strategy that utilizes stored historical hit-way information to directly activate only the specific cache way containing the target instruction, thereby avoiding unnecessary energy consumption associated with searching all ways in a set-associative cache.",
+      "rationale": "Category A (Technical Mechanism). While this describes the functional use of the data provided by the HBTC mechanism, it is technically redundant with the first idea. The HBTC mechanism is the architectural innovation; 'selective way activation' is the direct performance/power outcome of that mechanism. As per instructions, redundant candidates are marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__InoueMM02",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural modification to cache and branch predictor structures (HBTC cache and extended BTB) to optimize hardware energy efficiency at the circuit level.",
+    "title": "A Low Energy Set-Associative I-Cache with Extended BTB",
+    "conference": "ICCD",
+    "venue_year": 2002,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Koji Inoue",
+        "display_name": "Koji Inoue",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vasily G. Moshnyaga",
+        "display_name": "Vasily G. Moshnyaga",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kazuaki J. Murakami",
+        "display_name": "Kazuaki J. Murakami",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

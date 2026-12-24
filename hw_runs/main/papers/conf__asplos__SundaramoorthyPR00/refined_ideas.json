@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A processor execution mechanism that creates a shorter, equivalent version of a program by removing ineffectual computation and highly-predictable control flow, running it concurrently with the full program on a chip multiprocessor or simultaneous multithreaded processor.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural optimization (Slipstream-style execution), explains the method for creating the reduced program (removing ineffectual and predictable code), and specifies the hardware context (CMP or SMT). It is a standalone, identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A speculativeahead execution technique where a shortened program speculatively runs ahead of the full program to supply control and data flow outcomes, improving overall execution speed while validating the speculative program.",
+      "rationale": "This idea describes a technical mechanism but is redundant with the first idea. While it adds the concept of a feedback loop (supplying outcomes to the full program), this is a functional detail of the concurrent execution mechanism already established. Idea 1 provides a more comprehensive description of the system's construction.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault tolerance mechanism that leverages the partial-redundancy of running a shorter program subset alongside the full program to transparently detect and recover from transient hardware faults.",
+      "rationale": "This is a technical mechanism applying the dual-stream concept to fault tolerance. It is rated medium because it identifies the approach (partial redundancy) and the objective (detection and recovery), but it is underspecified regarding the implementation of the comparison and recovery logic.",
+      "quality": "medium",
+      "revised_idea": "A hardware fault tolerance mechanism that detects and recovers from transient faults by leveraging the partial redundancy created by executing a shortened version of a program concurrently with the full program and comparing their outcomes."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__SundaramoorthyPR00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a processor architecture modification (Slipstream processors) utilizing chip multiprocessor and simultaneous multithreaded (SMT) processor designs to improve single-program performance and provide hardware fault tolerance.",
+    "title": "Slipstream Processors: Improving both Performance and Fault Tolerance",
+    "conference": "ASPLOS",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Karthik Sundaramoorthy",
+        "display_name": "Karthik Sundaramoorthy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zachary Purser",
+        "display_name": "Zachary Purser",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eric Rotenberg",
+        "display_name": "Eric Rotenberg",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

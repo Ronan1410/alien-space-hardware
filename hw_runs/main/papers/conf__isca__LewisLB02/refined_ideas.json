@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based mechanism, termed the allocation range cache, that identifies store instructions targeting uninitialized heap memory to avoid fetching invalid data from main memory.",
+      "rationale": "This describes a concrete technical mechanism (Type A). It is sufficiently specific to be understandable as a distinct architectural feature (caching heap allocation ranges to optimize memory traffic) without requiring external context.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache installation mechanism that enables the zero-latency prefetching of heap objects into the cache by tracking initialization at the granularity of cache blocks during dynamic memory allocation.",
+      "rationale": "This idea describes the same core mechanism as the first idea (tracking heap/allocation state to manage cache behavior) but focuses on the prefetching aspect. Because it is essentially describing the operational functionality of the 'allocation range cache' defined in the first idea, it is redundant. It is rated weak to avoid double-counting the architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LewisLB02",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware mechanism, the 'allocation range cache,' to modify memory system behavior at the cache-controller level in response to heap initialization patterns.",
+    "title": "Avoiding Initialization Misses to the Heap",
+    "conference": "ISCA",
+    "venue_year": 2002,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jarrod A. Lewis",
+        "display_name": "Jarrod A. Lewis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mikko H. Lipasti",
+        "display_name": "Mikko H. Lipasti",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bryan Black",
+        "display_name": "Bryan Black",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

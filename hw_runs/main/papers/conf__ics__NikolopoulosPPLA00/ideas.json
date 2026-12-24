@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on memory performance optimization for distributed shared-memory (DSM) multiprocessor architectures through user-level page migration, explicitly addressing hardware-level data locality, thread migration, and OS-level memory management constraints.",
+  "ideas": [
+    "A user-level dynamic page migration runtime that improves data locality on distributed shared-memory multiprocessors by utilizing compile-time information and runtime memory activity monitoring, bypassing OS-specific page management limitations.",
+    "A hybrid page migration algorithm combining a competitive criterion to rectify suboptimal OS page placement with a predictive criterion to proactively initiate migrations triggered by thread scheduling events such as preemptions or migrations.",
+    "A runtime mechanism for preventing page 'ping-pong' (repeatedly migrating pages back and forth due to conflicting access patterns) and an adaptive system for monitoring and tuning the sensitivity parameters of migration algorithms at runtime."
+  ]
+}

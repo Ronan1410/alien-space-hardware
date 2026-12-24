@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper describes a compiler-based memory management strategy specifically for scratch-pad memory in embedded hardware, focusing on bridging the gap between compiler-directed data placement and dynamic program requirements.",
+  "ideas": [
+    "A compiler-managed dynamic memory allocation strategy for scratch-pad memory that uses compiler-inserted code to copy frequently accessed data into SRAM at fixed points, eliminating the need for software-caching tags or runtime checks.",
+    "A mechanism for real-time memory management that replaces static allocation with dynamic program-aware data placement, ensuring 100% predictable memory access times by performing data evictions and placements at infrequent, compiler-determined intervals.",
+    "A compiler-driven data movement strategy compatible with existing hardware support for pseudo-DMA and full DMA to automate the transfer of frequently used variables into scratch-pad memory, thereby reducing execution runtime without requiring additional proprietary hardware."
+  ]
+}

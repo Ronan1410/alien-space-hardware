@@ -1,0 +1,43 @@
+{
+  "ratings": [
+    {
+      "idea": "A reduction method for critical area computation in VLSI layouts that translates the detection of missing material defects (breaks and via-blocks) into the construction of a weighted L1 Voronoi diagram of segments.",
+      "rationale": "This is an analytical/algorithmic contribution (Type A/B) that clearly identifies a specific computational geometry technique (weighted L1 Voronoi diagram of segments) for solving a VLSI yield analysis problem. It is specific, understandable, and represents a reusable core mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A plane sweep algorithm for computing critical area in rectilinear layouts, achieving O(n log n) time complexity for breaks and O(n log n + K) for via-blocks, where K is the number of interacting vias.",
+      "rationale": "This is a technical mechanism and analytical contribution (Type A/B) outlining a specific algorithmic approach with clear complexity bounds. It provides enough technical depth to stand as a distinct, reusable algorithmic contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Utilization of the L1 medial axis of polygons as the underlying geometric framework to model missing material defects and their impact on circuit layout yield.",
+      "rationale": "This describes the underlying geometric framework (L1 medial axis) used for defect modeling. While technically relevant, it heavily overlaps with the first idea which uses a weighted L1 Voronoi diagram of segments for the exact same critical area computation and defect modeling purpose. Per the redundancy check, this overlaps substantially with idea 1 and is less specific than the Voronoi/plane sweep algorithms.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispd__Papadopoulou00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on critical area computation for VLSI yield prediction, which is a fundamental problem in physical design and manufacturing of integrated circuits.",
+    "title": "Critical area computation for missing material defects in VLSI circuits",
+    "conference": "ISPD",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Evanthia Papadopoulou",
+        "display_name": "Evanthia Papadopoulou",
+        "position": 0
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

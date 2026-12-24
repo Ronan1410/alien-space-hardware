@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "High-level FPGA architecture description language: A declarative language designed to allow architects to succinctly define FPGA routing parameters, shifting away from manual, low-level switch-by-switch specification.",
+      "rationale": "This represents a technical mechanism (a DSL for hardware definition). While the specific grammar or semantics are not provided, the intent and scope are clearly defined as a contribution to CAD/architecture tooling. It is a distinct, reusable methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Automated FPGA routing architecture generator: A CAD tool component that ingests high-level architecture descriptions to programmatically synthesize a detailed, flat representation of the FPGA's routing resources required for CAD optimization and visualization modules.",
+      "rationale": "This is a technical mechanism (a synthesis tool). It is a direct, actionable contribution to the CAD flow. It is sufficiently distinct from the language itself, as one defines the interface and the other implements the logic to bridge high-level abstractions to low-level representations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Automated derivation of unspecified architecture parameters: A systematic method within the architecture generator to infer and assign appropriate values for unspecified FPGA routing components, ensuring the final generated architecture meets high-quality design criteria while maintaining consistency with user-defined high-level constraints.",
+      "rationale": "This is a technical mechanism (an inference algorithm/heuristic). It adds value as a specific sub-component of the generator that solves a constraint-satisfaction or optimization problem within the CAD flow. It is not redundant, as it addresses the automation of architectural completeness rather than the synthesis of existing descriptions.",
+      "quality": "medium",
+      "revised_idea": "An inference heuristic for CAD-based FPGA architecture generation that systematically completes unspecified routing parameters by satisfying design constraints and high-level architectural requirements."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__BetzR00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on FPGA routing architecture design, specifically introducing a high-level description language and an automated generation tool for physical FPGA architecture specifications within the VPR CAD environment.",
+    "title": "Automatic generation of FPGA routing architectures from high-level descriptions",
+    "conference": "FPGA",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vaughn Betz",
+        "display_name": "Vaughn Betz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jonathan Rose",
+        "display_name": "Jonathan Rose",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

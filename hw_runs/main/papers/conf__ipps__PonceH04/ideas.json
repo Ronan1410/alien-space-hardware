@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes scheduling and parallelization strategies that explicitly rely on the physical constraints and properties of hardware, specifically node disk caches in a PC cluster, to optimize data-intensive workloads.",
+  "ideas": [
+    "A cache-based job splitting strategy that organizes data-intensive tasks to exploit the reuse of data segments across multiple jobs, thereby increasing cluster utilization and reducing response times.",
+    "An out-of-order scheduling mechanism that prioritizes the execution of jobs based on the real-time availability of required data segments within the disk caches of the cluster nodes.",
+    "A delayed scheduling policy that accumulates job requests over a defined time period, subdivides them into parameterized subjobs, and schedules them according to data availability in node disk caches to maximize the cluster's sustainable load.",
+    "An adaptive delay scheduling approach that dynamically adjusts the duration of the request accumulation window based on current system load to balance the trade-off between average response times and maximum sustainable cluster throughput."
+  ]
+}

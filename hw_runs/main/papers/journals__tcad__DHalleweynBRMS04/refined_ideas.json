@@ -1,0 +1,75 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-equation current modeling approach for SOI LDMOSFETs that separately describes the MOS channel and the drift region using smooth, continuous equations to predict device operation across all bias regions.",
+      "rationale": "This is an analytical contribution. It defines a specific mathematical approach (dual-equation splitting of channel and drift region) to solve a concrete problem in device modeling. The method is identifiable and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Modeling of inversion at the back oxide of SOI devices to accurately predict behavior during 'high side operation,' specifically for source followers used in power control applications.",
+      "rationale": "This is an analytical contribution. While it identifies a specific physical phenomenon (back-oxide inversion) and a clear application (high-side source followers), it describes the objective rather than the specific mathematical mechanism used to achieve the modeling.",
+      "quality": "medium",
+      "revised_idea": "A compact model formulation for back-oxide inversion in SOI devices to enable accurate prediction of device behavior during high-side operation in power control source followers."
+    },
+    {
+      "idea": "A surface-potential-based formulation for the inversion and accumulation channel to ensure smooth mathematical transitions between different regions of device operation.",
+      "rationale": "This is an analytical contribution. It specifies the exact method (surface-potential-based formulation) used to handle channel transitions, making it a reusable technical contribution for device modelers.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of infinitely differentiable expressions for all model components to improve convergence performance within SPICE-type circuit simulators.",
+      "rationale": "This is a technical mechanism. Ensuring continuity (differentiability) is a known requirement for SPICE convergence; while the application here is useful, the idea is a general design constraint rather than a novel architectural or mathematical breakthrough.",
+      "quality": "medium",
+      "revised_idea": "The implementation of infinitely differentiable mathematical expressions across all compact model components to eliminate discontinuities and improve convergence in SPICE-type circuit simulators."
+    },
+    {
+      "idea": "The integration of self-heating and coupled-heating effects directly into the core of the compact model to account for thermal influences on power SOI device behavior.",
+      "rationale": "This is a technical mechanism. It describes the inclusion of thermal effects, but it is underspecified as it does not describe the method of integration (e.g., a specific thermal network or coupled equations).",
+      "quality": "medium",
+      "revised_idea": "An integrated thermal modeling framework within a compact model that accounts for self-heating and coupled-heating effects to predict the behavior of power SOI devices."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__DHalleweynBRMS04",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the development of a physically based compact model for silicon-on-insulator (SOI) laterally double diffused (LD) MOSFETs, which is a fundamental part of semiconductor device modeling and analog circuit design.",
+    "title": "MOOSE: a physically based compact DC model of SOI LD MOSFETs for analogue circuit simulation",
+    "conference": "TCAD",
+    "venue_year": 2004,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nele V. T. D'Halleweyn",
+        "display_name": "Nele V. T. D'Halleweyn",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:James Benson",
+        "display_name": "James Benson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:William Redman-White",
+        "display_name": "William Redman-White",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ketan Mistry",
+        "display_name": "Ketan Mistry",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:M. Swanenberg",
+        "display_name": "M. Swanenberg",
+        "position": 4
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

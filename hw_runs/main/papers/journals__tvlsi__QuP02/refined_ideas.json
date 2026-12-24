@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipeline fragmentation technique that enables parallelism to minimize energy consumption in system-level pipelines while adhering to fixed latency constraints.",
+      "rationale": "This idea describes a technical mechanism (A). While it identifies a mechanism, the term 'fragmentation' is vague, and it lacks sufficient technical detail regarding how parallelism is enabled or how fragmentation interacts with pipeline stages to be considered strong. It is currently a medium-level contribution.",
+      "quality": "medium",
+      "revised_idea": "A pipeline fragmentation technique that partitions stages into parallel sub-units to allow voltage scaling while maintaining fixed-latency throughput, effectively trading area for energy reduction."
+    },
+    {
+      "idea": "A heterogeneous-speed pipeline architecture where individual stages operate at different voltage and speed settings to conserve energy, rather than requiring all stages to run at a uniform clock frequency.",
+      "rationale": "This describes a technical architecture (A). It is a well-defined structural concept (asynchronous or multi-clock pipeline design). However, it overlaps significantly with the analytical model in the third idea, which provides the method to solve the heterogeneity. This is a solid, clear, and reusable technical concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical methodology for energy-constrained pipeline design that transforms speed and voltage selection into a nonlinear system to derive lower bounds for energy consumption, including a model for stages capable of dynamic speed adjustment.",
+      "rationale": "This is a strong analytical contribution (B). It provides a reusable framework for optimization that is mathematically grounded and sufficiently specific to distinguish it from generic design practices. It provides the necessary theoretical support for the heterogeneous architecture described in the second idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__QuP02",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on energy-efficient communication pipeline design through fragmentation and variable voltage scaling (VVS) at the hardware system level.",
+    "title": "Techniques for energy-efficient communication pipeline design",
+    "conference": "TVLSI",
+    "venue_year": 2002,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Gang Qu 0001",
+        "display_name": "Gang Qu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miodrag Potkonjak",
+        "display_name": "Miodrag Potkonjak",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

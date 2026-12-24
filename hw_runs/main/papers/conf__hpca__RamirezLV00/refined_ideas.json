@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Selective trace storage: A modification to the trace cache fill unit that prevents the storage of redundant traces already efficiently accessible from the instruction cache. The mechanism restricts the trace cache to only store traces containing taken branches, which cannot be fetched in a single cycle from the instruction cache.",
+      "rationale": "This describes a concrete architectural modification (Technical Mechanism) with a clear trigger condition (taken branches) and a specific objective (redundancy reduction in trace caches). It is sufficiently specific and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-software code reordering for trace redundancy reduction: A technique utilizing software-based code reordering (such as a software trace cache) to arrange basic blocks so that fall-through paths are favored, effectively increasing the opportunities for selective trace storage to eliminate redundant instruction caching.",
+      "rationale": "This describes a co-design methodology (Technical Mechanism) to optimize trace cache utility. While it relies on the previous mechanism, it represents a distinct and identifiable software-level optimization technique. It is rated medium because the description of the 'software trace cache' is slightly vague as a terminology, but it clearly outlines the optimization goal and method.",
+      "quality": "medium",
+      "revised_idea": "Hardware-software code reordering to increase fall-through path frequency: A compiler-level optimization technique that reorders basic blocks to favor fall-through paths, thereby aligning code structure with selective trace storage to reduce redundancy in the hardware trace cache."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__RamirezLV00",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to the fetch engine (fill unit) of a processor to optimize the management of a trace cache.",
+    "title": "Trace Cache Redundancy: Red & Blue Traces",
+    "conference": "HPCA",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alex Ramírez",
+        "display_name": "Alex Ramírez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Josep Lluís Larriba-Pey",
+        "display_name": "Josep Lluís Larriba-Pey",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

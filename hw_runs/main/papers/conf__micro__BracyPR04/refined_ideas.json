@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A microarchitectural mechanism using 'mini-graphs'—dataflow sub-graphs with arbitrary internal complexity but a fixed singleton interface (two register inputs, one register output, and a maximum of one memory operation or control transfer). By treating these sub-graphs as single 'handles' or quasi-instructions, the processor can increase the effective bandwidth of pipeline stages and the capacity of the scheduler and register files.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architectural structure (mini-graphs) with a clear, constrained interface and a defined benefit to processor throughput and resource utilization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An algorithm for identifying and extracting mini-graphs from basic block frequency profiles to enable the conversion of standard instruction sequences into dataflow-optimized handles.",
+      "rationale": "This is a technical mechanism (algorithm), but it is rated medium because it describes the goal and the input (frequency profiles) without detailing the actual logic or method used to perform the extraction.",
+      "quality": "medium",
+      "revised_idea": "An algorithm that analyzes basic block frequency profiles to identify and extract instruction sequences that can be mapped to the fixed-interface dataflow handles (mini-graphs)."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__BracyPR04",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a microarchitectural mechanism (mini-graphs) to improve the performance of superscalar processors, specifically targeting pipeline bandwidth and the capacity of structures like register files and schedulers.",
+    "title": "Dataflow Mini-Graphs: Amplifying Superscalar Capacity and Bandwidth",
+    "conference": "MICRO",
+    "venue_year": 2004,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Anne Bracy",
+        "display_name": "Anne Bracy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Prashant Prahlad",
+        "display_name": "Prashant Prahlad",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amir Roth",
+        "display_name": "Amir Roth",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific architectural modification to the fetch engine (fill unit) of a processor to optimize the management of a trace cache.",
+  "ideas": [
+    "Selective trace storage: A modification to the trace cache fill unit that prevents the storage of redundant traces already efficiently accessible from the instruction cache. The mechanism restricts the trace cache to only store traces containing taken branches, which cannot be fetched in a single cycle from the instruction cache.",
+    "Hardware-software code reordering for trace redundancy reduction: A technique utilizing software-based code reordering (such as a software trace cache) to arrange basic blocks so that fall-through paths are favored, effectively increasing the opportunities for selective trace storage to eliminate redundant instruction caching."
+  ]
+}

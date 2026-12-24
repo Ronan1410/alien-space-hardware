@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "Working set signatures: A data compression technique that represents the working set of a program in a highly compact form (32-128 bytes) to enable efficient, real-time analysis of program memory behavior.",
+      "rationale": "This is a technical mechanism (Type A). It defines a concrete artifact (the signature) and its purpose. It is the foundational mechanism upon which the subsequent ideas rely.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Working set signature-based reconfiguration: A mechanism that uses compressed working set signatures to detect phase changes and trigger the re-tuning of multi-configuration hardware units, reducing the overhead of trial-based reconfiguration.",
+      "rationale": "This describes a technical mechanism (Type A) that leverages the signatures defined in the first idea. It is distinct because it focuses on the control-loop logic for hardware reconfiguration.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Phase-based hardware configuration caching: An algorithmic strategy that identifies recurring program working sets by comparing signatures and re-applying previously stored optimal hardware configurations, thereby avoiding time-consuming re-tuning processes.",
+      "rationale": "This is a technical mechanism (Type A). It is distinct from the reconfiguration mechanism as it introduces a caching layer/policy for known configurations, providing a clear, reusable architectural improvement.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Signature-based hardware sizing: A method for estimating working set size directly from signatures to configure caches to optimal capacities, bypassing the need for sequential trial-and-error tuning algorithms.",
+      "rationale": "This is a technical mechanism (Type A). It provides a specific application of the signatures (estimation of size) to replace an existing inefficient heuristic (trial-and-error tuning). It is not redundant with the other ideas as it targets cache sizing specifically.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__DhodapkarS02",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents architectural innovations for microprocessors, specifically focusing on managing multi-configuration hardware units (caches, predictors, and instruction windows) through dynamic resource adaptation.",
+    "title": "Managing Multi-Configuration Hardware via Dynamic Working Set Analysis",
+    "conference": "ISCA",
+    "venue_year": 2002,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashutosh S. Dhodapkar",
+        "display_name": "Ashutosh S. Dhodapkar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:James E. Smith 0001",
+        "display_name": "James E. Smith",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

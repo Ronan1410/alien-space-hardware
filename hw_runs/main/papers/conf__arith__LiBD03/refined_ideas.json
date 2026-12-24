@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A theorem-based argument reduction method for elementary functions that ensures the result of the reduction x - z*gamma is exactly representable as a floating-point number of the working precision, provided alpha and gamma are chosen to approximate 1/C and C respectively.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION (Category B). It proposes a specific mathematical framework for floating-point argument reduction that provides a guarantee on the representability of the result. It is technically specific and defines the conditions required for the method's validity.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computational procedure that leverages hardware-level fused multiply-add (FMA) support to perform argument reduction without requiring extra precision or performance penalties when the working precision matches the maximum available hardware precision.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes an implementation strategy for the reduction method mentioned in the first idea, specifically leveraging FMA units to maintain precision. Because it details the use of hardware primitives to achieve the goals of the first idea, it is technically distinct as a realization/implementation method.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__LiBD03",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper develops a mathematical theorem and associated algorithmic procedure specifically to optimize elementary function computation on hardware supporting fused multiply-add (FMA) instructions, addressing floating-point precision constraints inherent to hardware architectures.",
+    "title": "Theorems on Efficient Argument Reductions",
+    "conference": "ARITH",
+    "venue_year": 2003,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ren-Cang Li",
+        "display_name": "Ren-Cang Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sylvie Boldo",
+        "display_name": "Sylvie Boldo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Marc Daumas",
+        "display_name": "Marc Daumas",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Symbolic Guided Search for CTL model checking: A verification technique that utilizes user-provided 'hints' to steer the exploration of the state space, allowing the system to bypass complex, difficult-to-represent state sections and mitigate the state-explosion problem.",
+      "rationale": "This describes a technical mechanism for state-space search. While the concept of 'hints' is high-level, it defines a specific architectural approach to solving the state-explosion problem in model checking.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hint-based BDD control for nested fixpoint computations: A mechanism that applies hints to manage and constrain the size of Binary Decision Diagrams (BDDs) during the evaluation of nested fixpoints, enabling property verification before a full state-space traversal.",
+      "rationale": "This is a technical mechanism that applies the hint-based approach to a specific data structure (BDDs). It is distinct enough from the general guided search to be considered a separate contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Over-approximation for greatest fixpoint computation: A method of using guidance hints to derive over-approximations of the state space, which effectively accelerates the convergence of greatest fixpoint operations in model checking.",
+      "rationale": "This represents an analytical/algorithmic contribution using hints for abstraction. It is a well-defined method for improving convergence in formal verification.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hint-guided backward search: An application of symbolic guided search techniques to backward state-space exploration, enabling the use of hints to prune or prioritize the search trajectory in reverse-reachability verification.",
+      "rationale": "This is redundant with the first idea. It describes the same core mechanism (hint-guided search) applied to a different direction of traversal, which does not constitute a novel technical mechanism beyond the original proposal.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__BloemRS00",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "CTL model checking is a fundamental method used in the formal verification of hardware circuits and systems. By optimizing state space exploration and BDD-based verification, this research addresses the critical problem of hardware verification complexity (state explosion).",
+    "title": "Symbolic guided search for CTL model checking",
+    "conference": "DAC",
+    "venue_year": 2000,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Roderick Bloem",
+        "display_name": "Roderick Bloem",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kavita Ravi",
+        "display_name": "Kavita Ravi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fabio Somenzi",
+        "display_name": "Fabio Somenzi",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
