@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A register file reliability mechanism for superscalar processors that duplicates actively used physical registers into otherwise unused physical registers, utilizing primary copy protection mechanisms (parity or ECC) to detect errors and falling back to the duplicate copy when necessary.",
+      "rationale": "Type A (Technical Mechanism). This idea presents a complete, identifiable microarchitectural mechanism for register file protection via dynamic duplication into free registers with error detection and fallback. It is specific and forms the foundational technical approach shared by the subsequent variations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A conservative register duplication strategy that limits duplication strictly to currently unused physical registers based on existing register usage behavior, maintaining zero performance impact during error-free execution.",
+      "rationale": "Type A (Technical Mechanism). This represents a specific operational policy/strategy subset of the main mechanism. However, it largely overlaps with the base mechanism and describes a bounding constraint (using only currently unused registers for zero performance impact) without introducing a distinct hardware structure or algorithm. It is somewhat redundant with the primary mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An aggressive register duplication strategy that identifies registers unused for long periods as dead and reuses them for duplicating actively used physical registers, increasing the fraction of reliable register accesses at a minimal performance cost.",
+      "rationale": "Type A (Technical Mechanism). This idea introduces a distinct algorithmic policy—identifying long-unused (dead) registers to expand duplication capacity—which goes beyond the conservative approach and provides a clear technical tradeoff (reliability vs. performance cost). It is sufficiently distinct from the baseline mechanism to stand as a secondary optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__MemikKO05",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses processor architecture and hardware fault tolerance by proposing register duplication strategies within superscalar processor register files to mitigate transient errors.",
+    "title": "Increasing Register File Immunity to Transient Errors",
+    "conference": "DATE",
+    "venue_year": 2005,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gokhan Memik",
+        "display_name": "Gokhan Memik",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ozcan Ozturk 0001",
+        "display_name": "Ozcan Ozturk",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

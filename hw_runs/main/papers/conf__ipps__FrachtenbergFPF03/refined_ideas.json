@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid scheduling mechanism that selectively applies gang scheduling (coordinated time-slicing across processors) only to jobs identified as requiring it based on their granularity and communication activity, using unconstrained processes as 'filler' to reduce resource fragmentation.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a well-defined technical mechanism describing a specific hybrid scheduling approach (selective gang scheduling combined with filler processes based on job granularity and communication). It is specific, understandable, and represents a reusable system-level optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A per-process resource classification approach for scheduling that mitigates load imbalance and accounts for hardware heterogeneity by applying scheduling constraints at the individual process level rather than the job level.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea overlaps significantly with the first idea's focus on fine-grained resource management and scheduling constraints to improve hardware utilization. However, it describes a distinct policy angle (per-process classification vs. job-level policies for mitigating load imbalance and hardware heterogeneity). While closely related, it provides enough distinct technical focus to be evaluated as a separate mechanism, though it is slightly less concrete regarding the exact algorithmic trigger than the first idea.",
+      "quality": "medium",
+      "revised_idea": "A per-process resource classification and scheduling approach that applies fine-grained scheduling constraints at the individual process level rather than the job level to mitigate load imbalance and accommodate hardware heterogeneity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__FrachtenbergFPF03",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a scheduling strategy for parallel hardware execution and resource management, specifically addressing hardware heterogeneity and processor utilization.",
+    "title": "Flexible CoScheduling: Mitigating Load Imbalance and Improving Utilization of Heterogeneous Resources",
+    "conference": "IPPS",
+    "venue_year": 2003,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Eitan Frachtenberg",
+        "display_name": "Eitan Frachtenberg",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dror G. Feitelson",
+        "display_name": "Dror G. Feitelson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fabrizio Petrini",
+        "display_name": "Fabrizio Petrini",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Juan Fernández Peinador",
+        "display_name": "Juan Fernández Peinador",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

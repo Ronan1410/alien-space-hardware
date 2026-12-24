@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive globally asynchronous, locally synchronous (GALS) microprocessor architecture featuring a fixed global voltage and multiple independently clocked domains that can dynamically trade clock frequency for hardware complexity.",
+      "rationale": "The idea describes a system architecture concept (GALS with dynamic trade-offs), but 'trading clock frequency for hardware complexity' is stated at a very high, abstract level without defining a concrete technical mechanism, control algorithm, or architectural structure.",
+      "quality": "medium",
+      "revised_idea": "An adaptive globally asynchronous, locally synchronous (GALS) microprocessor architecture with a fixed global voltage and independently clocked domains that dynamically scale clock frequency and hardware structure sizes to balance performance and complexity."
+    },
+    {
+      "idea": "A hardware resource scaling mechanism that dynamically upsized or downsizes key structures (such as caches, queues, and branch predictors) on demand within individual clock domains to balance clock period count against clock frequency.",
+      "rationale": "This represents a technical mechanism (dynamic resource sizing within clock domains), but it remains somewhat broad and underspecified regarding the exact trigger metrics, control loops, or hardware overheads involved.",
+      "quality": "medium",
+      "revised_idea": "A hardware resource scaling mechanism that dynamically adjusts the size of caches, queues, and branch predictors on demand within individual clock domains to balance execution cycle counts against achieved clock frequency."
+    },
+    {
+      "idea": "Hardware-based control techniques designed to accurately and efficiently capture the performance of all possible cache and queue configurations within a single execution interval without exhaustive online exploration or offline profiling.",
+      "rationale": "This is a strong technical contribution. It proposes a specific hardware-based control technique/analytical method for single-run design space exploration of multiple cache and queue configurations, clearly distinguishing itself as a reusable methodological mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__DropshoSAMS04",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses microarchitecture design, introducing a globally asynchronous, locally synchronous (GALS) microprocessor with dynamically adjustable clock domains, hardware-based resource sizing, and performance-driven frequency scaling.",
+    "title": "Dynamically Trading Frequency for Complexity in a GALS Microprocessor",
+    "conference": "MICRO",
+    "venue_year": 2004,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Steven G. Dropsho",
+        "display_name": "Steven G. Dropsho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Greg Semeraro",
+        "display_name": "Greg Semeraro",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David H. Albonesi",
+        "display_name": "David H. Albonesi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Grigorios Magklis",
+        "display_name": "Grigorios Magklis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Michael L. Scott",
+        "display_name": "Michael L. Scott",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based path profiling scheme utilizing a path stack to detect various path types (such as acyclic, intra-procedural, whole program, and extended paths) and generate path descriptors using branch information directly from the processor pipeline.",
+      "rationale": "Category A (Technical Mechanism). This idea presents a concrete, identifiable hardware architecture (path stack and pipeline integration) to achieve path profiling and descriptor generation. It is specific, reusable, and self-contained.",
+      "quality": "strong",
+      "revised_idea": null,
+      "idea_as_returned": "A hardware-based path profiling scheme utilizing a path stack to detect various path types (such as acyclic, intra-procedural, whole program, and extended paths) and generation of path descriptors using branch information directly from the processor pipeline."
+    },
+    {
+      "idea": "A hot path table mechanism that collects profiles of frequently executed paths from generated path descriptors to provide data for program optimizations.",
+      "rationale": "Category A (Technical Mechanism). This describes a distinct hardware structure (hot path table) that interfaces with the path profiling scheme to track frequent paths. Although it relies on the output of the first idea, it constitutes a separate, identifiable microarchitectural storage/lookup mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware performance monitoring technique that integrates with processor event detection logic to track architectural metrics along specific execution paths, enabling context-sensitive bottleneck analysis and metric association such as cache power estimation.",
+      "rationale": "Category A (Technical Mechanism). This outlines an architectural monitoring mechanism combining event detection logic with path tracking to deliver path-specific metric association. It is a concrete and reusable hardware-software interface/monitoring technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__VaswaniTS05",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a programmable hardware path profiling architecture consisting of a path stack and hot table integrated into the processor pipeline to collect path and architectural metrics.",
+    "title": "A Programmable Hardware Path Profiler",
+    "conference": "CGO",
+    "venue_year": 2005,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kapil Vaswani",
+        "display_name": "Kapil Vaswani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Matthew J. Thazhuthaveetil",
+        "display_name": "Matthew J. Thazhuthaveetil",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Y. N. Srikant",
+        "display_name": "Y. N. Srikant",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
