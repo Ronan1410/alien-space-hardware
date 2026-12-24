@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A width-partitioned microarchitecture (WPM) that splits a superscalar processor into clusters based on operand width, where a main cluster handles 64-bit and complex operations while a narrow cluster is dedicated to narrow-width (e.g., 16-bit) operations to simplify the design of register files and bypass networks.",
+      "rationale": "Technical Mechanism. This is a strong contribution as it defines a specific architectural structure (WPM), the method of partitioning (by operand width), and the specific hardware components being optimized (register files and bypass networks).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The reduction of interconnect fabric datapath width specifically for the cluster handling narrow-width operations, tailored to the narrower data requirements to reduce silicon area and power consumption.",
+      "rationale": "Technical Mechanism. This is a direct implementation detail and a logical consequence of the width-partitioned microarchitecture described in the first idea. It does not represent a distinct, standalone research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A speculative steering heuristic for distributing narrow-width operations among processor clusters to maintain workload balance and prevent performance bottlenecks.",
+      "rationale": "Technical Mechanism. This addresses a specific problem (workload imbalance) created by the clustered architecture. However, it is rated medium because the actual logic or criteria of the 'speculative steering' are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A speculative steering heuristic for width-partitioned microarchitectures that distributes narrow-width operations among processor clusters to maintain workload balance and prevent performance bottlenecks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RochecoustePS06",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific processor microarchitecture (Width-Partitioned Microarchitecture) to optimize hardware components such as register files, bypass networks, and interconnect fabrics in superscalar processors.",
+    "title": "A case for a complexity-effective, width-partitioned microarchitecture",
+    "conference": "TACO",
+    "venue_year": 2006,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Olivier Rochecouste",
+        "display_name": "Olivier Rochecouste",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gilles Pokam",
+        "display_name": "Gilles Pokam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

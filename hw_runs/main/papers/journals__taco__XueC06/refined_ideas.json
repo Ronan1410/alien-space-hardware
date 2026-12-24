@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A computationally optimal speculative Partial Redundancy Elimination (PRE) algorithm that utilizes edge profiles and a minimum cut on a transformed graph of the Control Flow Graph (CFG) to minimize the total number of dynamic computations for an expression.",
+      "rationale": "This is a strong technical mechanism (algorithm). It identifies the specific optimization goal (minimizing dynamic computations), the input data used (edge profiles), and the mathematical approach (minimum cut on a transformed CFG).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for achieving lifetime optimality in speculative PRE by combining a minimum cut approach with data-flow analysis performed directly on the CFG to avoid unnecessary code insertions and deletions, thereby minimizing the lifetimes of introduced temporary variables.",
+      "rationale": "This is a strong technical mechanism. Although it shares the 'minimum cut' approach with the first idea, it describes a distinct technical method (integrating data-flow analysis on the CFG) and a different optimization objective (minimizing variable lifetimes/register pressure vs. minimizing computation frequency). These are two distinct and standard dimensions of PRE optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__XueC06",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a compiler optimization technique for speculative Partial Redundancy Elimination (PRE) that explicitly aims to minimize dynamic computations and temporary variable lifetimes, which directly impacts processor execution efficiency and register pressure.",
+    "title": "A lifetime optimal algorithm for speculative PRE",
+    "conference": "TACO",
+    "venue_year": 2006,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jingling Xue",
+        "display_name": "Jingling Xue",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qiong Cai",
+        "display_name": "Qiong Cai",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

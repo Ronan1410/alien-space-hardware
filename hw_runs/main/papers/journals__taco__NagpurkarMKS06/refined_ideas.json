@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for efficiently inserting profiling instructions into an executing program through an extension to Dynamic-Instruction Stream Editing (DISE).",
+      "rationale": "This idea is redundant to Idea 3 and lacks technical specificity. It describes an objective ('efficiently inserting') and references a tool ('extension to DISE') without explaining the actual technical mechanism of the extension.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A phase-aware sampling technique that identifies and exploits recurring program behavior to determine optimal timing for collecting profile information, thereby reducing sampling overhead.",
+      "rationale": "This is a technical mechanism (phase-aware sampling), but it is underspecified. It does not explain the method or algorithm used to identify and exploit the recurring program behavior.",
+      "quality": "medium",
+      "revised_idea": "A phase-aware sampling technique that reduces overhead by identifying recurring program behavior to determine the optimal timing for collecting profile information."
+    },
+    {
+      "idea": "A method for controlling hardware-supported sampling based on program phase behavior using dynamic instruction stream editing, which eliminates the need for code duplication to toggle sampling states.",
+      "rationale": "This is a strong technical mechanism. It identifies the specific tool used (DISE), the control trigger (phase behavior), and the concrete technical advantage (eliminating code duplication for state toggling).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__NagpurkarMKS06",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a hybrid hardware/software profiling system for resource-constrained embedded devices, utilizing Dynamic-Instruction Stream Editing (DISE) and hardware-supported sampling to reduce power and computational overhead.",
+    "title": "Efficient remote profiling for resource-constrained devices",
+    "conference": "TACO",
+    "venue_year": 2006,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Priya Nagpurkar",
+        "display_name": "Priya Nagpurkar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hussam Mousa",
+        "display_name": "Hussam Mousa",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chandra Krintz",
+        "display_name": "Chandra Krintz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Timothy Sherwood",
+        "display_name": "Timothy Sherwood",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
