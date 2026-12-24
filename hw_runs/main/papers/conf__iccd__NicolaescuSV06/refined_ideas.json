@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A way caching mechanism for set-associative L1 data caches that utilizes a small dedicated cache to store the way indices of recently accessed lines, reducing both static and dynamic energy consumption by avoiding full set activation.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the hardware structure (a dedicated way index cache) and the specific operational method (storing way indices to avoid full set activation) to achieve a technical goal (energy reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fast speculative address generation technique designed to hide the access latency associated with querying a way cache, thereby improving the overall energy-delay product of the L1 cache.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While the objective and the high-level approach (speculative address generation) are clear, it does not explain how the speculation is performed, making it less standalone than the first idea.",
+      "quality": "medium",
+      "revised_idea": "A speculative address generation technique for L1 caches that hides the access latency of way cache queries to improve the overall energy-delay product."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__NicolaescuSV06",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural modifications to the L1 data cache (specifically way caching and address generation) to reduce energy consumption and latency, which falls directly under processor and memory architecture.",
+    "title": "Fast Speculative Address Generation and Way Caching for Reducing L1 Data Cache Energy",
+    "conference": "ICCD",
+    "venue_year": 2006,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dan Nicolaescu",
+        "display_name": "Dan Nicolaescu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Babak Salamat",
+        "display_name": "Babak Salamat",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexander V. Veidenbaum",
+        "display_name": "Alexander V. Veidenbaum",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
