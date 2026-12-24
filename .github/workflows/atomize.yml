@@ -4,7 +4,7 @@
 # Google's free Gemini quota resets at midnight US Pacific. Each run atomizes papers for a time
 # budget (5.5 hours when the repository is public, where Actions minutes are free; 55 minutes once
 # a day when it is private, which keeps it inside the 2,000 free minutes a month), then commits the new
-# results in hw_runs/main/papers back to this repository. Already-finished papers are skipped,
+# results in hw_runs/main/papers back to this repository (every 30 minutes, and at the end). Already-finished papers are skipped,
 # so every run continues where the last one stopped.
 #
 # Setup: add your key under Settings -> Secrets and variables -> Actions -> New repository
@@ -103,12 +103,17 @@ jobs:
             | sed -E 's/^[[:space:]]*(GEMINI_API_KEY[[:space:]]*=[[:space:]]*)?//; s/^["'"'"']//; s/["'"'"'][[:space:]]*$//; s/[[:space:]]+$//')"
           echo "::add-mask::$GEMINI_API_KEY"
           echo "Key: ${#GEMINI_API_KEY} characters after cleanup (secret was ${#RAW_KEY})."
+          # Save progress to the repository every 30 minutes while it runs.
+          ( while sleep 1800; do bash "$GITHUB_WORKSPACE/.github/scripts/checkpoint.sh" || true; done ) &
+          checkpoints=$!
           # The time budget stops it cleanly; the outer timeout is only a safety net.
           set +e
           timeout --signal=INT "$(( ATOMIZE_MINUTES + 8 ))m" \
             python alien.py atomize-metadata ../hw_corpus/prepared/papers_metadata.jsonl \
               --output-dir ../hw_runs/main/papers --concurrency 8 \
             | grep -v "^\[model pool\].*cooling down"
+          kill "$checkpoints" 2>/dev/null
+          while pgrep -x git >/dev/null; do sleep 1; done   # let a checkpoint in flight finish
           echo "Now atomized: $(ls ../hw_runs/main/papers/*/refined_ideas.json | wc -l) papers"
           # Turn the run red (with Google's message) when the key itself was refused.
           python - <<'PY'
@@ -125,11 +130,4 @@ jobs:
         if: always() && steps.todo.outputs.remaining != '0'
         run: |
           find hw_runs/main/papers -name "*.tmp" -delete
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add hw_runs/main/papers
-          if git diff --cached --quiet; then echo "Nothing new to commit."; exit 0; fi
-          n=$(ls hw_runs/main/papers/*/refined_ideas.json | wc -l)
-          git commit -q -m "Atomize: $n papers done"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
-          exit 1
+          bash .github/scripts/checkpoint.sh
