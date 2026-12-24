@@ -1,9 +1,9 @@
 # Daily free-tier atomization of the hardware corpus on GitHub's machines.
 #
-# Runs at 08:05 UTC (1:35 PM India time), just after Google's free Gemini quota resets at
-# midnight US Pacific. Each run atomizes papers for a time budget (about 5 hours when the repository
-# is public, where Actions minutes are free; 55 minutes when it is private, which keeps it inside
-# the 2,000 free minutes a month), then commits the new
+# Runs every 6 hours, around the clock; the 08:05 UTC run (1:35 PM India time) starts just after
+# Google's free Gemini quota resets at midnight US Pacific. Each run atomizes papers for a time
+# budget (5.5 hours when the repository is public, where Actions minutes are free; 55 minutes once
+# a day when it is private, which keeps it inside the 2,000 free minutes a month), then commits the new
 # results in hw_runs/main/papers back to this repository. Already-finished papers are skipped,
 # so every run continues where the last one stopped.
 #
@@ -18,11 +18,13 @@ name: Atomize papers (daily, free Gemini tier)
 
 on:
   schedule:
-    - cron: "5 8 * * *"
+    # Every 6 hours, back to back (a GitHub job may run at most 6 hours). 08:05 UTC is just
+    # after the free Gemini quota resets at midnight US Pacific.
+    - cron: "5 2,8,14,20 * * *"
   workflow_dispatch:
     inputs:
       minutes:
-        description: "Minutes to spend atomizing (blank = 295 if public, 55 if private)"
+        description: "Minutes to spend atomizing (blank = 330 if public, 55 if private)"
         default: ""
 
 permissions:
@@ -35,7 +37,7 @@ concurrency:
 jobs:
   atomize:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,6 +53,7 @@ jobs:
           fi
 
       - name: Choose the time budget
+        id: budget
         env:
           GH_TOKEN: ${{ github.token }}
           REQUESTED: ${{ github.event.inputs.minutes }}
@@ -58,10 +61,13 @@ jobs:
           private=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" \
             "https://api.github.com/repos/$GITHUB_REPOSITORY" | python3 -c "import json,sys; print(json.load(sys.stdin)['private'])" || echo True)
           if [ -n "$REQUESTED" ]; then minutes=$REQUESTED
-          elif [ "$private" = "False" ]; then minutes=295   # public: Actions minutes are free (6 h job limit)
-          else minutes=55; fi                               # private: stay inside 2,000 free min/month
+          elif [ "$private" = "False" ]; then minutes=330   # public: Actions minutes are free (6 h job limit)
+          elif [ "$(date -u +%H)" != "08" ]; then          # private: one 55-minute run a day only,
+            echo "Private repository: only the 08:05 UTC run atomizes."; minutes=0
+          else minutes=55; fi                               # inside 2,000 free min/month
           echo "Repository private: $private -> atomizing for $minutes minutes"
           echo "ATOMIZE_MINUTES=$minutes" >> "$GITHUB_ENV"
+          echo "minutes=$minutes" >> "$GITHUB_OUTPUT"
 
       - name: Stop if every paper is already atomized
         id: todo
@@ -69,7 +75,9 @@ jobs:
           total=$(grep -c . hw_corpus/prepared/papers_metadata.jsonl)
           done=$(ls hw_runs/main/papers/*/refined_ideas.json 2>/dev/null | wc -l)
           echo "Atomized $done of $total papers."
-          echo "remaining=$((total - done))" >> "$GITHUB_OUTPUT"
+          remaining=$((total - done))
+          [ "${{ steps.budget.outputs.minutes }}" = "0" ] && remaining=0
+          echo "remaining=$remaining" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
         if: steps.todo.outputs.remaining != '0'
