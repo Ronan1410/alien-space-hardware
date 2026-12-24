@@ -1,0 +1,46 @@
+{
+  "ratings": [
+    {
+      "idea": "A DAG mapping algorithm for multicluster architectures that accounts for the presence of independent local schedulers and background workloads within each cluster. This mechanism aims to improve scheduling performance by addressing the inaccuracies in task execution time and order predictions that arise when clusters are incorrectly modeled as single, sequential processing nodes.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural problem (modeling clusters as single sequential nodes) and proposes a mapping algorithm to address it by incorporating local scheduler and background workload data. However, it is rated Medium because it is underspecified; it describes what the algorithm accounts for but does not explain the technical method or logic used to perform that accounting.",
+      "quality": "medium",
+      "revised_idea": "A DAG mapping algorithm for multicluster architectures that incorporates the impact of independent local schedulers and background workloads into its task execution time and order predictions, replacing the simplified model of clusters as single, sequential processing nodes."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HeJSN06",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a scheduling algorithm for mapping directed acyclic graphs (DAGs) onto multicluster architectures. It specifically addresses the complexities introduced by the hardware/system organization where clusters contain independent local schedulers and shared background workloads, which affects how computational tasks are mapped and executed.",
+    "title": "Performance evaluation of scheduling applications with DAG topologies on multiclusters with independent local schedulers",
+    "conference": "IPPS",
+    "venue_year": 2006,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ligang He",
+        "display_name": "Ligang He",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stephen A. Jarvis",
+        "display_name": "Stephen A. Jarvis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniel P. Spooner",
+        "display_name": "Daniel P. Spooner",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Graham R. Nudd",
+        "display_name": "Graham R. Nudd",
+        "position": 3
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

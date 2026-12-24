@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A modular cache architecture (Molecular Caches) that constructs application-specific, heterogeneous cache partitions by aggregating 'molecules'—discrete caching units with configurable size, associativity, and line size.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architectural approach ('Molecular Caches') and explains the underlying method (aggregating discrete, configurable units) clearly and specifically.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive cache resizing mechanism that enables application-specific partition adjustments using variable associativity per cache line, variable way sizes, and variable line sizes.",
+      "rationale": "This is redundant with the first idea. The 'configurable size, associativity, and line size' mentioned in the Molecular Caches architecture already encompasses this resizing mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache replacement policy designed to operate transparently across heterogeneous partitions, regardless of variations in partition size, associativity, or line size.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the goal and the constraints of the policy (transparency across heterogeneity) but does not explain the actual mechanism or logic used to achieve this transparency.",
+      "quality": "medium",
+      "revised_idea": "A cache replacement policy that maintains operational transparency across heterogeneous cache partitions by normalizing replacement decisions across varying partition sizes, associativities, and line sizes."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__VaradarajanNSBIMN06",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel cache architecture (molecular caches) involving configurable hardware parameters such as associativity, way size, and line size to address power and interference issues in multi-core processors.",
+    "title": "Molecular Caches: A caching structure for dynamic creation of application-specific Heterogeneous cache regions",
+    "conference": "MICRO",
+    "venue_year": 2006,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Keshavan Varadarajan",
+        "display_name": "Keshavan Varadarajan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:S. K. Nandy 0001",
+        "display_name": "S. K. Nandy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vishal Sharda",
+        "display_name": "Vishal Sharda",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bharadwaj S. Amrutur",
+        "display_name": "Bharadwaj S. Amrutur",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ravi R. Iyer 0001",
+        "display_name": "Ravi R. Iyer",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Srihari Makineni",
+        "display_name": "Srihari Makineni",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Donald Newell",
+        "display_name": "Donald Newell",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
