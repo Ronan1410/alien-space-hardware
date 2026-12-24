@@ -8,7 +8,8 @@
 # so every run continues where the last one stopped.
 #
 # Setup: add your key under Settings -> Secrets and variables -> Actions -> New repository
-# secret, named GEMINI_API_KEY. Start a run by hand from the Actions tab ("Run workflow").
+# secret, named GEMINI_API_KEY. GitHub Models are used too, with no setup. Optional: a free
+# Groq key (console.groq.com) as a secret named GROQ_API_KEY adds Groq's models. Start a run by hand from the Actions tab ("Run workflow").
 #
 # Once every paper is atomized, pull the repository on your computer and run
 #   python run_hw_pipeline.py
@@ -29,6 +30,7 @@ on:
 
 permissions:
   contents: write
+  models: read   # GitHub Models (free) through the job's own token
 
 concurrency:
   group: atomize
@@ -95,6 +97,8 @@ jobs:
         working-directory: alien-space-of-science-main
         env:
           RAW_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           ALIEN_TIME_BUDGET_MIN: ${{ env.ATOMIZE_MINUTES }}
           PYTHONUTF8: "1"
         run: |
@@ -103,6 +107,7 @@ jobs:
             | sed -E 's/^[[:space:]]*(GEMINI_API_KEY[[:space:]]*=[[:space:]]*)?//; s/^["'"'"']//; s/["'"'"'][[:space:]]*$//; s/[[:space:]]+$//')"
           echo "::add-mask::$GEMINI_API_KEY"
           echo "Key: ${#GEMINI_API_KEY} characters after cleanup (secret was ${#RAW_KEY})."
+          python -c "import atomization.llm_client as c; print('Model pool:', ', '.join(sorted({m['model'].split('/')[0] for m in c.MODEL_POOL})), '-', len(c.MODEL_POOL), 'models')"
           # Save progress to the repository every 30 minutes while it runs.
           ( while sleep 1800; do bash "$GITHUB_WORKSPACE/.github/scripts/checkpoint.sh" || true; done ) &
           checkpoints=$!

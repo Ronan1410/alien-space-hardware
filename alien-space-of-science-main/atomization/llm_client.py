@@ -1,4 +1,5 @@
-"""Free-tier Gemini model pool with per-model pacing and automatic fallback.
+"""Free-tier model pool (Gemini, plus optional GitHub Models and Groq) with per-model
+pacing and automatic fallback.
 
 Every LLM call made by the hardware pipeline (atomization, cluster naming,
 reconstruction) goes through :func:`generate`. Requests rotate round-robin over
@@ -10,7 +11,11 @@ quota is spent. When every model is spent the caller gets
 Configuration (environment variables, or a ``.env`` file in the working
 directory, the repository root, or its parent):
 
-  GEMINI_API_KEY     required; a Google AI Studio key
+  GEMINI_API_KEY     required; a Google AI Studio key (the backbone of the pool)
+  GITHUB_TOKEN       optional; adds GitHub Models (free for GitHub users). Inside GitHub
+                     Actions this is the job's own token (needs `permissions: models: read`).
+                     GITHUB_MODELS_TOKEN takes precedence if set.
+  GROQ_API_KEY       optional; adds Groq's free tier (console.groq.com)
   ALIEN_MODEL_POOL   optional override, e.g.
                      "gemini/gemini-3.5-flash-lite:15,gemini/gemma-4-31b-it:30"
                      (model[:requests-per-minute], comma separated)
@@ -44,6 +49,31 @@ _DEFAULT_POOL = [
     {"model": "gemini/gemini-4-hydrogen", "rpm": 5},
     {"model": "gemini/gemini-3.8-flash", "rpm": 5},
 ]
+
+# Optional free providers, added only when their key is present. Several likely model names
+# are listed for each: a name the provider does not serve is disabled after one request.
+GITHUB_MODELS_BASE = "https://models.github.ai/inference"
+_GITHUB_POOL = [  # free "low" tier: about 150 requests/day and 15/minute per model
+    {"model": "github/openai/gpt-4.1-mini", "rpm": 10},
+    {"model": "github/openai/gpt-4o-mini", "rpm": 10},
+    {"model": "github/openai/gpt-4.1-nano", "rpm": 10},
+    {"model": "github/meta/llama-4-scout-17b-16e-instruct", "rpm": 10},
+    {"model": "github/mistral-ai/mistral-small-2503", "rpm": 10},
+]
+_GROQ_POOL = [  # free tier: about 200k tokens/day and 8k tokens/minute per model
+    {"model": "groq/openai/gpt-oss-120b", "rpm": 3},
+    {"model": "groq/openai/gpt-oss-20b", "rpm": 3},
+    {"model": "groq/llama-3.3-70b-versatile", "rpm": 3},
+    {"model": "groq/qwen/qwen3-32b", "rpm": 3},
+    {"model": "groq/meta-llama/llama-4-scout-17b-16e-instruct", "rpm": 3},
+]
+_PROVIDER_KEYS = {
+    "gemini": ("GEMINI_API_KEY", "GOOGLE_API_KEY"),
+    "github": ("GITHUB_MODELS_TOKEN", "GITHUB_TOKEN"),
+    "groq": ("GROQ_API_KEY",),
+}
+# Non-Gemini daily limits are rolling 24-hour windows: retry a spent model after this long.
+OTHER_PROVIDER_REST_SECONDS = 3600
 
 RATE_LIMIT_SAFETY_FACTOR = 1.15
 RATE_LIMIT_COOLDOWN_SECONDS = 65
@@ -85,8 +115,31 @@ def _pool_from_env() -> list[dict] | None:
     return pool or None
 
 
+def _provider_of(model: str) -> str:
+    return model.split("/", 1)[0]
+
+
+def _key_for(provider: str) -> str | None:
+    for name in _PROVIDER_KEYS.get(provider, ()):
+        value = os.environ.get(name, "").strip()
+        if value:
+            return value
+    return None
+
+
+def _build_pool() -> list[dict]:
+    """Gemini always; GitHub Models and Groq interleaved in when their keys are present."""
+    extras = [pool for provider, pool in (("github", _GITHUB_POOL), ("groq", _GROQ_POOL)) if _key_for(provider)]
+    merged = []
+    for i in range(max([len(_DEFAULT_POOL)] + [len(p) for p in extras])):
+        for pool in [_DEFAULT_POOL] + extras:
+            if i < len(pool):
+                merged.append(pool[i])
+    return merged
+
+
 _load_dotenv()
-MODEL_POOL = _pool_from_env() or _DEFAULT_POOL
+MODEL_POOL = _pool_from_env() or _build_pool()
 DEFAULT_MODEL = MODEL_POOL[0]["model"]
 
 _lock = threading.Lock()
@@ -176,6 +229,7 @@ def _is_daily_quota_error(exc):
     indicators = (
         "perday", "per_day", "requestsperday", "requests_per_day", "daily limit",
         "daily quota", "generate_content_free_tier_requests", "free_tier_requests_per_day",
+        "per day", "per 86400s", "(rpd)", "(tpd)",
     )
     return any(indicator in message for indicator in indicators)
 
@@ -195,12 +249,13 @@ def _is_model_unavailable_error(exc):
 def redact(text) -> str:
     """Remove the API key (and anything shaped like one) from text that may be logged."""
     text = str(text)
-    for name in ("GEMINI_API_KEY", "GOOGLE_API_KEY"):
+    for name in ("GEMINI_API_KEY", "GOOGLE_API_KEY", "GITHUB_MODELS_TOKEN", "GITHUB_TOKEN", "GROQ_API_KEY"):
         value = os.environ.get(name)
         if value and len(value) >= 8:
             text = text.replace(value, "***")
     text = re.sub(r"(key=)[^&\s\"']+", r"\1***", text)
-    return re.sub(r"AIza[0-9A-Za-z_-]{20,}", "***", text)
+    text = re.sub(r"(AIza[0-9A-Za-z_-]{20,}|gsk_[0-9A-Za-z]{20,}|gh[pousr]_[0-9A-Za-z]{20,}|github_pat_[0-9A-Za-z_]{20,})", "***", text)
+    return re.sub(r"(?i)(bearer\s+)[0-9A-Za-z._-]{16,}", r"\1***", text)
 
 
 def _is_auth_error(exc):
@@ -208,6 +263,11 @@ def _is_auth_error(exc):
         return True
     message = _error_text(exc)
     return "api key not valid" in message or "api_key_invalid" in message
+
+
+def _is_content_filter_error(exc):
+    message = _error_text(exc)
+    return any(s in message for s in ("content_filter", "responsibleaipolicyviolation", "content management policy"))
 
 
 def _is_transient_error(exc):
@@ -291,16 +351,28 @@ def _mark(model, exc, *, exhausted=False, disabled=False, cooldown=0.0, note="")
     with _lock:
         state = _states[model]
         state["errors"] += 1
-        state["last_error"] = str(exc)[:500]
+        state["last_error"] = redact(exc)[:500]
         if exhausted:
             state["exhausted"] = True
-            state["exhausted_until"] = _next_quota_reset()
+            state["exhausted_until"] = (_next_quota_reset() if _provider_of(model) == "gemini"
+                                        else time.time() + OTHER_PROVIDER_REST_SECONDS)
         if disabled:
             state["disabled"] = True
         if cooldown:
             state["cooldown_until"] = time.monotonic() + cooldown
     if note:
         print(f"  [model pool] {model}: {note}", flush=True)
+
+
+def _call_args(model: str, gemini_key: str) -> dict:
+    """LiteLLM arguments that route one pool model to its provider."""
+    source = _provider_of(model)
+    if source == "github":  # OpenAI-compatible endpoint
+        return {"model": "openai/" + model.split("/", 1)[1], "api_key": _key_for("github"),
+                "api_base": GITHUB_MODELS_BASE}
+    if source == "groq":
+        return {"model": model, "api_key": _key_for("groq")}
+    return {"model": model, "api_key": gemini_key}
 
 
 def model_status():
@@ -321,7 +393,7 @@ def generate(messages, provider=DEFAULT_PROVIDER, model=None, return_model=False
     global _next_model_index, _preferred_model_applied
 
     if provider != DEFAULT_PROVIDER:
-        raise ValueError("Only the Gemini API is enabled; no paid or local fallback is permitted.")
+        raise ValueError("Only the free model pool is enabled; no paid or local fallback is permitted.")
     if model is not None and model not in _states:
         raise ValueError(f"Model is not in the approved pool: {model}")
     key = api_key()
@@ -344,9 +416,10 @@ def generate(messages, provider=DEFAULT_PROVIDER, model=None, return_model=False
         if selected is None:
             break
         attempted.add(selected)
+        source = _provider_of(selected)
+        call = _call_args(selected, key)
         try:
-            response = completion(model=selected, messages=messages, api_key=key,
-                                  timeout=timeout, num_retries=0, **kwargs)
+            response = completion(messages=messages, timeout=timeout, num_retries=0, **call, **kwargs)
             content = response.choices[0].message.content
             if not isinstance(content, str) or not content.strip():
                 raise ValueError("empty response")
@@ -355,6 +428,15 @@ def generate(messages, provider=DEFAULT_PROVIDER, model=None, return_model=False
             return (response, selected) if return_model else response
         except Exception as exc:  # noqa: BLE001 - classified below
             last_errors.append(f"{selected}: {str(exc)[:300]}")
+            if _is_auth_error(exc) and source != "gemini":
+                if _error_status(exc) == 401:  # the key itself is refused: drop the whole provider
+                    for item in MODEL_POOL:
+                        if _provider_of(item["model"]) == source and not _states[item["model"]]["disabled"]:
+                            _mark(item["model"], exc, disabled=True)
+                    print(f"  [model pool] {source}: key refused; not using {source} models this run", flush=True)
+                else:  # 403: no access to this particular model
+                    _mark(selected, exc, disabled=True, note="no access to this model; disabled")
+                continue
             if _is_auth_error(exc):
                 raise MissingAPIKeyError(
                     "Gemini rejected the API key. Check GEMINI_API_KEY and AI Studio access. "
@@ -370,6 +452,12 @@ def generate(messages, provider=DEFAULT_PROVIDER, model=None, return_model=False
             elif _is_transient_error(exc) or isinstance(exc, ValueError):
                 _mark(selected, exc, cooldown=SERVER_ERROR_COOLDOWN_SECONDS,
                       note=f"temporary error ({type(exc).__name__}); cooling down")
+            elif _is_content_filter_error(exc):
+                continue  # this provider's filter refused the text; another model will take it
+            elif source != "gemini":
+                # Optional providers never stop the run: an unexpected error just drops the model.
+                _mark(selected, exc, disabled=True,
+                      note=f"unexpected error ({type(exc).__name__}); disabled")
             else:
                 # Malformed requests and unexpected errors are not hidden by switching models.
                 raise
@@ -394,12 +482,12 @@ def generate_text(prompt: str, **kwargs) -> str:
 def smoke_test_models():
     """Send one tiny request to each model so a bad identifier is visible."""
     key = api_key()
-    print("=" * 65 + "\nGEMINI MODEL POOL SMOKE TEST\n" + "=" * 65)
+    print("=" * 65 + "\nMODEL POOL SMOKE TEST\n" + "=" * 65)
     results = []
     for item in MODEL_POOL:
         name = item["model"]
         try:
-            response = completion(model=name, api_key=key, timeout=90, num_retries=0, max_tokens=1024,
+            response = completion(**_call_args(name, key), timeout=90, num_retries=0, max_tokens=1024,
                                   messages=[{"role": "user", "content": "Reply with exactly: READY"}])
             text = (response.choices[0].message.content or "").strip()
             if not text:
