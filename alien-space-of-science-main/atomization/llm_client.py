@@ -17,6 +17,7 @@ directory, the repository root, or its parent):
 """
 
 import os
+import re
 import threading
 import time
 from pathlib import Path
@@ -191,6 +192,17 @@ def _is_model_unavailable_error(exc):
     return any(indicator in message for indicator in indicators)
 
 
+def redact(text) -> str:
+    """Remove the API key (and anything shaped like one) from text that may be logged."""
+    text = str(text)
+    for name in ("GEMINI_API_KEY", "GOOGLE_API_KEY"):
+        value = os.environ.get(name)
+        if value and len(value) >= 8:
+            text = text.replace(value, "***")
+    text = re.sub(r"(key=)[^&\s\"']+", r"\1***", text)
+    return re.sub(r"AIza[0-9A-Za-z_-]{20,}", "***", text)
+
+
 def _is_auth_error(exc):
     if _error_status(exc) in {401, 403}:
         return True
@@ -345,7 +357,8 @@ def generate(messages, provider=DEFAULT_PROVIDER, model=None, return_model=False
             last_errors.append(f"{selected}: {str(exc)[:300]}")
             if _is_auth_error(exc):
                 raise MissingAPIKeyError(
-                    "Gemini rejected the API key (401/403). Check GEMINI_API_KEY and AI Studio access."
+                    "Gemini rejected the API key. Check GEMINI_API_KEY and AI Studio access. "
+                    f"Gemini said: {redact(_error_text(exc))[:600]}"
                 ) from exc
             if _is_daily_quota_error(exc):
                 _mark(selected, exc, exhausted=True, note="daily quota spent; resting it until the daily reset")

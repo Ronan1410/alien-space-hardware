@@ -94,16 +94,32 @@ jobs:
         if: steps.todo.outputs.remaining != '0'
         working-directory: alien-space-of-science-main
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RAW_KEY: ${{ secrets.GEMINI_API_KEY }}
           ALIEN_TIME_BUDGET_MIN: ${{ env.ATOMIZE_MINUTES }}
           PYTHONUTF8: "1"
         run: |
+          # Tolerate a pasted "GEMINI_API_KEY=" prefix, quotes, spaces or a trailing newline.
+          export GEMINI_API_KEY="$(printf '%s' "$RAW_KEY" | tr -d '\r\n' \
+            | sed -E 's/^[[:space:]]*(GEMINI_API_KEY[[:space:]]*=[[:space:]]*)?//; s/^["'"'"']//; s/["'"'"'][[:space:]]*$//; s/[[:space:]]+$//')"
+          echo "::add-mask::$GEMINI_API_KEY"
+          echo "Key: ${#GEMINI_API_KEY} characters after cleanup (secret was ${#RAW_KEY})."
           # The time budget stops it cleanly; the outer timeout is only a safety net.
+          set +e
           timeout --signal=INT "$(( ATOMIZE_MINUTES + 8 ))m" \
             python alien.py atomize-metadata ../hw_corpus/prepared/papers_metadata.jsonl \
               --output-dir ../hw_runs/main/papers --concurrency 8 \
-            | grep -v "^\[model pool\].*cooling down" || true
+            | grep -v "^\[model pool\].*cooling down"
           echo "Now atomized: $(ls ../hw_runs/main/papers/*/refined_ideas.json | wc -l) papers"
+          # Turn the run red (with Google's message) when the key itself was refused.
+          python - <<'PY'
+          import json, sys
+          s = json.load(open("../hw_runs/main/papers/summary.json", encoding="utf-8"))
+          reason = s.get("stop_reason") or ""
+          print("Stop reason:", reason or "time budget reached / all done")
+          if "rejected the API key" in reason or "not set" in reason:
+              print("::error::Gemini refused the GEMINI_API_KEY secret. " + reason[:400])
+              sys.exit(1)
+          PY
 
       - name: Commit new results
         if: always() && steps.todo.outputs.remaining != '0'

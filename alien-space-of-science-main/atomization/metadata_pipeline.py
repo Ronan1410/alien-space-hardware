@@ -30,6 +30,7 @@ from atomization.llm_client import (
     api_key,
     generate,
     model_status,
+    redact,
 )
 
 
@@ -587,6 +588,7 @@ async def run(args):
     ]
 
     quota_exhausted = False
+    stop_reason = None
 
     try:
         for completed, task in enumerate(
@@ -627,10 +629,11 @@ async def run(args):
 
     except QuotaExhaustedError as exc:
         quota_exhausted = True
+        stop_reason = redact(exc)[:1500]
 
         print("\n" + "!" * 70)
         print("STOPPED: NO USABLE MODEL (quota spent, or bad/missing API key)")
-        print(str(exc))
+        print(redact(exc))
         print("Stopping the pipeline and preserving completed work.")
         print("!" * 70)
 
@@ -707,6 +710,7 @@ async def run(args):
         "pdf_access": False,
         "paid_fallback": False,
         "quota_exhausted": quota_exhausted,
+        "stop_reason": stop_reason,
         "completed_at": time.strftime(
             "%Y-%m-%d %H:%M:%S"
         ),
