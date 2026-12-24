@@ -1,7 +1,9 @@
 # Daily free-tier atomization of the hardware corpus on GitHub's machines.
 #
 # Runs at 08:05 UTC (1:35 PM India time), just after Google's free Gemini quota resets at
-# midnight US Pacific. Each run atomizes papers for up to ATOMIZE_MINUTES, then commits the new
+# midnight US Pacific. Each run atomizes papers for a time budget (about 5 hours when the repository
+# is public, where Actions minutes are free; 55 minutes when it is private, which keeps it inside
+# the 2,000 free minutes a month), then commits the new
 # results in hw_runs/main/papers back to this repository. Already-finished papers are skipped,
 # so every run continues where the last one stopped.
 #
@@ -20,8 +22,8 @@ on:
   workflow_dispatch:
     inputs:
       minutes:
-        description: "Minutes to spend atomizing in this run"
-        default: "55"
+        description: "Minutes to spend atomizing (blank = 295 if public, 55 if private)"
+        default: ""
 
 permissions:
   contents: write
@@ -33,10 +35,7 @@ concurrency:
 jobs:
   atomize:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
-    env:
-      # 55 min/day keeps a private repository inside GitHub's 2,000 free minutes a month.
-      ATOMIZE_MINUTES: ${{ github.event.inputs.minutes || '55' }}
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,6 +49,19 @@ jobs:
             echo "::error::Add a repository secret named GEMINI_API_KEY (Settings -> Secrets and variables -> Actions)."
             exit 1
           fi
+
+      - name: Choose the time budget
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REQUESTED: ${{ github.event.inputs.minutes }}
+        run: |
+          private=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY" | python3 -c "import json,sys; print(json.load(sys.stdin)['private'])" || echo True)
+          if [ -n "$REQUESTED" ]; then minutes=$REQUESTED
+          elif [ "$private" = "False" ]; then minutes=295   # public: Actions minutes are free (6 h job limit)
+          else minutes=55; fi                               # private: stay inside 2,000 free min/month
+          echo "Repository private: $private -> atomizing for $minutes minutes"
+          echo "ATOMIZE_MINUTES=$minutes" >> "$GITHUB_ENV"
 
       - name: Stop if every paper is already atomized
         id: todo
