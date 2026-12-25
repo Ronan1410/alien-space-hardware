@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A Verilog AMS compiler designed to generate parallelized code for the concurrent evaluation of non-linear circuit models, allowing the same model to be evaluated multiple times for all devices in a SPICE simulation.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific tool with a clearly defined function (parallelized code generation for non-linear models) and a target application (SPICE simulation), making it a distinct and understandable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous computational mapping strategy that applies architecture-specific parallelization models—such as statically scheduled VLIW for FPGAs, CUDA for GPUs, and OpenMP or PThreads for multi-core and Cell processors—to optimize data-parallel, floating-point workloads.",
+      "rationale": "This represents a technical mechanism (Type A), but it is underspecified. It lists the tools used for each architecture (which are standard industry models) but does not explain the specific 'strategy' or logic used to perform the mapping, making it feel more like an implementation description than a novel method.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous computational mapping strategy that optimizes data-parallel, floating-point workloads by mapping them to architecture-specific parallelization models, including statically scheduled VLIW for FPGAs, CUDA for GPUs, and OpenMP or PThreads for multi-core processors."
+    },
+    {
+      "idea": "An automated performance-tuning mechanism that optimizes hardware execution by exploring implementation-specific configuration parameters, such as unroll factors and vector lengths, to identify the best possible configuration for a given architecture.",
+      "rationale": "This is a weak contribution. It describes a generic process of Design Space Exploration (DSE) or a parameter sweep. It lacks a specific algorithm, a novel search mechanism, or a unique approach to the tuning process, rendering it a broad research objective rather than a concrete technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__KapreD09",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a compiler and performance-tuning framework that maps computational tasks to specific hardware architectures (FPGA, GPU, Cell, multi-core) using architecture-specific parallelization strategies like VLIW and CUDA.",
+    "title": "Performance comparison of single-precision SPICE Model-Evaluation on FPGA, GPU, Cell, and multi-core processors",
+    "conference": "FPL",
+    "venue_year": 2009,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nachiket Kapre",
+        "display_name": "Nachiket Kapre",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:André DeHon",
+        "display_name": "André DeHon",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

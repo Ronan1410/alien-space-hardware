@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific hardware mechanism (Sampled Temporal Memory Streaming) for memory prefetching and discusses the management of meta-data within the memory hierarchy (on-chip vs. off-chip), which is a core topic in computer architecture.",
+  "ideas": [
+    "A hardware-managed hash table located in main memory to store prefetcher meta-data, designed to minimize lookup latency for address-correlating prefetchers.",
+    "A probabilistic sampling mechanism for meta-data updates that reduces memory bandwidth overhead by only updating off-chip prefetcher state on a sampled basis rather than for every memory access.",
+    "A meta-data organization strategy that allows a single off-chip lookup to yield a sequence of multiple prefetch addresses, effectively amortizing the latency of the off-chip lookup over several prefetch operations."
+  ]
+}

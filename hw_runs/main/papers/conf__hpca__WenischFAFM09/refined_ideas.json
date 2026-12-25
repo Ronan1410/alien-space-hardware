@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-managed hash table located in main memory to store prefetcher meta-data, designed to minimize lookup latency for address-correlating prefetchers.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete hardware structure (hardware-managed hash table), its placement (main memory), and its specific application (prefetcher meta-data for address-correlating prefetchers), making it a distinct and reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A probabilistic sampling mechanism for meta-data updates that reduces memory bandwidth overhead by only updating off-chip prefetcher state on a sampled basis rather than for every memory access.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization technique (probabilistic sampling) applied to a specific hardware operation (off-chip state updates) to solve a well-defined problem (memory bandwidth overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A meta-data organization strategy that allows a single off-chip lookup to yield a sequence of multiple prefetch addresses, effectively amortizing the latency of the off-chip lookup over several prefetch operations.",
+      "rationale": "This is a Technical Mechanism. It describes a specific data organization approach (grouping multiple prefetch addresses per lookup) to achieve a specific performance goal (latency amortization), which is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__WenischFAFM09",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware mechanism (Sampled Temporal Memory Streaming) for memory prefetching and discusses the management of meta-data within the memory hierarchy (on-chip vs. off-chip), which is a core topic in computer architecture.",
+    "title": "Practical off-chip meta-data for temporal memory streaming",
+    "conference": "HPCA",
+    "venue_year": 2009,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thomas F. Wenisch",
+        "display_name": "Thomas F. Wenisch",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael Ferdman",
+        "display_name": "Michael Ferdman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Anastasia Ailamaki",
+        "display_name": "Anastasia Ailamaki",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Andreas Moshovos",
+        "display_name": "Andreas Moshovos",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
