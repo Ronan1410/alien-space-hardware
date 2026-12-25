@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "An SLA-based resource allocation mechanism for multithreaded processors that guarantees a minimum level of service to running threads, providing a flexible alternative to traditional fairness-based resource sharing.",
+      "rationale": "This is a technical mechanism (Type A). While it describes a genuine contribution, it is underspecified; it does not explain how the resource allocation is actually implemented (e.g., via scheduling, hardware counters, or priority queues), making it a medium-quality idea.",
+      "quality": "medium",
+      "revised_idea": "A resource allocation mechanism for multithreaded processors that replaces traditional fairness-based sharing with Service Level Agreement (SLA) guarantees to ensure a minimum level of service for each running thread."
+    },
+    {
+      "idea": "A conformance metric, C SLA, designed to quantify the degree to which a multithreaded processor adheres to its defined Service Level Agreements.",
+      "rationale": "This is an analytical contribution (Type B). It introduces a specific metric for evaluation. However, it is rated medium because the mathematical basis or definition of how the metric is calculated is not provided, leaving it incomplete.",
+      "quality": "medium",
+      "revised_idea": "A conformance metric, C SLA, that provides a quantitative measure of the degree to which a multithreaded processor adheres to its defined Service Level Agreements."
+    },
+    {
+      "idea": "A method for optimizing the power-performance tradeoff in multithreaded processors by using SLA guarantees as constraints to identify execution points that maximize weighted speedup (the sum of individual thread speedups) or minimize power consumption.",
+      "rationale": "This is a technical mechanism/optimization technique (Type A). It is strong because it identifies a specific optimization problem, defines the constraints (SLA guarantees), and specifies the objective functions (weighted speedup and power minimization) in a way that is understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A differentiated SLA approach that allows for the assignment of unique, thread-specific throughput constraints while optimizing for overall system-wide performance metrics.",
+      "rationale": "This is a technical mechanism (Type A), but it is redundant. It describes a property (thread-specific constraints) that is implicit in the 'SLA-based resource allocation' mentioned in Idea 1 and the optimization constraints mentioned in Idea 3. It does not provide a distinct technical method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__GaborMW09",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on shared resource management and allocation mechanisms specifically for multithreaded processor architectures.",
+    "title": "Service level agreement for multithreaded processors",
+    "conference": "TACO",
+    "venue_year": 2009,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ron Gabor",
+        "display_name": "Ron Gabor",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Avi Mendelson",
+        "display_name": "Avi Mendelson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shlomo Weiss",
+        "display_name": "Shlomo Weiss",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

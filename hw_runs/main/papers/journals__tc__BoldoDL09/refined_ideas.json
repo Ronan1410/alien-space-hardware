@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Leveraging a Fused Multiply-Add (FMA) instruction to perform argument reduction, enabling fully accurate results for a wide range of inputs while using constants that approximate full working precision.",
+      "rationale": "This is a technical mechanism. It describes a specific hardware-software optimization (using FMA for argument reduction) and specifies the technical benefit (maintaining accuracy while reducing the precision requirement for constants).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-step argument reduction algorithm that incorporates a specific second reduction step to achieve full double accuracy (preserving all significand bits of two numbers) even in worst-case input scenarios.",
+      "rationale": "This is a technical mechanism. It describes a specific algorithmic structure (two-step reduction) and a clear technical goal (preserving all significand bits in worst-case scenarios), distinguishing it from general reduction methods.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A formal verification methodology using the Coq proof assistant to provide machine-checked proofs of correctness for floating-point argument reduction algorithms that utilize FMA hardware primitives.",
+      "rationale": "This is an analytical contribution. It defines a reusable formal verification framework (using Coq) applied to a specific class of hardware-dependent algorithms (FMA-based argument reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__BoldoDL09",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes numerical algorithms for floating-point arithmetic that are specifically designed to leverage the Fused Multiply-Add (FMA) hardware instruction to improve accuracy and formal correctness.",
+    "title": "Formally Verified Argument Reduction with a Fused Multiply-Add",
+    "conference": "TC",
+    "venue_year": 2009,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sylvie Boldo",
+        "display_name": "Sylvie Boldo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marc Daumas",
+        "display_name": "Marc Daumas",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ren-Cang Li",
+        "display_name": "Ren-Cang Li",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
