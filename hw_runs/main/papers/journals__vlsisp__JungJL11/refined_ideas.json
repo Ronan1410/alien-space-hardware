@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A serialized execution mechanism for 4x4 and 16x16 intra predictions where the cost of the first prediction is used as a stop criterion to enable early termination of the second prediction.",
+      "rationale": "This is a technical mechanism (Type A) that describes a concrete implementation approach (serialized execution) and a specific control logic (using the first prediction's cost as a stop criterion).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mode selection algorithm based on spatial locality that determines the optimal processing order of intra predictions to maximize the probability of early termination.",
+      "rationale": "This is a technical mechanism (Type A) defining a specific algorithm that uses a identifiable input feature (spatial locality) to optimize a hardware/software process (prediction ordering).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware scheduling strategy for 4x4 prediction blocks that separates dependent blocks in the processing order to eliminate bubble cycles in the execution pipeline.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific scheduling technique (separating dependent blocks) and its direct impact on hardware efficiency (eliminating pipeline bubbles).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation reduction technique that groups neighboring pixels with identical values and evaluates only a single prediction mode for the entire group.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific optimization method (pixel grouping) to reduce computational workload.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__JungJL11",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a hardware encoder for H.264 intra frames, specifically discussing cycle-level performance, hardware gate costs, and scheduling to avoid pipeline bubble cycles.",
+    "title": "A Fast H.264 Intra Frame Encoder with Serialized Execution of 4 × 4 and 16 × 16 Predictions and Early Termination",
+    "conference": "VLSISP",
+    "venue_year": 2011,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jin-Su Jung",
+        "display_name": "Jin-Su Jung",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Young-Joon Jo",
+        "display_name": "Young-Joon Jo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyuk-Jae Lee",
+        "display_name": "Hyuk-Jae Lee",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

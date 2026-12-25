@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes a hardware encoder for H.264 intra frames, specifically discussing cycle-level performance, hardware gate costs, and scheduling to avoid pipeline bubble cycles.",
+  "ideas": [
+    "A serialized execution mechanism for 4x4 and 16x16 intra predictions where the cost of the first prediction is used as a stop criterion to enable early termination of the second prediction.",
+    "A mode selection algorithm based on spatial locality that determines the optimal processing order of intra predictions to maximize the probability of early termination.",
+    "A hardware scheduling strategy for 4x4 prediction blocks that separates dependent blocks in the processing order to eliminate bubble cycles in the execution pipeline.",
+    "A computation reduction technique that groups neighboring pixels with identical values and evaluates only a single prediction mode for the entire group."
+  ]
+}
