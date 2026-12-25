@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache access mechanism that restricts multiple memory references to a single page per cycle, enabling the use of single-ported TLBs, single-ported cache banks, and simplified lookup structures for Store and Merge Buffers.",
+      "rationale": "This is a technical mechanism (Type A) that defines a specific architectural control policy (restricting access to a single page per cycle) and identifies the specific hardware benefits it provides.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance mitigation strategy for page-restricted cache access that shares memory address translation results between multiple memory references and shares data among loads targeting the same cache line.",
+      "rationale": "This is a technical mechanism (Type A) that specifies how the performance penalty of the page-restriction policy is addressed through two distinct methods: translation sharing and data sharing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Page-Based Way Determination scheme that utilizes small storage structures called way tables, which are closely coupled to TLB lookups, to store way information for recently accessed cache lines and service multiple accesses to a specific page simultaneously.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific hardware structure (way tables) and its functional integration with the TLB to achieve a specific architectural purpose.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for reducing energy consumption by eliminating redundant tag-array accesses that are typically required to confirm way predictions.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it describes the high-level objective and the general action (eliminating redundant accesses) without specifying the underlying logic or implementation mechanism used to perform the elimination.",
+      "quality": "medium",
+      "revised_idea": "A method for reducing energy consumption by eliminating redundant tag-array accesses that are typically required to confirm way predictions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__BoettcherGAK13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific cache architecture (MALEC) involving memory access constraints, single-ported hardware structures (TLB/banks), and way determination mechanisms to reduce energy consumption in L1 data caches.",
+    "title": "MALEC: a multiple access low energy cache",
+    "conference": "DATE",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Matthias Boettcher",
+        "display_name": "Matthias Boettcher",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Giacomo Gabrielli",
+        "display_name": "Giacomo Gabrielli",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bashir M. Al-Hashimi",
+        "display_name": "Bashir M. Al-Hashimi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Danny Kershaw",
+        "display_name": "Danny Kershaw",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
