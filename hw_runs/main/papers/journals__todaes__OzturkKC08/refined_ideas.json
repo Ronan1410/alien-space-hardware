@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An application-sensitive code compression strategy that utilizes the Control Flow Graph (CFG) of a program to selectively decompress only the basic blocks predicted to be required in the near future.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific technical approach (CFG-based prediction) applied to a specific problem (selective decompression of basic blocks), making it a standalone and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic memory management mechanism that determines the specific point at which a decompressed basic block should be re-compressed after its execution has finished, based on the application's access patterns.",
+      "rationale": "This is a Technical Mechanism (A). While it describes a genuine contribution (dynamic re-compression timing based on access patterns), it is slightly underspecified regarding the actual logic or algorithm used to determine the 'specific point', placing it in the medium category.",
+      "quality": "medium",
+      "revised_idea": "A dynamic memory management mechanism that utilizes application access patterns to determine the optimal timing for re-compressing basic blocks after their execution has finished."
+    },
+    {
+      "idea": "The use of basic block granularity, rather than procedure granularity, as the unit for code compression and decompression to maximize memory space savings in constrained embedded systems.",
+      "rationale": "This is a design choice or a research objective rather than a novel technical mechanism. Choosing a specific granularity is a parameterization/configuration decision and does not describe a new algorithm or hardware structure.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__OzturkKC08",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses memory space constraints in embedded systems by proposing a code compression and decompression strategy based on program behavior and control flow, which directly impacts the memory architecture and execution performance of the target hardware.",
+    "title": "Access pattern-based code compression for memory-constrained systems",
+    "conference": "TODAES",
+    "venue_year": 2008,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ozcan Ozturk 0001",
+        "display_name": "Ozcan Ozturk",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guangyu Chen",
+        "display_name": "Guangyu Chen",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An Integer Linear Programming (ILP) formulation for the scheduling and assignment of stream program filters to GPU processors to optimize the exploitation of task, data, and pipeline parallelism.",
+      "rationale": "This is an analytical contribution. It defines a specific formal method (ILP) to solve a concrete optimization problem (scheduling and assignment) with clearly defined objectives (task, data, and pipeline parallelism).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized buffer layout technique for GPUs designed to increase the efficiency of memory bandwidth utilization during the execution of stream programs.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the goal and the target hardware, it does not explain the 'how'—the actual nature of the 'specialized layout'—making it difficult to implement or understand without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A specialized buffer layout technique for GPUs designed to optimize memory bandwidth utilization during the execution of stream programs."
+    },
+    {
+      "idea": "A hardware-aware mapping strategy that partitions stream program execution across a GPU by utilizing scalar units for data parallelism and multiprocessors for task and pipeline parallelism, while accounting for hardware synchronization and bandwidth limitations.",
+      "rationale": "This is a strong technical mechanism. It specifies the exact approach (partitioning) and the specific hardware allocation (scalar units for data parallelism, multiprocessors for task/pipeline parallelism), making the contribution identifiable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__UdupaGT09",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on mapping a software programming model (StreamIt) to GPU hardware, specifically addressing hardware-level constraints such as memory bandwidth, synchronization, and the allocation of tasks across different GPU processing units (scalar units vs. multiprocessors).",
+    "title": "Software Pipelined Execution of Stream Programs on GPUs",
+    "conference": "CGO",
+    "venue_year": 2009,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Abhishek Udupa",
+        "display_name": "Abhishek Udupa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:R. Govindarajan",
+        "display_name": "R. Govindarajan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Matthew J. Thazhuthaveetil",
+        "display_name": "Matthew J. Thazhuthaveetil",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
