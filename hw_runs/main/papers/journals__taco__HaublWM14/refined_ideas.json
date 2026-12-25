@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Trace calling conventions that enable arbitrary transitions between interpreted code and compiled traces.",
+      "rationale": "This is a technical mechanism (A). It identifies the specific tool used (calling conventions) to solve a particular problem (transitions between interpreter and traces). It is rated medium because it lacks the specific details of the convention (e.g., register mapping or stack management) that would make it a strong, standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A set of trace calling conventions designed to enable arbitrary transitions between interpreted code and compiled traces."
+    },
+    {
+      "idea": "An exception handling mechanism designed to operate both within individual traces and across trace boundaries.",
+      "rationale": "This is a technical mechanism (A). While it specifies the goal (exception handling across boundaries), it is underspecified as it does not describe the actual logic or data structures used to maintain state during these transitions.",
+      "quality": "medium",
+      "revised_idea": "An exception handling mechanism for trace-based compilers that maintains state consistency both within individual traces and across trace boundaries."
+    },
+    {
+      "idea": "A method for mitigating code bloat in trace-based compilers by combining tracing techniques with partial-method compilation.",
+      "rationale": "This is a technical mechanism (A). It identifies a specific hybrid approach (tracing combined with partial-method compilation) to address code bloat. It is rated medium because the specific integration method (the 'how') is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A code-bloat mitigation method for trace-based compilers that integrates tracing techniques with partial-method compilation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HaublWM14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on Just-In-Time (JIT) compiler optimizations and machine code generation, which directly impact software execution efficiency and performance on computer hardware.",
+    "title": "Trace transitioning and exception handling in a trace-based JIT compiler for java",
+    "conference": "TACO",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Christian Häubl",
+        "display_name": "Christian Häubl",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christian Wimmer",
+        "display_name": "Christian Wimmer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hanspeter Mössenböck",
+        "display_name": "Hanspeter Mössenböck",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

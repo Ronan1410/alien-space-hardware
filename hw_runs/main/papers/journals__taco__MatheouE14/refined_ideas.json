@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Hardware implementation of the Data-Driven Multithreading (DDM) model that utilizes data-driven scheduling based on true data dependencies to enforce minimal partial ordering and maximize parallel execution.",
+      "rationale": "This is a technical mechanism (A). It identifies a specific architectural approach (data-driven scheduling based on true data dependencies) and a clear, technical goal (enforcing minimal partial ordering). It is specific enough to be understood as a distinct hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural approach using DDM semantics to eliminate the need for hardware barriers and cache coherence protocols, thereby reducing synchronization latencies and simplifying the cache design.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. While it describes the architectural outcome (eliminating barriers/coherence), it does not explain the specific hardware mechanism or how the DDM semantics are applied to achieve this removal. It functions more as a high-level description of a benefit.",
+      "quality": "medium",
+      "revised_idea": "An architectural approach that leverages Data-Driven Multithreading (DDM) semantics to replace traditional hardware barriers and cache coherence protocols with dependency-driven synchronization, reducing latency and cache complexity."
+    },
+    {
+      "idea": "Hardware support for the execution of ultra-lightweight threads, enabling high-granularity parallelism for small-scale computational problem sizes.",
+      "rationale": "This is a research objective or a description of a feature rather than a technical mechanism. It states what the system enables (high-granularity parallelism) and the target (small-scale problems), but fails to provide the 'how' (e.g., specific register file optimizations or context-switching hardware).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MatheouE14",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and FPGA implementation of a multicore architecture providing hardware support for the Data-Driven Multithreading (DDM) model, specifically addressing synchronization and cache architecture.",
+    "title": "Architectural Support for Data-Driven Execution",
+    "conference": "TACO",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:George Matheou",
+        "display_name": "George Matheou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Paraskevas Evripidou",
+        "display_name": "Paraskevas Evripidou",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

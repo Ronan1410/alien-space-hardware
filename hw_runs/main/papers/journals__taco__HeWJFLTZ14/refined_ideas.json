@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid Flash Translation Layer (FTL) architecture that partitions the flash storage area into two distinct structures: Virtual Blocks (VBlocks) and Physical Blocks (PBlocks).",
+      "rationale": "This is a technical mechanism (architecture), but it is a high-level structural description that lacks detail on how the partitioning is implemented or why it is beneficial. It is largely redundant as the subsequent ideas explain the specific functions of VBlocks and PBlocks.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism that utilizes Virtual Blocks (VBlocks) to exploit hierarchical flash parallelism—specifically channel-level, die-level, and plane-level parallelism—to reduce the overhead of full-merge operations in hybrid-mapping FTLs.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware structure (VBlocks), the technical lever being used (hierarchical parallelism at channel, die, and plane levels), and the specific problem it solves (full-merge overhead in hybrid-mapping FTLs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism that utilizes Physical Blocks (PBlocks) within a hybrid-mapping FTL to preserve the performance advantages of partial merge and switch operations.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the component (PBlocks) and the goal (preserving partial merge/switch performance), it does not explain the mechanism by which PBlocks achieve this preservation.",
+      "quality": "medium",
+      "revised_idea": "A mechanism within a hybrid-mapping FTL that employs Physical Blocks (PBlocks) to maintain the performance advantages associated with partial merge and switch operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HeWJFLTZ14",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the Flash Translation Layer (FTL) and SSD architecture, specifically addressing memory management mechanisms and the exploitation of internal hardware parallelism (channel, die, and plane levels).",
+    "title": "Improving Hybrid FTL by Fully Exploiting Internal SSD Parallelism with Virtual Blocks",
+    "conference": "TACO",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dan He",
+        "display_name": "Dan He",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fang Wang 0001",
+        "display_name": "Fang Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hong Jiang 0001",
+        "display_name": "Hong Jiang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jingning Liu",
+        "display_name": "Jingning Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wei Tong 0001",
+        "display_name": "Wei Tong",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zheng Zhang 0013",
+        "display_name": "Zheng Zhang",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A Bank-level Partitioning Mechanism (BPM) that uses page coloring within the OS memory management system to allocate dedicated DRAM banks to individual cores or threads, segregating memory requests to reduce inter-core interference.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies the specific implementation method (page coloring within the OS), the hardware target (DRAM banks), and the specific architectural goal (reducing inter-core interference).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A channel-level partitioning extension (BPM+) that complements bank-level partitioning by segregating memory requests across multiple memory channels to further reduce interference.",
+      "rationale": "This is a medium technical mechanism (Type A). While it defines a clear objective and a distinct architectural scope (channel-level vs. bank-level), it lacks the specific technical method (the 'how') used to achieve the segregation, making it underspecified compared to the first idea.",
+      "quality": "medium",
+      "revised_idea": "A channel-level partitioning extension (BPM+) that complements bank-level partitioning by segregating memory requests across multiple memory channels to further reduce interference."
+    },
+    {
+      "idea": "A dynamic resource assignment mechanism for DRAM banks and channels that adjusts allocations based on real-time application memory and bandwidth demands, monitored via Performance Monitoring Units (PMUs) and OS page table scanning.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a complete control loop, including the monitoring components (PMUs and OS page table scanning), the decision criteria (memory and bandwidth demands), and the target of the action (DRAM banks and channels).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiuCLBCW14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes software-based mechanisms to manage physical DRAM hardware resources (banks and channels) to mitigate hardware-level interference in multicore systems.",
+    "title": "BPM/BPM+: Software-based dynamic memory partitioning mechanisms for mitigating DRAM bank-/channel-level interferences in multicore systems",
+    "conference": "TACO",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lei Liu 0030",
+        "display_name": "Lei Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zehan Cui",
+        "display_name": "Zehan Cui",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yong Li",
+        "display_name": "Yong Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yungang Bao",
+        "display_name": "Yungang Bao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mingyu Chen 0001",
+        "display_name": "Mingyu Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chengyong Wu",
+        "display_name": "Chengyong Wu",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

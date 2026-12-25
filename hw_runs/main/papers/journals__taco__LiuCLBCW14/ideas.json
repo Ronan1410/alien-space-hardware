@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes software-based mechanisms to manage physical DRAM hardware resources (banks and channels) to mitigate hardware-level interference in multicore systems.",
+  "ideas": [
+    "A Bank-level Partitioning Mechanism (BPM) that uses page coloring within the OS memory management system to allocate dedicated DRAM banks to individual cores or threads, segregating memory requests to reduce inter-core interference.",
+    "A channel-level partitioning extension (BPM+) that complements bank-level partitioning by segregating memory requests across multiple memory channels to further reduce interference.",
+    "A dynamic resource assignment mechanism for DRAM banks and channels that adjusts allocations based on real-time application memory and bandwidth demands, monitored via Performance Monitoring Units (PMUs) and OS page table scanning."
+  ]
+}
