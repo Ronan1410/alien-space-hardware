@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed shared memory model based on one-sided remote data access mechanisms, utilizing Remote Direct Memory Access (RDMA) and OS-bypass features provided by network interface cards.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a system design/model using RDMA and OS-bypass. However, it functions more as a high-level architectural concept or research objective rather than a fully specified technical mechanism, optimization technique, or algorithm. It lacks sufficient internal detail regarding how the DSM model is structured, managed, or synchronized beyond standard use of existing technologies (RDMA and OS-bypass). Rating: Medium.",
+      "quality": "medium",
+      "revised_idea": "A distributed shared memory model that uses one-sided remote data access mechanisms via RDMA and OS-bypass features to handle remote requests without host OS intervention."
+    },
+    {
+      "idea": "A race condition detection technique for distributed parallel programs that leverages logical clocks to analyze consistency within a distributed shared memory environment, specifically optimized for one-sided communication patterns.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a specific algorithmic technique (race condition detection using logical clocks for consistency analysis) targeted at a well-defined setting (distributed shared memory with one-sided communication). It specifies the mechanism (logical clocks), the target domain (distributed parallel programs/DSM), and the optimization focus (one-sided communication patterns), making it a concrete and reusable algorithmic contribution. Rating: Strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ButelleC11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper develops a distributed shared memory model and a race condition detection technique specifically by leveraging low-level hardware features, namely RDMA (Remote Direct Memory Access) and one-sided operations provided by modern network interface cards.",
+    "title": "A Model for Coherent Distributed Memory for Race Condition Detection",
+    "conference": "IPPS",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Franck Butelle",
+        "display_name": "Franck Butelle",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Camille Coti",
+        "display_name": "Camille Coti",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

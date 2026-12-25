@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-issue, statically scheduled RISC processor architecture specifically designed to minimize worst-case execution time (WCET) bounds by facilitating predictable instruction and data access.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a high-level architectural approach (dual-issue, statically scheduled RISC) targeted at minimizing WCET bounds. However, it lacks specific microarchitectural details on *how* predictability is achieved, making it a bit too broad to be considered fully strong without further mechanism specifications. Rated medium.",
+      "quality": "medium",
+      "revised_idea": "A dual-issue, statically scheduled RISC processor architecture featuring deterministic instruction and data access paths designed to minimize worst-case execution time (WCET) bounds."
+    },
+    {
+      "idea": "A method cache-based instruction memory organization that simplifies WCET analysis by providing a deterministic mapping of program methods to the cache.",
+      "rationale": "Type A (Technical Mechanism). This clearly defines a specific hardware mechanism (a method cache for instructions) and its direct technical benefit (deterministic mapping of program methods to simplify WCET analysis). It is sufficiently specific and understandable on its own. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A split data cache organization designed to reduce complexity in data access analysis, thereby improving the predictability of memory latency in real-time embedded systems.",
+      "rationale": "Type A (Technical Mechanism). This introduces a specific hardware structure (split data cache organization) aimed at a clear analytical objective (reducing data access analysis complexity for predictability). While slightly concise, it identifies a distinct architectural mechanism. Rated medium.",
+      "quality": "medium",
+      "revised_idea": "A split data cache organization structured to reduce complexity in data access analysis and improve memory latency predictability in real-time embedded systems."
+    },
+    {
+      "idea": "A compiler-integrated design strategy where the compiler is explicitly customized to optimize application code for WCET bounds and to ensure efficient utilization of the dual-issue pipeline resources.",
+      "rationale": "Type A (Technical Mechanism). This details a software-hardware co-design strategy (compiler customization tailored for WCET and dual-issue pipeline utilization). It provides an identifiable methodology for software generation targeting predictable architectures. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__SchoeberlSPBP11",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design of a novel microprocessor architecture (Patmos) specifically optimized for worst-case execution time (WCET) predictability.",
+    "title": "Towards a Time-predictable Dual-Issue Microprocessor: The Patmos Approach",
+    "conference": "DATE",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Martin Schoeberl",
+        "display_name": "Martin Schoeberl",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pascal Schleuniger",
+        "display_name": "Pascal Schleuniger",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wolfgang Puffitsch",
+        "display_name": "Wolfgang Puffitsch",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Florian Brandner",
+        "display_name": "Florian Brandner",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Christian W. Probst",
+        "display_name": "Christian W. Probst",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

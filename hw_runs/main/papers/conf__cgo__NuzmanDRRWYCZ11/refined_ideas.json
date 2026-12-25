@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A synergistic auto-vectorizing compilation scheme that splits the vectorization process into an aggressive, generic offline stage and a lightweight, target-specific online JIT stage to enable portability across diverse SIMD hardware.",
+      "rationale": "This idea is redundant with the second idea. While it describes the technical mechanism (the split between offline and online stages), it provides less detail regarding the specific optimization targets than the second candidate.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compilation methodology that optimizes intermediate representations offline to handle heterogeneous SIMD characteristics—such as varying vector sizes, memory alignment constraints, and computational idioms—while deferring hardware-specific finalization to a lightweight online pass.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the approach (a two-stage compilation process), the specific technical problems it addresses (heterogeneous SIMD characteristics like vector size, alignment, and idioms), and the method of implementation (offline IR optimization followed by online finalization).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__NuzmanDRRWYCZ11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a compilation framework specifically designed to address the challenges of targeting diverse SIMD (Single-Instruction-Multiple-Data) hardware architectures through a hybrid offline/online approach.",
+    "title": "Vapor SIMD: Auto-vectorize once, run everywhere",
+    "conference": "CGO",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dorit Nuzman",
+        "display_name": "Dorit Nuzman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sergei Dyshel",
+        "display_name": "Sergei Dyshel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Erven Rohou",
+        "display_name": "Erven Rohou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ira Rosen",
+        "display_name": "Ira Rosen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kevin Williams 0001",
+        "display_name": "Kevin Williams",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David Yuste",
+        "display_name": "David Yuste",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Albert Cohen 0001",
+        "display_name": "Albert Cohen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ayal Zaks",
+        "display_name": "Ayal Zaks",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

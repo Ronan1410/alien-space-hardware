@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An integrated hardware/software framework that dynamically allocates both instructions and data to a top-level scratchpad memory (SPM) without modifying the original compiler or source code.",
+      "rationale": "This is a technical mechanism (Category A) describing a system-level framework for SPM management. It is rated medium because it identifies the framework's primary functional goals (dynamic allocation of both instructions and data) and its key design constraint (transparency to the compiler/source), but it does not specify the underlying mechanism or interface that enables this hardware/software coordination.",
+      "quality": "medium",
+      "revised_idea": "An integrated hardware/software framework for the dynamic allocation of both instructions and data to a top-level scratchpad memory (SPM) that maintains binary compatibility by performing allocation at runtime without requiring compiler or source code modifications."
+    },
+    {
+      "idea": "A software-based allocation methodology consisting of three phases: locality improving, locality extraction via an optimization algorithm, and runtime management of SPM contents.",
+      "rationale": "This is a technical mechanism (Category A) describing a multi-phase software methodology. It is rated medium because while it specifies a structured approach (the three phases), the description of the individual phases—particularly the 'optimization algorithm' and 'locality improving'—is too high-level to be reusable without additional implementation details.",
+      "quality": "medium",
+      "revised_idea": "A three-phase software methodology for scratchpad memory (SPM) allocation comprising application locality improvement, locality extraction using an optimization algorithm, and runtime management of SPM contents."
+    },
+    {
+      "idea": "An Address Translation Logic (ATL) hardware module designed to reduce the overhead associated with runtime scratchpad memory management.",
+      "rationale": "This is a technical mechanism (Category A) identifying a specific hardware component. It is rated medium because it names the module and its intended purpose (overhead reduction for SPM) but lacks a description of the specific architectural features or logic-level implementation that differentiates this ATL from standard address translation units.",
+      "quality": "medium",
+      "revised_idea": "A specialized Address Translation Logic (ATL) hardware module designed to minimize the performance and energy overheads of address remapping in systems utilizing runtime-managed scratchpad memory."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenS10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a combined hardware/software architecture for scratchpad memory (SPM) management, including the proposal of a specific Address Translation Logic (ATL) hardware component.",
+    "title": "A hardware/software framework for instruction and data scratchpad memory allocation",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhong-Ho Chen",
+        "display_name": "Zhong-Ho Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alvin Wen-Yu Su",
+        "display_name": "Alvin Wen-Yu Su",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

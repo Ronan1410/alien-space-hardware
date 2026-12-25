@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A topology-aware leader election mechanism for MPI collective operations that selects process leaders based on the physical locality of processes relative to specific network interfaces to optimize I/O path access.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a clear, actionable heuristic (selecting leaders based on physical locality to network interfaces) to solve a specific performance problem in MPI collective operations. It is sufficiently specific to be a reusable design principle.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical collective communication strategy that integrates NUIOA constraints by partitioning communication tasks based on the underlying cluster topology to minimize latency and throughput penalties caused by non-uniform device connectivity.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a strategy for task partitioning based on NUIOA (Non-Uniform I/O Access) constraints. While conceptually similar to the first idea in its dependence on topology, it describes a distinct architectural strategy (hierarchical task partitioning) rather than just a selection heuristic. It is highly redundant with the first idea's goal, but functionally distinct in implementation. Given the overlap in domain and objectives, this is rated as medium to reflect the dependency on the first mechanism.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical communication partitioning strategy that maps collective operation sub-tasks to cluster nodes by aligning task partitioning with NUIOA topology constraints to reduce communication latency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GoglinM11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the software-level adaptation of MPI collective operations to mitigate performance bottlenecks caused by Non-Uniform Input/Output Access (NUIOA) inherent in modern multicore hardware architectures.",
+    "title": "Dodging Non-uniform I/O Access in Hierarchical Collective Operations for Multicore Clusters",
+    "conference": "IPPS",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Brice Goglin",
+        "display_name": "Brice Goglin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stéphanie Moreaud",
+        "display_name": "Stéphanie Moreaud",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

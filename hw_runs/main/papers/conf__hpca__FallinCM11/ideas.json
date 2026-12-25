@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a novel router microarchitecture for Networks-on-Chip (NoC), focusing on hardware-level optimizations such as eliminating buffers and crossbars, and evaluating physical area and power consumption metrics.",
+  "ideas": [
+    "Permutation-based port allocation for bufferless deflection routing: A router microarchitecture design that replaces traditional crossbars with a permutation network to map packet inputs to output ports, simplifying the router structure in bufferless NoCs.",
+    "Implicit token-passing for livelock avoidance: A mechanism to ensure livelock freedom in deflection-routed networks by using token-passing to manage packet priorities, thereby removing the need for complex, hardware-expensive age-based priority tracking logic.",
+    "Flow-control-based reassembly buffer management: A method that leverages existing system cache miss status holding registers (MSHRs) as packet reassembly buffers, using end-to-end flow control to maintain correctness and prevent deadlock in the absence of network-level backpressure."
+  ]
+}

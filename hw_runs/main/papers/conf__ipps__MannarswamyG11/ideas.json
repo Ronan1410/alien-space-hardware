@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on optimizing Software Transactional Memory (STM) performance by addressing memory access granularity, which directly relates to cache pressure, memory validation overheads, and hardware-level performance constraints.",
+  "ideas": [
+    "Variable Granularity Access Tracking (VGAT) scheme for STM: A conflict detection method that dynamically adjusts the granularity of shared data access tracking (e.g., word/cache line vs. object level) based on specific application data access patterns to balance concurrency with system overhead.",
+    "Inter-procedural static analysis-driven granularity selection: A compiler-based approach that analyzes an application's shared data structures to determine optimal access tracking granularity, replacing fixed-granularity tracking to reduce false conflicts and overheads like lock aliasing."
+  ]
+}

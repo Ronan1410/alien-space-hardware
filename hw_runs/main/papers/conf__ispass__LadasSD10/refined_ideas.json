@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Disabling cache blocks that contain faulty cells when operating below the minimum reliable supply voltage (Vcc-min), which avoids performance degradation at or above Vcc-min and exploits the property that uniformly distributed random cell faults increasingly fall into already-faulty blocks as the total number of faults rises.",
+      "rationale": "This is a technical mechanism (Category A) that proposes a specific architectural response to voltage scaling-induced faults. It describes both the action (block disabling) and the underlying heuristic (probabilistic overlap of random faults).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Augmenting a block-disabled low-voltage cache with a victim cache to achieve higher and more deterministic performance when cache capacity is reduced by disabled faulty blocks.",
+      "rationale": "This is a technical mechanism (Category A) that describes an architectural enhancement (victim cache) to mitigate a specific side effect (capacity loss) of the primary mechanism. It is distinct enough from the first idea to stand as a secondary optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A probabilistic fault-distribution analysis for memory arrays with uniformly distributed random faulty cells that models how faults accumulate in already-faulty blocks and provides insight into the reliability implications of cache techniques.",
+      "rationale": "This is an analytical contribution (Category B). It provides a mathematical framework for evaluating the effectiveness of the block-disabling strategy. It is reusable and distinct from the architectural implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispass__LadasSD10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses cache memory architecture and fault tolerance for processor caches operating below their minimum reliable supply voltage (Vcc-min) under process variation.",
+    "title": "Performance-effective operation below Vcc-min",
+    "conference": "ISPASS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nikolas Ladas",
+        "display_name": "Nikolas Ladas",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yiannakis Sazeides",
+        "display_name": "Yiannakis Sazeides",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Veerle Desmet",
+        "display_name": "Veerle Desmet",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

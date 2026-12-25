@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for decomposing high-level algorithms into a sequence of tasks with granularities specifically chosen to optimize execution across a hybrid CPU-GPU architecture.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a task decomposition and granularity selection method for hybrid architectures, but lacks sufficient specificity regarding the exact criteria, metrics, or algorithmic mechanism used to choose the granularities.",
+      "quality": "medium",
+      "revised_idea": "A method for decomposing high-level algorithms into tasks with granularities chosen to optimize execution across a hybrid CPU-GPU architecture."
+    },
+    {
+      "idea": "The design of hybrid CPU/GPU kernels that enable coordinated computation across different processor types to complement existing GPU-only libraries.",
+      "rationale": "Type A (Technical Mechanism). This is a broad objective and conceptual description of hybrid kernel design rather than a concrete, reusable technical mechanism or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A static scheduling strategy that leverages a priori knowledge of the task execution sequence to perform optimizations for high performance on relatively homogeneous heterogeneous nodes.",
+      "rationale": "Type A (Technical Mechanism). The idea outlines a static scheduling strategy using a priori execution knowledge, but remains too abstract and underspecified to qualify as a strong, fully understandable mechanism.",
+      "quality": "medium",
+      "revised_idea": "A static scheduling strategy that uses a priori knowledge of task execution sequences to optimize performance on heterogeneous nodes."
+    },
+    {
+      "idea": "A dynamic task scheduling mechanism utilizing a runtime system to manage data availability and coherency, facilitating the portable execution of complex algorithms on heterogeneous hardware.",
+      "rationale": "Type A (Technical Mechanism). This describes a runtime-managed dynamic task scheduling mechanism handling data availability and coherency for portable heterogeneous execution. While high-level, it identifies a concrete architectural/runtime component.",
+      "quality": "medium",
+      "revised_idea": "A dynamic task scheduling mechanism using a runtime system to manage data availability and coherency for portable execution on heterogeneous hardware."
+    },
+    {
+      "idea": "A performance evaluation methodology using Linear Programming (LP) to calculate theoretical upper bounds for computation on heterogeneous nodes, providing a baseline for measuring actual implementation efficiency.",
+      "rationale": "Type B (Analytical Contribution). This introduces a specific analytical framework (Linear Programming) to derive theoretical upper bounds for computation on heterogeneous nodes, providing a reusable methodological contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__AgulloADFLTT11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the mapping and scheduling of a computational algorithm (QR factorization) onto a specific heterogeneous hardware architecture consisting of multicore CPUs and multiple GPU accelerators, explicitly addressing data coherency, kernel design, and hardware resource utilization.",
+    "title": "QR Factorization on a Multicore Node Enhanced with Multiple GPU Accelerators",
+    "conference": "IPPS",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Emmanuel Agullo",
+        "display_name": "Emmanuel Agullo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cédric Augonnet",
+        "display_name": "Cédric Augonnet",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mathieu Faverge",
+        "display_name": "Mathieu Faverge",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hatem Ltaief",
+        "display_name": "Hatem Ltaief",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Samuel Thibault",
+        "display_name": "Samuel Thibault",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Stanimire Tomov",
+        "display_name": "Stanimire Tomov",
+        "position": 6
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

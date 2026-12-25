@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of a kernel-assisted single-copy communication strategy (via the KNEM kernel module) to replace the traditional double-copy model in MPICH2, thereby reducing CPU overhead and data movement within shared-memory multicore nodes.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea identifies a concrete implementation mechanism—integrating the KNEM kernel module for single-copy communication in MPICH2 to replace double-copy data movement. However, it is rated medium rather than strong because it relies on an existing kernel module without explaining the internal integration details (such as protocol modifications, synchronization, or memory registration handling) needed to fully understand the technical contribution standalone.",
+      "quality": "medium",
+      "revised_idea": "A kernel-assisted single-copy communication mechanism for MPICH2 using the KNEM kernel module to replace the traditional double-copy model, reducing CPU overhead and data movement within shared-memory multicore nodes."
+    },
+    {
+      "idea": "A heuristic-based strategy for selecting between single-copy and double-copy communication models based on message size and communication patterns to optimize performance across different shared-memory host architectures.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a genuine adaptive selection mechanism for choosing between single-copy and double-copy communication. It is rated medium because the heuristic itself is underspecified—it does not explain how message sizes, communication patterns, or host architecture characteristics are used to make the selection decision.",
+      "quality": "medium",
+      "revised_idea": "A heuristic-based communication selection mechanism that chooses between single-copy and double-copy models based on message size and communication patterns to optimize performance across shared-memory host architectures."
+    },
+    {
+      "idea": "Methodology for evaluating the efficacy of hardware-based copy offload engines (specifically I/OAT) relative to kernel-assisted software approaches, providing a comparative analysis of their utility across different generations of hardware architectures.",
+      "rationale": "Contribution Type: D (Experimental Procedure). Although framed as a methodology, the statement does not introduce an identifiable or reusable evaluation technique, metric, or analytical framework. It describes a comparative evaluation study across hardware generations without specifying a novel method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MoreaudGNG10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing intra-node communication in multicore clusters by replacing traditional double-copy software models with kernel-assisted single-copy strategies, directly addressing the impact of hardware architecture (shared-memory hosts and I/OAT offload) on system performance.",
+    "title": "Optimizing MPI communication within large multicore nodes with kernel assistance",
+    "conference": "IPPS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Stéphanie Moreaud",
+        "display_name": "Stéphanie Moreaud",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Brice Goglin",
+        "display_name": "Brice Goglin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Raymond Namyst",
+        "display_name": "Raymond Namyst",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David Goodell",
+        "display_name": "David Goodell",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

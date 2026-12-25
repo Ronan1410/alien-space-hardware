@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An uncoordinated checkpointing protocol for send-deterministic MPI applications that logs only a subset of application messages, reducing memory and storage overhead compared to full message logging.",
+      "rationale": "This is a Technical Mechanism. It describes a specific protocol modification (selective logging) targeted at a specific class of applications (send-deterministic) to achieve a concrete optimization (reduced overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A partial process rollback mechanism for uncoordinated checkpointing that eliminates the 'domino effect' by allowing recovery without requiring a systematic restart of all processes in the MPI system.",
+      "rationale": "This is a Technical Mechanism. It defines a specific recovery method (partial process rollback) to solve a well-known problem in distributed systems (the domino effect) within the context of uncoordinated checkpointing.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GuermoucheRBSC11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses fault tolerance mechanisms for MPI applications in high-performance computing, specifically targeting the limitations of I/O resources and message logging overheads which directly relate to the efficiency and reliability of large-scale HPC hardware infrastructure.",
+    "title": "Uncoordinated Checkpointing Without Domino Effect for Send-Deterministic MPI Applications",
+    "conference": "IPPS",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Amina Guermouche",
+        "display_name": "Amina Guermouche",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Thomas Ropars",
+        "display_name": "Thomas Ropars",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Elisabeth Brunet",
+        "display_name": "Elisabeth Brunet",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Marc Snir",
+        "display_name": "Marc Snir",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Franck Cappello",
+        "display_name": "Franck Cappello",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

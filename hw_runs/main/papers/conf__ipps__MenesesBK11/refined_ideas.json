@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of a causal message logging protocol as an alternative to pessimistic message logging to reduce latency overhead in collective communication operations within large-scale HPC systems.",
+      "rationale": "Category A (Technical Mechanism). This identifies a specific protocol-level switch to address latency. While it describes the 'what' and 'why', it is a strong, reusable technical approach for fault-tolerant HPC communication design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A message logging mechanism that reduces message volume by aggregating logs across multiple threads sharing a single processor, optimizing communication overhead for multi-threaded HPC workloads.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, actionable optimization (log aggregation at the thread-to-processor boundary). It is distinct from the general protocol choice in the first idea and describes a clear structural improvement.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault tolerance framework for high-processor-count clusters that facilitates partial processor rollback rather than full-system recovery by using causal message logging to reconstruct local states after individual processor failures.",
+      "rationale": "Category A (Technical Mechanism). This overlaps significantly with the first idea. The first idea proposes causal message logging as the mechanism; this idea proposes the specific recovery policy (partial rollback) enabled by that mechanism. As it is highly redundant with the underlying premise of Idea 1 regarding the use of causal logging, it is rated as weak to avoid splitting one contribution into fragmented components.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MenesesBK11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses fault tolerance mechanisms for large-scale HPC systems, specifically focusing on the interaction between message logging protocols and system performance (latency and recovery) in processor clusters, which is a critical concern in supercomputing hardware architecture.",
+    "title": "Evaluation of Simple Causal Message Logging for Large-Scale Fault Tolerant HPC Systems",
+    "conference": "IPPS",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Esteban Meneses",
+        "display_name": "Esteban Meneses",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Greg Bronevetsky",
+        "display_name": "Greg Bronevetsky",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Laxmikant V. Kalé",
+        "display_name": "Laxmikant V. Kalé",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid programming model that integrates the Message Passing Interface (MPI) with SMPSs (SMP superscalar), a task-based shared-memory model, to facilitate the overlap of communication and computation.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Medium. The idea identifies a specific hybrid programming model combining MPI and SMPSs for communication-computation overlap, but lacks the specific architectural or runtime mechanisms detailing *how* this integration is achieved.",
+      "quality": "medium",
+      "revised_idea": "A hybrid programming model integrating the Message Passing Interface (MPI) with SMPSs (SMP superscalar) to overlap communication and computation by mapping tasks to shared-memory nodes alongside asynchronous message passing."
+    },
+    {
+      "idea": "Runtime-level mechanisms within task-based environments to coordinate task scheduling with asynchronous MPI primitives, ensuring efficient interoperation between node-local computation and inter-node message passing.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Medium. It describes a runtime-level coordination mechanism, which is a technical approach, but remains abstract regarding the specific scheduling policies or protocol interactions used to coordinate tasks and asynchronous MPI primitives.",
+      "quality": "medium",
+      "revised_idea": "Runtime-level coordination mechanisms within task-based environments that synchronize task scheduling dependencies with asynchronous MPI primitives to manage node-local computation and inter-node message passing."
+    },
+    {
+      "idea": "A methodology for using task-level asynchrony to mitigate the performance impact of hardware and system-level constraints, specifically network bandwidth limitations and operating system noise (jitter) in large-scale parallel systems.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Weak. This describes a high-level strategy and objective (mitigating network limits and OS jitter using task-level asynchrony) rather than a concrete, reusable technical mechanism or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__MarjanovicLAV10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses communication overhead, network bandwidth sensitivity, and operating system noise in high-end computing systems by optimizing the interaction between parallel programming models and the underlying hardware interconnects and processors.",
+    "title": "Overlapping communication and computation by using a hybrid MPI/SMPSs approach",
+    "conference": "ICS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vladimir Marjanovic",
+        "display_name": "Vladimir Marjanovic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jesús Labarta",
+        "display_name": "Jesús Labarta",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eduard Ayguadé",
+        "display_name": "Eduard Ayguadé",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

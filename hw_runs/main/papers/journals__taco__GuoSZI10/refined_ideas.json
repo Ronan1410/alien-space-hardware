@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A shared cache management framework for chip multiprocessors (CMPs) that enforces performance Quality of Service (QoS) by assigning specific performance targets to individual workloads and employing admission control policies to accept jobs only when their QoS targets can be guaranteed.",
+      "rationale": "This describes a high-level architectural framework and policy-based control mechanism. It is a technical mechanism (Type A) that defines a clear, reusable methodology for cache management.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A microarchitectural cache management technique ('resource stealing') that detects excess cache capacity allocated to a workload beyond what is required to satisfy its QoS target and reallocates that excess capacity to other co-running workloads to reduce resource fragmentation and maximize overall throughput.",
+      "rationale": "This is a concrete technical mechanism (Type A) that specifies how the framework manages resources dynamically. It provides sufficient detail to be understood as a distinct architectural optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive control mechanism that dynamically enables or disables shared cache resource stealing based on real-time assessment of whether co-running workloads can effectively benefit from additional cache capacity.",
+      "rationale": "This is a refinement of the 'resource stealing' mechanism. Since the core logic is already covered by the previous strong idea (which implicitly requires an assessment of excess capacity), this is largely redundant and acts as a minor policy improvement rather than an independent technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__GuoSZI10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes microarchitectural techniques and management frameworks specifically designed for shared cache resource allocation and QoS enforcement in chip multiprocessor (CMP) architectures.",
+    "title": "Quality of service shared cache management in chip multiprocessor architecture",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Fei Guo",
+        "display_name": "Fei Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yan Solihin",
+        "display_name": "Yan Solihin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Li Zhao 0002",
+        "display_name": "Li Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ravi R. Iyer 0001",
+        "display_name": "Ravi R. Iyer",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

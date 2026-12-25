@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneous multicore architecture that enables dynamic virtualization of idle, compute-centric acceleration cores into supplementary last-level cache capacity to improve sequential program performance.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific architectural technique (dynamic virtualization of idle acceleration cores into last-level cache). It is identifiable, understandable on its own, and distinct enough to serve as a reusable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reconfigurable hardware resource allocation mechanism that allows idle acceleration cores to function as data prefetchers, last-level cache, or a hybrid of both depending on workload requirements.",
+      "rationale": "Classified as A (Technical Mechanism). This idea overlaps significantly with the first idea regarding the reuse of idle acceleration cores, but introduces distinct operational modes (data prefetcher, cache, or hybrid). It is sufficiently specific as a hardware resource allocation mechanism.",
+      "quality": "medium",
+      "revised_idea": "A reconfigurable hardware resource allocation mechanism that allows idle acceleration cores to function as data prefetchers, last-level cache, or a hybrid of both depending on workload requirements."
+    },
+    {
+      "idea": "An adaptive configuration controller that monitors the effectiveness of cache-mode utilization and dynamically toggles the operating state of acceleration cores between hybrid and prefetch-only modes to optimize memory performance.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a control mechanism (an adaptive configuration controller) that manages the operating states based on monitoring. While related to the previous hardware mechanisms, it represents a distinct control-loop contribution for dynamic mode switching.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WooFKL10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to heterogeneous multicore processors involving the dynamic reconfiguration of hardware resources (acceleration cores) into memory structures (cache/prefetcher).",
+    "title": "Chameleon: Virtualizing idle acceleration cores of a heterogeneous multicore processor for caching and prefetching",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dong Hyuk Woo",
+        "display_name": "Dong Hyuk Woo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joshua B. Fryman",
+        "display_name": "Joshua B. Fryman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Allan D. Knies",
+        "display_name": "Allan D. Knies",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hsien-Hsin S. Lee",
+        "display_name": "Hsien-Hsin S. Lee",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

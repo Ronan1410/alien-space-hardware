@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Variable Granularity Access Tracking (VGAT) scheme for STM: A conflict detection method that dynamically adjusts the granularity of shared data access tracking (e.g., word/cache line vs. object level) based on specific application data access patterns to balance concurrency with system overhead.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architectural/algorithmic approach (dynamic granularity adjustment for conflict detection) and clearly states the mechanism's purpose and the trade-off it manages.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Inter-procedural static analysis-driven granularity selection: A compiler-based approach that analyzes an application's shared data structures to determine optimal access tracking granularity, replacing fixed-granularity tracking to reduce false conflicts and overheads like lock aliasing.",
+      "rationale": "This is a medium-rated contribution. While it describes a technical mechanism (compiler-based selection), it describes an alternative approach to the same problem posed by the first idea (VGAT). If the system uses both, they are complementary; if they are presented as alternative solutions to the same conflict-tracking problem, this is redundant. Given the ambiguity of whether this is a static policy or a driver for the VGAT mechanism, it is classified as medium due to potential overlap/redundancy with the dynamic scheme.",
+      "quality": "medium",
+      "revised_idea": "Inter-procedural static analysis for granularity selection: A compiler-based optimization that statically determines optimal access tracking granularity for shared data structures, reducing false conflicts and lock aliasing overheads in STM systems."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MannarswamyG11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing Software Transactional Memory (STM) performance by addressing memory access granularity, which directly relates to cache pressure, memory validation overheads, and hardware-level performance constraints.",
+    "title": "Variable Granularity Access Tracking Scheme for Improving the Performance of Software Transactional Memory",
+    "conference": "IPPS",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sandya Mannarswamy",
+        "display_name": "Sandya Mannarswamy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:R. Govindarajan",
+        "display_name": "R. Govindarajan",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

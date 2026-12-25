@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A thread-delaying energy-reduction mechanism for multicore processors that identifies critical threads, executing the core running the critical thread at maximum frequency while using Dynamic Voltage and Frequency Scaling (DVFS) to scale down the frequency and voltage of cores executing non-critical threads.",
+      "rationale": "This represents a Technical Mechanism. It clearly describes a concrete architectural technique for multicore processors: running critical-thread cores at peak frequency while applying per-core DVFS to non-critical cores to exploit slack for energy savings. The mechanism is self-contained and distinct from broad topics.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A thread-balancing mechanism for Simultaneous Multithreaded (SMT) cores that prioritizes critical threads within the instruction issue queue to enhance execution performance, or modulates thread prioritization to reduce energy consumption when performance gains are unachievable.",
+      "rationale": "This represents a Technical Mechanism. It describes a specific instruction issue queue scheduling mechanism inside SMT cores that dynamically adjusts thread priority based on criticality and performance feasibility. It targets single-core SMT resource allocation, making it distinct and non-redundant with the multicore DVFS mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RakvicCGMCG10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents microarchitectural dynamic voltage and frequency scaling (DVFS) and SMT instruction issue queue priority mechanisms for thread management in multicore and SMT processors.",
+    "title": "Thread-management techniques to maximize efficiency in multicore and simultaneous multithreaded microprocessors",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ryan N. Rakvic",
+        "display_name": "Ryan N. Rakvic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qiong Cai",
+        "display_name": "Qiong Cai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:José González 0002",
+        "display_name": "José González",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Grigorios Magklis",
+        "display_name": "Grigorios Magklis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pedro Chaparro",
+        "display_name": "Pedro Chaparro",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

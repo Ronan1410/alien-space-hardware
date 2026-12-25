@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid coherence protocol that employs token-counting rules to allow opportunistic direct requests on unordered interconnects, aiming to combine the low latency of direct communication with the scalability of directory protocols.",
+      "rationale": "Type A (Technical Mechanism). This idea clearly describes an architectural mechanism combining token-counting coherence rules with direct requests over unordered interconnects to achieve both low latency and scalability. It is specific, actionable, and represents a distinct protocol-level contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Token tenure, a mechanism that ensures broadcast-free forward progress in token-counting coherence protocols by utilizing the directory's per-block point of ordering in conjunction with either requester timeouts or explicit race notification messages.",
+      "rationale": "Type A (Technical Mechanism). This idea outlines a specific microarchitectural mechanism ('Token tenure') to guarantee forward progress without broadcasts, detailing the components used (directory point of ordering, timeouts, or race notifications). It is well-specified and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for enhancing the scalability of directory-based coherence when using inexact sharer encodings by limiting request acknowledgment requirements to only those processors that currently hold tokens.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific optimization for directory coherence with inexact sharer encodings by scoping acknowledgment requirements to token holders. It is technically distinct from the other two ideas, targeting a different aspect of coherence optimization.",
+      "quality": "strong",
+      "revised_idea": null,
+      "idea_as_returned": "A method for enhancing the scalability of directory-based coherence when using inexact sharer encodings by handling request acknowledgment requirements selectively based on token holdings."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RaghavanBM10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on cache coherence protocols, interconnect communication, and directory-based memory management, which are fundamental aspects of computer architecture.",
+    "title": "Token tenure and PATCH: A predictive/adaptive token-counting hybrid",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Arun Raghavan",
+        "display_name": "Arun Raghavan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Colin Blundell",
+        "display_name": "Colin Blundell",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Milo M. K. Martin",
+        "display_name": "Milo M. K. Martin",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

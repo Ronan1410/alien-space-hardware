@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a hardware implementation (P-AC) of the Aho-Corasick string-matching algorithm on FPGA devices, utilizing look-up tables, dual-port memories, and control logic duplication.",
+  "ideas": [
+    "A pipelined hardware implementation of the Aho-Corasick string-matching algorithm (P-AC) that reduces the deterministic finite automaton state graph to a character trie containing only forward edges.",
+    "An implementation technique using look-up tables mapped to FPGA memory structures to achieve low memory cost per character for large signature sets.",
+    "A throughput-doubling mechanism that duplicates the control logic of the string-matching hardware to concurrently process two data streams using FPGA dual-port memories.",
+    "A memory-based update scheme that allows incremental modifications to the signature set by updating look-up tables without requiring reconfiguration of the underlying FPGA circuitry."
+  ]
+}

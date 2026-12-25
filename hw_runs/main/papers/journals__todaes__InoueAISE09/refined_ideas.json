@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for dynamic security-domain scaling on symmetric multiprocessors (SMPs) that adjusts the number of physical processors allocated to a specific security domain based on application load requirements.",
+      "rationale": "This describes a technical mechanism (A) for resource management in SMPs. It identifies a specific problem (domain scaling) and a clear trigger for the action (application load requirements). It is a coherent contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A self-transition management system that enables processors to move between security domains without the need for virtualization software.",
+      "rationale": "This is a technical mechanism (A). It defines a specific functional capability (self-transition) and provides a non-trivial constraint (no virtualization). It is distinct from the scaling mechanism in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified virtual address mapping scheme designed to facilitate the dynamic reallocation of processors across security domains without requiring a virtualization layer.",
+      "rationale": "This is a technical mechanism (A). It specifies the architectural component (virtual address mapping) used to enable the movement defined in the second idea. While related, it provides the underlying architectural support mechanism required for the transition system.",
+      "quality": "medium",
+      "revised_idea": "A unified virtual address mapping scheme that enables processor reallocation across security domains by decoupling address space management from the virtualization layer."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__InoueAISE09",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the dynamic allocation of physical processor resources in an ARM-based symmetric multiprocessor (SMP) system to manage security domains, explicitly connecting operating system mechanisms to hardware resource utilization and performance.",
+    "title": "Dynamic security domain scaling on embedded symmetric multiprocessors",
+    "conference": "TODAES",
+    "venue_year": 2009,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hiroaki Inoue",
+        "display_name": "Hiroaki Inoue",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tsuyoshi Abe",
+        "display_name": "Tsuyoshi Abe",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kazuhisa Ishizaka",
+        "display_name": "Kazuhisa Ishizaka",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Junji Sakai",
+        "display_name": "Junji Sakai",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Masato Edahiro",
+        "display_name": "Masato Edahiro",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A many-core architecture and protocol that utilizes idle cores to execute implicit fine-grain speculative threads, supplementing existing coarse-grain explicit parallelism. This mechanism allows for increased performance within individual threads without requiring the programmer to manually partition work into finer, synchronized tasks.",
+      "rationale": "Technical Mechanism: This represents a strong contribution by defining a specific architectural approach (using idle cores for implicit fine-grain speculation) and a protocol to integrate it with existing parallelism, clearly stating the technical method and the resulting benefit.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic mechanism for determining the optimal allocation between explicit (user-defined) and implicit (speculative) threads to manage the trade-offs of parallel execution as input dataset sizes vary.",
+      "rationale": "Technical Mechanism: While this describes a specific resource management contribution, it is underspecified because it does not explain the underlying algorithm, heuristic, or control logic used to perform the dynamic allocation.",
+      "quality": "medium",
+      "revised_idea": "A dynamic resource management mechanism that adjusts the allocation between explicit (user-defined) and implicit (speculative) threads based on input dataset sizes to optimize the trade-offs of parallel execution."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__IoannouC11",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new many-core architecture and a hardware/software protocol to implement implicit speculative parallelism, directly addressing processor architecture and thread execution.",
+    "title": "Complementing user-level coarse-grain parallelism with implicit speculative parallelism",
+    "conference": "MICRO",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nikolas Ioannou",
+        "display_name": "Nikolas Ioannou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marcelo Cintra",
+        "display_name": "Marcelo Cintra",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "Intercache-Level Hybrid Cache Architecture (LHCA): A cache hierarchy organization where distinct levels of the cache are implemented using different memory technologies (e.g., SRAM, EDRAM, MRAM, or PRAM) to optimize for power-performance characteristics.",
+      "rationale": "This is a broad architectural concept rather than a specific technical mechanism. It defines a design space (a research topic) rather than a contribution that specifies how the cache is built or managed. Classified as A (Technical Mechanism) but weak due to lack of specificity.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Intracache-Level (Region-based) Hybrid Cache Architecture (RHCA): A design pattern where a single level of cache is partitioned into multiple regions, each utilizing a different memory technology (e.g., fast-slow regions or read-write specific regions) to manage performance and data placement.",
+      "rationale": "Like LHCA, this is a conceptual framework/design pattern. While it describes an architectural goal, it lacks the technical details of the partitioning mechanism, circuitry, or logic required to implement it. Classified as A, but weak as it is an objective rather than a mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "3D Stacked Hybrid Cache (3DHCA): A cache architecture that utilizes 3D integration to stack layers of high-density memory technologies, allowing for increased capacity and performance within a fixed chip footprint compared to traditional 2D SRAM-only caches.",
+      "rationale": "This is a statement of an architectural goal or motivation enabled by 3D integration. It describes an outcome rather than a specific hardware mechanism or innovation in 3D integration methodology. Classified as A, but weak due to being a general research area.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-supported Intracache Data Movement: Mechanisms integrated within the cache controller to manage data placement and migration between different memory technology regions within a hybrid cache hierarchy to optimize for access latency and power consumption.",
+      "rationale": "This is the most concrete idea, as it identifies the need for a controller-level mechanism. It is currently medium because it specifies the 'what' (data movement) but lacks the 'how' (the specific migration logic, policy, or hardware structure).",
+      "quality": "medium",
+      "revised_idea": "A cache controller hardware mechanism for hybrid caches that executes autonomous data migration between cache regions composed of different memory technologies, triggered by access latency and power-consumption metrics."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WuLZSRX10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on computer architecture, specifically memory hierarchy design, integration of disparate memory technologies (EDRAM, MRAM, PRAM), and 3D stacking techniques.",
+    "title": "Design exploration of hybrid caches with disparate memory technologies",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaoxia Wu",
+        "display_name": "Xiaoxia Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jian Li 0059",
+        "display_name": "Jian Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lixin Zhang 0002",
+        "display_name": "Lixin Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:William Evan Speight",
+        "display_name": "William Evan Speight",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ramakrishnan Rajamony",
+        "display_name": "Ramakrishnan Rajamony",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

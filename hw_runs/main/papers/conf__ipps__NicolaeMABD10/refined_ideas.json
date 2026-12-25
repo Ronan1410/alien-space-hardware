@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Integration of a versioned, concurrency-optimized data storage layer into the Hadoop Map-Reduce framework to replace HDFS, specifically addressing throughput limitations in high-concurrency data access scenarios.",
+      "rationale": "This idea describes a research objective and a system-level integration task rather than a standalone technical mechanism. It is also redundant with the second idea, which provides more specific information about the features of the storage layer.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation of a distributed data management service (BlobSeer) that provides built-in versioning and support for concurrent append operations to improve the performance and functional extensibility of Map-Reduce applications.",
+      "rationale": "This idea identifies a technical mechanism (a specific data management architecture) and its core features (versioning and concurrent appends). However, it is rated medium because it does not explain the underlying technical approach or logic that enables these features, such as how the metadata is managed or how locks are avoided.",
+      "quality": "medium",
+      "revised_idea": "A distributed data management architecture (BlobSeer) that utilizes a versioned storage layer and support for concurrent append operations to optimize data access throughput and functional extensibility in Map-Reduce frameworks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__NicolaeMABD10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses data storage and concurrency bottlenecks in distributed computing systems (Hadoop), which are fundamentally tied to the efficiency of underlying network and storage I/O architectures.",
+    "title": "BlobSeer: Bringing high throughput under heavy concurrency to Hadoop Map-Reduce applications",
+    "conference": "IPPS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bogdan Nicolae",
+        "display_name": "Bogdan Nicolae",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Diana Moise",
+        "display_name": "Diana Moise",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gabriel Antoniu",
+        "display_name": "Gabriel Antoniu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luc Bougé",
+        "display_name": "Luc Bougé",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Matthieu Dorier",
+        "display_name": "Matthieu Dorier",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Implicit hint encoding via register allocation: A method for conveying compiler-derived program knowledge to a processor by partitioning register sets into disjoint groups, where each group represents a specific hint value, thereby enabling the communication of information without requiring new ISA instructions.",
+      "rationale": "TECHNICAL MECHANISM. This is a specific, self-contained compiler-architecture mechanism: the register set is partitioned into disjoint groups mapped to hint values so that the register allocator implicitly encodes compiler-derived hints in register specifiers without ISA extensions.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Binary-compatible hint embedding: A technique that enables the integration of processor hint bits into existing binary programs by manipulating register assignments during the compilation process, preserving binary compatibility while allowing the processor to perform specialized optimizations.",
+      "rationale": "TECHNICAL MECHANISM (redundant). This describes the same underlying mechanism as the first idea—encoding processor hints via compiler register assignment without changing the ISA—while being less specific ('manipulating register assignments' vs. partitioning register sets into disjoint groups). Marked weak due to substantial overlap with the more informative first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__VandierendonckB10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a compiler-based technique to embed hint information into register allocation, which directly impacts how processors receive and utilize compiler-level knowledge without requiring modifications to the instruction set architecture (ISA).",
+    "title": "Implicit hints: Embedding hint bits in programs without ISA changes",
+    "conference": "ICCD",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hans Vandierendonck",
+        "display_name": "Hans Vandierendonck",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Koen De Bosschere",
+        "display_name": "Koen De Bosschere",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

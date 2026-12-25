@@ -1,0 +1,12 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on the microarchitectural design of a branch predictor, specifically addressing hardware implementation costs (silicon footprint and energy), memory component selection (single-port memory and banking), and the addition of specialized hardware side predictors.",
+  "ideas": [
+    "Reducing predictor table access frequency by omitting the redundant second read of tables during the retirement phase for correct predictions and eliminating silent updates.",
+    "Implementing branch predictor tables as bank-interleaved structures using single-port memory components to reduce silicon footprint and energy consumption.",
+    "An 'Immediate Update Mimicker' side predictor that tracks in-flight branches that have been executed but not yet retired to provide real-time prediction corrections.",
+    "A loop predictor side mechanism designed to augment main branch predictors by identifying and predicting loops with constant iteration counts.",
+    "A Statistical Corrector Predictor that tracks and predicts branches exhibiting statistical correlation rather than strong individual bias.",
+    "A Local Statistical Corrector (LSC) that improves branch prediction accuracy by integrating local history into the statistical corrector mechanism."
+  ]
+}

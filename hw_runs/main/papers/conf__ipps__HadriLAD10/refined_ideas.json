@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of a fully asynchronous QR factorization method for shared-memory multicore architectures that transitions from sequential to parallel panel processing.",
+      "rationale": "Technical mechanism; however, this idea substantially overlaps with the second idea, as both describe the same shift to asynchronous, parallel-panel QR factorization on multicore hardware. Because the second idea is more informative (specifying CAQR, the tile-based asynchronous model, and the target matrix shapes), this candidate is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptation of Communication-Avoiding QR (CAQR) algorithms—originally designed for distributed-memory systems—into a tile-based asynchronous execution model to optimize hardware utilization for tall, skinny, or small square matrices.",
+      "rationale": "Technical mechanism. It identifies a genuine algorithmic adaptation—bringing CAQR into a tile-based asynchronous execution model for tall, skinny, and small square matrices—which is more specific than a broad research topic. However, it is rated medium because the actual mechanism of the adaptation (such as how CAQR's parallel panel reductions and dependencies are decomposed and scheduled as asynchronous tile tasks) is underspecified without the paper.",
+      "quality": "medium",
+      "revised_idea": "Adaptation of Communication-Avoiding QR (CAQR) algorithms—originally designed for distributed-memory systems—into a tile-based asynchronous execution model to optimize hardware utilization for tall, skinny, or small square matrices."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HadriLAD10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on task scheduling and algorithmic optimization (parallelizing panel factorization) specifically to improve the performance of dense linear algebra on shared-memory multicore hardware architectures.",
+    "title": "Tile QR factorization with parallel panel processing for multicore architectures",
+    "conference": "IPPS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bilel Hadri",
+        "display_name": "Bilel Hadri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hatem Ltaief",
+        "display_name": "Hatem Ltaief",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Emmanuel Agullo",
+        "display_name": "Emmanuel Agullo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A cell-flipping technique for SRAM cells that periodically inverts stored data to maintain a signal probability near 50%, balancing the NBTI-induced stress between the two load PMOS transistors to preserve the Static Noise Margin (SNM).",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear, concrete circuit reliability technique (periodic data inversion to balance NBTI stress and preserve SNM). It is specific, identifiable, and understandable on its own without being overly broad or merely an experimental setup.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A non-stalling implementation of SRAM cell flipping that employs a short flipping period to mitigate threshold voltage degradation effectively while ensuring that memory operations (such as those in a register file) are not interrupted or delayed during the state inversion process.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Although closely related to the first idea, this specifies a distinct implementation property—a non-stalling mechanism utilizing a short flipping period to prevent performance penalties in structures like register files. However, it significantly overlaps with the core cell-flipping concept established in the first idea, making it largely redundant in terms of the underlying reliability mechanism while adding microarchitectural constraint details. Rated medium due to redundancy with the primary mechanism.",
+      "quality": "medium",
+      "revised_idea": "A non-stalling implementation of SRAM cell flipping using a short flipping period to mitigate threshold voltage degradation without interrupting memory operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isqed__KunitakeSY10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a circuit-level 'cell-flipping' technique to mitigate NBTI-induced threshold voltage degradation in SRAM cells and register files, directly addressing semiconductor reliability and memory architecture.",
+    "title": "Signal probability control for relieving NBTI in SRAM cells",
+    "conference": "ISQED",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuji Kunitake",
+        "display_name": "Yuji Kunitake",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Toshinori Sato 0001",
+        "display_name": "Toshinori Sato",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hiroto Yasuura",
+        "display_name": "Hiroto Yasuura",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

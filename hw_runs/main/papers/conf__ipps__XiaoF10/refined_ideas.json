@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU kernel execution performance model that partitions execution time into kernel launch, GPU computation, and inter-block synchronization phases.",
+      "rationale": "This idea falls under category B (Analytical Contribution) as it outlines a specific framework for modeling GPU kernel execution time by partitioning it into distinct phases. However, it is missing the underlying mathematical formulation or modeling equations to be considered a fully realized analytical contribution. It is moderately specific and understandable, making it a medium candidate.",
+      "quality": "medium",
+      "revised_idea": "A GPU kernel execution performance analytical model that decomposes execution time into kernel launch overhead, GPU computation duration, and inter-block synchronization phases to quantify bottleneck distributions."
+    },
+    {
+      "idea": "GPU-native simple, tree-based, and lock-free synchronization approaches designed to handle inter-block barrier synchronization entirely on the graphics processor without CPU intervention.",
+      "rationale": "This idea represents a genuine technical mechanism (Category A), detailing GPU-native, lock-free, and tree-based synchronization methods designed to bypass CPU intervention for inter-block barriers. While it abstracts some specific implementation parameters, it clearly identifies the architectural approach and design goal, satisfying the criteria for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__XiaoF10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses GPU execution architecture, specifically focusing on overcoming hardware performance bottlenecks related to inter-block communication and barrier synchronization in general-purpose GPU (GPGPU) computing.",
+    "title": "Inter-block GPU communication via fast barrier synchronization",
+    "conference": "IPPS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shucai Xiao",
+        "display_name": "Shucai Xiao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wu-chun Feng",
+        "display_name": "Wu-chun Feng",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

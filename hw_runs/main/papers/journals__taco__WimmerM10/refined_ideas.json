@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated runtime memory layout optimization technique (object and array fusing) that colocates referenced and referencing objects on the heap so that field loads can be replaced by address arithmetic.",
+      "rationale": "Category A (Technical Mechanism). This is a concrete optimization technique that describes a specific transformation (fusing) and a clear mechanism for improvement (replacing pointer chasing with address arithmetic).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime check mechanism utilizing the just-in-time compiler to guarantee object colocation preconditions—specifically that objects are allocated simultaneously and their referencing fields are not overwritten—avoiding interprocedural data flow analysis.",
+      "rationale": "Category A (Technical Mechanism). This provides a specific method for maintaining the integrity of the colocation optimization via the JIT, providing a necessary support mechanism for the system described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A garbage collector extension that preserves object colocation groups during memory management by copying entire groups of colocated objects as a single unit.",
+      "rationale": "Category A (Technical Mechanism). This is a distinct technical requirement for the system to remain functional; it describes a specific policy for a memory management subsystem (the GC) to respect the layout optimizations.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WimmerM10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a runtime memory layout optimization (object and array fusing) implemented within a managed virtual machine's just-in-time compiler and garbage collector, directly intersecting with memory architecture performance and data placement.",
+    "title": "Automatic feedback-directed object fusing",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Christian Wimmer",
+        "display_name": "Christian Wimmer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hanspeter Mössenböck",
+        "display_name": "Hanspeter Mössenböck",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

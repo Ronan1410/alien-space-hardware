@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Permutation-based port allocation for bufferless deflection routing: A router microarchitecture design that replaces traditional crossbars with a permutation network to map packet inputs to output ports, simplifying the router structure in bufferless NoCs.",
+      "rationale": "This is a technical mechanism (Category A) that proposes a specific architectural change (replacing crossbars with a permutation network) to achieve a clear objective (simplifying bufferless NoC router microarchitecture). It is specific, actionable, and conceptually complete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implicit token-passing for livelock avoidance: A mechanism to ensure livelock freedom in deflection-routed networks by using token-passing to manage packet priorities, thereby removing the need for complex, hardware-expensive age-based priority tracking logic.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific architectural problem (livelock in deflection routing) and proposes a concrete alternative mechanism (implicit token-passing) to replace existing hardware-heavy solutions (age-based tracking).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Flow-control-based reassembly buffer management: A method that leverages existing system cache miss status holding registers (MSHRs) as packet reassembly buffers, using end-to-end flow control to maintain correctness and prevent deadlock in the absence of network-level backpressure.",
+      "rationale": "This is a technical mechanism (Category A). It describes a resource-reuse technique (MSHRs as reassembly buffers) and defines the necessary control logic (end-to-end flow control) to ensure system correctness. It is a distinct, non-redundant architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__FallinCM11",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel router microarchitecture for Networks-on-Chip (NoC), focusing on hardware-level optimizations such as eliminating buffers and crossbars, and evaluating physical area and power consumption metrics.",
+    "title": "CHIPPER: A low-complexity bufferless deflection router",
+    "conference": "HPCA",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chris Fallin",
+        "display_name": "Chris Fallin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chris Craik",
+        "display_name": "Chris Craik",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

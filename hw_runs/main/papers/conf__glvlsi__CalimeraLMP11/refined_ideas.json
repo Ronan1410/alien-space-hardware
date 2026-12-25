@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache-buffering mechanism that offloads frequent memory accesses to a small, secondary buffer to protect high-frequency lines in the main cache from Negative Bias Temperature Instability (NBTI) aging. By shifting the workload of critical lines to the buffer, the main cache can remain in low-power states (such as voltage scaling or power gating) more frequently, thereby extending its operational lifetime.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea clearly describes a specific architectural mechanism (a secondary cache buffer for offloading frequent accesses) to mitigate NBTI aging and enable frequent low-power states for the main cache. It is specific, actionable, and stands as a complete technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synergistic approach to hardware reliability and energy efficiency where a secondary cache buffer serves both as a wear-leveling mechanism for the main cache and as an energy-efficient access point for hot memory lines, reducing the total energy consumption of the memory subsystem by minimizing reliance on the larger, more power-intensive primary cache.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea is essentially a restatement and re-framing of the exact same underlying mechanism presented in the first idea, combining wear-leveling and energy efficiency aspects of the secondary cache buffer. Due to the redundancy check rule, when two ideas substantially overlap describing the same underlying mechanism, the more informative or primary one is retained and the overlapping candidate is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__CalimeraLMP11",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural modification to cache memory (a buffering scheme) to mitigate Negative Bias Temperature Instability (NBTI) through power management, which is a core concern in VLSI and hardware reliability.",
+    "title": "Buffering of frequent accesses for reduced cache aging",
+    "conference": "GLVLSI",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Andrea Calimera",
+        "display_name": "Andrea Calimera",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mirko Loghi",
+        "display_name": "Mirko Loghi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Enrico Macii",
+        "display_name": "Enrico Macii",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Massimo Poncino",
+        "display_name": "Massimo Poncino",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

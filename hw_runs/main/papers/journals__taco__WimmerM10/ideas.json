@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a runtime memory layout optimization (object and array fusing) implemented within a managed virtual machine's just-in-time compiler and garbage collector, directly intersecting with memory architecture performance and data placement.",
+  "ideas": [
+    "An automated runtime memory layout optimization technique (object and array fusing) that colocates referenced and referencing objects on the heap so that field loads can be replaced by address arithmetic.",
+    "A runtime check mechanism utilizing the just-in-time compiler to guarantee object colocation preconditions—specifically that objects are allocated simultaneously and their referencing fields are not overwritten—avoiding interprocedural data flow analysis.",
+    "A garbage collector extension that preserves object colocation groups during memory management by copying entire groups of colocated objects as a single unit."
+  ]
+}

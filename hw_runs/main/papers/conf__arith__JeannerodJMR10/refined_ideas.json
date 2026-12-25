@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A specialized floating-point squaring algorithm using integer arithmetic that exploits the specific mathematical properties of squaring to achieve lower latency than general multiplication while guaranteeing correct rounding across all rounding modes.",
+      "rationale": "This describes a concrete technical mechanism (A) for arithmetic optimization. It specifies the transformation (FP to integer arithmetic), the rationale (properties of squaring), and a critical constraint (correct rounding), making it a well-defined, reusable research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parameterized approach for floating-point format squaring designed to expose high instruction-level parallelism (ILP) and implemented efficiently for VLIW integer processor architectures such as the ST231.",
+      "rationale": "This idea describes a implementation-specific optimization (A). While it relates to the same problem as the first idea, it provides a distinct technical approach (exposing ILP for VLIW architectures). It is classified as medium because the 'parameterized approach' is mentioned but remains abstract; however, it remains a distinct technical contribution from the core algorithm.",
+      "quality": "medium",
+      "revised_idea": "A VLIW-oriented implementation strategy for floating-point squaring that decomposes the operation to maximize instruction-level parallelism (ILP) on integer-based architectures like the ST231."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__JeannerodJMR10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents integer arithmetic algorithms for computing IEEE floating-point squares with correct rounding, specifically optimized for instruction-level parallelism and implemented on a target VLIW integer processor (ST231).",
+    "title": "How to Square Floats Accurately and Efficiently on the ST231 Integer Processor",
+    "conference": "ARITH",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Claude-Pierre Jeannerod",
+        "display_name": "Claude-Pierre Jeannerod",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jingyan Jourdan-Lu",
+        "display_name": "Jingyan Jourdan-Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christophe Monat",
+        "display_name": "Christophe Monat",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guillaume Revy",
+        "display_name": "Guillaume Revy",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

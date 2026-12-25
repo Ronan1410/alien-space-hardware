@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A multithreaded algorithm for the symmetric sparse matrix-vector multiplication case that exploits parallelism while reducing memory bandwidth requirements by half.",
+      "rationale": "This describes a technical mechanism (an algorithm). However, it lacks the specific methodology or core technique used to achieve the bandwidth reduction, making it a high-level goal rather than a concrete, reusable technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A multithreaded algorithm for symmetric sparse matrix-vector multiplication that utilizes [specify mechanism, e.g., matrix symmetry properties or specific data tiling] to reduce memory bandwidth requirements by half."
+    },
+    {
+      "idea": "A data structure transformation called 'bit masked register blocks' designed to reduce memory bandwidth requirements by decreasing the number of indexing elements without causing additional fill-in zeros, and integrated into parallel algorithms without limiting parallel scalability.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific, named technique ('bit masked register blocks') and describes its functional benefits (reduction of indexing elements, no fill-in zeros, scalability) sufficiently for a researcher to understand the design objective and the core approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance model that predicts the execution behavior of the developed bandwidth-reducing methods on multicore systems under decreasing byte-to-flop ratios.",
+      "rationale": "This is an analytical contribution. It defines a reusable framework for performance prediction in a specific hardware context. It is distinct from the algorithmic contributions and provides a method for evaluating the impact of bandwidth constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BulucWOD11",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses memory bandwidth limitations in multicore processor architectures through multithreaded algorithms and specialized data structures for sparse matrix-vector multiplication.",
+    "title": "Reduced-Bandwidth Multithreaded Algorithms for Sparse Matrix-Vector Multiplication",
+    "conference": "IPPS",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Aydin Buluç",
+        "display_name": "Aydin Buluç",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Samuel Williams 0001",
+        "display_name": "Samuel Williams",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Leonid Oliker",
+        "display_name": "Leonid Oliker",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:James Demmel",
+        "display_name": "James Demmel",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

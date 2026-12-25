@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipelined temporal blocking scheme for stencil computations that explicitly utilizes shared caches in multicore architectures to alleviate memory interface bandwidth starvation while minimizing synchronization and boundary overheads.",
+      "rationale": "This describes a concrete technical mechanism (a specific blocking scheme) targeting a well-defined hardware bottleneck. It identifies the architectural target (shared caches) and the optimization goals (bandwidth/overhead reduction), making it a strong, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid shared/distributed-memory temporal blocking strategy that extends cache-aware shared-memory stencil optimizations across clusters of multicore nodes.",
+      "rationale": "This idea describes a technical mechanism (a hybrid blocking strategy). However, compared to the first idea, it is less specific about the actual implementation mechanism. It functions as an extension of the first mechanism to a different scope (clusters). It is rated medium because it identifies a clear technical direction but lacks the specificity of the underlying synchronization or data management logic that makes the first idea 'strong'.",
+      "quality": "medium",
+      "revised_idea": "A hybrid shared/distributed-memory temporal blocking strategy that orchestrates stencil data reuse by extending single-node cache-aware blocking to distributed-memory clusters using a hierarchical synchronization and communication model."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WittmannHW10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents algorithm and software-level optimizations (temporal blocking and pipelining for stencil computations) explicitly tailored to address physical hardware constraints of multicore processors, such as memory bandwidth bottlenecks and shared-cache structures.",
+    "title": "Multicore-aware parallel temporal blocking of stencil codes for shared and distributed memory",
+    "conference": "IPPS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Markus Wittmann",
+        "display_name": "Markus Wittmann",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Georg Hager",
+        "display_name": "Georg Hager",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gerhard Wellein",
+        "display_name": "Gerhard Wellein",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

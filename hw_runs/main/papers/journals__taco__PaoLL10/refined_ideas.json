@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipelined hardware implementation of the Aho-Corasick string-matching algorithm (P-AC) that reduces the deterministic finite automaton state graph to a character trie containing only forward edges.",
+      "rationale": "Technical Mechanism. This idea describes a clear, self-contained architectural transformation that reduces an Aho-Corasick DFA state graph to a forward-edge-only trie to enable deep hardware pipelining.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An implementation technique using look-up tables mapped to FPGA memory structures to achieve low memory cost per character for large signature sets.",
+      "rationale": "Technical Mechanism. Represents a genuine FPGA implementation approach for memory efficiency, but the specific organization and mapping technique of the look-up tables onto memory blocks are underspecified.",
+      "quality": "medium",
+      "revised_idea": "An FPGA implementation technique for large string-matching signature sets that maps pattern look-up tables directly onto block memory structures to minimize storage cost per character."
+    },
+    {
+      "idea": "A throughput-doubling mechanism that duplicates the control logic of the string-matching hardware to concurrently process two data streams using FPGA dual-port memories.",
+      "rationale": "Technical Mechanism. Clearly describes a specific hardware architecture technique that duplicates control pipelines while sharing dual-port memory structures to process two streams simultaneously.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-based update scheme that allows incremental modifications to the signature set by updating look-up tables without requiring reconfiguration of the underlying FPGA circuitry.",
+      "rationale": "Technical Mechanism. Clearly defines an incremental signature update method achieved via memory-table writes, avoiding time-consuming FPGA bitstream reconfiguration.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__PaoLL10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware implementation (P-AC) of the Aho-Corasick string-matching algorithm on FPGA devices, utilizing look-up tables, dual-port memories, and control logic duplication.",
+    "title": "A memory-efficient pipelined implementation of the aho-corasick string-matching algorithm",
+    "conference": "TACO",
+    "venue_year": 2010,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Derek Chi-Wai Pao",
+        "display_name": "Derek Chi-Wai Pao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wei Lin 0010",
+        "display_name": "Wei Lin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bin Liu 0001",
+        "display_name": "Bin Liu",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

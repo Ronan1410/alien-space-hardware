@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated detection technique for ad-hoc synchronization—specifically busy-wait loops on condition variables—that enables race detectors to identify these patterns without manual annotations or prior knowledge of the underlying synchronization libraries.",
+      "rationale": "This describes a technical mechanism (Category A) aimed at automatically identifying ad-hoc synchronization loops without manual annotations. However, it is underspecified because it does not detail the underlying dynamic monitoring or algorithmic technique used to detect these loops.",
+      "quality": "medium",
+      "revised_idea": "An automated dynamic detection mechanism for ad-hoc synchronization that identifies busy-wait loops on condition variables without requiring manual annotations or library knowledge, enabling race detectors to incorporate non-standard synchronization patterns."
+    },
+    {
+      "idea": "A methodology for extending race detection tools (demonstrated via Helgrind+) to treat non-standard or user-defined synchronization primitives as first-class events by dynamically identifying busy-wait synchronization behavior.",
+      "rationale": "This idea substantially overlaps with the first idea, describing the same underlying contribution (dynamically detecting busy-wait synchronization to assist race detection tools). Because it is a redundant restatement of the core mechanism, it is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__JannesariT10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on synchronization primitives and race detection in parallel programs, which are fundamental to the efficient execution and correctness of software running on multi-core hardware architectures.",
+    "title": "Identifying ad-hoc synchronization for enhanced race detection",
+    "conference": "IPPS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ali Jannesari",
+        "display_name": "Ali Jannesari",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Walter F. Tichy",
+        "display_name": "Walter F. Tichy",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

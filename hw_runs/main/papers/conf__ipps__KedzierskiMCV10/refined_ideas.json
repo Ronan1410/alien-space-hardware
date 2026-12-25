@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "High-accuracy profiling logic designed specifically for pseudo-LRU replacement policies—namely Not Recently Used (NRU) and Binary Tree (BT) schemes—to enable the application of cache partitioning algorithms.",
+      "rationale": "Category: A (Technical Mechanism). This idea describes a specific hardware profiling logic tailored for pseudo-LRU policies (NRU and BT) to support cache partitioning. While it identifies a clear target mechanism, it is somewhat high-level regarding the internal microarchitecture of the profiling logic itself, making it a solid candidate that falls just short of fully detailed architectural disclosure. Rating: Medium.",
+      "quality": "medium",
+      "revised_idea": "High-accuracy hardware profiling logic tailored for pseudo-LRU replacement policies (Not Recently Used and Binary Tree schemes) that tracks access patterns to enable cache partitioning algorithms."
+    },
+    {
+      "idea": "Hardware mechanisms for implementing cache partitioning that are compatible with pseudo-LRU replacement policies, allowing QoS and fairness optimizations in high-associativity caches without the area and complexity overhead of true LRU implementations.",
+      "rationale": "Category: A (Technical Mechanism). This describes hardware mechanisms for cache partitioning under pseudo-LRU policies. However, it substantially overlaps with the first idea, as both address enabling cache partitioning for pseudo-LRU replacement policies via dedicated hardware logic. Per the redundancy check, the first idea provides a more specific focus on the profiling logic component, making this second idea redundant and less precise regarding the exact mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KedzierskiMCV10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the hardware implementation of cache partitioning and replacement policies (NRU, Binary Tree, LRU) within the context of Chip Multiprocessor (CMP) last-level caches.",
+    "title": "Adapting cache partitioning algorithms to pseudo-LRU replacement policies",
+    "conference": "IPPS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kamil Kedzierski",
+        "display_name": "Kamil Kedzierski",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miquel Moretó",
+        "display_name": "Miquel Moretó",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Francisco J. Cazorla",
+        "display_name": "Francisco J. Cazorla",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ratings": [
+    {
+      "idea": "Reducing predictor table access frequency by omitting the redundant second read of tables during the retirement phase for correct predictions and eliminating silent updates.",
+      "rationale": "This is a strong technical mechanism (A) that specifies two concrete optimization techniques—omitting redundant retirement-phase reads and eliminating silent updates—to achieve a design goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementing branch predictor tables as bank-interleaved structures using single-port memory components to reduce silicon footprint and energy consumption.",
+      "rationale": "This is a strong technical mechanism (A) describing a specific hardware architecture (bank-interleaved single-port memory) used for predictor tables.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An 'Immediate Update Mimicker' side predictor that tracks in-flight branches that have been executed but not yet retired to provide real-time prediction corrections.",
+      "rationale": "This is a strong technical mechanism (A) that identifies a specific named hardware structure and describes its operational logic for tracking in-flight branches.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A loop predictor side mechanism designed to augment main branch predictors by identifying and predicting loops with constant iteration counts.",
+      "rationale": "This is a weak idea because it describes a research objective or the general function of a loop predictor rather than a specific, identifiable technical mechanism or implementation detail.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Statistical Corrector Predictor that tracks and predicts branches exhibiting statistical correlation rather than strong individual bias.",
+      "rationale": "This idea is weak because it is a redundant, general description of the mechanism that is more specifically and informatively detailed in Idea 6.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Local Statistical Corrector (LSC) that improves branch prediction accuracy by integrating local history into the statistical corrector mechanism.",
+      "rationale": "This is a strong technical mechanism (A) that specifies a concrete method—integrating local history—into a statistical corrector to improve accuracy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Seznec11",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the microarchitectural design of a branch predictor, specifically addressing hardware implementation costs (silicon footprint and energy), memory component selection (single-port memory and banking), and the addition of specialized hardware side predictors.",
+    "title": "A new case for the TAGE branch predictor",
+    "conference": "MICRO",
+    "venue_year": 2011,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 0
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
