@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism to decouple nonrefreshing banks from the refresh operation, enabling bank-level parallelism within a rank during refresh cycles.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (decoupling banks) and its direct technical benefit (bank-level parallelism), making it a clear and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method to determine the maximum number of nonrefreshing banks that can remain active during a refresh operation to optimize concurrent memory access.",
+      "rationale": "This is a medium contribution (Type B/A). While it describes a specific optimization task/method, it is underspecified because it does not explain 'how' the determination is made (e.g., via a specific algorithm, a hardware counter, or a mathematical model).",
+      "quality": "medium",
+      "revised_idea": "A method to determine the maximum number of nonrefreshing banks that can remain active during a refresh operation to optimize concurrent memory access."
+    },
+    {
+      "idea": "A selective bank precharge mechanism that prepares specific banks before a refresh operation to optimize performance during fine-granularity refresh.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete hardware implementation (selective bank precharge) within a specific technical context (fine-granularity refresh).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__TawaKM14",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural optimizations for DDR4 DRAM refresh mechanisms to enhance bank-level parallelism and memory performance.",
+    "title": "EFGR: An Enhanced Fine Granularity Refresh Feature for High-Performance DDR4 DRAM Devices",
+    "conference": "TACO",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:T. Venkata Kalyan",
+        "display_name": "T. Venkata Kalyan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ravi Kasha",
+        "display_name": "Ravi Kasha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Madhu Mutyam",
+        "display_name": "Madhu Mutyam",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

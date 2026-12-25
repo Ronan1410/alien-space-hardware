@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A cooperative execution model for heterogeneous systems that speculatively executes potentially data-parallel loops on a GPU while simultaneously running them non-speculatively on a CPU to leverage GPU performance for sequential C/C++ applications.",
+      "rationale": "This is a Technical Mechanism describing a system-level architecture. It is rated medium because while the overarching approach (dual-path speculative/non-speculative execution) is clear, it is more of a framework description and lacks the specific implementation details found in the subsequent ideas.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous execution model that simultaneously performs speculative execution of potentially data-parallel loops on a GPU and non-speculative execution on a CPU to accelerate sequential C/C++ applications."
+    },
+    {
+      "idea": "A lightweight distributed conflict detection mechanism designed for GPUs to monitor data dependencies between speculative loop iterations on the GPU and non-speculative execution on the CPU.",
+      "rationale": "This is a Strong Technical Mechanism. It describes a specific, identifiable hardware/software component (distributed conflict detection) with a clearly defined purpose and target architecture (GPU monitoring dependencies against CPU execution).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for dynamic execution transfer that shifts processing from the GPU to the CPU upon detection of a dependency conflict and resumes GPU execution once the CPU resolves the conflict.",
+      "rationale": "This is a Strong Technical Mechanism. It defines a specific control logic for handling speculation failure and recovery (trigger, action, and resumption criteria) within a heterogeneous system.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SamadiHLM14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a compiler platform and a runtime mechanism for speculative execution on GPUs, involving distributed conflict detection and CPU-GPU coordination to improve hardware utilization.",
+    "title": "Leveraging GPUs using cooperative loop speculation",
+    "conference": "TACO",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mehrzad Samadi",
+        "display_name": "Mehrzad Samadi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amir Hormati",
+        "display_name": "Amir Hormati",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Janghaeng Lee",
+        "display_name": "Janghaeng Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Scott A. Mahlke",
+        "display_name": "Scott A. Mahlke",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
