@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An algorithm for emulating a fused multiply-add (FMA) operator that utilizes 'rounding to odd'—a nonstandard rounding mode—for intermediate values to ensure the final result is correctly rounded.",
+      "rationale": "This is a Strong technical mechanism. It identifies a specific problem (FMA emulation), a concrete method ('rounding to odd' for intermediate values), and a clear objective (correct rounding).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An iterative algorithm for computing the correctly rounded sum of a set of floating-point numbers by applying 'rounding to odd' to intermediate values under mild assumptions.",
+      "rationale": "This is a Strong technical mechanism. It specifies a reusable algorithm for a general set of numbers, the specific technique used ('rounding to odd'), and the desired outcome.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized, efficient algorithm for computing the correctly rounded sum of exactly three floating-point numbers, designed for use even when standard rounding modes are unavailable.",
+      "rationale": "This is a Medium technical mechanism. While it targets a specific case (three numbers) and a specific constraint (unavailable standard modes), it is underspecified because it does not describe the actual mechanism or method used to achieve the sum, unlike the first two ideas.",
+      "quality": "medium",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__BoldoM08",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research provides algorithmic solutions for floating-point arithmetic operations, specifically the Fused Multiply-Add (FMA) and summation, which are fundamental to processor architecture and the design of arithmetic logic units (ALUs). The focus on emulation and algorithmic correctness is highly relevant to hardware-level implementation and software-emulated hardware instructions.",
+    "title": "Emulation of a FMA and Correctly Rounded Sums: Proved Algorithms Using Rounding to Odd",
+    "conference": "TC",
+    "venue_year": 2008,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sylvie Boldo",
+        "display_name": "Sylvie Boldo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Guillaume Melquiond",
+        "display_name": "Guillaume Melquiond",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

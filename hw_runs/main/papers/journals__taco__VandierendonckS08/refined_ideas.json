@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Low-cost corruption detectors for Return Address Stack (RAS) predictors that provide 100% coverage for detecting both RAS overflows and the corruption of top entries caused by speculative execution on a mispredicted path.",
+      "rationale": "This is a Technical Mechanism. While it specifies the target (RAS) and the specific failure modes it addresses (overflows and speculative corruption), it describes the goal and the performance (100% coverage) rather than the actual mechanism of detection. It is underspecified, making it medium quality.",
+      "quality": "medium",
+      "revised_idea": "Low-cost corruption detectors for Return Address Stack (RAS) predictors designed to detect RAS overflows and the corruption of top entries resulting from speculative execution on mispredicted paths."
+    },
+    {
+      "idea": "A backup return prediction mechanism that utilizes an existing Branch Target Buffer (BTB) as a secondary source for predicting procedure return addresses when the primary RAS is detected as corrupted.",
+      "rationale": "This is a Technical Mechanism. The contribution is a concrete hardware strategy: using the BTB as a fallback for return address prediction. The mechanism is clearly identifiable, specific, and understandable without further context.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__VandierendonckS08",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes specific architectural modifications to processor branch prediction units, specifically focusing on the Return Address Stack (RAS) and the Branch Target Buffer (BTB).",
+    "title": "Speculative return address stack management revisited",
+    "conference": "TACO",
+    "venue_year": 2008,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hans Vandierendonck",
+        "display_name": "Hans Vandierendonck",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
