@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A hypergraph-based medium-grain method for 2D bipartitioning of sparse matrices. The method constructs a hypergraph with m+n vertices and m+n hyperedges for an m×n matrix by assigning each matrix nonzero to either a row group or a column group vertex, achieving 2D bipartitioning with the same computational complexity as 1D methods.",
+      "rationale": "Technical Mechanism. The idea provides a specific, identifiable algorithmic approach for 2D bipartitioning, including the hypergraph construction details (vertices and hyperedges) and its complexity characteristics, making it a complete and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An iterative refinement post-processing procedure based on the medium-grain method. This mechanism can be applied to existing partitions to improve their quality, specifically by reducing the communication volume required for parallel sparse matrix-vector multiplication.",
+      "rationale": "Technical Mechanism. The idea describes a post-processing optimization technique, but it is underspecified because the actual mechanism of the 'iterative refinement' (i.e., how the refinement is performed) is not explained, only its purpose and the method it is based on.",
+      "quality": "medium",
+      "revised_idea": "An iterative refinement post-processing procedure based on the hypergraph-based medium-grain method that improves existing partitions to reduce communication volume in parallel sparse matrix-vector multiplication."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__PeltB14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing sparse matrix partitioning to reduce communication volume in parallel computing, which is a fundamental concern for the performance of parallel hardware architectures and interconnects during sparse matrix-vector multiplication.",
+    "title": "A Medium-Grain Method for Fast 2D Bipartitioning of Sparse Matrices",
+    "conference": "IPPS",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daniël Maria Pelt",
+        "display_name": "Daniël Maria Pelt",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rob H. Bisseling",
+        "display_name": "Rob H. Bisseling",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
