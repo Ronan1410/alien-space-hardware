@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism to mitigate thread divergence by co-issuing instructions from different divergent paths of the same warp to disjoint subsets of execution units, supported by a thread reconvergence technique that ensures threads return to lockstep execution at control-flow reconvergence points.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It clearly identifies the microarchitectural components—an instruction co-issue mechanism and a reconvergence logic—to address warp divergence. It is specific, actionable, and conceptually complete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique to increase execution unit utilization by co-issuing instructions from different warps to disjoint subsets of the same execution unit row, utilizing a lane shuffling mechanism to exploit correlations in divergence patterns between different warps.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It proposes a distinct approach (inter-warp co-issue and lane shuffling) compared to the first idea. While the mechanism is sophisticated, it is well-defined and presents a unique architectural optimization strategy that does not overlap with the intra-warp approach in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__BrunieCD12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural modifications to GPU SIMT micro-architectures, specifically focusing on instruction scheduling and execution unit utilization to mitigate thread divergence.",
+    "title": "Simultaneous branch and warp interweaving for sustained GPU performance",
+    "conference": "ISCA",
+    "venue_year": 2012,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nicolas Brunie",
+        "display_name": "Nicolas Brunie",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Caroline Collange",
+        "display_name": "Caroline Collange",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gregory Frederick Diamos",
+        "display_name": "Gregory Frederick Diamos",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

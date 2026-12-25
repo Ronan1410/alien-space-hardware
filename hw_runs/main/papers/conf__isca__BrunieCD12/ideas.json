@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes architectural modifications to GPU SIMT micro-architectures, specifically focusing on instruction scheduling and execution unit utilization to mitigate thread divergence.",
+  "ideas": [
+    "A mechanism to mitigate thread divergence by co-issuing instructions from different divergent paths of the same warp to disjoint subsets of execution units, supported by a thread reconvergence technique that ensures threads return to lockstep execution at control-flow reconvergence points.",
+    "A technique to increase execution unit utilization by co-issuing instructions from different warps to disjoint subsets of the same execution unit row, utilizing a lane shuffling mechanism to exploit correlations in divergence patterns between different warps."
+  ]
+}

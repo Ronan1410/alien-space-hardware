@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on adapting the MapReduce programming model for shared-memory multicore architectures by addressing memory hierarchy, cache optimization, and NUMA/NUCA-aware scheduling constraints.",
+  "ideas": [
+    "Tiled-MapReduce (TMR) processing model that partitions large MapReduce jobs into small subjobs to iteratively process data chunks sequentially, optimizing memory, cache, and CPU resource utilization on shared-memory multicore platforms.",
+    "Input buffer reuse mechanism across iterative subjobs to optimize memory footprint on multicore systems.",
+    "Non-Uniform Cache Access (NUCA) and Non-Uniform Memory Access (NUMA)-aware scheduling strategy designed to align subjob execution with multicore hardware memory hierarchies.",
+    "Execution pipelining technique that overlaps the reduce phase of a current subjob with the map phase of the successive subjob to streamline multicore processing."
+  ]
+}

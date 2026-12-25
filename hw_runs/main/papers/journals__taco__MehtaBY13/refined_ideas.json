@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An analytical model for tile size selection that accounts for the high set associativity of modern caches to explicitly minimize conflict misses, moving beyond traditional direct-mapped cache assumptions.",
+      "rationale": "Contribution Type: B (ANALYTICAL CONTRIBUTION). This idea proposes a specific analytical model targeting cache set associativity and conflict misses for tile size selection. It is sufficiently specific, actionable, and represents a reusable analytical method rather than just a general objective. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-level cache-aware tile size selection strategy that models data reuse across hierarchical memory levels to determine optimal tiling parameters.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM) or B (ANALYTICAL CONTRIBUTION). While it outlines a multi-level cache-aware strategy, it substantially overlaps with the first idea's core premise of tile size selection modeling, though generalized to a multi-level hierarchy. However, it lacks distinct mathematical or algorithmic formulation details to stand completely independently as a strong contribution compared to the more specific set-associativity model. Quality: medium.",
+      "quality": "medium",
+      "revised_idea": "A multi-level cache-aware tile size selection strategy that models data reuse across hierarchical memory levels to determine optimal tiling parameters."
+    },
+    {
+      "idea": "An integrated tile size selection methodology that accounts for the interaction between loop tiling transformations and processor SIMD units, allowing for performance tuning based on vectorization constraints.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This introduces a distinct methodology that couples loop tiling with processor SIMD vectorization constraints, representing a concrete and identifiable optimization integration between compiler transformations and hardware execution units. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MehtaBY13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-driven loop optimization techniques (loop tiling) specifically modeled to account for the physical constraints and features of modern hardware, such as set-associative cache hierarchies and SIMD instruction units.",
+    "title": "Tile size selection revisited",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sanyam Mehta",
+        "display_name": "Sanyam Mehta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gautham Beeraka",
+        "display_name": "Gautham Beeraka",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pen-Chung Yew",
+        "display_name": "Pen-Chung Yew",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

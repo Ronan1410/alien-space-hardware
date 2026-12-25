@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for reducing data movement in Algebraic Multigrid (AMG) solvers by gathering and redistributing problem data to minimize communication overhead specifically during the communication-intensive coarse grid phase.",
+      "rationale": "This describes a technical mechanism (Category A) for communication optimization in numerical solvers. While the implementation details are abstract, it clearly identifies the problem (coarse grid communication) and the strategy (gathering/redistributing data), representing a identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data locality strategy that restricts data movement to specific regions of a multicore cluster during the redistribution process to maintain spatial proximity of data.",
+      "rationale": "This is a technical optimization mechanism (Category A). It provides a specific strategy (regional restriction) to support the broader goal of data movement reduction. It is distinct from the first idea because it addresses locality management rather than the global communication pattern.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A systematic decision-making process for data redistribution driven by a performance model to determine when gathering data is beneficial for overall performance.",
+      "rationale": "This is an analytical framework/methodology (Category B). It acts as the control logic for the technical mechanisms described in the other ideas. It is a reusable contribution as it defines the criteria for triggering an optimization based on a performance model.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GahvariGJSY13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on reducing data movement and improving data locality on multicore clusters, using a performance model to optimize the physical redistribution of data to overcome communication bottlenecks.",
+    "title": "Systematic Reduction of Data Movement in Algebraic Multigrid Solvers",
+    "conference": "IPPS",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hormozd Gahvari",
+        "display_name": "Hormozd Gahvari",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:William Gropp",
+        "display_name": "William Gropp",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kirk E. Jordan",
+        "display_name": "Kirk E. Jordan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Martin Schulz 0001",
+        "display_name": "Martin Schulz",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ulrike Meier Yang",
+        "display_name": "Ulrike Meier Yang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

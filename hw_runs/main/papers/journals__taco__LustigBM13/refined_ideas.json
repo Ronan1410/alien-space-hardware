@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Inter-Core Cooperative (ICC) TLB prefetching: A mechanism for CMPs where translation information is shared or coordinated across multiple cores to prefetch translation data, aimed at reducing Data TLB (D-TLB) miss rates in parallel workloads.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. The idea describes a concrete architectural mechanism (Inter-Core Cooperative TLB prefetching) involving cross-core sharing/coordination of translation data to reduce D-TLB misses in CMPs. It is sufficiently specific to be understood as a standalone hardware technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Shared Last-Level (SLL) TLB architecture: An alternative to traditional private, per-core L2 TLB designs, where the last-level translation structure is shared across multiple cores to improve hit rates for both multiprogrammed sequential and parallel workloads.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. The idea proposes a distinct hardware structure (Shared Last-Level TLB) replacing traditional private per-core L2 TLBs. It clearly defines the structural change and its intended target workloads, making it a strong standalone technical contribution that does not redundantly overlap with the core-to-core prefetching mechanism of the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LustigBM13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific architectural modifications to the memory hierarchy, namely Inter-Core Cooperative TLB prefetchers and Shared Last-Level TLBs, to address performance bottlenecks in CMP (Chip Multiprocessor) systems.",
+    "title": "TLB Improvements for Chip Multiprocessors: Inter-Core Cooperative Prefetchers and Shared Last-Level TLBs",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Daniel Lustig",
+        "display_name": "Daniel Lustig",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abhishek Bhattacharjee",
+        "display_name": "Abhishek Bhattacharjee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Margaret Martonosi",
+        "display_name": "Margaret Martonosi",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

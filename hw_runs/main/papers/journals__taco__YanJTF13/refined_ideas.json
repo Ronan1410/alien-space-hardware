@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A pseudo-associative cache-based version management mechanism that utilizes extra space in the data cache to hold transactional modifications without requiring a dedicated hardware component for uncommitted data, mapping versions via an implicit pseudo-associative hash algorithm that inverts specific bits of the set index.",
+      "rationale": "This describes a specific technical mechanism (Category A) for cache-based versioning. The approach (repurposing cache space with bit-inversion hashing) is identifiable, distinct, and provides a clear hardware-level solution to a specific architectural problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A chained directory supporting multi-version management to schedule conflicting transactions in a relaxed-order manner, designed to reduce synchronization overheads particularly under high-contention workloads.",
+      "rationale": "This describes a technical mechanism (Category A) for transaction conflict resolution. It is specific enough to be understood as a distinct architectural strategy (chained directory for relaxed-order scheduling) separate from the previous cache-based mechanism. It represents a clear design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YanJTF13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware transactional memory (HTM) architecture involving modifications to data cache management, version control, and hardware-level conflict scheduling.",
+    "title": "An integrated pseudo-associativity and relaxed-order approach to hardware transactional memory",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhichao Yan 0001",
+        "display_name": "Zhichao Yan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hong Jiang 0001",
+        "display_name": "Hong Jiang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yujuan Tan",
+        "display_name": "Yujuan Tan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

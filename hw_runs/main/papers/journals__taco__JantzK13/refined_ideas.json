@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An experimental methodology using modified virtual machine configurations to control compiler aggressiveness, optimization levels, and the timing of method compilation in a standard runtime environment.",
+      "rationale": "Contribution Type: D (EXPERIMENTAL PROCEDURE). This idea describes an experimental methodology, test setup, and configuration sweep for a runtime environment rather than a standalone technical mechanism or analytical contribution. Therefore, it is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for prioritizing JIT method compilation to reduce compiler queue backup and early-compile hot methods, targeting slower and highly optimizing dynamic compilers under limited hardware budgets.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a specific technical approach—prioritizing JIT method compilation—to address compiler queue bottlenecks and manage hot methods under resource constraints. It outlines a clear functional intent and mechanism, making it a plausible technical contribution, but lacks low-level algorithmic specificity. Thus, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "A technique for prioritizing JIT method compilation based on method hotness to reduce compiler queue backup and manage compilation overhead under limited hardware budgets."
+    },
+    {
+      "idea": "A tiered compilation policy designed to mitigate the performance impact of aggressive and early JIT compilation on modern multi-core machines.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a tiered compilation policy aimed at balancing early versus aggressive JIT compilation overhead. While it identifies a clear systems-level mechanism, it is stated at a high, policy-level abstraction without detailing the specific threshold metrics or transfer mechanisms between tiers. Thus, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "A tiered compilation policy that dynamically manages compilation tiers to mitigate the performance impact of aggressive JIT compilation on multi-core architectures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JantzK13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates Just-in-Time (JIT) compilation policies, compiler thread utilization, and optimization levels for managed language virtual machines executing on modern multi-core hardware architectures.",
+    "title": "Exploring single and multilevel JIT compilation policy for modern machines",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Michael R. Jantz",
+        "display_name": "Michael R. Jantz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Prasad A. Kulkarni",
+        "display_name": "Prasad A. Kulkarni",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

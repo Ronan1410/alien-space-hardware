@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Development of radix-2k feedforward (multi-path delay commutator) FFT architectures, enabling the use of radix-2k decomposition in feedforward hardware structures for any power-of-two number of parallel samples.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a specific architectural hardware structure (radix-2k feedforward / multi-path delay commutator FFT) designed to support a specific decomposition method for power-of-two parallel samples. It is clear, specific, and represents a reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation of radix-2k feedforward FFT architectures capable of supporting both decimation-in-frequency (DIF) and decimation-in-time (DIT) algorithm decompositions.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete implementation capability for the previously mentioned architecture (supporting both DIF and DIT decompositions). While closely related to the first idea, it highlights a distinct functional capability of the architecture. However, to distinguish it cleanly or treat it as a standalone contribution, it is slightly overlapping; nevertheless, it presents a clear architectural feature. Rated medium due to slight functional overlap with the core architecture idea, but retains sufficient technical specificity.",
+      "quality": "medium",
+      "revised_idea": "Implementation of radix-2k feedforward FFT hardware structures configured to support both decimation-in-frequency (DIF) and decimation-in-time (DIT) algorithm decompositions."
+    },
+    {
+      "idea": "Optimization of hardware resource usage in multi-sample parallel FFT processing by utilizing feedforward (MDC) structures instead of multi-path delay feedback (MDF) architectures.",
+      "rationale": "Contribution Type: C (Experimental Finding) / A (Technical Mechanism). This idea states a high-level comparison and optimization goal (using MDC instead of MDF to optimize resources) rather than detailing a novel technical mechanism itself. It reads more like a motivation or an experimental observation/comparison derived from choosing one known structure over another.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__GarridoGSG13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific pipelined FFT hardware architecture designs (MDC) for VLSI implementation, directly addressing hardware resource efficiency and throughput at the architectural level.",
+    "title": "Pipelined Radix-2k Feedforward FFT Architectures",
+    "conference": "TVLSI",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mario Garrido",
+        "display_name": "Mario Garrido",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jesús Grajal",
+        "display_name": "Jesús Grajal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Miguel A. Sánchez Marcos",
+        "display_name": "Miguel A. Sánchez Marcos",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Oscar Gustafsson",
+        "display_name": "Oscar Gustafsson",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

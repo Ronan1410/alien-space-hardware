@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A deterministic replay mechanism that utilizes pending period information from a global clock to infer instruction execution orders, reducing the necessity of recording explicit logical time orders between instructions.",
+      "rationale": "This describes a concrete technical mechanism (Type A) for deterministic replay. It specifies the input (pending period information from a global clock) and the functional goal (inferring execution order to save storage), which is a reusable architectural technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A direction prediction technique used to resolve the small fraction of execution orders that cannot be inferred from global clock timing information, thereby minimizing the log size required for deterministic replay.",
+      "rationale": "This is a complementary technical mechanism (Type A). It provides a specific method (direction prediction) to handle edge cases in the primary mechanism described in the first idea. It is not redundant, as it addresses a distinct algorithmic requirement (ambiguity resolution) within the replay framework.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenCLWLH13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware-assisted design-for-debug (DFD) mechanism for Chip Multi-Processors (CMP) that involves architectural modifications to utilize a global clock for deterministic replay.",
+    "title": "Deterministic Replay Using Global Clock",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yunji Chen",
+        "display_name": "Yunji Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tianshi Chen 0002",
+        "display_name": "Tianshi Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ling Li 0001",
+        "display_name": "Ling Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ruiyang Wu 0001",
+        "display_name": "Ruiyang Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dao-Fu Liu",
+        "display_name": "Dao-Fu Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weiwu Hu",
+        "display_name": "Weiwu Hu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

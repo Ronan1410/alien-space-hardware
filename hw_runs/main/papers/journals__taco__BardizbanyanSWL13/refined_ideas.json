@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-cycle line transfer mechanism for a Data Filter Cache (DFC) that enables early pipeline access while mitigating the adverse effects on L1 Data Cache area and energy efficiency associated with single-cycle transfers.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific architectural optimization (multi-cycle transfer) addressing a concrete trade-off (pipeline latency vs. area/energy). It is sufficiently specific to be a reusable hardware design technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A DFC-integrated gating mechanism that reduces energy consumption by eliminating redundant L1 DC tag checks for stores and data translation lookaside buffer (DTLB) accesses for both load and store operations.",
+      "rationale": "Category A (Technical Mechanism). This describes a distinct hardware gating logic mechanism. It is non-redundant with the first idea as it targets a different set of operations (tag checks and DTLB lookups) and utilizes a different optimization strategy (gating/elimination vs. multi-cycle transfer).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BardizbanyanSWL13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural modification to the processor memory hierarchy, specifically involving the design and implementation of a Data Filter Cache (DFC) to optimize L1 Data Cache (L1 DC) access patterns.",
+    "title": "Designing a practical data filter cache to improve both energy efficiency and performance",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Alen Bardizbanyan",
+        "display_name": "Alen Bardizbanyan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Magnus Själander",
+        "display_name": "Magnus Själander",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David B. Whalley",
+        "display_name": "David B. Whalley",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Per Larsson-Edefors",
+        "display_name": "Per Larsson-Edefors",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

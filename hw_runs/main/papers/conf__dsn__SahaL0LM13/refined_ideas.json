@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A microscopic analysis approach for fault detection that restricts code scanning to the local error-handling paths of individual functions, rather than performing a macroscopic global scan of the entire codebase.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific scoping mechanism for static code scanning (local error-handling paths of individual functions versus global scanning). However, it remains high-level, lacking sufficient algorithmic detail regarding how these local paths are isolated or analyzed, making it a partial/incomplete technical mechanism. Rated medium because it identifies a distinct methodological approach without sufficient implementation specificity.",
+      "quality": "medium",
+      "revised_idea": "A microscopic analysis approach for fault detection that restricts code scanning to the local error-handling paths of individual functions by isolating function-level control flow graphs, rather than performing a macroscopic global scan of the entire codebase."
+    },
+    {
+      "idea": "A method for identifying resource-release omission faults by focusing on local error-handling abstractions, which aims to reduce the false positive rates typically associated with global static analysis tools.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / Redundancy. This idea describes essentially the same mechanism as the first idea—scoping static analysis to local error-handling paths—framed specifically around resource-release omission faults and false-positive reduction. Per Step 3 (Redundancy Check), it substantially overlaps with the first idea while providing a similar level of abstraction. Since it is redundant and does not introduce a distinct technical method beyond what is stated in the first candidate, it is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsn__SahaL0LM13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on identifying resource-release omission faults in systems software (specifically the Linux kernel). Because system software manages hardware resources and interacts directly with physical constraints, techniques for improving the reliability and fault tolerance of kernel-level code are critical to stable hardware operation.",
+    "title": "Hector: Detecting Resource-Release Omission Faults in error-handling code for systems software",
+    "conference": "DSN",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Suman Saha 0002",
+        "display_name": "Suman Saha",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jean-Pierre Lozi",
+        "display_name": "Jean-Pierre Lozi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gaël Thomas 0001",
+        "display_name": "Gaël Thomas",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Julia Lawall",
+        "display_name": "Julia Lawall",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Gilles Muller",
+        "display_name": "Gilles Muller",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A Bounding-Box-based Memory Manager (BBMM) that operates on hyperrectangular regions of array data (bounding boxes) to automate data allocation and buffer management for affine loop nests on multi-GPU machines.",
+      "rationale": "This idea represents a technical mechanism (Category A) introducing a concrete architectural component (BBMM) for automated data allocation and buffer management in multi-GPU systems. It is specific, identifiable, and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime mechanism utilizing standard set operations (union, intersection, difference, and subset/superset relations) on bounding boxes combined with compiler assistance to identify, allocate, and manage disjoint data regions required by multi-GPU computations.",
+      "rationale": "This describes a specific technical mechanism (Category A) utilizing runtime set operations combined with compiler assistance for managing disjoint data regions. It provides sufficient algorithmic detail to be a reusable contribution and is distinct from the high-level memory manager description in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory allocation and tracking strategy designed to match exact or near-exact data requirements for computations running on individual GPUs, thereby maximizing data reuse across tiles, minimizing data transfer overhead, and utilizing combined multi-GPU memory.",
+      "rationale": "This is largely redundant (Category A/C overlap) with the core concepts already introduced in the first two ideas (BBMM and bounding-box-based allocation for multi-GPUs), restating goals (maximizing reuse, minimizing overhead) rather than introducing a distinct new mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RamashekarB13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses automated data allocation and buffer management for multi-GPU hardware systems, optimizing memory utilization and data transfer overhead across physically separate GPU memories.",
+    "title": "Automatic data allocation and buffer management for multi-GPU machines",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Thejas Ramashekar",
+        "display_name": "Thejas Ramashekar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Uday Bondhugula",
+        "display_name": "Uday Bondhugula",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

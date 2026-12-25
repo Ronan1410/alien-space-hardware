@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A branch-and-bound combinatorial optimization algorithm for instruction scheduling that simultaneously balances instruction-level parallelism (ILP) and register pressure within basic blocks.",
+      "rationale": "This is a strong technical mechanism. It specifies the exact algorithmic approach (branch-and-bound) and the specific technical problem it solves (balancing ILP and register pressure in instruction scheduling), making it a concrete and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-objective cost function for instruction scheduling that integrates both schedule length and register pressure metrics to prune the search space in combinatorial optimization.",
+      "rationale": "This is redundant. The multi-objective nature (balancing length/ILP and pressure) and the use of a cost function for pruning are core components of the branch-and-bound algorithm described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pruning-based search technique integrated into a production compiler (LLVM) capable of providing optimal or near-optimal instruction schedules for large basic blocks (hundreds of instructions) within constrained time limits.",
+      "rationale": "This is weak as it is redundant with the first idea and focuses on implementation details (LLVM) and experimental outcomes (near-optimal for large blocks) rather than defining a distinct technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ShobakiSR13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a compiler optimization algorithm for instruction scheduling that directly impacts the utilization of processor hardware resources (ILP and register pressure), specifically targeting x86-64 architecture performance.",
+    "title": "Preallocation instruction scheduling with register pressure minimization using a combinatorial optimization approach",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ghassan Shobaki",
+        "display_name": "Ghassan Shobaki",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maxim Shawabkeh",
+        "display_name": "Maxim Shawabkeh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Najm Eldeen Abu Rmaileh",
+        "display_name": "Najm Eldeen Abu Rmaileh",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A kernel update methodology that relies on checkpointing application-visible state rather than patch-specific kernel internals to enable seamless updates across major kernel releases.",
+      "rationale": "This idea describes a Technical Mechanism (Category A) aimed at seamless kernel updates via application-visible state checkpointing. It is specific, identifiable, and constitutes a clear architectural/system-level design approach rather than a mere evaluation metric or broad research goal. Therefore, it is rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A service restoration mechanism that decouples kernel patching from application execution by suspending processes, performing the kernel update, and restoring high-level application state to minimize service disruption.",
+      "rationale": "This idea overlaps heavily with the first idea, describing a very similar system-level mechanism for minimizing disruption during kernel updates (process suspension, update execution, and state restoration). Under the redundancy check (STEP 3), since it substantially overlaps with the more comprehensive state-checkpointing mechanism captured in the first idea, it is redundant and marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsn__SiniavineG13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on operating system kernel patching and state management, which impacts the underlying hardware utilization by enabling continuous uptime and managing the interface between application state and hardware-level kernel resources.",
+    "title": "Seamless kernel updates",
+    "conference": "DSN",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Maxim Siniavine",
+        "display_name": "Maxim Siniavine",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ashvin Goel",
+        "display_name": "Ashvin Goel",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

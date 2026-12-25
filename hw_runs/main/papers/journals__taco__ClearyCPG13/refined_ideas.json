@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Asymmetric synchronization mechanism using message passing: A method for protecting shared data structures by offloading access requests from non-dominant threads to a single dominant thread, thereby reducing synchronization overhead in workloads with skewed access patterns.",
+      "rationale": "Identifies a clear TECHNICAL MECHANISM (Category A) for synchronization. It is specific, actionable, and provides a clear architectural approach for handling skewed thread access.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-informed asynchronous critical section access: A programming interface and execution strategy that allows non-dominant threads to delegate critical section operations to the dominant thread asynchronously, avoiding traditional lock contention.",
+      "rationale": "This describes the same underlying message-passing/offloading mechanism as the first idea. It is redundant and adds no distinct technical method beyond the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Register-level data caching for shared structures: A technique for pinning shared data in processor registers when safe, minimizing memory bus traffic and cache coherence overhead in multi-threaded environments.",
+      "rationale": "Classified as a TECHNICAL MECHANISM (Category A). It identifies a distinct optimization technique (register pinning for shared structures) that is independent of the message-passing synchronization logic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integrated work-queueing for cross-thread coordination: A mechanism that leverages message passing to queue work items for the dominant thread, enabling non-dominant threads to interact with shared data structures without requiring conventional locking primitives.",
+      "rationale": "This is essentially an implementation detail of the 'Asymmetric synchronization mechanism' (Idea 1). Using a work-queue is the standard way to implement the offloading described in the first idea; it is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ClearyCPG13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes synchronization mechanisms designed for specific processor architectures (Intel Sandy Bridge, IBM PowerEN) to optimize data access patterns and thread safety, directly addressing hardware performance constraints in many-core systems.",
+    "title": "Fast asymmetric thread synchronization",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jimmy Cleary",
+        "display_name": "Jimmy Cleary",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Owen Callanan",
+        "display_name": "Owen Callanan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mark Purcell",
+        "display_name": "Mark Purcell",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David Gregg",
+        "display_name": "David Gregg",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A line-level mapping and salvaging design (LLS) that allocates a dynamic portion of total Phase Change Memory (PCM) space as backup space to map failed lines, thereby constructing a contiguous PCM address space and masking lower-level failures from the operating system and applications.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a concrete architectural mechanism (LLS) that dynamically allocates backup space for failed memory lines to provide a contiguous address space. It is specific, identifiable, and understandable as a standalone hardware/system contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-assisted cooperative integration technique for Phase Change Memory (PCM) that combines wear-leveling (which balances write operations across different regions) and salvaging (which extends duty cycles and provides graceful degradation) to mitigate noncontiguous space overhead and extend device lifetime.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a cooperative hardware integration combining wear-leveling and salvaging to handle noncontiguous space overhead and improve lifetime. However, it heavily overlaps with the first idea (LLS) regarding the salvaging mechanism and frames the contribution somewhat broadly around device management. It can be viewed as a redundant or broader system-level integration of the core LLS mechanism. While it has technical substance, it overlaps substantially with the more specific line-level mapping mechanism described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JiangDZZCY13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on Phase Change Memory (PCM), a hardware memory technology, addressing write endurance limitations through wear-leveling and hardware-assisted fault salvaging mechanisms.",
+    "title": "Hardware-Assisted Cooperative Integration of Wear-Leveling and Salvaging for Phase Change Memory",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lei Jiang 0001",
+        "display_name": "Lei Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yu Du 0002",
+        "display_name": "Yu Du",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bo Zhao 0007",
+        "display_name": "Bo Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Youtao Zhang",
+        "display_name": "Youtao Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bruce R. Childers",
+        "display_name": "Bruce R. Childers",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jun Yang 0002",
+        "display_name": "Jun Yang",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

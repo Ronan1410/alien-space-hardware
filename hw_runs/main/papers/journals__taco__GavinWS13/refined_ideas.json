@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A technique to leverage execution guarantees that allow for the frequent disabling of instruction fetch hardware structures—specifically the Instruction Translation Lookaside Buffer (ITLB), Branch Target Buffer (BTB), and branch prediction buffer—to reduce energy consumption.",
+      "rationale": "This is a technical mechanism (Category A) that proposes a specific hardware-level optimization strategy. It is identifiable, distinct, and describes the functional intent of the mechanism clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for reducing branch predictor contention in multi-issue processors by selectively disabling prediction hardware based on identified execution guarantees, without requiring modifications to the underlying Instruction Set Architecture (ISA).",
+      "rationale": "This is redundant with the first idea. While it adds the detail of 'multi-issue processors' and 'ISA compatibility', it describes the same underlying mechanism of disabling fetch/prediction structures based on execution guarantees. Per the instruction to mark redundant candidates as weak, this is downgraded.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__GavinWS13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents architectural modifications to processor components (ITLB, BTB, and branch prediction buffers) to optimize energy consumption during instruction fetching in superscalar processors.",
+    "title": "Reducing instruction fetch energy in multi-issue processors",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Peter Gavin",
+        "display_name": "Peter Gavin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David B. Whalley",
+        "display_name": "David B. Whalley",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Magnus Själander",
+        "display_name": "Magnus Själander",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

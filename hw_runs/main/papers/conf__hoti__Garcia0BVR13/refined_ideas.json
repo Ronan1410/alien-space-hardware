@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "OFAR-CM (On-the-Fly Adaptive Routing with Congestion Management): A routing technique for Dragonfly networks that integrates a local congestion management mechanism to limit the path length of misrouted packets. The mechanism monitors the credit count of local router output ports to make routing decisions, preventing the unbounded path latency associated with standard OFAR.",
+      "rationale": "This describes a concrete technical mechanism (Type A). It defines a specific modification to a known routing protocol (OFAR) and the input mechanism (credit count monitoring) used to achieve the objective of bounded path latency. It is specific and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Decoupling of deadlock avoidance from virtual channels (VCs): A routing design principle that allows for local and global misrouting in Dragonfly networks without requiring additional virtual channels for deadlock avoidance, thereby reducing hardware design complexity and cost.",
+      "rationale": "This describes a design principle (Type A) that serves as the theoretical foundation or the primary design objective for the mechanism described in the first idea. Because the first idea explicitly implements this decoupling through the credit-based mechanism, this second idea is redundant as a standalone contribution. It lacks the specific implementation detail provided by the first.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hoti__Garcia0BVR13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on congestion management mechanisms for interconnect networks (Dragonfly topologies) in data center and HPC systems, which is a core architectural concern for high-performance hardware communication.",
+    "title": "OFAR-CM: Efficient Dragonfly Networks with Simple Congestion Management",
+    "conference": "HOTI",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Marina García",
+        "display_name": "Marina García",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Enrique Vallejo 0001",
+        "display_name": "Enrique Vallejo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ramón Beivide",
+        "display_name": "Ramón Beivide",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Germán Rodríguez",
+        "display_name": "Germán Rodríguez",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

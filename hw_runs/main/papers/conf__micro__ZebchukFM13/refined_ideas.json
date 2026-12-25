@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Multi-grain Directory (MGD) organization: A technique for cache coherence directories that tracks memory regions at multiple granularities simultaneously, allowing the system to use coarse-grain tracking for large contiguous memory chunks accessed by a single core while maintaining fine-grain (cache block) tracking for others.",
+      "rationale": "This is a strong contribution. It clearly defines a specific technical mechanism (a multi-granularity directory architecture) and explains the logic behind its operation (coarse- vs. fine-grained tracking based on access patterns). It is a clear category A (Technical Mechanism).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dual-grain Directory (DGD) design: A practical implementation of the MGD concept that specifically pairs individual cache block tracking with coarse-grain region tracking (1KB to 8KB), designed to be software-transparent and compatible with existing coherence protocols without incurring additional bandwidth overhead.",
+      "rationale": "This is weak due to redundancy. It is a specific implementation instance of the MGD mechanism described in the first idea. Because the first idea defines the architectural principle, this second idea adds only secondary details (the specific range and implementation goal) that do not constitute an independent technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZebchukFM13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific modification to the coherence directory architecture in shared-memory multiprocessors to optimize memory usage and directory storage.",
+    "title": "Multi-grain coherence directories",
+    "conference": "MICRO",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jason Zebchuk",
+        "display_name": "Jason Zebchuk",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andreas Moshovos",
+        "display_name": "Andreas Moshovos",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

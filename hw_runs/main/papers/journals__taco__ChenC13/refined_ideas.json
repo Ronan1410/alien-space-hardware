@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "Tiled-MapReduce (TMR) processing model that partitions large MapReduce jobs into small subjobs to iteratively process data chunks sequentially, optimizing memory, cache, and CPU resource utilization on shared-memory multicore platforms.",
+      "rationale": "Category A (Technical Mechanism). This describes an overarching architectural and processing model (Tiled-MapReduce) with a clear technical approach of partitioning jobs into sequential subjobs for shared-memory multicore platforms. While broad, it outlines a distinct structural mechanism. Rated Medium due to high-level abstraction, but identifiable enough as a system design concept.",
+      "quality": "medium",
+      "revised_idea": "A Tiled-MapReduce (TMR) processing framework that partitions large MapReduce workloads into sequential subjobs to manage and optimize memory, cache, and CPU resource utilization on shared-memory multicore architectures."
+    },
+    {
+      "idea": "Input buffer reuse mechanism across iterative subjobs to optimize memory footprint on multicore systems.",
+      "rationale": "Category A (Technical Mechanism). This is a specific optimization technique (input buffer reuse across iterative subjobs) targeting memory footprint reduction. However, it is underspecified regarding *how* the buffers are managed or retained between subjobs. Rated Medium.",
+      "quality": "medium",
+      "revised_idea": "An input buffer reuse scheme that retains and shares buffer allocations across consecutive iterative subjobs to minimize the memory footprint in multicore systems."
+    },
+    {
+      "idea": "Non-Uniform Cache Access (NUCA) and Non-Uniform Memory Access (NUMA)-aware scheduling strategy designed to align subjob execution with multicore hardware memory hierarchies.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific scheduling strategy that incorporates NUCA and NUMA awareness to map subjob execution to underlying memory hierarchies. It is sufficiently specific to be a distinct technical mechanism, though implementation details are omitted. Rated Medium.",
+      "quality": "medium",
+      "revised_idea": "A NUCA- and NUMA-aware task scheduler that aligns subjob placement and execution with the underlying multicore memory hierarchy to reduce access latency."
+    },
+    {
+      "idea": "Execution pipelining technique that overlaps the reduce phase of a current subjob with the map phase of the successive subjob to streamline multicore processing.",
+      "rationale": "Category A (Technical Mechanism). This presents a concrete pipeline optimization overlapping specific phases (reduce phase of subjob $N$ with map phase of subjob $N+1$). It is clear, specific, and constitutes a strong, reusable technical mechanism for parallel execution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenC13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on adapting the MapReduce programming model for shared-memory multicore architectures by addressing memory hierarchy, cache optimization, and NUMA/NUCA-aware scheduling constraints.",
+    "title": "Tiled-MapReduce: Efficient and Flexible MapReduce Processing on Multicore with Tiling",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Rong Chen 0001",
+        "display_name": "Rong Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haibo Chen 0001",
+        "display_name": "Haibo Chen",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

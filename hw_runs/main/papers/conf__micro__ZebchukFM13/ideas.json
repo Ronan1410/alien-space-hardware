@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific modification to the coherence directory architecture in shared-memory multiprocessors to optimize memory usage and directory storage.",
+  "ideas": [
+    "Multi-grain Directory (MGD) organization: A technique for cache coherence directories that tracks memory regions at multiple granularities simultaneously, allowing the system to use coarse-grain tracking for large contiguous memory chunks accessed by a single core while maintaining fine-grain (cache block) tracking for others.",
+    "Dual-grain Directory (DGD) design: A practical implementation of the MGD concept that specifically pairs individual cache block tracking with coarse-grain region tracking (1KB to 8KB), designed to be software-transparent and compatible with existing coherence protocols without incurring additional bandwidth overhead."
+  ]
+}

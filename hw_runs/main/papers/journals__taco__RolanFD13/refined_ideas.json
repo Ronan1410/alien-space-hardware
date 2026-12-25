@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "The Virtually Split Cache (VSC) technique, which combines the resource sharing of unified caches with the bandwidth of split configurations by dynamically adjusting cache resources devoted to instructions and data based on demand.",
+      "rationale": "Type A (Technical Mechanism). This idea introduces a clear architectural mechanism (Virtually Split Cache) that dynamically allocates cache resources between instructions and data to balance the benefits of unified and split structures. It is specific, understandable, and represents a foundational architectural contribution for this paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The Shadow Tag VSC (ST-VSC) implementation, which uses shadow tags storing recently evicted instruction and data lines to evaluate the utility of dedicating an additional cache way per set to either instructions or data.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific, concrete implementation detail (using shadow tags of evicted lines to evaluate utility for way allocation) that operationalizes the VSC concept. It is sufficiently specific to be a reusable mechanism and is distinct from the global selector approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The Global Selector VSC (GS-VSC) implementation, which employs a saturation counter updated via a duel-like mechanism upon instruction or data cache misses to track and adapt storage requirements.",
+      "rationale": "Type A (Technical Mechanism). This details an alternative implementation mechanism (saturation counters updated via a dueling mechanism on misses) for managing the VSC resource allocation. It is a distinct technical control algorithm, making it a strong standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RolanFD13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses processor and memory architecture by proposing a cache design technique (Virtually Split Cache) to dynamically allocate set-associative cache resources between instructions and data.",
+    "title": "Virtually split cache: An efficient mechanism to distribute instructions and data",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dyer Rolán",
+        "display_name": "Dyer Rolán",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Basilio B. Fraguela",
+        "display_name": "Basilio B. Fraguela",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ramón Doallo",
+        "display_name": "Ramón Doallo",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

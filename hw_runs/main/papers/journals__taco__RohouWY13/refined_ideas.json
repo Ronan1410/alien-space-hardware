@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An interpreter optimization framework that uses ahead-of-time (AOT) complex analysis to inject vector semantics into bytecode, allowing the interpreter to construct SIMD intermediate representation (IR) instructions at runtime.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This idea describes a specific technical mechanism (AOT analysis injecting vector semantics for runtime SIMD IR construction in an interpreter). It is sufficiently specific and understandable without the original paper. However, it substantially overlaps with the second idea which presents the same underlying split-compilation SIMD mechanism in slightly different terminology, making them redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A split compilation paradigm for interpreters that offloads intensive analysis to an AOT process, enabling the interpreter to map bytecode-based SIMD IR to underlying hardware SIMD instructions when available to improve execution efficiency.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes the same core technical mechanism as the first idea (split compilation with AOT analysis and runtime SIMD mapping) but frames it slightly more clearly as a compilation paradigm mapping IR to hardware instructions. Retained as the stronger candidate among the redundant pair due to its clarity on the mapping step.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for reducing instruction dispatch overhead in interpreters by enabling vector-level execution, which minimizes the number of machine instructions required to process individual bytecode operations.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. While it identifies a technical goal (reducing dispatch overhead) and a method (vector-level execution), it describes the high-level motivation and expected outcome of the SIMD mechanism already covered in the first two ideas rather than introducing a distinct, independent implementation technique. It is redundant with the primary mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RohouWY13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on compiler-driven interpreter optimization through vectorization, specifically addressing how bytecode execution interacts with hardware SIMD units, branch predictors, and cache hierarchies.",
+    "title": "Vectorization technology to improve interpreter performance",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Erven Rohou",
+        "display_name": "Erven Rohou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kevin Williams 0001",
+        "display_name": "Kevin Williams",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David Yuste",
+        "display_name": "David Yuste",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A compact version management data structure designed to minimize space overhead specifically when utilizing a small number of speculative threads in a Thread-Level Speculation (TLS) system.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a specific hardware/software data structure optimized for space overhead in TLS systems with a small thread count. It is a concrete technical mechanism, though slightly concise, it is sufficiently specific to be understandable as a reusable architecture/data structure concept.",
+      "quality": "medium",
+      "revised_idea": "A compact version management data structure designed to minimize space overhead specifically when utilizing a small number of speculative threads in a Thread-Level Speculation (TLS) system."
+    },
+    {
+      "idea": "A parallelized rollback mechanism for eager-versioning software TLS systems (which use in-place memory updates) that leverages a compact version management representation to accelerate recovery from misspeculation.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It proposes a concrete algorithmic/architectural mechanism (a parallelized rollback mechanism) leveraging the aforementioned data structure to accelerate misspeculation recovery in eager-versioning TLS. It has clear inputs, operational context, and objectives.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid inspector-executor architecture for lazy-versioning speculative parallelization, where lightweight inspector threads execute alongside speculative threads to proactively verify data dependencies using available idle cores without interrupting the primary speculative execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This clearly defines a distinct microarchitectural/system-level mechanism (hybrid inspector-executor architecture) utilizing idle cores and lightweight threads for dependency verification in lazy-versioning speculation, making it a strong, standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YiapanisRBL13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software runtime systems for Thread-Level Speculation (TLS) to better utilize multi-core processor architectures and reduce memory overheads associated with speculative state management.",
+    "title": "Optimizing software runtime systems for speculative parallelization",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Paraskevas Yiapanis",
+        "display_name": "Paraskevas Yiapanis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Demian Rosas-Ham",
+        "display_name": "Demian Rosas-Ham",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gavin Brown 0001",
+        "display_name": "Gavin Brown",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mikel Luján",
+        "display_name": "Mikel Luján",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A language-neutral compiler primitive (Swapstack) implemented within the LLVM compiler infrastructure to facilitate efficient context switching and message passing between lightweight threads of control.",
+      "rationale": "Type A (Technical Mechanism). The idea proposes a concrete compiler primitive (Swapstack) within LLVM to handle lightweight context switching and message passing. It clearly identifies the mechanism and its implementation context, making it a strong, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Compiler support mechanisms for securely passing parameters across thread context switches, integrated directly into the LLVM compilation pipeline.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific feature (secure parameter passing across thread context switches integrated into LLVM). However, it substantially overlaps with the core mechanism of the Swapstack compiler primitive (Idea 1), making it redundant regarding the compilation pipeline support for thread switches.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Novel compiler optimizations combined with existing optimization exposures designed to minimize the execution overhead and cost associated with lightweight context switches.",
+      "rationale": "Type A (Technical Mechanism). The idea describes compiler optimizations to reduce context switch overhead. However, it lacks specific details on *how* the optimizations work (e.g., what transformations are performed), remaining too high-level and underspecified to be rated strong.",
+      "quality": "medium",
+      "revised_idea": "Compiler optimizations designed to minimize the execution overhead associated with lightweight context switches by leveraging the Swapstack compiler primitive within the LLVM infrastructure."
+    },
+    {
+      "idea": "A multi-core fiber library and work-stealing scheduler architecture leveraging compiler-supported lightweight context switching and fast inter-fiber synchronization to support millions of concurrent fibers.",
+      "rationale": "Type A (Technical Mechanism). This presents a concrete system-level contribution combining a multi-core fiber library and a work-stealing scheduler that builds upon compiler-supported lightweight context switching to achieve high concurrency.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__DolanMG13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler support for lightweight context switching, integrating compiler optimizations and language primitives into LLVM to execute lightweight threads across multiple cores efficiently. This directly intersects compiler design and execution runtime management targeting multi-core hardware performance.",
+    "title": "Compiler support for lightweight context switching",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Stephen Dolan",
+        "display_name": "Stephen Dolan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Servesh Muralidharan",
+        "display_name": "Servesh Muralidharan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David Gregg",
+        "display_name": "David Gregg",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

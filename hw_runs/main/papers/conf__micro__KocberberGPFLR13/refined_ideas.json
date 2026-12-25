@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Widx architectural decoupling: A hardware acceleration design that separates ALU-intensive key hashing from pointer chasing list traversal to process hash index lookups.",
+      "rationale": "Technical mechanism (Type A). It describes a specific architectural optimization that decouples two distinct computational tasks (ALU-heavy hashing and memory-latency-sensitive pointer chasing) to improve the efficiency of hash index lookups.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Programmable walker units: An array of specialized execution units designed for parallel processing of database hash index traversals.",
+      "rationale": "Weak. This idea is a redundant implementation detail of the 'pointer chasing' component mentioned in the first idea; it describes the specific structure used to achieve the decoupling described in the primary contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Tight integration with conventional processor cores: A design approach that shares the host core's resources to eliminate the need for a dedicated Translation Lookaside Buffer (TLB) and cache for the accelerator.",
+      "rationale": "Technical mechanism (Type A). It describes a specific design method for accelerator-host integration that uses resource sharing to eliminate the hardware overhead of dedicated TLBs and caches.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KocberberGPFLR13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents Widx, a specific on-chip hardware accelerator architecture designed to offload and parallelize hash index lookups for in-memory databases.",
+    "title": "Meet the walkers: accelerating index traversals for in-memory databases",
+    "conference": "MICRO",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yusuf Onur Koçberber",
+        "display_name": "Yusuf Onur Koçberber",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Boris Grot",
+        "display_name": "Boris Grot",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Javier Picorel",
+        "display_name": "Javier Picorel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kevin T. Lim",
+        "display_name": "Kevin T. Lim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Parthasarathy Ranganathan",
+        "display_name": "Parthasarathy Ranganathan",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

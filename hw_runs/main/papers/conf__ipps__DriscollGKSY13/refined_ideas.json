@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An iteration-space partitioning algorithm for N-body problems that enables a trade-off between memory usage and communication volume by allowing multiple processors to compute updates for a single particle.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear algorithmic technique (iteration-space partitioning allowing multiple processors to compute updates for a single particle) that creates a defined trade-off between memory usage and communication volume. It is specific, understandable, and represents a reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A generalized force decomposition approach that allows continuous adjustment of particle data replication (c) to balance collective versus point-to-point communication costs based on available memory and hardware architecture constraints.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a generalized force decomposition approach and a specific optimization mechanism (continuous adjustment of particle data replication based on memory and architecture constraints) to balance communication costs. However, it substantially overlaps with the core iteration-space partitioning and communication trade-off mechanism described in the first idea, making it redundant under the redundancy check.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication-optimal strategy for direct interaction N-body simulations that maintains efficiency when a physical cutoff radius is applied by adapting the iteration space decomposition to localized particle interaction requirements.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a specific algorithmic adaptation (adapting iteration space decomposition to localized particle interaction requirements under a physical cutoff radius). While related to the first idea, it targets a distinct technical scenario (physical cutoff radius) and provides an identifiable mechanism. However, the explanation is slightly underspecified regarding the exact adaptation mechanism, placing it in the medium category.",
+      "quality": "medium",
+      "revised_idea": "A communication-optimal strategy for direct interaction N-body simulations that adapts iteration space decomposition to localized particle interaction requirements to maintain efficiency when a physical cutoff radius is applied."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__DriscollGKSY13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper develops an N-body algorithm specifically designed to optimize communication costs (bandwidth and latency) in parallel hardware systems, explicitly addressing memory-constrained execution scenarios and performance on high-core-count architectures.",
+    "title": "A Communication-Optimal N-Body Algorithm for Direct Interactions",
+    "conference": "IPPS",
+    "venue_year": 2013,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael B. Driscoll",
+        "display_name": "Michael B. Driscoll",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Evangelos Georganas",
+        "display_name": "Evangelos Georganas",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Penporn Koanantakool",
+        "display_name": "Penporn Koanantakool",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Edgar Solomonik",
+        "display_name": "Edgar Solomonik",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Katherine A. Yelick",
+        "display_name": "Katherine A. Yelick",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An eager write-back mechanism for dirty cache lines, where unaccessed dirty cache lines are written to DRAM prematurely when their corresponding memory row is activated by an ordinary non-eager access (such as a read).",
+      "rationale": "This describes a specific technical mechanism (Category A) with a clearly defined trigger condition (row activation by non-eager access) and action (eager write-back). It is distinct, actionable, and sufficiently detailed to qualify as a strong research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A DRAM access clustering approach that groups read and write operations targeting the same memory row to reduce the total number of required DRAM row activations.",
+      "rationale": "This describes an architectural optimization technique (Category A). It provides enough detail regarding the intent (grouping reads/writes) and the technical objective (reducing row activations) to be a reusable contribution. It is not redundant with the eager write-back mechanism, as it focuses on request scheduling rather than cache-coherency management.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JeonLCR13",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses DRAM memory performance and energy consumption optimization through row activation management and cache line writing techniques.",
+    "title": "Reducing DRAM row activations with eager read/write clustering",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Myeongjae Jeon",
+        "display_name": "Myeongjae Jeon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Conglong Li",
+        "display_name": "Conglong Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alan L. Cox",
+        "display_name": "Alan L. Cox",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Scott Rixner",
+        "display_name": "Scott Rixner",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

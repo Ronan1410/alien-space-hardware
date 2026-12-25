@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Width Static Single Assignment (W-SSA) representation: A code representation technique that decomposes the live ranges of variables into multiple fixed-width segments, facilitating the packing of narrow-width variables into wider physical registers.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a strong, standalone compiler/code representation technique. It clearly specifies the mechanism (decomposing live ranges into fixed-width segments) and its purpose (packing narrow-width variables into wider registers), making it specific, distinct, and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Powers-of-Two Representation (PoTR) for bitwidths: An approximation method for representing variable bitwidths as powers of two, which simplifies the variable packing problem to polynomial time complexity while incurring minimal bit-wastage overhead.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM / B. ANALYTICAL CONTRIBUTION. This is a strong methodological approach that defines a specific approximation method (powers-of-two representation for bitwidths) and states its direct algorithmic benefit (reducing packing complexity to polynomial time), providing a reusable concept for compiler optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Iterative Coalescing and Packing Algorithm: A compiler optimization strategy that combines variable coalescing (merging non-interfering live ranges) with variable packing for W-SSA variables represented in PoTR to reduce dynamic instruction overhead associated with spilling, packing, and unpacking.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a strong algorithmic optimization strategy that builds cleanly upon the previous two concepts (W-SSA and PoTR) to achieve a well-defined goal (reducing dynamic instruction overhead). It constitutes a complete, identifiable compiler algorithm.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__NandivadaB13",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-driven register allocation and variable packing techniques specifically designed to optimize memory usage and power consumption in embedded processor architectures.",
+    "title": "Improved bitwidth-aware variable packing",
+    "conference": "TACO",
+    "venue_year": 2013,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:V. Krishna Nandivada",
+        "display_name": "V. Krishna Nandivada",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rajkishore Barik",
+        "display_name": "Rajkishore Barik",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
