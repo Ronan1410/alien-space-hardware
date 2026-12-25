@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic in-memory processing implemented within on-chip memory blocks to perform secondary reduction operations, such as array ranking, aggregation, and finding extrema, to minimize data movement and offload computation from the primary processing elements.",
+      "rationale": "This is a strong technical mechanism. It specifies the location of the logic (on-chip memory blocks), the specific operations it performs (secondary reductions: ranking, aggregation, extrema), and the technical objective (minimizing data movement). It is a concrete architectural contribution that is understandable without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory architecture using banked off-chip memory where processing elements are organized into independent groups, each associated with its own dedicated off-chip memory bank to reduce contention and scale performance with data size.",
+      "rationale": "This is a weak contribution. While it describes a hardware structure, banked memory and the association of processing groups with dedicated memory banks are fundamental, standard architectural patterns used widely in multicore and accelerator designs. It describes a generic configuration rather than a novel technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for automatically mapping application kernels to a programmable hardware accelerator architecture, facilitating the translation of software-level learning and classification operations to the underlying hardware grid.",
+      "rationale": "This is a weak contribution. It describes a research objective or a goal (creating a mapping methodology) rather than the actual mechanism of the methodology itself. It does not explain how the translation is performed, what the mapping algorithm is, or what the specific technical approach is.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MajumdarCBCG12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the architecture and FPGA implementation of a programmable hardware accelerator (MAPLE) specifically designed for learning and classification workloads, including specific on-chip and off-chip memory organizations.",
+    "title": "A Massively Parallel, Energy Efficient Programmable Accelerator for Learning and Classification",
+    "conference": "TACO",
+    "venue_year": 2012,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Abhinandan Majumdar",
+        "display_name": "Abhinandan Majumdar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Srihari Cadambi",
+        "display_name": "Srihari Cadambi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michela Becchi",
+        "display_name": "Michela Becchi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Srimat T. Chakradhar",
+        "display_name": "Srimat T. Chakradhar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hans Peter Graf",
+        "display_name": "Hans Peter Graf",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

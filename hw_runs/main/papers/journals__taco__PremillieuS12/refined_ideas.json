@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Symmetric resource allocation for branch paths: A mechanism that enforces the allocation of identical hardware resources (physical registers, load/store queue entries, and reorder buffer entries) for both the taken and not-taken paths of a conditional branch, allowing data-independent instructions executed on a mispredicted path to be conserved if they occur after the execution paths reconverge.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the exact hardware structures involved (physical registers, LSQ, ROB) and the specific policy (symmetric allocation) to achieve a clear architectural goal (conserving instructions post-reconvergence).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-based reconvergence detection (ABL/SBL): A non-intrusive hardware mechanism designed to detect the point where the taken and not-taken paths of a conditional branch merge, which can be leveraged to improve branch prediction accuracy by analyzing the execution of branches along the wrong path.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific, identifiable architectural component (a non-intrusive detection mechanism) and its intended utility (improving branch prediction via wrong-path analysis).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__PremillieuS12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes modifications to the hardware resource allocation and control flow mechanisms of out-of-order superscalar processor architectures.",
+    "title": "SYRANT: SYmmetric resource allocation on not-taken and taken paths",
+    "conference": "TACO",
+    "venue_year": 2012,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nathanaël Prémillieu",
+        "display_name": "Nathanaël Prémillieu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

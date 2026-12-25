@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes modifications to the hardware resource allocation and control flow mechanisms of out-of-order superscalar processor architectures.",
+  "ideas": [
+    "Symmetric resource allocation for branch paths: A mechanism that enforces the allocation of identical hardware resources (physical registers, load/store queue entries, and reorder buffer entries) for both the taken and not-taken paths of a conditional branch, allowing data-independent instructions executed on a mispredicted path to be conserved if they occur after the execution paths reconverge.",
+    "Hardware-based reconvergence detection (ABL/SBL): A non-intrusive hardware mechanism designed to detect the point where the taken and not-taken paths of a conditional branch merge, which can be leveraged to improve branch prediction accuracy by analyzing the execution of branches along the wrong path."
+  ]
+}

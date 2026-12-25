@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A runtime last-level cache (LLC) partitioning mechanism for multi-core systems that optimizes resource allocation by considering both the reduction of cache misses and the reduction of writebacks to non-volatile main memory.",
+      "rationale": "This is a technical mechanism (Type A). It identifies the architecture (LLC partitioning), the target environment (multi-core, NVM), and the specific optimization objectives (misses and writebacks). However, it does not describe the specific algorithm or logic used to achieve this optimization, which prevents it from being rated as strong.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache replacement policy that manages LLC partitions to distribute writebacks evenly across available main memory write queues, preventing application stalls caused by unbalanced write traffic.",
+      "rationale": "This idea is redundant. It describes a specific implementation detail (a replacement policy used to manage partitions) of the broader LLC partitioning mechanism described in the first idea. While it provides more detail on the specific benefit (write queue balancing), it refers to the same underlying research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhouDCMM12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory architecture, specifically the interaction between the last-level cache (LLC) and Phase-Change Memory (PCM), proposing new cache partitioning and replacement mechanisms to address PCM's physical write limitations.",
+    "title": "Writeback-aware partitioning and replacement for last-level caches in phase change main memory systems",
+    "conference": "TACO",
+    "venue_year": 2012,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Miao Zhou",
+        "display_name": "Miao Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yu Du 0002",
+        "display_name": "Yu Du",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bruce R. Childers",
+        "display_name": "Bruce R. Childers",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rami G. Melhem",
+        "display_name": "Rami G. Melhem",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Daniel Mossé",
+        "display_name": "Daniel Mossé",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

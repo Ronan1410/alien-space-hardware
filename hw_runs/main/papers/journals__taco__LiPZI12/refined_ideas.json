@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic resource management policy for chip multiprocessors that monitors application usage at runtime to reallocate (or 'steal') shared resources—specifically the last-level cache, Network-on-Chip (NoC) bandwidth, and off-chip memory bandwidth—from high-priority applications to lower-priority ones to improve overall system performance without violating high-priority performance targets.",
+      "rationale": "This is a technical mechanism (A) that defines a specific optimization policy. It is rated strong because it is highly specific about the hardware resources being managed (LLC, NoC, and off-chip memory), the operational logic (monitoring usage to 'steal' resources from high-priority to low-priority applications), and the objective/constraint (improving performance without violating high-priority targets).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Proportional-Integral (PI) feedback controller mechanism used to maintain stability within a framework for the coordinated, simultaneous management of multiple shared hardware resources at runtime.",
+      "rationale": "This is a weak idea because it describes a specific implementation detail (the use of a PI controller) that is part of the broader resource management mechanism described in the first idea. Per the redundancy criteria, since it describes a sub-component of the primary technical mechanism and is less informative than the first idea, it is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiPZI12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on managing shared hardware resources in chip multiprocessors (CMP), specifically addressing the last-level cache (LLC), Network-on-Chip (NoC) bandwidth, and off-chip memory bandwidth.",
+    "title": "Dynamic QoS management for chip multiprocessors",
+    "conference": "TACO",
+    "venue_year": 2012,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Bin Li 0018",
+        "display_name": "Bin Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Li-Shiuan Peh",
+        "display_name": "Li-Shiuan Peh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Li Zhao 0002",
+        "display_name": "Li Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ravi R. Iyer 0001",
+        "display_name": "Ravi R. Iyer",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
