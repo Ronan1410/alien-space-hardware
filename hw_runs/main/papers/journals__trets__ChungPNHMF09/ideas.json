@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific hardware architecture (ProtoFlex) implemented on FPGAs to accelerate the simulation of multiprocessor systems and processor architectures.",
+  "ideas": [
+    "A virtualization mechanism for multiprocessor simulation that maps multiple logical processors onto a smaller number of multiple-context execution engines on an FPGA, allowing the number of simulated processors to scale independently of the physical hardware resources.",
+    "A hybrid simulation technique called 'transplanting' that reduces the complexity of full-system hardware support by implementing only frequently encountered behaviors in the FPGA, while relying on a software simulator to maintain the complete system abstraction.",
+    "A mechanism for FPGA-accelerated instrumentation that performs system monitoring (such as CMP cache simulation) with minimal overhead by offloading the instrumentation logic to the FPGA, bypassing the throughput bottlenecks of software-based instrumentation."
+  ]
+}

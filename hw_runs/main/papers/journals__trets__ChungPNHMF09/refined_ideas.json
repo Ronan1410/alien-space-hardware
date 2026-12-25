@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A virtualization mechanism for multiprocessor simulation that maps multiple logical processors onto a smaller number of multiple-context execution engines on an FPGA, allowing the number of simulated processors to scale independently of the physical hardware resources.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific structural approach (mapping logical processors to multiple-context execution engines) and describes how it enables a specific capability (independent scaling).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid simulation technique called 'transplanting' that reduces the complexity of full-system hardware support by implementing only frequently encountered behaviors in the FPGA, while relying on a software simulator to maintain the complete system abstraction.",
+      "rationale": "This is a strong technical mechanism (Type A). It introduces a specific, named technique ('transplanting') and clearly explains the underlying method (selective implementation of frequent behaviors in hardware with software fallback).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for FPGA-accelerated instrumentation that performs system monitoring (such as CMP cache simulation) with minimal overhead by offloading the instrumentation logic to the FPGA, bypassing the throughput bottlenecks of software-based instrumentation.",
+      "rationale": "This is a medium technical mechanism (Type A). While it identifies a clear application (system monitoring/cache simulation) and a general approach (offloading logic to FPGA), it is underspecified regarding the actual architectural implementation or the specific logic structure that enables the offloading.",
+      "quality": "medium",
+      "revised_idea": "An FPGA-based instrumentation mechanism that offloads system monitoring logic, such as CMP cache simulation, to hardware to bypass software-based throughput bottlenecks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__ChungPNHMF09",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture (ProtoFlex) implemented on FPGAs to accelerate the simulation of multiprocessor systems and processor architectures.",
+    "title": "ProtoFlex: Towards Scalable, Full-System Multiprocessor Simulations Using FPGAs",
+    "conference": "TRETS",
+    "venue_year": 2009,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Eric S. Chung",
+        "display_name": "Eric S. Chung",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael Papamichael",
+        "display_name": "Michael Papamichael",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eriko Nurvitadhi",
+        "display_name": "Eriko Nurvitadhi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:James C. Hoe",
+        "display_name": "James C. Hoe",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ken Mai",
+        "display_name": "Ken Mai",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
