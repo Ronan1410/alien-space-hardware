@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A watermarking mechanism that embeds authorship information into sequential circuits by interweaving watermark bits into the outputs of both existing and free transitions within the State Transition Graph (STG).",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific method (interweaving bits into STG transitions) and the target structure (sequential circuits/STG) to achieve a goal (watermarking).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of reserved free literals to minimize design overhead and make pseudo-input variables functionally indiscernible, thereby masking the presence of the watermark.",
+      "rationale": "This idea is weak because it is redundant with Idea 1. It describes the masking implementation detail and the objective (minimizing overhead/indiscernibility) of the mechanism already established in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tamper-resilience mechanism where reserved literals are assigned such that the watermarked FSM becomes non-functional if any pseudo-input variable is removed, protecting the design against state removal attacks.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a distinct functional contribution—tamper-resilience—through a specific method (assigning literals to create functional dependencies that trigger FSM failure upon attack).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__CuiCTA11",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on watermarking Finite State Machines (FSMs) for the intellectual property protection of sequential circuit designs, which is a core part of hardware security and digital circuit design.",
+    "title": "A Robust FSM Watermarking Scheme for IP Protection of Sequential Circuit Design",
+    "conference": "TCAD",
+    "venue_year": 2011,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aijiao Cui",
+        "display_name": "Aijiao Cui",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chip-Hong Chang",
+        "display_name": "Chip-Hong Chang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sofiène Tahar",
+        "display_name": "Sofiène Tahar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Amr Talaat Abdel-Hamid",
+        "display_name": "Amr Talaat Abdel-Hamid",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
