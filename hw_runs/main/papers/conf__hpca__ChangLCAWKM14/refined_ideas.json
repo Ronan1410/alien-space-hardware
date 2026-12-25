@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic Access Refresh Parallelization (DARP): A mechanism that issues per-bank DRAM refreshes to idle banks in an out-of-order manner rather than strict round-robin order, and proactively schedules refreshes during periods when write batches are draining to memory.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a clear, actionable scheduling algorithm for DRAM refreshes that leverages architectural state (idle banks, write batch draining). The approach is specific, bounded, and represents a distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Subarray Access Refresh Parallelization (SARP): A DRAM organization technique exploiting mostly-independent subarrays within a bank, allowing a bank to serve memory accesses to an idle subarray while another subarray within the same bank is undergoing a refresh operation.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a structural change to DRAM organization to improve concurrency. It is distinct from DARP (which focuses on inter-bank scheduling) because it addresses intra-bank micro-architectural independence. The mechanism is well-defined and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__ChangLCAWKM14",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses DRAM memory architecture, specifically proposing mechanisms (DARP and SARP) to parallelize refresh operations with memory accesses at the bank and subarray levels to improve performance and energy efficiency.",
+    "title": "Improving DRAM performance by parallelizing refreshes with accesses",
+    "conference": "HPCA",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kevin Kai-Wei Chang",
+        "display_name": "Kevin Kai-Wei Chang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Donghyuk Lee",
+        "display_name": "Donghyuk Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zeshan Chishti",
+        "display_name": "Zeshan Chishti",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alaa R. Alameldeen",
+        "display_name": "Alaa R. Alameldeen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chris Wilkerson",
+        "display_name": "Chris Wilkerson",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yoongu Kim",
+        "display_name": "Yoongu Kim",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

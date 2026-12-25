@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A device-level SSD controller request-scheduling mechanism that relaxes parallelism dependency by scheduling I/O requests based on the internal hardware resource layout rather than the strict order imposed by the device-level queue.",
+      "rationale": "This is a Technical Mechanism (Category A). It clearly defines a scheduling policy change that shifts from FIFO/queue-ordered processing to resource-aware execution. It is specific, actionable, and represents a distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flash-level request management technique that over-commits flash memory requests to specific hardware resources to improve transaction locality and enhance flash-level parallelism.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a concrete control strategy (over-commitment) to manage flash hardware resources. While related to the first idea, it targets a different architectural layer (flash-level vs. controller-level) and a different mechanism (over-commitment vs. dependency relaxation), thus it is not redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__JungK14",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly focuses on hardware memory architectures and device-level SSD controllers, proposing architectural mechanisms to maximize resource utilization and parallelism within NAND flash-based solid-state disks.",
+    "title": "Sprinkler: Maximizing resource utilization in many-chip solid state disks",
+    "conference": "HPCA",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Myoungsoo Jung",
+        "display_name": "Myoungsoo Jung",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

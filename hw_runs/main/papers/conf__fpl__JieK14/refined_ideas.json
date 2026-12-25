@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler and auto-tuning runtime framework that dynamically optimizes and maps data-parallel computations across heterogeneous execution targets, including scalar processor cores, hard vector blocks, and soft vector processors in FPGA-based SoCs.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a concrete system capable of dynamic optimization and heterogeneous mapping, which is a reusable technical contribution in the field of heterogeneous computing systems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for evaluating and selecting execution execution conditions—such as precision, vector length, chunk size, and I/O requirements—to determine when soft vector processing can outperform scalar cores and hard vector engines.",
+      "rationale": "This is a MEDIUM contribution. While it borders on an experimental procedure (Category D), it qualifies as an analytical framework (Category B) if it provides a systematic decision-making process or heuristic model. As described, it is slightly underspecified regarding the 'how' of the decision-making logic, but it is sufficiently distinct from the compiler mechanism to avoid redundancy.",
+      "quality": "medium",
+      "revised_idea": "A decision-making framework that uses design-space parameters—precision, vector length, chunk size, and I/O requirements—to model and select the optimal compute target (scalar, hard vector, or soft vector) for a given data-parallel workload."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__JieK14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a compiler framework and auto-tuning runtime that maps and optimizes data-parallel computations across heterogeneous processor execution units (scalar ARM processors, embedded NEON engines, and soft vector processors in FPGA-based SoCs), explicitly connecting software compilation techniques to physical hardware capabilities and constraints.",
+    "title": "Comparing soft and hard vector processing in FPGA-based embedded systems",
+    "conference": "FPL",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Soh Jun Jie",
+        "display_name": "Soh Jun Jie",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nachiket Kapre",
+        "display_name": "Nachiket Kapre",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

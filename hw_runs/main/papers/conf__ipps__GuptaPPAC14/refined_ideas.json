@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallelization strategy for two-pass Connected Component Labeling (CCL) that partitions a 2-D image across multiple threads, allowing each thread to simultaneously execute a scanning phase and a REMS-based union-find technique (REMSP) for tracking label equivalence within its assigned region.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architecture for parallelizing CCL, specifying the data partitioning (2-D image), the execution flow (simultaneous scanning and REMSP), and the objective (local label equivalence). It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for resolving label equivalences across the boundaries of partitioned image segments using a parallelized implementation of the REMSP union-find algorithm to merge connected components located at the edges of thread-allocated regions.",
+      "rationale": "This is a Technical Mechanism. However, it is redundant with the first idea, as it describes the application of the same REMSP union-find algorithm to the boundary regions of the same parallelization strategy. Idea 1 provides the more comprehensive overview of the strategy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GuptaPPAC14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a parallel algorithm specifically optimized for shared-memory multi-core architectures, with a focus on scalability and performance as the number of processing elements increases.",
+    "title": "A New Parallel Algorithm for Two-Pass Connected Component Labeling",
+    "conference": "IPPS",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Siddharth Gupta 0002",
+        "display_name": "Siddharth Gupta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Diana Palsetia",
+        "display_name": "Diana Palsetia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Md. Mostofa Ali Patwary",
+        "display_name": "Md. Mostofa Ali Patwary",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ankit Agrawal 0001",
+        "display_name": "Ankit Agrawal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Alok N. Choudhary",
+        "display_name": "Alok N. Choudhary",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

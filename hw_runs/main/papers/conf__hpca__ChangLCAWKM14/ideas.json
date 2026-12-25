@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly addresses DRAM memory architecture, specifically proposing mechanisms (DARP and SARP) to parallelize refresh operations with memory accesses at the bank and subarray levels to improve performance and energy efficiency.",
+  "ideas": [
+    "Dynamic Access Refresh Parallelization (DARP): A mechanism that issues per-bank DRAM refreshes to idle banks in an out-of-order manner rather than strict round-robin order, and proactively schedules refreshes during periods when write batches are draining to memory.",
+    "Subarray Access Refresh Parallelization (SARP): A DRAM organization technique exploiting mostly-independent subarrays within a bank, allowing a bank to serve memory accesses to an idle subarray while another subarray within the same bank is undergoing a refresh operation."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An extension of a cluster-aware thread scheduling technique (CRUST) to manage simultaneous multithreading behavior and thread counts on the Intel Xeon Phi co-processor.",
+      "rationale": "This is a technical mechanism (A). It identifies a specific technique (CRUST) and a specific target (Xeon Phi SMT/thread counts). However, describing it as an 'extension' without specifying the nature of the extension makes it slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A cluster-aware thread scheduling mechanism that manages simultaneous multithreading (SMT) behavior and thread counts optimized for the Intel Xeon Phi architecture."
+    },
+    {
+      "idea": "A sub-application granularity thread optimization approach that exploits application phase behavior at OpenMP parallel section boundaries using hardware performance counter information.",
+      "rationale": "This is a strong technical mechanism (A). It clearly defines the granularity (sub-application), the trigger point (OpenMP parallel section boundaries), the source of information (hardware performance counters), and the exploited phenomenon (phase behavior).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime implementation inside the Intel OpenMP runtime library to automatically balance efficiency against cache capacity competition and increased synchronization overheads.",
+      "rationale": "This is rated weak because it describes a goal or an objective ('to automatically balance') rather than a specific technical mechanism. It does not explain how the balancing is achieved, making it a generic statement of intended improvement.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__HeirmanCCHJE14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on runtime library modifications and a thread scheduling technique (CRUST) to optimize simultaneous multithreading (SMT) and manage trade-offs like cache contention and synchronization overhead on specific hardware (the Intel Xeon Phi co-processor).",
+    "title": "Automatic SMT threading for OpenMP applications on the Intel Xeon Phi co-processor",
+    "conference": "ICS",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wim Heirman",
+        "display_name": "Wim Heirman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Trevor E. Carlson",
+        "display_name": "Trevor E. Carlson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kenzo Van Craeynest",
+        "display_name": "Kenzo Van Craeynest",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ibrahim Hur",
+        "display_name": "Ibrahim Hur",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
