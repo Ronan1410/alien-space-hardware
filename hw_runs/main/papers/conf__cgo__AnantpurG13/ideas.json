@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research describes a mechanism for managing loop execution on heterogeneous (CPU-GPU) systems, specifically focusing on utilizing GPU compute capabilities for runtime dependence analysis and pipelined execution to optimize hardware resource utilization.",
+  "ideas": [
+    "A runtime dependence computation mechanism for loops with indirect array references that utilizes the GPU to accelerate the collection of memory accesses by executing generated slice functions.",
+    "A loop execution strategy that uses runtime dependence information to 'levelize' iterations, grouping mutually independent iterations into levels that can be executed in parallel on a GPU.",
+    "A pipelining technique for heterogeneous systems that overlaps the computation of cross-iteration dependences for future loop levels with the actual execution of the current level to increase GPU resource utilization."
+  ]
+}
