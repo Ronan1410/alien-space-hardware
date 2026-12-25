@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An instruction-occupancy-based hard fault diagnosis mechanism that tracks which Field Deconfigurable Units (FDUs)—including dynamic verification checkers—each instruction traverses from decode to commit. When an error checker detects an instruction failure, it increments saturating error counters associated with all FDUs used by that instruction, allowing hard-faulted units to be identified when their counter exceeds a threshold.",
+      "rationale": "This is a strong technical mechanism. It describes a specific, identifiable method for hard-fault diagnosis (instruction occupancy tracking combined with saturating counters and thresholding) that is understandable and sufficiently detailed to be reusable without the source paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A deconfiguration scheme specifically designed to isolate and deconfigure faulty dynamic verification (DIVA) checker units in a fault-tolerant microprocessor once a hard fault within a checker is diagnosed.",
+      "rationale": "This is a weak contribution. It describes a goal or a functional objective (isolating and deconfiguring faulty units) rather than a specific technical mechanism. It does not explain how the deconfiguration is achieved, making it a generic statement of intended improvement.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BowerSO07",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents architectural mechanisms for online hard fault diagnosis and checker unit deconfiguration within reliable microprocessors.",
+    "title": "Online diagnosis of hard faults in microprocessors",
+    "conference": "TACO",
+    "venue_year": 2007,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Fred A. Bower",
+        "display_name": "Fred A. Bower",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Daniel J. Sorin",
+        "display_name": "Daniel J. Sorin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sule Ozev",
+        "display_name": "Sule Ozev",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

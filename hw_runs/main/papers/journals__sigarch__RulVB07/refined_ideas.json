@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A profile-based analysis framework that evaluates dynamic data dependencies in sequential programs to detect potential function-level parallelism and determine suitable parallel execution patterns, such as pipeline or master/slave organizations.",
+      "rationale": "Technical mechanism (high-level analysis framework), rated weak because it is an underspecified, generic description of the overall profiling objective—lacking any concrete method for analyzing dependencies or selecting pipeline versus master/slave patterns—and substantially overlaps with the more specific dual-graph mechanism described in the second idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual-graph dynamic profile representation consisting of an interprocedural data flow graph (mapping data flow across function boundaries) and a data sharing graph (identifying the specific data structures facilitating that flow) to expose inter-function parallelism and shared memory dependencies.",
+      "rationale": "Technical mechanism specifying a concrete, reusable profiling representation that pairs an interprocedural data flow graph with a data sharing graph to pinpoint both cross-function data flow and the specific shared data structures causing dependencies.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__sigarch__RulVB07",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a compiler profiling and analysis framework designed to extract function-level parallelism from sequential code to effectively utilize Chip Multiprocessors (CMPs) and multi-core systems.",
+    "title": "Function level parallelism driven by data dependencies",
+    "conference": "SIGARCH",
+    "venue_year": 2007,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sean Rul",
+        "display_name": "Sean Rul",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hans Vandierendonck",
+        "display_name": "Hans Vandierendonck",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Koen De Bosschere",
+        "display_name": "Koen De Bosschere",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

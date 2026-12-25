@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An improved optimistic register coalescing technique that utilizes an enhanced de-coalescing phase to balance the reduction of register-to-register moves against the risk of making the interference graph uncolorable.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific part of the register allocation pipeline (the de-coalescing phase of optimistic coalescing) and explains the technical objective (balancing move reduction vs. colorability), making it a specific and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An incremental conservative register coalescing approach that employs a less pessimistic technique to determine when moves can be safely coalesced, aiming to reduce unnecessary register-to-register transfers without causing excessive spilling.",
+      "rationale": "This is a Technical Mechanism. While it identifies the approach (incremental conservative coalescing), the phrase 'less pessimistic technique' is underspecified and borders on a generic statement of intended improvement. It needs more detail on how the safety determination is modified to be strong.",
+      "quality": "medium",
+      "revised_idea": "An incremental conservative register coalescing approach that employs a modified, less pessimistic safety criterion to determine when moves can be safely coalesced, reducing register-to-register transfers while minimizing spilling."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cases__BouchezDR08",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research presents compiler optimization techniques (register allocation) specifically motivated by the need to minimize memory transfers, latency, and power consumption in embedded hardware environments.",
+    "title": "Advanced conservative and optimistic register coalescing",
+    "conference": "CASES",
+    "venue_year": 2008,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Florent Bouchez",
+        "display_name": "Florent Bouchez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alain Darte",
+        "display_name": "Alain Darte",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fabrice Rastello",
+        "display_name": "Fabrice Rastello",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

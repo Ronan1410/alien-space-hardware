@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware architecture (ALP) designed to integrate multiple forms of parallelism—including instruction-level (ILP), thread-level (TLP), and various data-level parallelism (DLP) modes such as subword SIMD, short vectors, and streams—into a superscalar-based chip multiprocessor (CMP) and simultaneous multithreading (SMT) framework.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural composition (integrating ILP, TLP, and multiple DLP modes in a CMP/SMT framework). However, it is rated medium because it describes the 'what' (the components being integrated) rather than the 'how' (the specific hardware mechanisms that enable this integration).",
+      "quality": "medium",
+      "revised_idea": "A superscalar-based chip multiprocessor (CMP) architecture that integrates instruction-level (ILP), thread-level (TLP), and multiple data-level parallelism (DLP) modes—specifically subword SIMD, short vectors, and streams—within a simultaneous multithreading (SMT) framework."
+    },
+    {
+      "idea": "SIMD vectors and streams (SVectors/SStreams), a data-level parallelism (DLP) technique that provides an intermediate granularity between subword SIMD and full vector architectures to optimize the balance between performance and hardware cost.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific approach to DLP (intermediate granularity). It is rated medium because while the conceptual contribution is clear, the technical implementation of this 'intermediate granularity' (e.g., register width, instruction encoding, or execution unit design) is not specified.",
+      "quality": "medium",
+      "revised_idea": "A data-level parallelism (DLP) technique, termed SVectors/SStreams, that implements an intermediate granularity between subword SIMD and full vector architectures to optimize the trade-off between performance and hardware cost."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SasankaLACD07",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new processor architecture (ALP) and a specific data-level parallelism (DLP) mechanism (SVectors/SStreams) designed to integrate multiple levels of parallelism within a superscalar-based CMP/SMT framework.",
+    "title": "ALP: Efficient support for all levels of parallelism for complex media applications",
+    "conference": "TACO",
+    "venue_year": 2007,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ruchira Sasanka",
+        "display_name": "Ruchira Sasanka",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Man-Lap Li",
+        "display_name": "Man-Lap Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sarita V. Adve",
+        "display_name": "Sarita V. Adve",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yen-Kuang Chen",
+        "display_name": "Yen-Kuang Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Eric Debes",
+        "display_name": "Eric Debes",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

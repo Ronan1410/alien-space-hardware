@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Typed Virtual Addressing (TVA), a mechanism that eliminates object headers by encoding an object's type and status information directly into its virtual address, achieved by allocating all objects of a specific type within contiguous memory segments.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly defines the architectural change (encoding type/status in the virtual address) and the specific implementation method (contiguous memory segments for specific types), making it understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Selective Typed Virtual Addressing (STVA), an optimization of TVA that applies implicit typing only to a subset of frequently allocated object types to mitigate the resulting memory fragmentation.",
+      "rationale": "This represents a genuine technical optimization (Type A) designed to address a specific side effect (fragmentation). However, it is rated medium because it is underspecified; it does not explain the mechanism used to identify the subset or how the selection logic is implemented.",
+      "quality": "medium",
+      "revised_idea": "Selective Typed Virtual Addressing (STVA), an optimization of TVA that applies implicit typing only to a subset of frequently allocated object types to mitigate the resulting memory fragmentation."
+    },
+    {
+      "idea": "Compression of Type Information Block (TIB) pointers for objects that do not utilize typed virtual addressing, reducing the memory overhead for the remaining object population.",
+      "rationale": "This is a technical mechanism (Type A) aimed at reducing overhead for non-TVA objects. It is rated medium because, while the target (TIB pointers) and the goal (overhead reduction) are clear, the specific compression technique or algorithm is not described.",
+      "quality": "medium",
+      "revised_idea": "Compression of Type Information Block (TIB) pointers for objects that do not utilize typed virtual addressing, reducing the memory overhead for the remaining object population."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__VenstermansEB07",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes modifications to the memory model and virtual addressing schemes of a 64-bit virtual machine to reduce memory consumption, which directly impacts memory architecture utilization and memory management efficiency.",
+    "title": "Java object header elimination for reduced memory consumption in 64-bit virtual machines",
+    "conference": "TACO",
+    "venue_year": 2007,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kris Venstermans",
+        "display_name": "Kris Venstermans",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Koen De Bosschere",
+        "display_name": "Koen De Bosschere",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

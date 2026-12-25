@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes modifications to the memory model and virtual addressing schemes of a 64-bit virtual machine to reduce memory consumption, which directly impacts memory architecture utilization and memory management efficiency.",
+  "ideas": [
+    "Typed Virtual Addressing (TVA), a mechanism that eliminates object headers by encoding an object's type and status information directly into its virtual address, achieved by allocating all objects of a specific type within contiguous memory segments.",
+    "Selective Typed Virtual Addressing (STVA), an optimization of TVA that applies implicit typing only to a subset of frequently allocated object types to mitigate the resulting memory fragmentation.",
+    "Compression of Type Information Block (TIB) pointers for objects that do not utilize typed virtual addressing, reducing the memory overhead for the remaining object population."
+  ]
+}
