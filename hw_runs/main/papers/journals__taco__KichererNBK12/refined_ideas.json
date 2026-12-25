@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A technique for decoupling applications from accelerator-specific code via on-demand linking, which facilitates application portability across heterogeneous systems with different hardware configurations.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific technical approach (on-demand linking) to solve a clear problem (portability/decoupling). The mechanism is well-defined and standalone.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime matching mechanism that compares expressed application requirements and implementation abilities against the available hardware to identify usable and suitable hardware-specific implementations.",
+      "rationale": "This is a Technical Mechanism (A). While it describes a concrete function, the description of the matching process ('compares requirements and abilities') is somewhat generic. It describes the 'what' but lacks detail on the 'how' (e.g., the logic or criteria used for matching), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A runtime matching mechanism that identifies compatible hardware-specific implementations by evaluating application-expressed requirements against the functional capabilities and availability of the target hardware."
+    },
+    {
+      "idea": "An online-learning, history-based selector used at runtime to dynamically determine the most efficient implementation among multiple compatible hardware-specific options.",
+      "rationale": "This is a Technical Mechanism (A). It specifies a concrete algorithmic approach (online learning based on history) to perform a specific task (efficiency-based selection among compatible options). It is distinct from the matching mechanism and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__KichererNBK12",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses how software can abstract and manage diverse hardware accelerators (such as CPUs and GPUs) at runtime, focusing on hardware abstraction and the dynamic mapping of tasks to heterogeneous architectures.",
+    "title": "Seamlessly portable applications: Managing the diversity of modern heterogeneous systems",
+    "conference": "TACO",
+    "venue_year": 2012,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mario Kicherer",
+        "display_name": "Mario Kicherer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fabian Nowak",
+        "display_name": "Fabian Nowak",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rainer Buchty",
+        "display_name": "Rainer Buchty",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wolfgang Karl",
+        "display_name": "Wolfgang Karl",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

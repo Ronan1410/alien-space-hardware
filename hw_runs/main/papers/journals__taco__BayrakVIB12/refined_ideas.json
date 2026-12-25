@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An architecture-independent hardware unit designed to implement random instruction shuffling as an extension between the CPU and the instruction cache (or memory). This mechanism randomizes the execution order of independent instructions to mitigate side-channel attacks without requiring modifications to the existing processor core or the memory subsystem.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete hardware structure (an extension unit), its exact placement in the memory hierarchy (between CPU and I-cache), its specific function (randomizing independent instructions), and its intended goal (side-channel mitigation) without requiring core modifications.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for generating dynamic and local shuffling sequences within a hardware unit by utilizing both true random number generators (TRNG) and pseudo-random number generators (PRNG).",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the use of hybrid TRNG/PRNGs for sequence generation, it does not explain the actual method or logic used to combine them to achieve 'dynamic and local' properties, making it incomplete as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A hardware-based method for generating dynamic and local shuffling sequences by integrating both true random number generators (TRNG) and pseudo-random number generators (PRNG)."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BayrakVIB12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new hardware architectural component (a custom hardware unit) designed as an extension to existing processors to mitigate side-channel attacks through instruction shuffling.",
+    "title": "An architecture-independent instruction shuffler to protect against side-channel attacks",
+    "conference": "TACO",
+    "venue_year": 2012,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ali Galip Bayrak",
+        "display_name": "Ali Galip Bayrak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nikola Velickovic",
+        "display_name": "Nikola Velickovic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Paolo Ienne",
+        "display_name": "Paolo Ienne",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wayne P. Burleson",
+        "display_name": "Wayne P. Burleson",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
