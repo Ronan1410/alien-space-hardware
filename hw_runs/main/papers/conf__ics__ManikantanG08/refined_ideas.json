@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for identifying a small subset of critical memory loads, termed Loads Incurring Majority of COmmit Stalls (LIMCOS), using history-based classifiers that track the commit stalls suffered by loads at the head of the Reorder Buffer (ROB).",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete implementation approach (history-based classifiers) and a specific hardware observation point (loads at the head of the ROB) to achieve a defined goal (identifying LIMCOS). It is sufficiently specific and standalone.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A focused prefetching technique that utilizes load classifiers to restrict prefetcher training and operation to only those loads identified as causing significant commit stalls, intended to improve prefetch accuracy and reduce unnecessary memory traffic.",
+      "rationale": "This is a Technical Mechanism. While it relies on the classifiers mentioned in the first idea, it describes a distinct architectural policy for controlling prefetcher training and operation. It clearly defines the method (restriction of operation to a specific subset) and the intended outcome.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ManikantanG08",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on computer architecture, specifically cache prefetching mechanisms, Reorder Buffer (ROB) commit stalls, and memory traffic reduction.",
+    "title": "Focused prefetching: performance oriented prefetching based on commit stalls",
+    "conference": "ICS",
+    "venue_year": 2008,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:R. Manikantan",
+        "display_name": "R. Manikantan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:R. Govindarajan",
+        "display_name": "R. Govindarajan",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
