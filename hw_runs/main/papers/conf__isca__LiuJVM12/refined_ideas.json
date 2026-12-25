@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A variable-rate DRAM refresh mechanism that groups rows into retention time bins, allowing rows with high retention capabilities to be refreshed less frequently than rows with leaky cells.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific architectural approach (variable-rate refresh) and the method used to achieve it (grouping rows into retention time bins), which is a complete and understandable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of Bloom filters within a memory controller to efficiently implement and manage retention time bins with minimal storage and hardware overhead.",
+      "rationale": "This idea describes a specific hardware implementation detail (using Bloom filters) to manage the bins described in the first idea. According to the redundancy criteria, since it is an implementation detail of the primary mechanism, it is marked as weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiuJVM12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific architectural mechanism for DRAM refresh management, involving memory controller modifications and the use of Bloom filters to manage cell retention characteristics.",
+    "title": "RAIDR: Retention-aware intelligent DRAM refresh",
+    "conference": "ISCA",
+    "venue_year": 2012,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jamie Liu",
+        "display_name": "Jamie Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ben Jaiyen",
+        "display_name": "Ben Jaiyen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Richard Veras",
+        "display_name": "Richard Veras",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

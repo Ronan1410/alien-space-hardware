@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a software-level scheme (compiler and runtime library) specifically designed to mitigate the performance degradation of physical hard-disk drives caused by randomized I/O request patterns in multithreaded environments.",
+  "ideas": [
+    "A compiler-assisted mechanism that inserts code into multithreaded programs to communicate data usage patterns to a runtime library, enabling the library to prefetch data in a disk-friendly sequence to reduce the overhead of random I/O requests.",
+    "A thread coordination strategy that schedules the execution of threads based on the actual availability of their requested I/O data, mitigating the I/O efficiency loss caused by the unpredictable relative progress of threads in parallel execution."
+  ]
+}

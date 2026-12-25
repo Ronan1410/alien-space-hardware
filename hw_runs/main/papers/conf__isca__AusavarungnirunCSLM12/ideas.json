@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific memory controller architecture (the Staged Memory Scheduler) designed to manage DRAM access and request scheduling in heterogeneous CPU-GPU integrated systems.",
+  "ideas": [
+    "A three-stage decoupled memory controller architecture that separates request handling into three distinct functions: first, grouping requests based on row-buffer locality; second, performing inter-application request scheduling to enforce fairness and performance policies; and third, managing low-level DRAM commands and timing via per-bank FIFO queues without further command reordering.",
+    "A software-configurable prioritization mechanism within the memory scheduler that allows the system software to adjust the priority levels of different request sources (e.g., prioritizing the CPU over the GPU or vice versa) to address varying performance needs."
+  ]
+}

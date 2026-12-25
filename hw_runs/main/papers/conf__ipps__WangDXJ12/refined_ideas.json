@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-assisted mechanism that inserts code into multithreaded programs to communicate data usage patterns to a runtime library, enabling the library to prefetch data in a disk-friendly sequence to reduce the overhead of random I/O requests.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete, multi-stage approach (compiler instrumentation combined with a runtime library) to optimize I/O patterns. The mechanism is specific, identifiable, and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A thread coordination strategy that schedules the execution of threads based on the actual availability of their requested I/O data, mitigating the I/O efficiency loss caused by the unpredictable relative progress of threads in parallel execution.",
+      "rationale": "This is a Technical Mechanism. It describes a specific scheduling strategy based on a data-driven trigger (actual I/O availability) to solve a known problem in parallel execution. It is distinct from the prefetching mechanism in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WangDXJ12",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a software-level scheme (compiler and runtime library) specifically designed to mitigate the performance degradation of physical hard-disk drives caused by randomized I/O request patterns in multithreaded environments.",
+    "title": "iHarmonizer: Improving the Disk Efficiency of I/O-intensive Multithreaded Codes",
+    "conference": "IPPS",
+    "venue_year": 2012,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yizhe Wang",
+        "display_name": "Yizhe Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kei Davis",
+        "display_name": "Kei Davis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuehai Xu",
+        "display_name": "Yuehai Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Song Jiang 0001",
+        "display_name": "Song Jiang",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
