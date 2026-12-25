@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-level hierarchical reduction tree structure for QR factorization on distributed multi-core clusters, employing an 'inter-node' tree acting atop 'intra-node' trees to minimize inter-processor communication overhead.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hierarchical architectural approach (inter-node tree over intra-node trees) to solve a concrete problem (communication overhead in distributed QR factorization). The mechanism is identifiable and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A three-level intra-node hierarchical tree design to optimize multi-core execution, consisting of a 'TS level' for cache-friendliness, a 'low level' for decoupled parallel inter-node reductions, and a 'coupling level' to resolve interactions between local and global reductions.",
+      "rationale": "This is a Technical Mechanism. It provides a detailed specification of a three-level structure with clearly defined roles for each level (TS, low, and coupling), making it a concrete and reusable design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tile-based algorithmic framework for QR factorization that enhances data locality for sequential kernels and provides fine-grained parallelism, reducing the number of messages required in a parallel distributed setting.",
+      "rationale": "This is a Weak contribution. Tiling for QR factorization is a standard technique in linear algebra. The description focuses on intended improvements (enhanced locality, reduced messages) rather than a specific, novel mechanism or method that distinguishes it from existing tiled frameworks.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__DongarraFHLR12",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a hierarchical algorithm specifically designed for multi-core cluster architectures, explicitly addressing hardware-level constraints such as cache-friendliness (data locality), inter-processor communication latency, and the memory hierarchy of massively parallel platforms.",
+    "title": "Hierarchical QR Factorization Algorithms for Multi-core Cluster Systems",
+    "conference": "IPPS",
+    "venue_year": 2012,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mathieu Faverge",
+        "display_name": "Mathieu Faverge",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Thomas Hérault",
+        "display_name": "Thomas Hérault",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Julien Langou",
+        "display_name": "Julien Langou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yves Robert",
+        "display_name": "Yves Robert",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

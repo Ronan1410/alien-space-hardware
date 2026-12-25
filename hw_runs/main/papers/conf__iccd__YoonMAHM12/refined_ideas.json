@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A caching policy for DRAM-PCM hybrid memories that tracks row buffer miss counts of recently used rows in PCM and proactively caches rows predicted to incur frequent row buffer misses in DRAM to mitigate the higher latency and energy costs of PCM misses.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific trigger (row buffer miss counts of recently used rows), a specific action (proactive caching in DRAM), and a clear objective (mitigating PCM miss costs). The mechanism is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-criteria data placement mechanism for hybrid memory that integrates both row buffer locality (miss frequency) and the high write latency characteristics of PCM to determine which memory rows should be migrated to the DRAM cache.",
+      "rationale": "This idea is redundant with the first idea, as both describe a policy for deciding which PCM rows should be migrated to the DRAM cache. While this version mentions write latency as an additional criterion, it is less technically specific than the first idea regarding the actual mechanism (e.g., it uses the vague term 'integrates' rather than explaining the tracking process).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__YoonMAHM12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the architecture and management of hybrid memory systems, specifically optimizing the interaction between DRAM and Phase Change Memory (PCM) through a hardware-aware caching policy.",
+    "title": "Row buffer locality aware caching policies for hybrid memories",
+    "conference": "ICCD",
+    "venue_year": 2012,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:HanBin Yoon",
+        "display_name": "HanBin Yoon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Justin Meza",
+        "display_name": "Justin Meza",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rachata Ausavarungnirun",
+        "display_name": "Rachata Ausavarungnirun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rachael Harding",
+        "display_name": "Rachael Harding",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

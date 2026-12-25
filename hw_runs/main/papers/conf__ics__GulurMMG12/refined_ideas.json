@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Reorganization of a DRAM bank's single large row-buffer into multiple sub-row buffers (MSRB) to increase row hit rates and reduce energy consumption while maintaining compatibility with existing DRAM specifications.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific hardware architectural change (partitioning the row buffer) with a clear goal and a constraint (compatibility), making it a concrete and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Memory controller-level coordinated buffer allocation schemes, such as Fairness Oriented Allocation and Performance Oriented Allocation, that manage multiple DRAM sub-row buffers based on the temporal and spatial locality characteristics of individual cores.",
+      "rationale": "This is a Technical Mechanism. It defines specific algorithmic schemes (Fairness and Performance Oriented) for managing the hardware proposed in the first idea, based on identifiable metrics (locality characteristics).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for reducing memory access latency by utilizing DRAM intra-bank parallelism and implementing selective early precharging of the least recently used (LRU) sub-row buffer, enabled by a multiple sub-row buffer organization.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization technique (selective early precharging of the LRU sub-row buffer) to exploit hardware parallelism, which is distinct from the structural organization or the allocation schemes.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__GulurMMG12",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific architectural change to the internal organization of DRAM banks (row-buffers) and corresponding modifications to the memory controller logic.",
+    "title": "Multiple sub-row buffers in DRAM: unlocking performance and energy improvement opportunities",
+    "conference": "ICS",
+    "venue_year": 2012,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nagendra Dwarakanath Gulur",
+        "display_name": "Nagendra Dwarakanath Gulur",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:R. Manikantan",
+        "display_name": "R. Manikantan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahesh Mehendale",
+        "display_name": "Mahesh Mehendale",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:R. Govindarajan",
+        "display_name": "R. Govindarajan",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
