@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A bi-modal cache organization that adaptively selects storage granularity for individual blocks at run-time, using large blocks for data with high spatial locality and small blocks for data with low spatial locality to optimize cache capacity and reduce off-chip bandwidth wastage.",
+      "rationale": "Technical mechanism (A). This is a strong contribution as it identifies a specific architecture (bi-modal cache), a clear mechanism (adaptive storage granularity), the control logic (spatial locality-based selection), and the intended benefits.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An SRAM-based Way Locator mechanism used to mitigate the increased hit latency associated with moving cache tag storage from SRAM to DRAM.",
+      "rationale": "Technical mechanism (A). This is a strong contribution because it specifies a concrete hardware structure (SRAM-based Way Locator) and its exact application to solve a specific latency problem caused by architectural shifts.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for reducing DRAM cache hit time by leveraging the high internal bandwidth of stacked DRAM architectures to enable concurrent access to tags and data.",
+      "rationale": "Technical mechanism (A). While it describes a valid architectural approach, it is underspecified. It explains the strategy (using internal bandwidth for concurrency) but lacks the specific hardware mechanism or implementation details (e.g., a specific controller or bank-access scheme) required to be a strong standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A method for reducing DRAM cache hit time by leveraging the high internal bandwidth of stacked DRAM architectures to enable concurrent access to tags and data."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GulurMMG14",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific architectural organization for a stacked DRAM cache in multi-core processors, focusing on memory hierarchy, bandwidth optimization, and latency reduction.",
+    "title": "Bi-Modal DRAM Cache: Improving Hit Rate, Hit Latency and Bandwidth",
+    "conference": "MICRO",
+    "venue_year": 2014,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nagendra Dwarakanath Gulur",
+        "display_name": "Nagendra Dwarakanath Gulur",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mahesh Mehendale",
+        "display_name": "Mahesh Mehendale",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:R. Manikantan",
+        "display_name": "R. Manikantan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:R. Govindarajan",
+        "display_name": "R. Govindarajan",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
