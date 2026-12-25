@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A Sequential Accelerator (SACC) architecture consisting of multiple cores optimized for maximum sequential performance, where only one core is active at a time while the others are power-gated to bypass the power and thermal constraints of continuous operation.",
+      "rationale": "This is a strong technical mechanism (Type A: Architecture). It describes a concrete hardware structure and a specific power-gating policy used to achieve a distinct performance/thermal goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A thermal management mechanism that periodically migrates execution between the cores of a sequential accelerator to distribute heat generation uniformly across the hardware area and prevent localized hotspots.",
+      "rationale": "This idea is weak because it is a redundant, less-specific restatement of the mechanism described in Idea 3. Idea 3 provides the specific technical implementation (sensor-based interval adjustment) of this general concept.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic migration strategy that uses thermal sensors to adjust the migration interval based on ambient temperature, ensuring that migration penalties remain negligible under normal thermal conditions.",
+      "rationale": "This is a strong technical mechanism (Type A: Algorithm/Control logic). It defines a specific, identifiable control loop (sensor input $\\rightarrow$ ambient temperature $\\rightarrow$ interval adjustment) to manage a technical trade-off (migration overhead vs. thermal management).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__MichaudSS10",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware architectural extension (Sequential Accelerator) and mechanisms for thermal management and power gating within manycore processors.",
+    "title": "Proposition for a sequential accelerator in future general-purpose manycore processors and the problem of migration-induced cache misses",
+    "conference": "CF",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pierre Michaud",
+        "display_name": "Pierre Michaud",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yiannakis Sazeides",
+        "display_name": "Yiannakis Sazeides",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

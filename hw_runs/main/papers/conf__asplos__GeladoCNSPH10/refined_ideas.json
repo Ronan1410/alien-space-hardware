@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "An asymmetric distributed shared memory (ADSM) model for heterogeneous systems that establishes a shared logical memory space allowing CPUs to access physical memory on an accelerator, while restricting the accelerator from accessing CPU memory to reduce implementation complexity.",
+      "rationale": "This is a Technical Mechanism. It defines a specific architectural memory model with a clear rule of asymmetry (CPU-to-accelerator access only) to solve a specific problem (implementation complexity). It is sufficiently specific and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data placement mechanism that associates specific data objects with performance-critical methods; when a method is executed on an accelerator, its associated data objects are allocated in the accelerator's physical memory, making them transparently accessible to methods executing on the CPU.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete data management policy based on method-object association and execution triggers. It is a distinct, reusable technique for optimizing data locality in heterogeneous systems.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GeladoCNSPH10",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a memory model and software system specifically designed to manage data movement and memory access between CPUs and hardware accelerators, and it suggests future hardware architectural support to improve performance.",
+    "title": "An asymmetric distributed shared memory model for heterogeneous parallel systems",
+    "conference": "ASPLOS",
+    "venue_year": 2010,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Isaac Gelado",
+        "display_name": "Isaac Gelado",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Javier Cabezas",
+        "display_name": "Javier Cabezas",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nacho Navarro",
+        "display_name": "Nacho Navarro",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:John E. Stone",
+        "display_name": "John E. Stone",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sanjay J. Patel",
+        "display_name": "Sanjay J. Patel",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wen-Mei W. Hwu",
+        "display_name": "Wen-Mei W. Hwu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
