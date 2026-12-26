@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A parameterized reconfiguration technique for implementing the intra-connection network within Processing Elements (PEs) of a Virtual Coarse-Grained Reconfigurable Array (VCGRA). By treating intra-connection parameters as constants that only change when a new VCGRA function is assigned, the architecture can be optimized to reduce Look-Up Table (LUT) consumption.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific hardware optimization technique (parameterizing intra-connections), explains the underlying method (treating parameters as constants per function), and specifies the intended technical benefit (reduced LUT consumption).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parameterization method for the inter-connection network between multiple PEs in a VCGRA grid, designed to allow the network to be mapped directly onto the physical switch blocks of an FPGA.",
+      "rationale": "This is a technical mechanism (A), but it is rated medium because it is underspecified. While it identifies the goal (mapping to FPGA switch blocks), it does not explain the specific mechanism of parameterization used to achieve that mapping, unlike the first idea.",
+      "quality": "medium",
+      "revised_idea": "A parameterization method for the inter-connection network between multiple PEs in a VCGRA grid that enables direct mapping onto physical FPGA switch blocks."
+    },
+    {
+      "idea": "A parameterized run-time reconfiguration mechanism that generates specialized bitstreams on the fly whenever parameter values are updated, enabling dynamic reconfiguration of the VCGRA architecture.",
+      "rationale": "This is a technical mechanism (A). It is rated medium because the description of the bitstream generation is somewhat generic and describes the functional outcome (enabling dynamic reconfiguration) rather than the specific technical approach used to generate those bitstreams.",
+      "quality": "medium",
+      "revised_idea": "A run-time reconfiguration mechanism that generates specialized bitstreams in response to parameter updates to enable dynamic VCGRA reconfiguration."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KulkarniVSBN16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes architectural improvements for FPGA-based accelerators, specifically focusing on the design of a Virtual Coarse-Grained Reconfigurable Array (VCGRA) and optimizing its intra- and inter-connection networks to reduce resource utilization.",
+    "title": "A Fully Parameterized Virtual Coarse Grained Reconfigurable Array for High Performance Computing Applications",
+    "conference": "IPPS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Amit Kulkarni 0002",
+        "display_name": "Amit Kulkarni",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Elias Vansteenkiste",
+        "display_name": "Elias Vansteenkiste",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dirk Stroobandt",
+        "display_name": "Dirk Stroobandt",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andreas Brokalakis",
+        "display_name": "Andreas Brokalakis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Antonis Nikitakis",
+        "display_name": "Antonis Nikitakis",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
