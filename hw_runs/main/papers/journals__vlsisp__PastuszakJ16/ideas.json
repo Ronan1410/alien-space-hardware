@@ -1,0 +1,12 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes specific architectural optimizations for a hardware H.264/AVC encoder, including changes to memory organization, clock frequency, and parallel computation units implemented on an FPGA and targeting TSMC technology.",
+  "ideas": [
+    "A decoupled interpolation scheduling mechanism where luma interpolation precedes the motion search process while chroma interpolation is deferred to follow the search process to increase system throughput.",
+    "Parallelization of luma interpolation logic to double the sample computation throughput per clock cycle (increasing from 64 to 128 samples).",
+    "Scaling of on-chip memory resources to match increased computation width by increasing the number of memory units dedicated to storing the interpolated reference area to 128.",
+    "A hybrid clocking strategy that increases throughput by redesigning specific hardware modules to operate at double the base system frequency.",
+    "Reduction of on-chip memory footprint by omitting the storage of fractional-pel chroma samples.",
+    "Memory size optimization via the sequential processing of multiple reference-picture areas for each macroblock."
+  ]
+}
