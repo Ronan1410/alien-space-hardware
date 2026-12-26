@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A low-cost Working Set Size (WSS) tracking system that utilizes optimized data structures and a reduced monitoring frequency mechanism to estimate the memory demands of virtual machines.",
+      "rationale": "This describes a technical mechanism (Type A). While it lacks specific implementation details regarding the 'optimized data structures,' it is a distinct, actionable technical approach that can be evaluated as a standalone architectural component.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Memory Balancer (MEB) mechanism that dynamically reallocates physical guest memory across virtual machines based on real-time WSS predictions to improve overall system throughput.",
+      "rationale": "This is a technical mechanism (Type A). However, it is fundamentally dependent on the WSS tracking system described in the first idea. While the balancing logic is a distinct policy, the description is high-level and functions as an application of the previously identified tracking mechanism. It is borderline redundant in the context of a system-level contribution but remains distinct enough to be considered a medium-rated contribution.",
+      "quality": "medium",
+      "revised_idea": "A Memory Balancer (MEB) control loop that executes dynamic physical memory reallocation across virtual machines, triggered by real-time WSS estimates to optimize aggregate system throughput."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WangWHLW16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on memory resource management for virtual machines, explicitly addressing hardware-level resource allocation (guest memory) and performance optimization within a virtualization architecture.",
+    "title": "Dynamic Memory Balancing for Virtualization",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhigang Wang",
+        "display_name": "Zhigang Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaolin Wang 0001",
+        "display_name": "Xiaolin Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fang Hou 0005",
+        "display_name": "Fang Hou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yingwei Luo",
+        "display_name": "Yingwei Luo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhenlin Wang 0003",
+        "display_name": "Zhenlin Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

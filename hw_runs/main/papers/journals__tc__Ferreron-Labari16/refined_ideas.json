@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache management mechanism that enables the use of cache entries containing faulty SRAM cells by compressing cache blocks to fit into available non-faulty, sized-down cache regions.",
+      "rationale": "This describes a concrete technical mechanism (fault-tolerant cache architecture using compression). It is specific, actionable, and represents a clear architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compression- and fault-aware insertion/replacement policy for last-level caches that manages the mapping of compressed data blocks to available cache entries to mitigate the impact of process variation on memory reliability.",
+      "rationale": "This idea describes the logic/policy component of the mechanism proposed in the first idea. Because the mechanism of 'using compressed blocks to bypass faults' inherently implies an insertion/replacement policy to manage that mapping, this is largely redundant to the first idea. In the context of a single paper, the management policy is a detail of the primary mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__Ferreron-Labari16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a cache architecture design (Concertina) specifically addressing the hardware-level challenges of SRAM reliability under process variation and near-threshold voltage operation.",
+    "title": "Concertina: Squeezing in Cache Content to Operate at Near-Threshold Voltage",
+    "conference": "TC",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Alexandra Ferreron",
+        "display_name": "Alexandra Ferreron",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Darío Suárez Gracia",
+        "display_name": "Darío Suárez Gracia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jesús Alastruey-Benedé",
+        "display_name": "Jesús Alastruey-Benedé",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Teresa Monreal Arnal",
+        "display_name": "Teresa Monreal Arnal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pablo Ibáñez 0001",
+        "display_name": "Pablo Ibáñez",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Decoupling of computation specifications from hardware implementation through two first-class constructs: 'schedules' (representing valid operator implementation paths) and 'policies' (representing parameters for platform-specific code generation).",
+      "rationale": "This describes a technical mechanism—specifically a software-hardware abstraction layer. It is the core architectural innovation of the proposed system, enabling the decoupling of high-level algorithmic logic from low-level mapping.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated code generation system that constructs a search space of valid hardware-specific implementations by analyzing high-level computation specifications against defined schedules and policies.",
+      "rationale": "This describes a technical mechanism (a synthesis/compilation algorithm). However, it is fundamentally tied to the constructs defined in the first idea. Because the first idea defines the mechanism for separation and this defines the mechanism for utilization, it remains a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architecture-adaptive autotuning system that explores the generated search space to identify and select optimal implementation configurations for specific target hardware architectures, such as CPUs or GPUs.",
+      "rationale": "This is a technical mechanism (a search/optimization algorithm). While it complements the previous two, it describes a distinct process (autotuning/optimization) rather than just the code generation itself. It qualifies as a technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MuralidharanGSH16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a software framework (Surge) that explicitly addresses the challenge of mapping nested data-parallel computations to heterogeneous hardware (CPUs and GPUs) through specialized abstractions for scheduling and policy-driven code generation.",
+    "title": "Designing a Tunable Nested Data-Parallel Programming System",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Saurav Muralidharan",
+        "display_name": "Saurav Muralidharan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael Garland",
+        "display_name": "Michael Garland",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Albert Sidelnik",
+        "display_name": "Albert Sidelnik",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mary W. Hall",
+        "display_name": "Mary W. Hall",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

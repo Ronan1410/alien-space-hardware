@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-based block formation method that optimizes for Worst-Case Execution Time (WCET) by merging code blocks specifically identified as being on the worst-case execution paths of a program.",
+      "rationale": "This idea describes a technical mechanism (compiler optimization) aimed at a specific objective (WCET). However, it is generic and underspecified. It describes the goal (merging blocks on WCET paths) without detailing the mechanism of how these blocks are identified or the criteria for merging.",
+      "quality": "medium",
+      "revised_idea": "A compiler-based block formation method that optimizes for Worst-Case Execution Time (WCET) by selectively merging instruction blocks located on identified worst-case execution paths."
+    },
+    {
+      "idea": "A code optimization technique that utilizes the predicated execution capability of embedded processors to merge instruction blocks from divergent worst-case execution paths, thereby increasing instruction-level parallelism while mitigating the negative impacts on average-case execution time and code size typically associated with aggressive block formation.",
+      "rationale": "This is a strong technical mechanism. It provides specific implementation details (utilizing predicated execution) and explains the technical trade-off (ILP vs. code size/average-case execution time). It renders the first idea redundant, as it describes a more specific implementation of the same goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__KafshdoozTAE16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on a compile-time optimization technique (block formation) that leverages specific architectural features of embedded processors (predicated execution) to optimize for physical constraints (Worst-Case Execution Time).",
+    "title": "A Compile-Time Optimization Method for WCET Reduction in Real-Time Embedded Systems through Block Formation",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Morteza Mohajjel Kafshdooz",
+        "display_name": "Morteza Mohajjel Kafshdooz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohammadkazem Taram",
+        "display_name": "Mohammadkazem Taram",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sepehr Assadi",
+        "display_name": "Sepehr Assadi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alireza Ejlali",
+        "display_name": "Alireza Ejlali",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

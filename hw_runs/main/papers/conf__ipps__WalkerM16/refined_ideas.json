@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A kernel-level access control and performance optimization mechanism (MSR-SAFE) that uses register whitelisting to allow safe userspace access to processor Model Specific Registers (MSRs) and provides batched MSR access to reduce execution overhead.",
+      "rationale": "This is a technical mechanism that introduces a specific architectural solution for safe and efficient hardware register access. It identifies the central technical approaches—register whitelisting for security and batching for performance—making it a standalone and reusable contribution for system-level hardware management.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A kernel-level fine-grained access control mechanism (CSR-SAFE) that whitelists designated regions of PCI configuration space, enabling unprivileged userspace software to access hardware Configuration Space Registers (CSRs) without requiring full root privileges.",
+      "rationale": "This idea describes a technical mechanism that is substantially redundant with the first idea. Both describe a kernel-level whitelisting approach for hardware access. Following the redundancy criteria, the more informative candidate (Idea 1, which includes performance optimization) is rated strong, while this idea is marked weak as it describes the same underlying method applied to a different register set.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WalkerM16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents OS kernel modules and software interfaces designed to interact directly with hardware registers (Model Specific Registers and PCI Configuration Space Registers) on processors for low-overhead, secure hardware power measurement and control.",
+    "title": "Best Practices for Scalable Power Measurement and Control",
+    "conference": "IPPS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Scott Walker",
+        "display_name": "Scott Walker",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marty McFadden",
+        "display_name": "Marty McFadden",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

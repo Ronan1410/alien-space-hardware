@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A low-latency hardware architecture for large integer multiplication based on an integer-FFT (Fast Fourier Transform) multiplier, designed to mitigate bottlenecks in integer-based FHE schemes.",
+      "rationale": "This describes a technical mechanism (A). While it identifies the core architectural approach (FFT-based multiplication for FHE), it is relatively generic. It functions as a baseline technical contribution, but lacks specific architectural details or novel scheduling/dataflow mechanisms to be considered 'strong'.",
+      "quality": "medium",
+      "revised_idea": "A low-latency hardware architecture for large integer multiplication employing an integer-FFT (Fast Fourier Transform) dataflow specifically optimized to reduce latency in integer-based FHE operations."
+    },
+    {
+      "idea": "A hardware architecture for large integer multiplication that leverages low Hamming weight (LHW) parameters to optimize the computational complexity of the multiplication process in integer-based FHE.",
+      "rationale": "This describes a technical mechanism (A) that is distinct from the first. It proposes an optimization strategy (exploiting low Hamming weight) to reduce computational complexity in FHE. This is more specific and provides a clear, reusable architectural optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__CaoMOOH16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific hardware architectures (FPGA implementations) for accelerating large integer multiplication within the context of Fully Homomorphic Encryption.",
+    "title": "Optimised Multiplication Architectures for Accelerating Fully Homomorphic Encryption",
+    "conference": "TC",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaolin Cao",
+        "display_name": "Xiaolin Cao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ciara Rafferty",
+        "display_name": "Ciara Rafferty",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Máire O'Neill",
+        "display_name": "Máire O'Neill",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Elizabeth O'Sullivan",
+        "display_name": "Elizabeth O'Sullivan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Neil Hanley",
+        "display_name": "Neil Hanley",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "Unified Memory Hierarchy (UMH): A hardware-based memory architecture that mediates data access between a CPU and multiple discrete GPUs by utilizing directories associated with GPU high-bandwidth memory to determine if data is local or requires CPU memory access.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific architectural approach—the use of directory-based tracking in GPU HBM to facilitate cross-device memory coherence/access—which is concrete, reusable, and sufficiently described to be evaluated as a distinct hardware design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "NMOESI Coherency Protocol: A cache coherence protocol integrated with the Unified Memory Hierarchy designed to manage memory synchronization and access restrictions across CPU-multiGPU system components.",
+      "rationale": "This is a technical mechanism (Category A). However, it is rated medium because it lacks sufficient detail on the actual state transitions or specific modifications to the standard MOESI protocol required to address the multi-GPU context. It describes the 'what' but not the technical 'how' of the protocol variation.",
+      "quality": "medium",
+      "revised_idea": "NMOESI Coherency Protocol: A cache coherence protocol integrated with the UMH that introduces specific states for managing synchronization and access permissions across CPU-multiGPU nodes, defining how cache lines are invalidated or transferred between heterogeneous memory domains."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZiabariSMSAUKJK16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware-based memory hierarchy (UMH) and a specific coherency protocol (NMOESI) to manage data access between CPUs and multiple discrete GPUs at the architectural level.",
+    "title": "UMH: A Hardware-Based Unified Memory Hierarchy for Systems with Multiple Discrete GPUs",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Amir Kavyan Ziabari",
+        "display_name": "Amir Kavyan Ziabari",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yifan Sun 0002",
+        "display_name": "Yifan Sun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yenai Ma",
+        "display_name": "Yenai Ma",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dana Schaa",
+        "display_name": "Dana Schaa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:José L. Abellán",
+        "display_name": "José L. Abellán",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rafael Ubal",
+        "display_name": "Rafael Ubal",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:John Kim 0001",
+        "display_name": "John Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ajay Joshi",
+        "display_name": "Ajay Joshi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:David R. Kaeli",
+        "display_name": "David R. Kaeli",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A self-tuning hardware prefetcher that utilizes runtime feedback to dynamically adjust data prefetching modes and aggressiveness on a per-thread basis to mitigate shared resource contention.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific control-loop mechanism (runtime feedback) for a specific hardware component (prefetcher) to solve a concrete problem (shared resource contention). It is sufficiently specific to be a reusable architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based prefetch filtering mechanism that identifies and discards prefetching requests likely to trigger unnecessary shared data invalidations in a cache coherence protocol.",
+      "rationale": "Category A (Technical Mechanism). This describes a filtering logic/structure to mitigate cache coherence overhead. While distinct from the first idea, it also acts as a specialized hardware mechanism for cache management.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A thread acceleration mechanism that identifies the critical thread (the thread with the longest completion time in a parallel region) to prioritize and optimize its resource allocation.",
+      "rationale": "Category A (Technical Mechanism). This describes a heuristic-based scheduling or resource management policy. While standard in concept, the mechanism for identification and prioritization is a distinct architectural approach for hardware-based thread management.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__0016YH16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific modifications to processor architecture—specifically data prefetching mechanisms and hardware-level thread acceleration—to manage shared resource contention in multicore systems.",
+    "title": "Thread-Aware Adaptive Prefetcher on Multicore Systems: Improving the Performance for Multithreaded Workloads",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Peng Liu 0016",
+        "display_name": "Peng Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiyang Yu",
+        "display_name": "Jiyang Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael C. Huang 0001",
+        "display_name": "Michael C. Huang",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "TSV-Swap: A fault-tolerance mechanism for stacked memory that remaps signals to provide redundancy for both faulty data and address through-silicon vias (TSVs).",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific hardware remapping technique for fault tolerance. It is well-defined, identifiable, and provides a clear architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Tri-Dimensional Parity (3DP): An error-correction coding scheme that protects memory against failures at the column, row, and bank levels by organizing parity across these dimensions.",
+      "rationale": "This is a technical mechanism (Type A). It defines a specific coding scheme strategy. It is clear, reusable, and represents a distinct architectural/coding contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic Dual-Granularity Sparing (DDS): A memory management technique that mitigates permanent physical faults by dynamically sparing faulty memory regions at either a row or bank granularity, allowing cache lines to remain localized within a single bank.",
+      "rationale": "This is a technical mechanism (Type A). It provides a concrete memory management strategy. It is highly specific and explains the functional benefit (localization) clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Single-bank Cache Line Retention: An architectural design principle for stacked memory that avoids data striping across banks to preserve memory-level parallelism and reduce power consumption while maintaining system reliability.",
+      "rationale": "This is categorized as a medium contribution. It functions more as an architectural 'design principle' or goal rather than a fully detailed hardware mechanism. It is underspecified in terms of how the avoidance of striping is implemented or managed within the controller.",
+      "quality": "medium",
+      "revised_idea": "An architectural configuration for stacked memory that restricts cache line mapping to a single bank to preserve memory-level parallelism and reduce energy overhead compared to traditional multi-bank striping."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__NairRQ16a",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a memory architecture design ('Citadel') specifically engineered to enhance reliability and performance in stacked memory systems through novel TSV, parity, and sparing mechanisms.",
+    "title": "Citadel: Efficiently Protecting Stacked Memory from TSV and Large Granularity Failures",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David A. Roberts",
+        "display_name": "David A. Roberts",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Moinuddin K. Qureshi",
+        "display_name": "Moinuddin K. Qureshi",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on dynamic binary translation, specifically optimizing indirect branch handling between different instruction set architectures (AArch32 to AArch64). This involves interfacing with hardware-level branch prediction and cache mechanisms to mitigate the performance overhead of emulation.",
+  "ideas": [
+    "Hardware-assisted function return prediction using a software return address stack that interfaces with existing hardware return address predictors to reduce translation overhead.",
+    "Branch table inference algorithm designed for dynamic binary translators to detect and replace indirect branch tables with more efficient translated code representations.",
+    "Fast atomic hash table mechanism for managing indirect branch lookups across multiple threads, utilizing a shared structure that minimizes synchronization overhead in high-performance execution paths."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a compiler-based optimization technique for improving the utilization of SIMD hardware (AVX and NEON) when handling partial vectorization, directly addressing the interface between compiler algorithms and processor datapath constraints.",
+  "ideas": [
+    "A compiler-based SLP (Superword-Level Parallelism) generalization technique that enables the vectorization of loops where the available parallelism is less than the physical SIMD datapath width.",
+    "A mechanism for maximizing SIMD hardware utilization by dynamically widening vector instructions while simultaneously minimizing overheads associated with memory access, data packing/unpacking, and masking operations.",
+    "A safety-constrained optimization approach for partial vectorization that ensures the widening of operations and the use of masking do not introduce new memory access errors or numeric exceptions."
+  ]
+}

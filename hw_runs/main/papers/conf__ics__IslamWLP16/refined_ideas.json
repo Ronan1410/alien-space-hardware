@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An NVM- and RDMA-aware storage system design (NVFS) that employs memory semantics to fully exploit the byte-addressability of Non-Volatile Memory (NVM) during RDMA-based communication.",
+      "rationale": "Classified as a Technical Mechanism. The idea outlines an NVM- and RDMA-integrated storage architecture leveraging memory semantics, but it lacks specific details on how byte-addressability is incorporated into the RDMA transport or software interface.",
+      "quality": "medium",
+      "revised_idea": "A storage system architecture (NVFS) that integrates Non-Volatile Memory (NVM) with RDMA networking by exposing byte-addressable memory semantics directly to RDMA transfer operations, bypassing traditional block-level I/O abstractions."
+    },
+    {
+      "idea": "A selective NVM acceleration mechanism that optimizes distributed data processing workloads by mapping specific, high-impact data components—such as Write Ahead Logs (WAL) and intermediate job outputs—to Non-Volatile Memory (NVM).",
+      "rationale": "Classified as a Technical Mechanism. It identifies a concrete data-mapping strategy for high-impact write paths (WAL and intermediate outputs), but does not specify the control logic, policy decision mechanism, or dynamic management scheme used to perform the mapping.",
+      "quality": "medium",
+      "revised_idea": "A selective data-tiering mechanism for distributed workloads that targets high-frequency write paths by directing Write-Ahead Logs (WAL) and intermediate job outputs to Non-Volatile Memory (NVM) while retaining primary datasets on lower-tier storage."
+    },
+    {
+      "idea": "An NVM-based burst buffer architecture designed to accelerate I/O performance for data-intensive workloads running on top of traditional parallel file systems like Lustre.",
+      "rationale": "Classified as a Technical Mechanism / System Concept. This statement outlines a broad research application (using NVM burst buffers with parallel file systems like Lustre) without providing any specific architectural mechanism, buffer management policy, or structural innovation.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__IslamWLP16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a redesign of a distributed file system (HDFS) specifically to exploit the hardware properties of Non-Volatile Memory (NVM), such as byte-addressability, and the communication characteristics of RDMA.",
+    "title": "High Performance Design for HDFS with Byte-Addressability of NVM and RDMA",
+    "conference": "ICS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nusrat S. Islam",
+        "display_name": "Nusrat S. Islam",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Md. Wasi-ur-Rahman",
+        "display_name": "Md. Wasi-ur-Rahman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaoyi Lu 0001",
+        "display_name": "Xiaoyi Lu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dhabaleswar K. Panda 0001",
+        "display_name": "Dhabaleswar K. Panda",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

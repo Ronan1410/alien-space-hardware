@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Adaptive row addressing for multi-cycle parallel memory protocols, which utilizes row-address caching to reduce the number of address-transfer cycles required when pins are multiplexed to support larger memory capacities.",
+      "rationale": "This describes a specific technical mechanism (row-address caching within a memory controller/protocol) designed to address a well-defined bottleneck (address-transfer cycles due to multiplexing). It is a standalone, reusable architecture-level contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A row-address prefetching mechanism integrated into memory scheduling to anticipate and mitigate the latency overhead introduced by multi-cycle addressing in large-capacity memories.",
+      "rationale": "This describes a specific technical mechanism (a prefetching controller modification). It complements the first idea but proposes a distinct operational method (prefetching versus caching) to solve the latency overhead.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive row-access priority policy designed to enhance state-of-the-art memory schedulers by optimizing trade-offs in read latency and energy efficiency for memory protocols constrained by pin-count limitations.",
+      "rationale": "This describes a scheduler policy modification. While the mechanism is high-level, it represents a distinct algorithmic contribution for memory controllers. It is a technical mechanism (Category A).",
+      "quality": "medium",
+      "revised_idea": "A memory scheduling policy that dynamically adjusts row-access priority to balance read latency and energy consumption, specifically tailored for memory protocols with restricted pin counts."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__KnyagininPS16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses main memory architecture, parallel memory protocols, pin multiplexing, multi-cycle addressing, and memory schedulers to improve memory latency, performance, and energy efficiency.",
+    "title": "Adaptive Row Addressing for Cost-Efficient Parallel Memory Protocols in Large-Capacity Memories",
+    "conference": "MEMSYS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dmitry Knyaginin",
+        "display_name": "Dmitry Knyaginin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vassilis Papaefstathiou",
+        "display_name": "Vassilis Papaefstathiou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Per Stenström",
+        "display_name": "Per Stenström",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

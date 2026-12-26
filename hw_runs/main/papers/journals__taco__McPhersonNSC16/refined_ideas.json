@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-based technique for automated fence placement in legacy programs that identifies synchronization reads to prune unnecessary memory orderings, thereby reducing the overhead required to maintain Sequential Consistency on systems with relaxed memory consistency models.",
+      "rationale": "This describes a specific technical mechanism (a compiler-based static analysis and code transformation technique). It is actionable, reusable, and constitutes a clear technical contribution to system performance under relaxed memory models.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A conservative identification methodology for synchronization reads within legacy software, which allows for formal verification of well-synchronized (DRF) program behavior without requiring explicit, manual annotations.",
+      "rationale": "This is redundant with the first idea. Both describe the same underlying mechanism: the identification of synchronization reads to facilitate program transformation or verification. Since the first idea describes the full utility (fence placement/performance optimization) and this idea describes the method (identification/formal verification), the first is more comprehensive and this is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__McPhersonNSC16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on compiler-level optimizations to manage memory consistency models in hardware, specifically targeting the insertion of memory fences to enforce Sequential Consistency on relaxed memory hardware.",
+    "title": "Fence Placement for Legacy Data-Race-Free Programs via Synchronization Read Detection",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Andrew J. McPherson",
+        "display_name": "Andrew J. McPherson",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vijay Nagarajan",
+        "display_name": "Vijay Nagarajan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Susmit Sarkar",
+        "display_name": "Susmit Sarkar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Marcelo Cintra",
+        "display_name": "Marcelo Cintra",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

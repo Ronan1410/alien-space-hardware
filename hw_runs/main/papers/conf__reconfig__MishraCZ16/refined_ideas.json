@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A lightweight, connection-oriented network protocol stack designed to provide reliable transport of partial bit files over standard UDP/IP, enabling FPGA partial reconfiguration from a centralized controller without requiring a local embedded processor at the target node.",
+      "rationale": "This describes a concrete technical mechanism (a protocol stack architecture). It clearly defines the objective (reliable transport of partial bit files) and the architectural constraints (no local embedded processor), making it a specific, reusable contribution to FPGA system design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based network protocol stack featuring a remote reconfiguration engine that interfaces directly with the Internal Configuration Access Port (ICAP) to minimize the FPGA resource overhead required for the reconfiguration process.",
+      "rationale": "This is redundant with the first idea. Both describe a hardware network stack for remote FPGA reconfiguration. Since the first idea establishes the protocol-level mechanism and this one describes the hardware-to-ICAP integration, the core contribution is the same system-level architecture. This is marked weak due to the redundancy check.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__reconfig__MishraCZ16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA partial reconfiguration, proposing a hardware-based reconfiguration engine that interfaces directly with the Xilinx Internal Configuration Access Port (ICAP) to optimize hardware resource usage.",
+    "title": "REoN: A protocol for reliable software-defined FPGA partial reconfiguration over network",
+    "conference": "RECONFIG",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vaibhawa Mishra",
+        "display_name": "Vaibhawa Mishra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qianqiao Chen",
+        "display_name": "Qianqiao Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Georgios Zervas",
+        "display_name": "Georgios Zervas",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

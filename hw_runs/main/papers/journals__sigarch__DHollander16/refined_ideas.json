@@ -1,0 +1,43 @@
+{
+  "ratings": [
+    {
+      "idea": "A block-oriented matrix multiplication strategy that divides computation between the FPGA logic fabric for block multiplication and the CPU for block summation to accommodate limited on-chip memory.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific heterogeneous compute-partitioning strategy to solve the constrained on-chip memory problem. It is a concrete architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data movement technique using a Gray code streaming order to organize matrix block transfers between the CPU and FPGA, designed to maximize data reuse for consecutive block matrix product calculations.",
+      "rationale": "Category A (Technical Mechanism). This proposes a specific data-traversal algorithm (Gray code order) to optimize cache/buffer reuse. It is a clear, reusable technical method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-level synthesis exploration strategy for parameterizing IP core configurations to optimize the allocation of critical FPGA resources such as DSP slices and memory blocks relative to target FPGA footprints.",
+      "rationale": "Category A (Technical Mechanism). While high-level synthesis exploration is a broad research area, this describes a specific methodology for IP parameterization to meet hardware constraints. It is actionable and technical.",
+      "quality": "medium",
+      "revised_idea": "A high-level synthesis design space exploration strategy that parameterizes IP core configurations to map FPGA resource utilization (DSP slices and memory blocks) against target device footprints for automated resource optimization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__sigarch__DHollander16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on FPGA architecture optimization, resource utilization (DSPs, memory), and high-level synthesis strategies for matrix multiplication hardware accelerators.",
+    "title": "High-Level Synthesis Optimization for Blocked Floating-Point Matrix Multiplication",
+    "conference": "SIGARCH",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Erik H. D'Hollander",
+        "display_name": "Erik H. D'Hollander",
+        "position": 0
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

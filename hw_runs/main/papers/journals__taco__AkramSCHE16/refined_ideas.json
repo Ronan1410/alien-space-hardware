@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive scheduling algorithm for heterogeneous multicore processors that dynamically allocates big-core cycles to concurrent garbage collection threads based on real-time criticality signals from the managed runtime.",
+      "rationale": "This describes a concrete technical mechanism (A). It identifies the specific entities (heterogeneous cores, garbage collection threads, managed runtime) and the operational logic (dynamic allocation based on real-time signals), making it a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A criticality-aware scheduling mechanism that balances memory management demands against application thread execution, preventing garbage collection-induced application suspension by scaling core priority when memory allocation pressure is detected.",
+      "rationale": "This idea describes the same core mechanism as the first idea—managing garbage collection threads via criticality signals/pressure detection. It is redundant and less precise than the first candidate regarding the implementation mechanism (big-core cycle allocation).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AkramSCHE16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on an adaptive software scheduling algorithm for managed languages that interacts directly with the physical resource constraints (big/small cores) of heterogeneous multicore architectures to manage memory management tasks.",
+    "title": "Boosting the Priority of Garbage: Scheduling Collection on Heterogeneous Multicore Processors",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shoaib Akram 0001",
+        "display_name": "Shoaib Akram",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jennifer B. Sartor",
+        "display_name": "Jennifer B. Sartor",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kenzo Van Craeynest",
+        "display_name": "Kenzo Van Craeynest",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wim Heirman",
+        "display_name": "Wim Heirman",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

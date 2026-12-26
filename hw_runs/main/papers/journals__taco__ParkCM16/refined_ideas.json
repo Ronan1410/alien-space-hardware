@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A concurrent parsing mechanism that decouples JavaScript function parsing from the main execution thread, allowing parsing to occur on background threads to hide latency and overlap pre-processing with execution.",
+      "rationale": "Classified as A (TECHNICAL MECHANISM). This describes the core architectural contribution—the decoupling mechanism—in sufficient detail to understand the proposed approach to latency hiding.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-threaded parsing architecture featuring a request scheduling system specifically designed to minimize synchronization overhead between the parsing threads and the main execution thread.",
+      "rationale": "Classified as A (TECHNICAL MECHANISM). While this is a high-level description, the request scheduling system is a distinct mechanism. However, it significantly overlaps with the first idea regarding the general parsing architecture, making it redundant in the context of a single contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Target selection strategies for parallel workload distribution, utilizing either profiled historical data or speculative heuristics to identify which functions should be prioritized for concurrent parsing.",
+      "rationale": "Classified as A (TECHNICAL MECHANISM). This identifies a specific decision-making logic/heuristic to be implemented within the parsing architecture. It is a distinct, reusable component of the system.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ParkCM16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a multi-threaded architecture designed to reduce synchronization overhead and optimize the scheduling of parsing requests to leverage hardware concurrency. Its publication in TACO (ACM Transactions on Architecture and Code Optimization) further indicates its relevance to the intersection of code optimization and system architecture.",
+    "title": "Concurrent JavaScript Parsing for Faster Loading of Web Apps",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hyukwoo Park",
+        "display_name": "Hyukwoo Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Myungsu Cha",
+        "display_name": "Myungsu Cha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Soo-Mook Moon",
+        "display_name": "Soo-Mook Moon",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

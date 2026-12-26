@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A size-based scheduling dominance principle that proves, in the absence of estimation errors, any scheduling policy can be improved by a size-based alternative where no job completes later than in the original policy.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It describes a fundamental theoretical principle that serves as the foundation for the scheduler design. It is specific, non-redundant, and provides a clear theoretical basis.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to mitigate the performance degradation of size-based schedulers caused by inaccurate job size estimation, specifically by addressing the problematic scheduling behavior when large jobs are underestimated.",
+      "rationale": "This is a TECHNICAL MECHANISM. While it describes the purpose of a mechanism, it lacks sufficient detail on the actual implementation or methodology to be 'strong'. It is a medium contribution because it identifies a specific problem space for a scheduler enhancement.",
+      "quality": "medium",
+      "revised_idea": "A scheduling control mechanism that detects and corrects for job size underestimation to prevent priority inversion, wherein incorrectly identified large jobs are preempted or demoted to mitigate performance degradation."
+    },
+    {
+      "idea": "A generalized Fair and Efficient Size-based Scheduling (FSP) policy that incorporates job weights independently of job size, providing a method to manage diverse task priorities within a size-based framework.",
+      "rationale": "This is a TECHNICAL MECHANISM. It describes a specific policy modification (decoupling weights from size). It is clear and distinct from the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The Practical Size-Based Scheduler (PSBS) protocol, which implements a scheduling policy designed to maintain near-optimal performance and fairness under conditions of imprecise job size information.",
+      "rationale": "This is redundant. The previous ideas describe the principles and mechanisms (the 'how') that constitute the PSBS protocol. Providing a name for the collection of those techniques does not represent a separate technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__DellAmicoCM16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on job scheduling policies for computing systems. Scheduling is a fundamental mechanism in operating systems and hardware resource management, directly influencing the performance, responsiveness, and efficiency of system execution.",
+    "title": "PSBS: Practical Size-Based Scheduling",
+    "conference": "TC",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Matteo Dell'Amico",
+        "display_name": "Matteo Dell'Amico",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Damiano Carra",
+        "display_name": "Damiano Carra",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pietro Michiardi",
+        "display_name": "Pietro Michiardi",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

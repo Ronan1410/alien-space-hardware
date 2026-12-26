@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Two-level Hybrid Sampling (THS): A simulation methodology for multithreaded applications that integrates periodic sampling (uniformly selecting coarse-grain sampling units for large-scale accuracy) with cantor sampling (utilizing small-scale sampling units) to improve execution time prediction accuracy.",
+      "rationale": "Classified as A (Technical Mechanism). This provides a concrete, reusable simulation framework that defines how to combine two specific sampling strategies to solve a known problem in architectural simulation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fast-forwarding IPC Estimation: A simulation principle for multithreaded applications that prioritizes the accurate estimation of Instructions Per Cycle (IPC) during the intervals between sampling units (fast-forwarding IPC) rather than the IPC within the sampling units themselves to better predict overall execution time.",
+      "rationale": "Classified as A (Technical Mechanism). While framed as a 'principle,' it describes a distinct algorithmic approach to simulation modeling that is actionable and distinguishable from standard sampling techniques.",
+      "quality": "medium",
+      "revised_idea": "Fast-forwarding IPC Estimation: A simulation algorithm for multithreaded applications that shifts IPC estimation priority from the sampling units to the functional fast-forwarding intervals between them to improve aggregate execution time prediction."
+    },
+    {
+      "idea": "Clustered Sampling for Warmup Reduction: A technique that leverages the clustered occurrence of small sampling units—a characteristic of cantor sampling—to shorten the simulation warmup phase, thereby increasing the overall speed of the microarchitectural simulation.",
+      "rationale": "Classified as A (Technical Mechanism). This is a specific optimization technique for simulation infrastructure that targets the computational overhead of warmup periods by exploiting the mathematical properties of the sampling methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JiangYEJLX16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on microarchitectural simulation techniques for multithreaded applications, which is central to processor and computer architecture design and performance evaluation.",
+    "title": "Two-Level Hybrid Sampled Simulation of Multithreaded Applications",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chuntao Jiang",
+        "display_name": "Chuntao Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhibin Yu 0001",
+        "display_name": "Zhibin Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Cheng-Zhong Xu 0001",
+        "display_name": "Cheng-Zhong Xu",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

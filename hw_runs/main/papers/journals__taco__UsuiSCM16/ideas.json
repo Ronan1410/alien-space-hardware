@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a memory controller scheduling architecture designed for System-on-Chip (SoC) environments to manage resource contention between CPU cores and hardware accelerators.",
+  "ideas": [
+    "A proactive deadline-aware memory scheduling mechanism that prioritizes hardware accelerator requests based on a continuous track of deadline attainment throughout the entire deadline period, rather than solely at the end of the period.",
+    "A request arbitration strategy that differentiates between memory-intensive and latency-sensitive traffic by prioritizing hardware accelerators over memory-intensive CPU applications, based on the principle that memory-intensive tasks are less sensitive to memory latency.",
+    "A workload-specific scheduling policy for short-deadline hardware accelerators that utilizes worst-case memory access time (WCMAT) estimates to adjust request priority and minimize the probability of deadline misses."
+  ]
+}

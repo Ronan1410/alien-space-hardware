@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A utilization-aware load balancing mechanism, Tumbler, which migrates threads across multiple CPUs in a multicore system based on actual CPU utilization levels rather than thread counts, aiming to minimize variation in load across hardware CPUs.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific architectural component (Tumbler) and defines the core heuristic (utilization-based migration vs. run-queue depth) sufficiently to be understood as a distinct contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A thread migration strategy that decouples workload distribution from simple run-queue depth, providing a method for operating system schedulers to adaptively map multithreaded application components to specific hardware cores to improve aggregate utilization.",
+      "rationale": "This is redundant with the first idea. It describes the same mechanism (decoupling distribution from queue depth) but at a higher level of abstraction. Per instructions, it is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__PusukuriGB16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a thread-level load-balancing technique for multi-CPU multicore systems, specifically addressing the limitations of OS schedulers in managing CPU utilization across physical hardware resources.",
+    "title": "Tumbler: An Effective Load-Balancing Technique for Multi-CPU Multicore Systems",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kishore Kumar Pusukuri",
+        "display_name": "Kishore Kumar Pusukuri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rajiv Gupta 0001",
+        "display_name": "Rajiv Gupta",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Laxmi N. Bhuyan",
+        "display_name": "Laxmi N. Bhuyan",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

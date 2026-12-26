@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A locality-adaptive memory hierarchy architecture that dynamically delegates aggregation operations to the most energy-efficient level of the memory hierarchy, including main memory.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a concrete architectural decision-making logic for workload delegation. It is specific enough to identify the design approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-enabled processing-in-memory (PIM) system that implements aggregation logic directly within the main memory to reduce data movement overhead.",
+      "rationale": "This is a Technical Mechanism (Category A), but it is largely redundant with the first idea. The first idea covers the delegation logic, which necessitates the hardware-enabled PIM. As the first idea is more specific regarding the 'adaptive' nature, this is marked as weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler toolchain designed to enable the execution of unmodified legacy software on PIM-capable memory systems by automating the mapping of aggregation tasks.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a specific software-based contribution (a compiler transformation/mapping tool) that enables the proposed hardware architecture to be used by legacy software. It is a distinct, non-redundant contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AhnYC16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific processing-in-memory (PIM) architecture, cache-conscious aggregation mechanisms, and modifications to memory hierarchy management to perform computations within main memory hardware.",
+    "title": "AIM: Energy-Efficient Aggregation Inside the Memory Hierarchy",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Junwhan Ahn",
+        "display_name": "Junwhan Ahn",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sungjoo Yoo",
+        "display_name": "Sungjoo Yoo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kiyoung Choi",
+        "display_name": "Kiyoung Choi",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

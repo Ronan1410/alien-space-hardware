@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Locality-aware page migration: A mechanism that groups memory pages with similar access patterns into the same DRAM rank to increase rank 'hotness' and extend idle periods for cold ranks, facilitating more effective power state transitions.",
+      "rationale": "This describes a concrete technical mechanism (Type A) for memory management. The approach is specific, identifiable, and defines a clear architectural goal (increasing idle periods for power optimization). It is a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive state demotion and timeout prediction: A power management technique that evaluates all available low-power states for a memory rank and employs a prediction model to dynamically determine the optimal power-down timeout, reducing energy and delay penalties associated with incorrect state transitions.",
+      "rationale": "This describes a concrete technical mechanism (Type A) for memory power management. The objective and the method (prediction-based dynamic timeout) are clear and reusable. It complements the first idea by targeting the power state management logic itself, rather than the data placement policy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LuWHTXG16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific architectural and memory management mechanisms (page migration, adaptive state demotion, and power-down timeout prediction) to optimize power states in DRAM memory ranks.",
+    "title": "Rank-Aware Dynamic Migrations and Adaptive Demotions for DRAM Power Management",
+    "conference": "TC",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yanchao Lu",
+        "display_name": "Yanchao Lu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Donghong Wu",
+        "display_name": "Donghong Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bingsheng He",
+        "display_name": "Bingsheng He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xueyan Tang",
+        "display_name": "Xueyan Tang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jianliang Xu",
+        "display_name": "Jianliang Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

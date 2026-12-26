@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A holistic, locality-aware cache hierarchy management protocol that dynamically controls L1 cache bypassing and LLC cache line replication based on runtime data reuse classification.",
+      "rationale": "This describes a specific technical mechanism (A) for cache management. It identifies the control points (L1 bypassing, LLC replication) and the governing heuristic (runtime data reuse classification). It is a coherent and actionable architecture-level technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A decoupled in-hardware locality tracking mechanism for cache lines that operates independently of traditional sharer-tracking structures to avoid scalability limitations in cache coherence protocols.",
+      "rationale": "This identifies a distinct technical mechanism (A) aimed at a specific problem (scalability of coherence). While related to the first idea, it focuses on the implementation of a metadata tracking structure as an independent component, which is a modular contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache management scheme that improves cache efficiency and reduces coherence traffic by performing data placement decisions at the fine granularity of individual cache lines without introducing new coherence states.",
+      "rationale": "This idea is redundant (C) with the first two. It describes the same high-level objective of cache management (efficiency and reduced traffic) but does so in broad terms. Because the mechanism is not distinct from the previously described protocols and lacks the specificity of the first two, it is relegated to weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ShiKHDK16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a cache hierarchy management protocol for multicore systems, focusing on architectural innovations in L1 and Last-Level Cache (LLC) data placement, replication, and coherence traffic management.",
+    "title": "LDAC: Locality-Aware Data Access Control for Large-Scale Multicore Cache Hierarchies",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qingchuan Shi",
+        "display_name": "Qingchuan Shi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:George Kurian",
+        "display_name": "George Kurian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Farrukh Hijaz",
+        "display_name": "Farrukh Hijaz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Srini Devadas",
+        "display_name": "Srini Devadas",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Omer Khan",
+        "display_name": "Omer Khan",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

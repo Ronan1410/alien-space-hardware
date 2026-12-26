@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a specific architectural design (SPCM) for Multilevel Cell (MLC) Phase Change Memory (PCM) intended for main memory systems, involving modifications to memory data placement, write queue management, and access mode control.",
+  "ideas": [
+    "A memory data striping scheme that groups multiple memory lines into a single MLC PCM line array to improve read performance by optimizing the critical path latency.",
+    "An adaptive ordering mechanism that sorts memory lines within a striped group based on their read frequency to enhance overall read performance.",
+    "A grouping/pairing write queue that synchronizes write-back requests to ensure that multiple updates to an MLC PCM array are performed as a single operation, reducing the write overhead caused by the striping scheme.",
+    "A directional write scheme that dynamically selects between a striped or non-striped writing mode for a PCM device, using access uniformity patterns from a DRAM cache to balance read performance gains against write energy and lifetime degradation."
+  ]
+}

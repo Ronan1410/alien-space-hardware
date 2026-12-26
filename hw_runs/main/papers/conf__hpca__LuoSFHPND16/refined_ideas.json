@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A contention detection and repair mechanism that utilizes hardware-level performance counters on the Intel Haswell architecture to identify the specific sources of expensive cache coherence events.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific technical mechanism leveraging performance counters for cache coherence contention detection and repair. However, it lacks sufficient detail on the actual repair mechanism and the precise algorithmic mapping of counters to sources, making it underspecified for a 'strong' rating.",
+      "quality": "medium",
+      "revised_idea": "A hardware-level performance counter utilization mechanism on the Intel Haswell architecture that detects cache coherence contention and applies a repair mechanism to mitigate expensive coherence events."
+    },
+    {
+      "idea": "A non-invasive, online monitoring methodology for cache contention that operates without requiring modifications to the operating system, compiler, or application source code, by leveraging existing hardware record-generating capabilities.",
+      "rationale": "Classified as A (Technical Mechanism) / Evaluation Methodology. While framed as a monitoring methodology, it describes an approach that relies entirely on 'existing hardware record-generating capabilities' without introducing a new, distinct technical mechanism or algorithm for monitoring. It acts more as a deployment configuration or usage of existing features rather than a reusable core hardware/systems contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__LuoSFHPND16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a software-based system that utilizes specific hardware-level performance monitoring unit (PMU) features from the Intel Haswell architecture to detect and mitigate cache contention, thus establishing a direct link between software runtime analysis and architectural hardware features.",
+    "title": "LASER: Light, Accurate Sharing dEtection and Repair",
+    "conference": "HPCA",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Liang Luo",
+        "display_name": "Liang Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Akshitha Sriraman",
+        "display_name": "Akshitha Sriraman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brooke Fugate",
+        "display_name": "Brooke Fugate",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shiliang Hu",
+        "display_name": "Shiliang Hu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Gilles Pokam",
+        "display_name": "Gilles Pokam",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chris J. Newburn",
+        "display_name": "Chris J. Newburn",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Joseph Devietti",
+        "display_name": "Joseph Devietti",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

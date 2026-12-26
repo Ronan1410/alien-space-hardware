@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Non-inclusive memory permission architecture: A hardware-supported page permission framework that treats system privilege levels as distinct sets of permissions rather than an ordered hierarchy, preventing higher-privileged layers from having automatic, arbitrary access to lower-level memory.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It proposes a specific, non-hierarchical hardware-based memory access policy that addresses a clear security vulnerability. It is a standalone conceptual contribution that defines a novel architectural paradigm for privilege management.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Managed permission transition mechanism: A defined set of hardware-enforced, legal permission transitions that allows system software to perform necessary resource allocation and management tasks for client processes while preventing unauthorized cross-layer memory access.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). While conceptually related to the first idea, it provides the necessary operational counterpart (the control flow) required to make the non-inclusive architecture functional. Because it describes the enforcement logic and management interface, it serves as a distinct, necessary component of the overall security architecture rather than redundant text.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ElwellRAPC16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new hardware-supported page permission framework for physical memory that modifies how CPU privilege levels and memory access permissions are handled at the architectural level.",
+    "title": "Rethinking Memory Permissions for Protection Against Cross-Layer Attacks",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jesse Elwell",
+        "display_name": "Jesse Elwell",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ryan Riley",
+        "display_name": "Ryan Riley",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nael B. Abu-Ghazaleh",
+        "display_name": "Nael B. Abu-Ghazaleh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dmitry V. Ponomarev",
+        "display_name": "Dmitry V. Ponomarev",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Iliano Cervesato",
+        "display_name": "Iliano Cervesato",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

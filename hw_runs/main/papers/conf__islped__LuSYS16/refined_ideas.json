@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A performance-power-resilience simulation framework designed to model the impact of non-uniform voltage fluctuations and thermal hotspots from CPU layers on the bit-cell leakage and soft error rates of 3D-stacked DRAM.",
+      "rationale": "This is an analytical contribution (a modeling framework). While it identifies a specific cross-layer coupling (CPU noise/thermal to DRAM reliability), the actual modeling methodology or mathematical approach used to establish this coupling is not sufficiently detailed to be rated strong.",
+      "quality": "medium",
+      "revised_idea": "A simulation framework that models the impact of non-uniform CPU voltage fluctuations and thermal hotspots on the bit-cell leakage and soft error rates of 3D-stacked DRAM."
+    },
+    {
+      "idea": "A dynamic resilience management (DRM) scheme that mitigates DRAM soft errors by adjusting CPU operating points to modulate voltage noise and thermal conditions during runtime.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete architecture/scheme (DRM) with a clearly identifiable approach (adjusting CPU operating points) to solve a specific reliability problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resilience borrow-in strategy that utilizes dynamic frequency scaling (DFS) to manage the thermal and voltage-related reliability of 3D-stacked DRAM without incurring a net system performance penalty.",
+      "rationale": "This is a weak contribution because it is redundant with Idea 2. It describes a specific implementation (DFS-based strategy) of the broader mechanism (adjusting CPU operating points) already captured in the DRM scheme.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__LuSYS16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper addresses hardware-level fault tolerance (soft error reduction) in 3D-stacked memory and processor architectures, focusing on physical phenomena such as voltage noise and thermal hotspots.",
+    "title": "Voltage Noise Induced DRAM Soft Error Reduction Technique for 3D-CPUs",
+    "conference": "ISLPED",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tiantao Lu",
+        "display_name": "Tiantao Lu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Caleb Serafy",
+        "display_name": "Caleb Serafy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhiyuan Yang 0001",
+        "display_name": "Zhiyuan Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ankur Srivastava 0001",
+        "display_name": "Ankur Srivastava",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

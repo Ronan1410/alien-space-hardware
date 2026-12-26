@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A block access counting diagram methodology that profiles process I/O behavior on storage servers over specific time intervals to determine access patterns.",
+      "rationale": "This describes a profiling methodology. While it is a technical procedure, it lacks sufficient detail to constitute a reusable technical mechanism or algorithm; it functions more as a diagnostic technique rather than a core architectural contribution.",
+      "quality": "medium",
+      "revised_idea": "A block access counting methodology that profiles process I/O behavior by mapping request frequencies over fixed time intervals to identify temporal data access patterns."
+    },
+    {
+      "idea": "A process migration mechanism that groups processes with similar block access patterns onto the same computing node to enable data exchange via local file cache, thereby reducing dependency on global file system I/O.",
+      "rationale": "This is a strong contribution. It describes a specific system-level mechanism (process migration based on access pattern locality) and identifies the technical benefit (reducing global I/O via cache exploitation). It is well-defined and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiaoTX16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing data exchange in distributed systems by migrating processes based on I/O access patterns, effectively utilizing local file cache hardware resources to reduce global I/O latency.",
+    "title": "Dynamic Process Migration Based on Block Access Patterns Occurring in Storage Servers",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jianwei Liao 0001",
+        "display_name": "Jianwei Liao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:François Trahay",
+        "display_name": "François Trahay",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guoqiang Xiao 0001",
+        "display_name": "Guoqiang Xiao",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

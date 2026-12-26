@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A proactive deadline-aware memory scheduling mechanism that prioritizes hardware accelerator requests based on a continuous track of deadline attainment throughout the entire deadline period, rather than solely at the end of the period.",
+      "rationale": "This describes a concrete architectural scheduling mechanism (Contribution Type A). It provides sufficient detail to identify a distinct, reusable method for prioritizing memory requests beyond standard end-of-period checks.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A request arbitration strategy that differentiates between memory-intensive and latency-sensitive traffic by prioritizing hardware accelerators over memory-intensive CPU applications, based on the principle that memory-intensive tasks are less sensitive to memory latency.",
+      "rationale": "This describes a heuristic-based arbitration strategy (Contribution Type A). While the principle is intuitive, the idea outlines a clear policy for a memory controller arbiter. It is distinct from the first idea, which focuses on temporal deadline tracking.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A workload-specific scheduling policy for short-deadline hardware accelerators that utilizes worst-case memory access time (WCMAT) estimates to adjust request priority and minimize the probability of deadline misses.",
+      "rationale": "This idea describes a scheduling policy (Contribution Type A) that overlaps significantly with the mechanism proposed in the first idea (continuous tracking of deadlines). Since the first idea describes a more specific mechanism (continuous tracking) compared to this general WCMAT-based adjustment, this is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__UsuiSCM16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a memory controller scheduling architecture designed for System-on-Chip (SoC) environments to manage resource contention between CPU cores and hardware accelerators.",
+    "title": "DASH: Deadline-Aware High-Performance Memory Scheduler for Heterogeneous Systems with Hardware Accelerators",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hiroyuki Usui",
+        "display_name": "Hiroyuki Usui",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lavanya Subramanian",
+        "display_name": "Lavanya Subramanian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kevin Kai-Wei Chang",
+        "display_name": "Kevin Kai-Wei Chang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

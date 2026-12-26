@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-based framework that determines optimal CPU frequency and core count for affine program regions by utilizing static analysis of loop-based code segments combined with pre-compiled power profiles of the target processor.",
+      "rationale": "This describes a concrete technical mechanism (a compiler-based optimization framework). It identifies the specific technical levers (static loop analysis, pre-compiled power profiles) and the objective (optimal frequency/core count selection). It qualifies as a strong contribution type A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight runtime mechanism for multicore frequency scaling that selects operating points based on processor-specific power characteristics, designed to outperform standard reactive OS governors like 'powersave' or 'on-demand' for computational kernels.",
+      "rationale": "This describes a technical mechanism (a runtime scheduler/governor). While it compares itself to existing solutions, the mechanism itself is defined by its decision-making input (processor-specific power characteristics). It is distinct from the static compiler-based approach in the first idea. It qualifies as a strong contribution type A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An integrated approach to optimizing energy or energy-delay product by using one-time hardware profiling to calibrate frequency and core count selection at compile-time for specific execution segments.",
+      "rationale": "This idea is redundant with the first idea. It describes the same mechanism (using hardware profiling to calibrate compile-time selection for program segments). Because it lacks the specific technical detail of the 'static analysis of loop-based code' provided in the first idea, it is redundant and less specific.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BaoHCKPRS16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on compiler-level optimizations and runtime strategies for controlling CPU frequency and core count to influence physical hardware power consumption and energy efficiency.",
+    "title": "Static and Dynamic Frequency Scaling on Multicore CPUs",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wenlei Bao",
+        "display_name": "Wenlei Bao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Changwan Hong",
+        "display_name": "Changwan Hong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sudheer Chunduri",
+        "display_name": "Sudheer Chunduri",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sriram Krishnamoorthy",
+        "display_name": "Sriram Krishnamoorthy",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Louis-Noël Pouchet",
+        "display_name": "Louis-Noël Pouchet",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Fabrice Rastello",
+        "display_name": "Fabrice Rastello",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:P. Sadayappan",
+        "display_name": "P. Sadayappan",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Blocked Compressed Common Coordinate (BCCOO) format: A sparse matrix storage format that utilizes bit flags for row index storage to reduce memory bandwidth requirements, extended with vertical matrix partitioning to enhance data locality.",
+      "rationale": "This is a strong contribution (Type A). It defines a specific data structure and storage optimization technique (bit flags and vertical partitioning) that serves as a reusable mechanism for sparse matrix representation and hardware-aware memory access.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Matrix-based segmented sum/scan algorithm: A synchronization-free parallelization technique designed to mitigate load imbalance in many-core architectures by eliminating the need for global synchronization during SpMV operations.",
+      "rationale": "This is a strong contribution (Type A). It describes a concrete algorithmic technique (segmented sum/scan) that provides a reusable solution to a specific architectural challenge (load imbalance in many-core systems).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cross-platform autotuning framework: A methodology for selecting hardware-specific optimization parameters to adapt sparse matrix operations for different many-core architectures, including GPUs and Intel MIC.",
+      "rationale": "This is a medium contribution (Type A/D). While it describes a 'methodology,' the description is generic ('selecting parameters') and lacks the specific technical mechanism or decision model that would make it a truly reusable technical contribution. It currently sits on the boundary of an experimental procedure.",
+      "quality": "medium",
+      "revised_idea": "Cross-platform autotuning framework: An automated parameter selection methodology that maps sparse matrix optimization parameters to hardware-specific architectural features of GPUs and Intel MIC to improve operation performance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__Zhang0YZ16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing high-performance computing operations (SpMV) specifically for the memory hierarchies and parallelism constraints of GPU and Intel MIC many-core architectures.",
+    "title": "A Cross-Platform SpMV Framework on Many-Core Architectures",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yunquan Zhang",
+        "display_name": "Yunquan Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shigang Li 0002",
+        "display_name": "Shigang Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shengen Yan",
+        "display_name": "Shengen Yan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Huiyang Zhou",
+        "display_name": "Huiyang Zhou",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

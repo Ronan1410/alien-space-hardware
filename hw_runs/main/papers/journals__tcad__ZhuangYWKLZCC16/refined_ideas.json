@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An exponential integration framework for PDN simulation that utilizes matrix exponentials to enable the reuse of factorized matrices while supporting variable time-stepping, overcoming the fixed step-size constraint of traditional matrix decomposition solvers.",
+      "rationale": "This describes a concrete analytical framework (Category B) providing a clear departure from traditional methods. It specifies the mechanism (matrix exponentials) and the specific technical benefit (reusing factorized matrices for variable time-stepping).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The R-MATEX solver, which employs the rational Krylov subspace method to compute matrix exponential and vector products, allowing for efficient time-domain analysis of large-scale linear PDN systems.",
+      "rationale": "This is an analytical contribution (Category B) specifying the numerical technique (rational Krylov subspace) to implement the framework defined in the first idea. It is distinct enough to be considered a specific technical instantiation of the exponential integration approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A distributed computing framework, DR-MATEX, that utilizes the linearity and scaling invariance of Krylov subspaces to decompose PDN simulation tasks into parallel subtasks based on the alignment of breakpoints from current sources, enabling an embarrassingly parallel execution model without inter-node communication during transient simulation.",
+      "rationale": "This describes a concrete technical mechanism (Category A) for parallelizing simulation. It provides specific constraints (breakpoint alignment) that explain the technical feasibility of the parallelism, making it a strong, standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ZhuangYWKLZCC16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the time-domain analysis and simulation of power delivery networks (PDN), which are critical components of physical chip design and signal/power integrity verification in VLSI systems.",
+    "title": "Simulation Algorithms With Exponential Integration for Time-Domain Analysis of Large-Scale Power Delivery Networks",
+    "conference": "TCAD",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hao Zhuang 0001",
+        "display_name": "Hao Zhuang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wenjian Yu",
+        "display_name": "Wenjian Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shih-Hung Weng",
+        "display_name": "Shih-Hung Weng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ilgweon Kang",
+        "display_name": "Ilgweon Kang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jeng-Hau Lin",
+        "display_name": "Jeng-Hau Lin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiang Zhang",
+        "display_name": "Xiang Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ryan Coutts",
+        "display_name": "Ryan Coutts",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Chung-Kuan Cheng",
+        "display_name": "Chung-Kuan Cheng",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

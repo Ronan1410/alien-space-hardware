@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Rollback-Free Value Prediction (RFVP) for memory loads: A hardware technique that predicts values for 'safe-to-approximate' load operations that miss in the cache, allowing execution to proceed without stalling for memory latency while explicitly omitting recovery mechanisms (e.g., pipeline flushes or re-executions) for mispredictions.",
+      "rationale": "This describes a concrete architectural mechanism (Category A). It is sufficiently specific to be understood as a distinct hardware approach to load latency hiding, clearly articulating the trade-off of bypassing traditional correctness recovery.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bandwidth contention mitigation via selective load-request dropping: A mechanism that drops a fraction of predicted cache-missing load requests to reduce system-level memory bandwidth contention, utilizing the drop rate as a tunable parameter to manage the trade-off between output quality and memory traffic reduction.",
+      "rationale": "This describes a specific control policy/algorithm for managing memory traffic (Category A). It is distinct from the first idea as it focuses on congestion control and bandwidth management rather than latency hiding, providing a clear control-loop mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YazdanbakhshPTE16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a microarchitectural technique (Rollback-Free Value Prediction) for processor and memory sub-systems, directly addressing memory wall and bandwidth wall bottlenecks within CPU/GPU architectures.",
+    "title": "RFVP: Rollback-Free Value Prediction with Safe-to-Approximate Loads",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Amir Yazdanbakhsh",
+        "display_name": "Amir Yazdanbakhsh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gennady Pekhimenko",
+        "display_name": "Gennady Pekhimenko",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bradley Thwaites",
+        "display_name": "Bradley Thwaites",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hadi Esmaeilzadeh",
+        "display_name": "Hadi Esmaeilzadeh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Todd C. Mowry",
+        "display_name": "Todd C. Mowry",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

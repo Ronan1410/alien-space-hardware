@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-based SLP (Superword-Level Parallelism) generalization technique that enables the vectorization of loops where the available parallelism is less than the physical SIMD datapath width.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific algorithmic contribution to compiler optimization. It is well-defined, actionable, and represents a clear departure from standard SLP techniques that typically require full datapath width utilization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for maximizing SIMD hardware utilization by dynamically widening vector instructions while simultaneously minimizing overheads associated with memory access, data packing/unpacking, and masking operations.",
+      "rationale": "Category A (Technical Mechanism). While this describes an optimization goal, the 'dynamic widening' mechanism is an identifiable technical approach. It is rated medium because it lacks the specific methodology (e.g., how the widening is performed at runtime/compile-time) to be fully implementable as stated.",
+      "quality": "medium",
+      "revised_idea": "A compiler-directed mechanism for dynamic SIMD vector widening that integrates data packing/unpacking and masking logic to maintain high hardware utilization when the available parallelism is less than the datapath width."
+    },
+    {
+      "idea": "A safety-constrained optimization approach for partial vectorization that ensures the widening of operations and the use of masking do not introduce new memory access errors or numeric exceptions.",
+      "rationale": "Category A (Technical Mechanism). This provides a necessary safety framework for the methods described in the previous ideas. It is redundant because it represents a constraint/sub-component of the wider SLP generalization and vector widening mechanism already proposed.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhouX16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a compiler-based optimization technique for improving the utilization of SIMD hardware (AVX and NEON) when handling partial vectorization, directly addressing the interface between compiler algorithms and processor datapath constraints.",
+    "title": "A Compiler Approach for Exploiting Partial SIMD Parallelism",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hao Zhou 0009",
+        "display_name": "Hao Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jingling Xue",
+        "display_name": "Jingling Xue",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

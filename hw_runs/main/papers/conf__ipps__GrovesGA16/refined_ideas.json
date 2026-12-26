@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Network-Induced Memory Contention (NiMC): A technical phenomenon where RDMA-driven data transfers and local application or out-of-band services compete for shared memory subsystem resources, leading to application-level performance degradation that scales with the number of processes.",
+      "rationale": "Contribution Type: C (Experimental Finding). This idea identifies and characterizes a performance phenomenon and scaling behavior. While it describes a technical interaction, it is an observational finding and characterization rather than a concrete technical mechanism or analytical model, making it weak as a standalone research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mitigation framework for RDMA-induced memory contention that provides selection guidelines for three distinct technical approaches: hardware offloading, core reservation, and software-based network throttling, depending on the target environment and workload.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a framework and selection methodology utilizing distinct approaches (hardware offloading, core reservation, software network throttling). However, it functions primarily as a high-level guidance or taxonomy of existing approaches rather than specifying a concrete, reusable architectural mechanism, algorithm, or implementation design. Therefore, it is underspecified for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A framework for mitigating RDMA-induced memory contention that provides decision guidelines to select among hardware offloading, core reservation, and software-based network throttling based on workload characteristics and target environment constraints."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GrovesGA16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research investigates the interaction between RDMA (a hardware-level communication protocol) and the memory subsystem, specifically focusing on resource contention and hardware-based mitigation techniques like offloading.",
+    "title": "NiMC: Characterizing and Eliminating Network-Induced Memory Contention",
+    "conference": "IPPS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Taylor L. Groves",
+        "display_name": "Taylor L. Groves",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ryan E. Grant",
+        "display_name": "Ryan E. Grant",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dorian C. Arnold",
+        "display_name": "Dorian C. Arnold",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

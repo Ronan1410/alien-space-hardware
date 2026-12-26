@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An autotuning framework for SpMV that dynamically selects the optimal runtime specialization method based on matrix-specific features to mitigate the overhead of runtime specialization.",
+      "rationale": "This describes a Technical Mechanism (A). It identifies a specific architectural approach (autotuning with dynamic selection) to address a well-defined bottleneck (overhead of runtime specialization). It is clear, reusable, and represents the core contribution of the system.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of matrix-feature characterization techniques used to predict the performance impact of different specialization methods, allowing for the amortization of runtime code generation costs.",
+      "rationale": "This describes an Analytical/Technical contribution (B/A). It is closely coupled with the first idea. While the feature characterization is a technical component, it is essentially a sub-component of the framework described in the first idea. Because the first idea encompasses the strategy for managing the overhead, this is largely redundant or subordinate to the framework itself.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YilmazAGKK16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on program optimization via runtime specialization and autotuning specifically for Sparse Matrix-Vector Multiplication (SpMV), a computational kernel heavily constrained by underlying hardware memory architectures and cache performance.",
+    "title": "Autotuning Runtime Specialization for Sparse Matrix-Vector Multiplication",
+    "conference": "TACO",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Buse Yilmaz",
+        "display_name": "Buse Yilmaz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Baris Aktemur",
+        "display_name": "Baris Aktemur",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:María Jesús Garzarán",
+        "display_name": "María Jesús Garzarán",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Samuel N. Kamin",
+        "display_name": "Samuel N. Kamin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Furkan Kiraç",
+        "display_name": "Furkan Kiraç",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
