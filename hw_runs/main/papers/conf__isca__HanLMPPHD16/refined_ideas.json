@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "An inference engine architecture designed to perform computations directly on compressed neural network models, leveraging pruning-induced sparsity and weight sharing to minimize energy-intensive weight fetching from DRAM.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a complete hardware architecture and identifies the specific technical approaches (pruning-induced sparsity and weight sharing) used to achieve a specific goal (minimizing DRAM fetching). It is comparable to the provided example of a hardware architecture using a specific mechanism to reduce memory traffic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware acceleration of sparse matrix-vector multiplication (SpMV) that exploits weight sharing, allowing multiple neural connections to reference the same weight value.",
+      "rationale": "This is a Weak idea due to redundancy. While it describes a technical mechanism, it is a specific sub-component (weight sharing) of the broader architecture described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to skip processing or memory access for zero-valued activations produced by ReLU functions to improve energy efficiency and throughput.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a specific, identifiable technique (activation-based sparsity/zero-skipping) that is technically distinct from the weight-based sparsity mechanisms mentioned in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__HanLMPPHD16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specialized hardware inference engine (EIE) designed to accelerate deep neural network computations by exploiting data compression techniques like pruning and weight sharing.",
+    "title": "EIE: Efficient Inference Engine on Compressed Deep Neural Network",
+    "conference": "ISCA",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Song Han 0003",
+        "display_name": "Song Han",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xingyu Liu 0001",
+        "display_name": "Xingyu Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Huizi Mao",
+        "display_name": "Huizi Mao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jing Pu",
+        "display_name": "Jing Pu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ardavan Pedram",
+        "display_name": "Ardavan Pedram",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mark Horowitz",
+        "display_name": "Mark Horowitz",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:William J. Dally",
+        "display_name": "William J. Dally",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
