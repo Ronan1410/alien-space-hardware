@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Characterization of a measurement pitfall in on-chip FPGA delay estimation where the simultaneous configuration of multiple disjoint paths introduces timing variances compared to isolated single-path measurements, even when the additional configured logic remains inactive.",
+      "rationale": "Contribution Type: C (Experimental Finding). This idea describes an empirical observation and measurement pitfall regarding timing variances in FPGA delay estimation. While it identifies a specific physical phenomenon (disjoint path interference via inactive logic), it reports an observation rather than providing a new architectural or algorithmic mechanism to solve it. It falls under experimental findings/observations rather than a strong technical mechanism, but it contains a specific, reusable technical relationship, making it a MEDIUM candidate.",
+      "quality": "medium",
+      "revised_idea": "Identification of a measurement discrepancy in on-chip FPGA delay estimation caused by simultaneous configuration of disjoint paths, where inactive logic introduces timing variances compared to isolated single-path measurements."
+    },
+    {
+      "idea": "Identification of self-heating and configurable clock network architecture as the underlying hardware mechanisms that cause delay measurement discrepancies during simultaneous on-chip FPGA resource characterization.",
+      "rationale": "Contribution Type: C (Experimental Finding) / A (Technical Mechanism). This idea explains the root causes (self-heating and configurable clock network architecture) behind the measurement discrepancies identified in the first idea. Because these are described as underlying physical and architectural mechanisms causing the observed behavior rather than a newly introduced design method or mitigation technique, it represents an analytical finding/mechanism observation. However, it is closely tied to the phenomenon described in the first idea. Checking for redundancy: this explains the 'why' behind the first idea's 'what'. They are distinct aspects (the symptom vs. the physical root cause), but both remain analytical/experimental observations. Given it specifies the physical mechanisms (self-heating and clock network architecture), it stands as a valid medium-rated experimental/analytical finding.",
+      "quality": "medium",
+      "revised_idea": "Identification of self-heating effects and configurable clock network architectures as the physical hardware root causes responsible for delay measurement discrepancies during simultaneous on-chip FPGA resource characterization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__LinscottGRD16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the physical timing characterization of FPGA resources, specifically analyzing how on-chip structures, clock network architecture, and thermal effects (self-heating) influence delay measurements.",
+    "title": "Pitfalls and Tradeoffs in Simultaneous, On-Chip FPGA Delay Measurement",
+    "conference": "FPGA",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Timothy A. Linscott",
+        "display_name": "Timothy A. Linscott",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Benjamin Gojman",
+        "display_name": "Benjamin Gojman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Raphael Rubin",
+        "display_name": "Raphael Rubin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:André DeHon",
+        "display_name": "André DeHon",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A side-channel attack model for Spin-Torque Transfer RAM (STTRAM) that exploits data-dependent write latency and write current variations by monitoring the memory array's supply current to partially identify data being read or written.",
+      "rationale": "Classified as A (Technical Mechanism / Analytical Contribution). The idea clearly specifies a concrete attack model targeting a specific physical vulnerability (data-dependent write latency and current variations in STTRAM monitored via supply current), making it a specific and reusable security analysis concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-cost countermeasure suite utilizing short retention STTRAM, 1-bit parity encoding to reduce the number of distinct write current states, and multi-bit random writes to obfuscate memory current signatures.",
+      "rationale": "Classified as A (Technical Mechanism). It outlines a concrete architectural/circuit-level defense suite combining distinct mitigation techniques (short retention, parity encoding for current state reduction, and random writes for obfuscation) to counter the side-channel vulnerability.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A constant current write driver designed to neutralize supply current side-channels by making the extraction of entire words from a single current signature more challenging for an attacker.",
+      "rationale": "Classified as A (Technical Mechanism). It describes a specific hardware circuit component (a constant current write driver) with a clear functional goal (neutralizing supply current side-channels by flattening current variations during writes).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dft__IyengarGRN16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on memory technologies (Spin-Torque Transfer RAM / STTRAM used in last level cache), hardware-level security vulnerabilities (side-channel attacks based on supply current monitoring), and hardware-level countermeasures (such as short retention, parity, random writes, and constant current write drivers).",
+    "title": "Side channel attacks on STTRAM and low-overhead countermeasures",
+    "conference": "DFT",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Anirudh Iyengar",
+        "display_name": "Anirudh Iyengar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Swaroop Ghosh",
+        "display_name": "Swaroop Ghosh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nitin Rathi",
+        "display_name": "Nitin Rathi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Helia Naeimi",
+        "display_name": "Helia Naeimi",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

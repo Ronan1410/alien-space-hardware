@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Source-level abstractions (NRG-loops) that enable applications to dynamically adjust functionality, performance, and accuracy at runtime based on power and energy constraints.",
+      "rationale": "Classified as A (Technical Mechanism). This idea introduces a specific source-level abstraction mechanism (NRG-loops) for runtime adaptation based on energy constraints. However, it remains somewhat high-level and underspecified regarding the exact control flow, syntax, or runtime interaction required to implement the mechanism, making it a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "Source-level abstractions (NRG-loops) implemented via conditional loop constructs that enable applications to dynamically adjust functionality, performance, and accuracy at runtime based on power and energy constraints."
+    },
+    {
+      "idea": "Conditional enablement of truncated, adapted, or perforated loop structures to manage hardware power and energy consumption independently of operating system or compiler modifications.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a concrete implementation strategy (using truncated, adapted, or perforated loop structures) to manage power independently of the OS or compiler. It is tightly coupled with the NRG-loops concept in the first idea, representing the execution mechanism of those abstractions. Because it describes the underlying structural technique without full operational details, it is rated medium and exhibits some conceptual overlap with the first idea, though it focuses specifically on the loop transformation aspect.",
+      "quality": "medium",
+      "revised_idea": "Conditional execution of truncated, adapted, or perforated loop structures used within application source code to manage hardware power and energy consumption independently of operating system or compiler modifications."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__KambadurK16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents source-level abstractions (NRG-loops) designed to dynamically manage power and energy consumption at runtime, interacting with system-level hardware power management features like DVFS, idle states, and commodity hardware energy meters.",
+    "title": "NRG-loops: adjusting power from within applications",
+    "conference": "CGO",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Melanie Kambadur",
+        "display_name": "Melanie Kambadur",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Martha A. Kim",
+        "display_name": "Martha A. Kim",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
