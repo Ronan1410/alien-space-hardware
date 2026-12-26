@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Multi-pumping, a resource-sharing technique where a specific hardware component is clocked at a frequency that is a multiple of the surrounding circuit, allowing multiple executions of the resource within a single global clock cycle.",
+      "rationale": "This is a general definition of a well-known architectural technique rather than a specific research contribution. It describes a broad concept and is redundant given the more specific application described in the second idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method to minimize DSP block usage in FPGAs by applying multi-pumping to the multiple internal computational nodes found in modern, complex DSP hard macros, enabling these nodes to be shared across different parts of an algorithm.",
+      "rationale": "This is a technical mechanism (Type A). It proposes a specific application of multi-pumping to the internal structures of FPGA DSP macros to reduce resource utilization. It is rated medium because while the approach is identifiable, the specific mechanism for controlling or accessing those internal nodes (which are typically encapsulated in a hard macro) is not fully detailed.",
+      "quality": "medium",
+      "revised_idea": "A method to reduce FPGA DSP block utilization by applying multi-pumping to the internal computational nodes of complex DSP hard macros, enabling these resources to be time-multiplexed across different parts of an algorithm."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpt__RonakF15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research directly addresses FPGA architecture, specifically focusing on the optimization of DSP (Digital Signal Processing) hard macro blocks through clock frequency scaling and resource sharing.",
+    "title": "Minimizing DSP block usage through multi-pumping",
+    "conference": "FPT",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bajaj Ronak",
+        "display_name": "Bajaj Ronak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Suhaib A. Fahmy",
+        "display_name": "Suhaib A. Fahmy",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

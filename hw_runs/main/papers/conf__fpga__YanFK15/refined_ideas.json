@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An external data forwarding mechanism for FPGA-based soft processors implemented in general FPGA logic to bypass the DSP block execution unit, reducing NOP cycles caused by instruction dependencies in deeply pipelined architectures.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (external logic-based bypass) for a specific hardware context (deeply pipelined FPGA soft processors) to solve a specific problem (NOP cycles from dependencies).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data forwarding mechanism for FPGA-based soft processors that leverages the intrinsic loopback path within the DSP block primitive to mitigate dependency overhead and improve performance in deeply pipelined stages.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a distinct and identifiable hardware optimization technique (leveraging internal DSP primitive loopback paths) to address a specific problem (dependency overhead in pipelined stages). It is not redundant with the first idea because the implementation method (internal DSP routing vs. external general logic) is fundamentally different in FPGA architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__YanFK15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the architectural design of soft-core processors on FPGAs, specifically addressing pipelining and data forwarding mechanisms utilizing DSP primitives.",
+    "title": "On Data Forwarding in Deeply Pipelined Soft Processors",
+    "conference": "FPGA",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hui Yan Cheah",
+        "display_name": "Hui Yan Cheah",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Suhaib A. Fahmy",
+        "display_name": "Suhaib A. Fahmy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nachiket Kapre",
+        "display_name": "Nachiket Kapre",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
