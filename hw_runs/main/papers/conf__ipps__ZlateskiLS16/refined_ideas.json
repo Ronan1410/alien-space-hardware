@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel training algorithm for 3D convolutional networks that employs task decomposition into convolutions or FFTs, organized via task dependency graphs to exploit task-level parallelism on shared-memory architectures.",
+      "rationale": "This is a technical mechanism (algorithm). It identifies the target (3D CNNs), the specific method of decomposition (convolutions or FFTs), the structural organization (task dependency graphs), and the intended architectural benefit (task-level parallelism on shared memory).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache-optimization technique for convolutional network training that exploits temporal locality by computing convolutions that converge on the same network node to minimize cache misses.",
+      "rationale": "This is a technical mechanism (optimization). It describes a specific method for exploiting temporal locality—ordering computations based on their convergence point in the network—to achieve a specific goal (minimizing cache misses).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synchronization-reduction mechanism that uses an almost wait-free concurrent method to sum convergent convolution outputs, reducing the time processors spend in critical sections.",
+      "rationale": "This is a technical mechanism (synchronization). It specifies a method (almost wait-free concurrency) applied to a specific operation (summing convergent convolution outputs) to address a specific bottleneck (critical section duration).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ZlateskiLS16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an algorithm specifically optimized for multi-core and many-core shared-memory architectures, addressing hardware-level performance constraints such as cache locality and synchronization overhead (critical sections).",
+    "title": "ZNN - A Fast and Scalable Algorithm for Training 3D Convolutional Networks on Multi-core and Many-Core Shared Memory Machines",
+    "conference": "IPPS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Aleksandar Zlateski",
+        "display_name": "Aleksandar Zlateski",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kisuk Lee",
+        "display_name": "Kisuk Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:H. Sebastian Seung",
+        "display_name": "H. Sebastian Seung",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
