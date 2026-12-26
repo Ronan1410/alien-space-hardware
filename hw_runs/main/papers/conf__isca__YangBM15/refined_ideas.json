@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A high-resolution continuous profiling mechanism that employs an autonomous observer thread executing on unutilized hardware to sample system performance at cycle-level granularity.",
+      "rationale": "This is a strong technical mechanism. It specifies the agent (autonomous observer thread), the resource used (unutilized hardware), and the objective (cycle-level granularity profiling), making the approach clearly identifiable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A telemetry methodology that achieves fine-grained observation by simultaneously sampling hardware performance counters and software-state memory locations.",
+      "rationale": "This is a strong technical mechanism. It describes a specific data collection method—the synchronization and simultaneous sampling of two distinct data sources (hardware counters and software memory)—to achieve a specific goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for enhancing profiling accuracy by automatically detecting and discarding measurement samples that are affected by measurement skew.",
+      "rationale": "This is a technical mechanism (a filtering algorithm), but it is rated medium because it is underspecified. While it states what the technique does (detects and discards skew), it does not explain the mechanism used to identify the skew, leaving the 'how' as a black box.",
+      "quality": "medium",
+      "revised_idea": "A profiling accuracy enhancement technique that automatically detects and discards measurement samples identified as being affected by measurement skew."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__YangBM15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on high-resolution performance profiling by leveraging hardware performance counters and exploring the interaction between software execution and hardware behaviors like prefetching and DVFS.",
+    "title": "Computer performance microscopy with Shim",
+    "conference": "ISCA",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xi Yang 0021",
+        "display_name": "Xi Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steve Blackburn",
+        "display_name": "Steve Blackburn",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kathryn S. McKinley",
+        "display_name": "Kathryn S. McKinley",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

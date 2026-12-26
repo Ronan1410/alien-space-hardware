@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research addresses microarchitectural scheduling logic and L1 cache interaction within out-of-order processors to improve performance and energy efficiency.",
+  "ideas": [
+    "A 'schedule shifting' mechanism designed to reduce instruction replays caused by L1 bank conflicts. It operates by assuming that the second load in a dual-load issue cycle will be delayed due to a conflict, and subsequently issues that load's dependent instructions with a corresponding delay.",
+    "A criticality-aware speculative scheduling technique that mitigates replays from L1 hit mispredictions. The mechanism stalls instructions dependent on a load if the load's hit/miss behavior is difficult to predict and the load is determined to be non-critical."
+  ]
+}
