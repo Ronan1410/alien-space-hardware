@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper describes a compiler-level optimization technique specifically designed to mitigate hardware-related bottlenecks, such as data movement costs and the need for efficient SIMD (Single Instruction, Multiple Data) parallelism, within stencil-based computations.",
+  "ideas": [
+    "A compiler-directed reordering transformation for stencil operators that computes partial sums in buffers and reuses these intermediate results to compute multiple outputs. This mechanism is designed to improve computational efficiency by increasing data reuse, reducing the total number of floating-point operations, and exposing SIMD parallelism to the backend compiler."
+  ]
+}

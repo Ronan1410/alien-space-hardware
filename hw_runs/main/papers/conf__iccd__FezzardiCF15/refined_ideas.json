@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated logical debugging methodology for High-Level Synthesis (HLS) that detects functional errors by comparing the execution traces of a simulated hardware design against the execution of the original high-level C program.",
+      "rationale": "This is a Technical Mechanism, but it is too generic. Comparing execution traces between a golden model (C program) and a design under test (simulated HDL) is a standard verification approach. It describes a research objective rather than a specific, novel technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A per-operation discrepancy analysis mechanism that utilizes HLS compile-time metadata to map high-level source variables and compiler-inserted temporary variables to specific signals in the generated HDL, enabling debugging without restricting HLS optimizations.",
+      "rationale": "This is a Strong Technical Mechanism. It identifies a specific problem (debugging optimized HLS code where variables are transformed) and provides a concrete solution (utilizing compile-time metadata for mapping source and temporary variables to HDL signals). It is specific, identifiable, and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__FezzardiCF15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a debugging and verification methodology specifically for hardware circuits generated through High-Level Synthesis (HLS), focusing on the logical correctness of the resulting HDL signals relative to the original high-level specification.",
+    "title": "Trace-based automated logical debugging for high-level synthesis generated circuits",
+    "conference": "ICCD",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pietro Fezzardi",
+        "display_name": "Pietro Fezzardi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michele Castellana",
+        "display_name": "Michele Castellana",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fabrizio Ferrandi",
+        "display_name": "Fabrizio Ferrandi",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
