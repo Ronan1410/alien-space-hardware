@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid cache compression framework that utilizes heuristics to predict data types (specifically pointers, integers, floating-point numbers, and null blocks) to dynamically select the most effective compression scheme for the identified data type.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architecture for a selection framework. It identifies the method (heuristics for data-type prediction) and the goal (dynamic scheme selection), making it a distinct and specific contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache compression mechanism that exploits value locality within predefined semantic fields of a data type, such as the exponent and mantissa of floating-point numbers, to improve compression efficiency for non-integer data.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific algorithm/method for compression. It is not redundant with the first idea because the first idea describes the selection logic (the control mechanism), while this idea describes a specific compression technique (the data-path mechanism) that targets semantic field locality.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ArelakisDS15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hybrid cache compression architecture and a specific compression method for floating-point numbers, which directly concerns memory architecture and processor design.",
+    "title": "HyComp: a hybrid cache compression method for selection of data-type-specific compression methods",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Angelos Arelakis",
+        "display_name": "Angelos Arelakis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fredrik Dahlgren",
+        "display_name": "Fredrik Dahlgren",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Per Stenström",
+        "display_name": "Per Stenström",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
