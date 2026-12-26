@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Variable Warp Sizing (VWS), an architectural mechanism that employs a small base warp size to improve the performance of divergent applications by allowing smaller groups of threads to proceed independently during control flow or memory divergence.",
+      "rationale": "This is a technical mechanism (Type A) that clearly identifies a specific architectural approach (Variable Warp Sizing) and the method of implementation (using a small base warp size) to solve a specific hardware problem (control flow and memory divergence).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A ganged warp scheduling microarchitecture that groups multiple small warps together for simultaneous execution to mitigate 'memory convergence slip,' a phenomenon where smaller warp sizes reduce the ability to exploit intra-warp memory locality in regular applications.",
+      "rationale": "This is a technical mechanism (Type A) that describes a distinct microarchitectural scheduling technique (ganged warp scheduling) used to mitigate a specific, identifiable performance trade-off (memory convergence slip) introduced by variable warp sizing.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__RogersJOK15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new GPU microarchitecture featuring variable warp sizing and a specialized warp scheduling mechanism to manage control flow and memory divergence.",
+    "title": "A variable warp size architecture",
+    "conference": "ISCA",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Timothy G. Rogers",
+        "display_name": "Timothy G. Rogers",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Daniel R. Johnson",
+        "display_name": "Daniel R. Johnson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mike O'Connor",
+        "display_name": "Mike O'Connor",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Stephen W. Keckler",
+        "display_name": "Stephen W. Keckler",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
