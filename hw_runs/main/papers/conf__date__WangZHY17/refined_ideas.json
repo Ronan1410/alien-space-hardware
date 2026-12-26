@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A 1D chain hardware architecture featuring dedicated dual-channel processing engines (PEs) that organize into 1D systolic primitives to perform convolutional operations.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware structure (1D chain), specific components (dual-channel PEs), and a specific organization (1D systolic primitives) for a concrete application (convolution).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A column-wise scan input pattern designed to maximize input operand reuse and minimize memory bandwidth requirements during CNN acceleration.",
+      "rationale": "This is a Technical Mechanism. It defines a specific dataflow/scheduling strategy (column-wise scan) to address the concrete hardware problem of memory bandwidth and operand reuse.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reconfigurable architecture that allows 1D systolic primitives to be adjusted according to specific CNN parameters while maintaining low design complexity.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. It mentions reconfigurability and adjustment based on parameters, but it does not explain the actual mechanism of how this reconfiguration is implemented (e.g., via control registers, muxing, or programmable interconnects).",
+      "quality": "medium",
+      "revised_idea": "A reconfigurable architecture for 1D systolic primitives that adapts its configuration based on specific CNN parameters."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__WangZHY17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific hardware architecture (Chain-NN) for CNN acceleration, detailing its processing engine organization, dataflow patterns, and reconfigurability.",
+    "title": "Chain-NN: An energy-efficient 1D chain architecture for accelerating deep convolutional neural networks",
+    "conference": "DATE",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shihao Wang",
+        "display_name": "Shihao Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dajiang Zhou",
+        "display_name": "Dajiang Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xushen Han",
+        "display_name": "Xushen Han",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Takeshi Yoshimura",
+        "display_name": "Takeshi Yoshimura",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
