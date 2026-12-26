@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A tag-splitting mechanism that divides the cache tag into two parts to reduce storage overhead, enabling finer-grained cache line storage to improve utilization in workloads with irregular memory access.",
+      "rationale": "Technical Mechanism. It identifies a specific architectural structure (tag-splitting) and its direct technical purpose (enabling fine-grained storage to reduce overhead), making it a clear and specific contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache replacement mechanism that supports multiple cache line replacements in a single cycle to mitigate performance penalties caused by increased cache request frequency.",
+      "rationale": "Technical Mechanism. It proposes a specific hardware optimization (multi-line replacement in a single cycle) to address a clearly defined performance bottleneck (request frequency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive cache granularity mechanism that automatically adjusts the storage granularity of cache lines to balance fine-grained utilization with the benefits of spatial locality.",
+      "rationale": "Weak. This is a redundant, high-level restatement of the concept implemented by the specific tag-splitting mechanism described in Idea 1, providing less technical specificity.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LiHSZ16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel cache architecture (Tag-Split Cache) for GPGPUs, involving hardware-level mechanisms for tag storage, cache line replacement, and adaptive granularity control.",
+    "title": "Tag-Split Cache for Efficient GPGPU Cache Utilization",
+    "conference": "ICS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lingda Li",
+        "display_name": "Lingda Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ari B. Hayes",
+        "display_name": "Ari B. Hayes",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Eddy Z. Zhang",
+        "display_name": "Eddy Z. Zhang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
