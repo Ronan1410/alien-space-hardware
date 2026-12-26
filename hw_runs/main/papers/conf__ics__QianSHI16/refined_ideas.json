@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A sub-group deterministic record and replay mechanism that enables the local replay of a specific subset of threads within a parallel execution, allowing for debugging without the requirement of running the entire thread set.",
+      "rationale": "Weak. This idea is a redundant restatement of Idea 3. While it describes the purpose (debugging) and the effect (local replay), it lacks the specific technical implementation details—local logging and approximative event order tracking—provided in Idea 3.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid data- and order-replay technique designed to achieve determinism in one-sided communication models, addressing the challenge where readers lack information regarding which remote threads produced specific data updates.",
+      "rationale": "Strong. This is a technical mechanism that specifies a hybrid data- and order-replay approach to solve a specific technical problem in one-sided communication models.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scalability strategy for deterministic replay that utilizes a combination of local logging and approximative event order tracking restricted to a specified sub-group of threads.",
+      "rationale": "Strong. This is a technical mechanism that identifies a specific method (local logging combined with approximative event order tracking) to achieve scalability via thread sub-grouping.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__QianSHI16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on deterministic replay and debugging for one-sided communication in High-Performance Computing (HPC) environments, which directly relates to parallel execution models and communication protocols used in large-scale distributed hardware systems.",
+    "title": "SReplay: Deterministic Sub-Group Replay for One-Sided Communication",
+    "conference": "ICS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Koushik Sen",
+        "display_name": "Koushik Sen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Paul Hargrove",
+        "display_name": "Paul Hargrove",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Costin Iancu",
+        "display_name": "Costin Iancu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

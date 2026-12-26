@@ -1,0 +1,41 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid CPU-GPU inspector-executor scheduling framework designed to automate thread-to-warp assignment for irregular workloads. The mechanism employs an initial partial execution on the GPU to inspect thread behavior, transfers the resulting metadata to the CPU to perform optimized scheduling, and subsequently executes the remaining tasks on the GPU using the CPU-generated schedule to mitigate SIMT execution inefficiencies.",
+      "rationale": "This is a technical mechanism (Type A) that defines a specific, multi-stage architectural/algorithmic approach. It clearly identifies the problem (irregular workloads/SIMT inefficiency), the method (inspector-executor pattern), and the specific roles of the heterogeneous components (GPU for inspection, CPU for scheduling). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LiuHK16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the limitations of the SIMT execution model in GPUs by proposing a scheduling mechanism that optimizes how threads are mapped to hardware resources (warps) to handle irregular workloads.",
+    "title": "Hybrid CPU-GPU scheduling and execution of tree traversals",
+    "conference": "ICS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jianqiao Liu",
+        "display_name": "Jianqiao Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nikhil Hegde",
+        "display_name": "Nikhil Hegde",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Milind Kulkarni 0001",
+        "display_name": "Milind Kulkarni",
+        "position": 2
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
