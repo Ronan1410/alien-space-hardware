@@ -43,6 +43,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # The branch tip when the job starts, not the commit from when the run was queued:
+          # a queued run otherwise misses papers the previous run saved while it waited.
+          ref: ${{ github.ref_name }}
           fetch-depth: 1
 
       - name: Check for the API key
