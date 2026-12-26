@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for dynamically reordering memory operations within a transaction to delay read-modify-write (RMW) operations on highly contended memory locations until the end of the transaction, reducing aborts on 'hot' locations.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea describes a specific hardware/software transaction optimization mechanism—delaying RMW operations on contended locations until the end of a transaction to reduce aborts. It is a concrete, identifiable technique that is sufficiently specific and understandable on its own.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Algorithmic extensions for transactional memory implementations with weak semantics that prevent errors arising from the aggressive reordering of memory accesses.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea proposes algorithmic extensions to address correctness issues caused by aggressive memory reordering in weak-semantics transactional memory. While slightly broad, it clearly identifies a functional mechanism and purpose, qualifying as a medium technical contribution.",
+      "quality": "medium",
+      "revised_idea": "Algorithmic extensions for transactional memory implementations with weak semantics that incorporate safety checks or constraints to prevent errors arising from the aggressive reordering of memory accesses."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RuanLS14",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing transactional memory (TM) systems—a memory architecture and concurrency control mechanism—by reordering memory operations to reduce conflict-induced aborts and improve throughput.",
+    "title": "Transactional Read-Modify-Write Without Aborts",
+    "conference": "TACO",
+    "venue_year": 2014,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wenjia Ruan",
+        "display_name": "Wenjia Ruan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yujie Liu 0003",
+        "display_name": "Yujie Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael F. Spear",
+        "display_name": "Michael F. Spear",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

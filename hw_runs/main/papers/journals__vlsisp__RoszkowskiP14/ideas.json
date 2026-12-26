@@ -1,9 +1,17 @@
 {
   "paper_relevance": "direct_hardware",
+<<<<<<< HEAD
   "relevance_rationale": "The paper describes the hardware architecture and implementation (FPGA/ASIC) of an intra prediction unit for a video encoder, focusing on resource sharing, throughput, and hardware cost reduction.",
   "ideas": [
     "A hardware architecture capable of generating intra prediction samples for multiple quantization parameters (QP) simultaneously to enhance encoding throughput.",
     "A resource-sharing hardware mechanism that utilizes a unified set of computational resources to generate prediction samples across all supported intra prediction modes, reducing the total hardware area/cost.",
     "A block-scheduling technique employing 4x4 block reordering and interleaving with other prediction modes to minimize throughput bottlenecks caused by long-delay reconstruction loops in video encoders."
+=======
+  "relevance_rationale": "The paper describes a specific hardware architecture for an H.264/AVC intra prediction unit, including VLSI and FPGA implementation details, resource optimization, and throughput management.",
+  "ideas": [
+    "A hardware architecture for intra prediction that reduces area cost by sharing the same computational resources to generate prediction samples across all defined prediction modes.",
+    "A hardware mechanism capable of generating predictions for multiple quantization parameters, enabling the encoder to evaluate different quantization levels efficiently.",
+    "A throughput optimization technique that uses 4x4 block reordering and interleaving with other modes to hide the latency of the long-delay reconstruction loop."
+>>>>>>> 89496a9 (Atomize: 3487 papers done)
   ]
 }

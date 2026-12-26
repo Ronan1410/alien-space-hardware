@@ -1,8 +1,20 @@
 {
   "ratings": [
     {
-      "idea": "A characterization- and reuse-based methodology for electromigration (EM) assessment within logic IPs that supports on-the-fly retargeting of reliability constraints. This allows for the adjustment of specifications such as lifetime, temperature, voltage, and failure rates, facilitating IP interoperability across different foundries during SoC-level verification.",
-      "rationale": "This is a technical mechanism (design methodology) that proposes a specific approach—characterization and reuse—to solve the problem of electromigration assessment. It clearly identifies the mechanism's capability (on-the-fly retargeting of specific parameters like temperature and voltage) and its specific technical utility (cross-foundry IP interoperability), making it a standalone, reusable contribution.",
+      "idea": "An on-the-fly retargetable methodology for SoC-level logic-IP electromigration (EM) verification that allows for the arbitrary specification of reliability constraints, such as lifetime, temperature, voltage, and failure rates, during the design verification stage.",
+      "rationale": "This is a technical mechanism (a design methodology) that describes a specific approach (on-the-fly retargetable) and its specific functional capabilities (arbitrary specification of reliability constraints) to solve a known problem (SoC-level EM verification).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A characterization- and reuse-based framework for EM assessment that enables the interoperability and reliability verification of logic IPs across different semiconductor foundries.",
+      "rationale": "This idea is redundant with the first idea. It describes the same underlying framework/methodology but focuses on the high-level objective (foundry interoperability) rather than the specific technical mechanism and capabilities provided in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for incorporating complex dynamic hardware activity, specifically clock gating and variable switching rates at different pins, into the internal electromigration assessment of logic IPs.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific technical problem (incorporating dynamic hardware activity like clock gating and variable switching rates) and provides a concrete method for addressing it within the context of EM assessment.",
       "quality": "strong",
       "revised_idea": null
     }
@@ -10,7 +22,7 @@
   "_metadata": {
     "paper_id": "conf__aspdac__JainSC15",
     "paper_relevance": "direct_hardware",
-    "relevance_rationale": "The research focuses on electromigration (EM) assessment and reliability verification for logic IPs within SoCs, which is a core aspect of physical design and semiconductor reliability.",
+    "relevance_rationale": "The research focuses on electromigration (EM) verification, which is a critical aspect of physical design and reliability in VLSI and SoC (System-on-Chip) hardware.",
     "title": "A retargetable and accurate methodology for logic-IP-internal electromigration assessment",
     "conference": "ASPDAC",
     "venue_year": 2015,
@@ -32,9 +44,9 @@
         "position": 2
       }
     ],
-    "idea_count": 1,
+    "idea_count": 3,
     "models": {
-      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "extraction": "gemini/gemma-4-31b-it",
       "rating": "gemini/gemma-4-26b-a4b-it"
     }
   }

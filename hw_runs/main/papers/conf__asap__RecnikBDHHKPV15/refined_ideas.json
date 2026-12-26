@@ -1,22 +1,22 @@
 {
   "ratings": [
     {
-      "idea": "A real-time data management framework for high-bandwidth streaming between FPGA-based data sources and GPU accelerators. The mechanism involves receiving data via UDP packets over multiple 10 GbE links and aggregating them into large, memory-buffered frames (32MB–256MB) to optimize the transfer efficiency to parallel GPU co-processors.",
-      "rationale": "Type A (Technical Mechanism). This is a strong contribution because it identifies a specific technical mechanism (aggregating UDP packets from multiple 10 GbE links into large, specific-sized memory-buffered frames) to solve a concrete hardware bottleneck (FPGA-to-GPU transfer efficiency).",
-      "quality": "strong",
+      "idea": "A software framework for managing real-time, high-bandwidth data pipelines in hybrid FPGA/GPU architectures, designed to orchestrate the flow of massive data streams from hardware-based signal engines to distributed GPU processing nodes.",
+      "rationale": "This idea describes a research topic and the objective of a system (an orchestration framework) rather than a specific, identifiable technical mechanism or algorithm. It lacks the 'how' required for a strong or medium rating.",
+      "quality": "weak",
       "revised_idea": null
     },
     {
-      "idea": "A scalable, distributed processing architecture for real-time data correlation tasks. The system facilitates scaling by distributing high-rate data streams across multiple independent processing servers and utilizing a centralized collection server to combine, normalize, and merge the resulting processed outputs into a single unified file.",
-      "rationale": "Type A (Technical Mechanism). While it describes a system architecture, the technical contribution is underspecified. The described method of distributing streams and using a central server to merge them is a generic distributed computing pattern; it lacks the specific algorithmic or architectural details (e.g., synchronization, merging logic, or dataflow optimizations) that would make it a strong technical mechanism.",
-      "quality": "medium",
-      "revised_idea": "A distributed processing architecture for real-time data correlation that distributes high-rate data streams across multiple independent processing servers and utilizes a centralized collection server to normalize and merge processed outputs into a single unified file."
+      "idea": "A data reassembly and buffering mechanism for high-throughput streaming data that aggregates incoming UDP packets into large-scale contiguous memory buffers (32MB-256MB) to optimize transfer efficiency to GPU co-processors.",
+      "rationale": "This is a technical mechanism (Type A) with a clearly identifiable approach (aggregating UDP packets into large-scale contiguous buffers) and specific parameters that distinguish it from a general research topic.",
+      "quality": "strong",
+      "revised_idea": null
     }
   ],
   "_metadata": {
     "paper_id": "conf__asap__RecnikBDHHKPV15",
     "paper_relevance": "hardware_adjacent",
-    "relevance_rationale": "The paper describes a software framework designed to manage extreme-bandwidth data flows (Gb/s scale) between specific hardware components (FPGAs and GPUs) via high-speed networking (10 GbE), focusing on the implementation of real-time data pipelines and memory buffering strategies to match hardware throughput requirements.",
+    "relevance_rationale": "The research focuses on a software framework specifically designed to manage high-bandwidth, real-time data flow between hardware components (FPGAs and GPUs) over high-speed networking interfaces, directly addressing hardware implementation and performance constraints.",
     "title": "An efficient real-time data pipeline for the CHIME Pathfinder radio telescope X-engine",
     "conference": "ASAP",
     "venue_year": 2015,

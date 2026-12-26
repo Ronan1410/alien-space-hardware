@@ -1,8 +1,8 @@
 {
   "paper_relevance": "hardware_adjacent",
-  "relevance_rationale": "The paper describes a software framework designed to manage extreme-bandwidth data flows (Gb/s scale) between specific hardware components (FPGAs and GPUs) via high-speed networking (10 GbE), focusing on the implementation of real-time data pipelines and memory buffering strategies to match hardware throughput requirements.",
+  "relevance_rationale": "The research focuses on a software framework specifically designed to manage high-bandwidth, real-time data flow between hardware components (FPGAs and GPUs) over high-speed networking interfaces, directly addressing hardware implementation and performance constraints.",
   "ideas": [
-    "A real-time data management framework for high-bandwidth streaming between FPGA-based data sources and GPU accelerators. The mechanism involves receiving data via UDP packets over multiple 10 GbE links and aggregating them into large, memory-buffered frames (32MB–256MB) to optimize the transfer efficiency to parallel GPU co-processors.",
-    "A scalable, distributed processing architecture for real-time data correlation tasks. The system facilitates scaling by distributing high-rate data streams across multiple independent processing servers and utilizing a centralized collection server to combine, normalize, and merge the resulting processed outputs into a single unified file."
+    "A software framework for managing real-time, high-bandwidth data pipelines in hybrid FPGA/GPU architectures, designed to orchestrate the flow of massive data streams from hardware-based signal engines to distributed GPU processing nodes.",
+    "A data reassembly and buffering mechanism for high-throughput streaming data that aggregates incoming UDP packets into large-scale contiguous memory buffers (32MB-256MB) to optimize transfer efficiency to GPU co-processors."
   ]
 }

@@ -2,7 +2,7 @@
   "ratings": [
     {
       "idea": "A de-virtualizable virtual machine monitor (VMM) designed for streaming OS deployment on bare-metal hardware. The mechanism enables rapid, OS-transparent instance startup by providing the guest OS with direct access to physical hardware during the deployment phase and subsequently removing the VMM (de-virtualization) to eliminate virtualization overhead during runtime.",
-      "rationale": "This is a strong technical mechanism. It describes a specific architectural approach (a de-virtualizable VMM) and the exact operational flow (direct hardware access during deployment followed by VMM removal) to achieve a specific goal (eliminating runtime virtualization overhead). It is sufficiently detailed to be understood as a standalone contribution.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific, identifiable approach (a de-virtualizable VMM that transitions from direct hardware access during deployment to bare-metal execution via VMM removal) to solve a specific problem (deployment speed and runtime virtualization overhead). The mechanism is sufficiently explained to be understood independently.",
       "quality": "strong",
       "revised_idea": null
     }
@@ -35,7 +35,7 @@
     "idea_count": 1,
     "models": {
       "extraction": "gemini/gemma-4-26b-a4b-it",
-      "rating": "gemini/gemma-4-31b-it"
+      "rating": "gemini/gemma-4-26b-a4b-it"
     }
   }
 }

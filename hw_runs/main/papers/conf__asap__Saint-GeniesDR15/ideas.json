@@ -1,7 +1,8 @@
 {
   "paper_relevance": "hardware_adjacent",
-  "relevance_rationale": "The research focuses on algorithmic optimizations for trigonometric function evaluation, specifically targeting error minimization and efficiency in range reduction and lookup tables. These are critical components in the implementation of floating-point units (FPUs) and mathematical software libraries used in computer systems.",
+  "relevance_rationale": "The research focuses on optimizing the algorithmic implementation of trigonometric functions by reducing error sources and minimizing resource requirements (memory/table size and computational cost), which is critical for mathematical libraries and hardware accelerators in embedded systems.",
   "ideas": [
-    "A range reduction method for sine and cosine evaluation that utilizes Pythagorean triple generators to eliminate rounding errors from tabulated values. This approach enables the use of smaller lookup tables and reduces the computational complexity of the reconstruction step when targeting correct rounding."
+    "A range reduction technique for sine and cosine evaluation based on Pythagorean triples that eliminates rounding errors from tabulated values. This method reduces both the lookup table size and the computational overhead of the reconstruction step when targeting correct rounding.",
+    "An efficient table generation mechanism for trigonometric functions using Pythagorean triple generators, designed to produce tables (indexed by up to 10 bits) with minimal memory consumption and computation time."
   ]
 }
