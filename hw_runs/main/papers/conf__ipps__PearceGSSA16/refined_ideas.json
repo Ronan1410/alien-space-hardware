@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A 'lazy load balancing' mechanism that exploits the slow rate of change in work distribution within physics simulations. By applying previously computed work assignments 'late' rather than synchronizing at every step, the approach reduces the computational bottlenecks typically found in SPMD (Single Program, Multiple Data) models.",
+      "rationale": "This is a technical mechanism (algorithm/optimization) that identifies a specific method—delaying the application of work assignments to exploit temporal stability in workload distribution—to reduce synchronization overhead in SPMD models.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An MPMD (Multiple Program, Multiple Data) framework designed to offload load balancing computations to a smaller subset of processors. This allows the load balancing algorithm to run concurrently with the main application, increasing parallel efficiency and reducing the resource overhead required for task redistribution.",
+      "rationale": "This is a technical mechanism (architectural framework) that proposes a specific structural approach—using a dedicated subset of processors within an MPMD model—to decouple load balancing computations from the main application execution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__PearceGSSA16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a strategy for optimizing the use of parallel processors by decoupling management tasks (load balancing) from computational tasks, directly impacting parallel efficiency and resource allocation in multi-processor environments.",
+    "title": "MPMD Framework for Offloading Load Balance Computation",
+    "conference": "IPPS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Olga Pearce",
+        "display_name": "Olga Pearce",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Todd Gamblin",
+        "display_name": "Todd Gamblin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bronis R. de Supinski",
+        "display_name": "Bronis R. de Supinski",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Martin Schulz 0001",
+        "display_name": "Martin Schulz",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nancy M. Amato",
+        "display_name": "Nancy M. Amato",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

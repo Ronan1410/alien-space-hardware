@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallelized scheme for constructing sparse similarity graphs from high-dimensional data points using standard sparse representation formats to support large-scale graph clustering.",
+      "rationale": "This is a technical mechanism (Type A) but is underspecified. While it identifies the goal and the use of standard formats, it does not explain the specific parallelization strategy or the mechanism that enables the construction, making it incomplete.",
+      "quality": "medium",
+      "revised_idea": "A parallelized scheme for constructing sparse similarity graphs from high-dimensional data points using standard sparse representation formats to support large-scale graph clustering."
+    },
+    {
+      "idea": "A methodology for computing the smallest k eigenvectors of a Laplacian matrix on heterogeneous platforms by utilizing the reverse communication interfaces (RCI) of the ARPACK software in conjunction with the cuSPARSE library.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific, reusable methodology by identifying the exact way to bridge two existing libraries (ARPACK via RCI and cuSPARSE) to solve a particular mathematical problem on heterogeneous hardware.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelized implementation of the k-means clustering algorithm specifically optimized for execution on GPU architectures.",
+      "rationale": "This is a weak idea because it is a generic statement of an objective or a research topic. It does not describe a specific technical mechanism or optimization technique (e.g., how the parallelism is achieved or how the GPU memory hierarchy is utilized).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__JinJ16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the spectral clustering algorithm for CPU-GPU heterogeneous platforms, specifically leveraging GPU-specific computational features like SIMD and massive multithreading to improve performance for large-scale datasets.",
+    "title": "A High Performance Implementation of Spectral Clustering on CPU-GPU Platforms",
+    "conference": "IPPS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu Jin 0008",
+        "display_name": "Yu Jin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joseph F. JáJá",
+        "display_name": "Joseph F. JáJá",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
