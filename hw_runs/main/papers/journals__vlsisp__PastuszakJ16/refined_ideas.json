@@ -1,0 +1,66 @@
+{
+  "ratings": [
+    {
+      "idea": "A decoupled interpolation scheduling mechanism where luma interpolation precedes the motion search process while chroma interpolation is deferred to follow the search process to increase system throughput.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific scheduling strategy (decoupling luma and chroma interpolation relative to the motion search) and explains how it works clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Parallelization of luma interpolation logic to double the sample computation throughput per clock cycle (increasing from 64 to 128 samples).",
+      "rationale": "This is a medium contribution (Type A). While it describes a hardware optimization, it is primarily focused on the measured result (doubling throughput) rather than the specific architectural mechanism or dataflow used to achieve the parallelization.",
+      "quality": "medium",
+      "revised_idea": "Parallelization of luma interpolation logic to increase sample computation throughput to 128 samples per clock cycle."
+    },
+    {
+      "idea": "Scaling of on-chip memory resources to match increased computation width by increasing the number of memory units dedicated to storing the interpolated reference area to 128.",
+      "rationale": "This is a weak contribution (Type A/C). It is a redundant restatement of the implementation details required by the parallelization described in the second idea; scaling memory to match a wider datapath is a design necessity rather than a standalone research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid clocking strategy that increases throughput by redesigning specific hardware modules to operate at double the base system frequency.",
+      "rationale": "This is a medium contribution (Type A). It identifies a technique (hybrid clocking) but is underspecified because it does not explain the actual mechanism (e.g., clock domain crossing, asynchronous logic, or specific module synchronization) used to implement the hybrid strategy.",
+      "quality": "medium",
+      "revised_idea": "A hybrid clocking strategy that increases throughput by employing hardware modules that operate at double the base system frequency."
+    },
+    {
+      "idea": "Reduction of on-chip memory footprint by omitting the storage of fractional-pel chroma samples.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific, identifiable optimization technique (selective omission of data) to achieve a design goal (memory reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Memory size optimization via the sequential processing of multiple reference-picture areas for each macroblock.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific dataflow/scheduling approach (sequential area processing) to optimize memory resources.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__PastuszakJ16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes specific architectural optimizations for a hardware H.264/AVC encoder, including changes to memory organization, clock frequency, and parallel computation units implemented on an FPGA and targeting TSMC technology.",
+    "title": "Optimization of the Adaptive Computationally-Scalable Motion Estimation and Compensation for the Hardware H.264/AVC Encoder",
+    "conference": "VLSISP",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Grzegorz Pastuszak",
+        "display_name": "Grzegorz Pastuszak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mariusz H. Jakubowski",
+        "display_name": "Mariusz H. Jakubowski",
+        "position": 1
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A modeling approach to address the mismatch between GPU memory bank width and the computation data width of threads, intended to maximize memory bandwidth exploitation during convolution operations.",
+      "rationale": "Analytical Contribution. The idea identifies a specific technical problem (mismatch between memory bank width and thread data width) and proposes a modeling approach to address it. It is rated medium because the specific mathematical or formal nature of the modeling approach is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A modeling approach to address the mismatch between GPU memory bank width and the computation data width of threads, intended to maximize memory bandwidth exploitation during convolution operations."
+    },
+    {
+      "idea": "A communication-optimized convolution kernel specifically designed for single-input-channel workloads through the optimization of memory access and computation patterns.",
+      "rationale": "Technical Mechanism. The idea describes a specific implementation (a kernel) for a defined workload (single-input-channel). It is rated medium because the actual optimization techniques (e.g., tiling, vectorization, or specific dataflow) used to modify memory access and computation patterns are not specified.",
+      "quality": "medium",
+      "revised_idea": "A communication-optimized convolution kernel specifically designed for single-input-channel workloads through the optimization of memory access and computation patterns."
+    },
+    {
+      "idea": "A communication-reduced convolution kernel designed for general-purpose convolution operations that optimizes memory access and computation patterns to mitigate bandwidth-related bottlenecks.",
+      "rationale": "Weak. This idea is redundant with the second idea. Both describe the same underlying technical mechanism (optimizing memory access and computation patterns) to address communication/bandwidth bottlenecks, with the second idea being more specific regarding the workload.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChenCCH17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software kernels by addressing specific hardware architectural constraints, specifically the mismatch between GPU memory bank width and thread computation data width to improve memory bandwidth utilization.",
+    "title": "Optimizing Memory Efficiency for Convolution Kernels on Kepler GPUs",
+    "conference": "DAC",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaoming Chen 0003",
+        "display_name": "Xiaoming Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianxu Chen 0001",
+        "display_name": "Jianxu Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Danny Ziyi Chen",
+        "display_name": "Danny Ziyi Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaobo Sharon Hu",
+        "display_name": "Xiaobo Sharon Hu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
