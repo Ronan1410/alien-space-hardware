@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware implementation of the Next Reaction Method (NRM) where the core's performance is decoupled from the total number of reactions (nodes in the Dependency Graph) and instead depends only on the average outdegree of the Dependency Graph, enabling the simulation of large-scale networks without linear increases in core latency.",
+      "rationale": "Technical Mechanism: This describes a specific architectural design principle where the hardware's latency complexity is transitioned from being a function of the total node count to being a function of the graph's average outdegree, representing a concrete technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An MPSoC architecture that integrates multiple NRM cores via a Network-on-Chip (NoC) to execute independent stochastic repetitions of complex biomodels in parallel, providing a mechanism for linear performance scaling as additional cores are added to the interconnect.",
+      "rationale": "Technical Mechanism: The idea describes a system-level architecture (MPSoC with NoC) for scaling NRM tasks, but it is underspecified because it lacks details on the specific NoC topology, communication protocols, or the synchronization mechanism required to handle stochastic repetitions.",
+      "quality": "medium",
+      "revised_idea": "An MPSoC architecture that integrates multiple NRM cores via a Network-on-Chip (NoC) to execute independent stochastic repetitions of complex biomodels in parallel, providing a mechanism for linear performance scaling as additional cores are added to the interconnect."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__KoutsouradisPKM15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a scalable FPGA-based MPSoC (Multi-Processor System-on-Chip) and a Network-on-Chip (NoC) architecture to accelerate the Next Reaction Method (NRM) algorithm.",
+    "title": "Scalable FPGA Accelerator of the NRM Algorithm for Efficient Stochastic Simulation of Large-Scale Biochemical Reaction Networks",
+    "conference": "DSD",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Evangelos Koutsouradis",
+        "display_name": "Evangelos Koutsouradis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:George Provelengios",
+        "display_name": "George Provelengios",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Elias Kouskoumvekakis",
+        "display_name": "Elias Kouskoumvekakis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Elias S. Manolakos",
+        "display_name": "Elias S. Manolakos",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
