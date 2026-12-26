@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-level device driver architecture that abstracts a heterogeneous collection of cluster storage media—such as RAM, flash SSD, PCM, and network storage—into a single, unified, random-access device for the operating system.",
+      "rationale": "Technical Mechanism. The idea proposes a specific architectural structure (two-level driver) to achieve a clear technical goal (unified random-access abstraction for heterogeneous media). It is sufficiently specific and identifiable as a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous-aware storage management framework that utilizes data placement, migration, and prefetching policies driven by device-specific attributes, including capacity, system load, and the inherent performance characteristics of different physical media.",
+      "rationale": "Technical Mechanism. While it describes a framework and the parameters it considers, it is underspecified. It lists types of policies (placement, migration, prefetching) without explaining the actual logic or mechanism of how these policies are implemented.",
+      "quality": "medium",
+      "revised_idea": "A storage management framework that implements data placement, migration, and prefetching policies based on device-specific attributes—including capacity, system load, and physical performance characteristics—to optimize the utilization of heterogeneous storage media."
+    },
+    {
+      "idea": "A prefetching mechanism designed to increase I/O parallelism by distributing data across multiple underlying heterogeneous storage devices, rather than relying on a single high-speed backing store.",
+      "rationale": "Technical Mechanism. The idea identifies a specific technical approach (distributing data across devices for parallelism). However, it lacks the detail of the actual prefetching algorithm to be rated strong, and it is partially redundant as it is a component of the framework mentioned in the previous idea.",
+      "quality": "medium",
+      "revised_idea": "A prefetching mechanism that increases I/O parallelism by striping or distributing requested data across multiple heterogeneous storage devices to eliminate bottlenecks inherent in single-device backing stores."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__NewhallLM16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the management and optimization of heterogeneous hardware storage media (including RAM, SSD, PCM, and network storage) and the abstraction of these physical layers through a specialized device driver interface.",
+    "title": "Nswap2L: Transparently Managing Heterogeneous Cluster Storage Resources for Fast Swapping",
+    "conference": "MEMSYS",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tia Newhall",
+        "display_name": "Tia Newhall",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:E. Ryerson Lehman-Borer",
+        "display_name": "E. Ryerson Lehman-Borer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Benjamin Marks",
+        "display_name": "Benjamin Marks",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
