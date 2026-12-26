@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A lightweight fault-mapping technique enabled by the 'fault inclusion property' in 45nm SRAM test chips, which supports multiple runtime supply voltages with low overhead.",
+      "rationale": "This describes a specific technical mechanism (the fault-mapping technique) based on a verifiable hardware property (the fault inclusion property). It is a standalone, reusable contribution type A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault-tolerant voltage-scalable SRAM cache architecture combining multilevel voltage scaling with optional power gating of cache blocks that become faulty at low supply voltages.",
+      "rationale": "This describes a specific hardware architecture (type A). It defines a clear interaction between voltage scaling and power gating as a mitigation strategy for faulty blocks. It is distinct and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Static Power/Capacity Scaling (SPCS) policy that sets the runtime cache supply voltage (VDD) to limit faulty blocks and minimize performance impact.",
+      "rationale": "This is a technical mechanism (a control policy). However, it is closely related to the general architecture defined in the second idea. While distinct as a policy, it is arguably a subset of the broader architecture/management strategy.",
+      "quality": "medium",
+      "revised_idea": "A Static Power/Capacity Scaling (SPCS) policy that sets the runtime cache supply voltage (VDD) based on a threshold to balance memory capacity (by disabling faulty blocks) against performance impact."
+    },
+    {
+      "idea": "Dynamic Power/Capacity Scaling (DPCS) policies that opportunistically reduce the cache supply voltage further to achieve additional energy savings.",
+      "rationale": "This is redundant with the SPCS policy idea. Both describe similar algorithmic approaches to managing cache capacity versus voltage. As the SPCS/DPCS policies are essentially variations of the same control mechanism described in the architecture, this is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__GottschoBDNG15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses SRAM cache memory architectures, fault-tolerant voltage scaling, power gating, process variation in nanoscale memories, and evaluates these hardware mechanisms using test chips.",
+    "title": "DPCS: Dynamic Power/Capacity Scaling for SRAM Caches in the Nanoscale Era",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mark Gottscho",
+        "display_name": "Mark Gottscho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abbas BanaiyanMofrad",
+        "display_name": "Abbas BanaiyanMofrad",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nikil Dutt",
+        "display_name": "Nikil Dutt",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alexandru Nicolau",
+        "display_name": "Alexandru Nicolau",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Puneet Gupta 0001",
+        "display_name": "Puneet Gupta",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

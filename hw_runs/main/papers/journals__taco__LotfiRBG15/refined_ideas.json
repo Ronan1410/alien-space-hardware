@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Fine-grained VLIW slot assignment scheme for wear leveling: A compilation technique that balances instruction stress across processing elements (PEs) within a stream core by adaptively assigning VLIW slots to shift workload toward more reliable units.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific, actionable compilation-level strategy to manage hardware reliability. It is sufficiently detailed to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Coarse-grained workload allocation scheme for wear leveling: A scheduling mechanism that distributes compute workloads across different stream cores (SCs) in a GP-GPU based on their specific degradation status to equalize component lifetime.",
+      "rationale": "This is a Technical Mechanism (A). While similar in objective to the first idea, it operates at a different architectural granularity (stream core scheduling vs. VLIW slot assignment). It is a distinct, reusable scheduling mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Online calibration-based code regeneration: A framework that uses runtime NBTI monitoring to update the health state of GPU components, triggering the regeneration of compiled code to adaptively steer workloads away from degraded hardware units.",
+      "rationale": "This is a Technical Mechanism (A). It proposes a closed-loop system (monitoring + code regeneration) to address component degradation. While complex, the core logic of using runtime health telemetry to trigger binary-level re-optimization is a clear, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LotfiRBG15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-level optimizations and workload scheduling strategies specifically designed to mitigate physical hardware degradation (NBTI) in GP-GPUs.",
+    "title": "Aging-Aware Compilation for GP-GPUs",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Atieh Lotfi",
+        "display_name": "Atieh Lotfi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abbas Rahimi",
+        "display_name": "Abbas Rahimi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rajesh K. Gupta 0001",
+        "display_name": "Rajesh K. Gupta",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

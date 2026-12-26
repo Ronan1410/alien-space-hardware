@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Compressed Nonbinary Message Passing (CNBMP): A message-reduction technique for nonbinary LDPC decoders that reduces the number of messages exchanged between check nodes and variable nodes from (dc × q) to (5 × q) without introducing approximations or performance degradation in the decoding process.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a concrete architectural/algorithmic optimization technique (CNBMP) that reduces message exchange complexity in nonbinary LDPC decoders from scale-dependent to a fixed constant. It is specific, clearly identifiable, and constitutes a strong, reusable hardware-algorithm co-design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level message reduction for Trellis Min-Max decoders: An architectural optimization that leverages CNBMP to reduce storage and routing resource requirements by limiting the number of messages stored and processed to a fixed constant (5 × q) regardless of the check node degree.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes the specific hardware architectural realization (storage and routing reduction in Trellis Min-Max decoders) of the CNBMP technique introduced in the first idea. Because it restates the application of CNBMP to a specific decoder type, it is substantially redundant with the primary mechanism defined in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__LacruzGV15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper details a specific VLSI decoder architecture and message-passing method for nonbinary LDPC codes, including implementation results in 90-nm CMOS technology.",
+    "title": "Reduction of Complexity for Nonbinary LDPC Decoders With Compressed Messages",
+    "conference": "TVLSI",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jesus Omar Lacruz",
+        "display_name": "Jesus Omar Lacruz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Francisco Garcia-Herrero",
+        "display_name": "Francisco Garcia-Herrero",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Javier Valls-Coquillat",
+        "display_name": "Javier Valls-Coquillat",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

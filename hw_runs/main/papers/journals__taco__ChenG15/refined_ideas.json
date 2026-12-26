@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A load-balanced task allocator designed for multisocket NUMA architectures that splits and stores program datasets evenly across memory nodes and aligns task allocation with the socket hosting the local memory node to reduce remote memory accesses.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a clear, actionable strategy for data placement and task scheduling to address NUMA-specific latency issues. It is specific, reusable, and represents a distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive DAG packer utilizing an auto-tuning approach to partition an execution DAG into cache-friendly subtrees, which are then executed sequentially within each socket to optimize shared cache utilization.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies a specific algorithmic technique—auto-tuned DAG partitioning—to solve a cache locality problem. It is sufficiently detailed to be considered a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A triple-level work-stealing scheduler designed to manage the scheduling hierarchy of both execution subtrees and individual tasks within each subtree across multisocket multicore hardware.",
+      "rationale": "This is a Technical Mechanism (Category A). It introduces a specific scheduling structure ('triple-level') to handle the hierarchy created by the aforementioned DAG partitioning and task allocation. It is distinct from the previous two ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenG15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on task scheduling, workload balancing, and memory locality management (shared cache and remote memory access optimization) for multisocket multicore architectures and NUMA memory systems.",
+    "title": "Locality-Aware Work Stealing Based on Online Profiling and Auto-Tuning for Multisocket Multicore Architectures",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

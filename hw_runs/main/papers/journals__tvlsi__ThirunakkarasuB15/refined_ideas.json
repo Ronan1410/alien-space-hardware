@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A built-in self-calibration algorithm for SAR ADCs that utilizes a dynamic error correction (DEC) capacitor to cancel static mismatches in the capacitive DAC array upon power-up.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific technical mechanism (a dynamic error correction capacitor used by a self-calibration algorithm at power-up to cancel capacitive DAC mismatches in SAR ADCs). It is concrete, understandable on its own, and represents a distinct architectural/algorithmic method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A digital self-trimming mechanism that performs error correction during normal operation, eliminating the requirement for a dedicated, area-intensive calibration DAC.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents an identifiable architectural/circuit technique (runtime digital self-trimming that removes the need for a calibration DAC). However, it substantially overlaps with the core mismatch-correction theme of the first idea and lacks the specific operational mechanism (such as the DEC capacitor), making it slightly more general. Nonetheless, it represents a distinct runtime operational mode compared to the power-up calibration in the first idea. It is sufficiently specific to be rated medium due to the lack of operational details on how the digital self-trimming is achieved without a calibration DAC.",
+      "quality": "medium",
+      "revised_idea": "A digital self-trimming mechanism that performs error correction during normal operation to compensate for static errors without requiring a dedicated calibration DAC."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__ThirunakkarasuB15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a SAR ADC, focusing on circuit-level calibration techniques, capacitive DAC architecture, and CMOS process integration.",
+    "title": "Built-in Self-Calibration and Digital-Trim Technique for 14-Bit SAR ADCs Achieving ±1 LSB INL",
+    "conference": "TVLSI",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shankar Thirunakkarasu",
+        "display_name": "Shankar Thirunakkarasu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bertan Bakkaloglu",
+        "display_name": "Bertan Bakkaloglu",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

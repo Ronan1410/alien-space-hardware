@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Collaborative Context Collection (CCC) is a compiler-based execution technique that extracts registers of divergent threads into a stack allocated in shared memory, restoring them only when lanes within a warp can be utilized with high efficiency.",
+      "rationale": "Type A (Technical Mechanism). This idea clearly describes a specific, identifiable architectural and compiler-based mechanism (Collaborative Context Collection) that addresses thread divergence by leveraging shared memory stacks. It is sufficiently specific, actionable, and stands as a complete technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A code transformation framework that automatically identifies thread divergence—caused by task assignment or load imbalance—within intermediate code (PTX) to apply register-stacking and lane-utilization optimizations.",
+      "rationale": "Type A (Technical Mechanism). This describes the software/compiler implementation aspect (automatic code transformation on PTX) of the same underlying technique (register-stacking). While closely related to the first idea, it specifies the intermediate representation and the identification trigger (task assignment/load imbalance), representing a distinct component of the mechanism. However, it substantially overlaps with the core concept in Idea 1. Following the redundancy guideline to retain the more informative one as stronger, Idea 1 captures the core mechanism better, making this one somewhat redundant or a medium-level restatement of the implementation workflow. Let's rate it medium due to the overlap with the primary mechanism.",
+      "quality": "medium",
+      "revised_idea": "A code transformation framework that automatically identifies thread divergence within PTX intermediate code to apply register-stacking and lane-utilization optimizations."
+    },
+    {
+      "idea": "A context-saving optimization strategy that manages thread state in fast shared memory to reduce the performance costs of thread divergence while mitigating potential negative impacts on device occupancy and memory divergence.",
+      "rationale": "Type A (Technical Mechanism). This describes the high-level optimization strategy and its trade-offs (managing occupancy and memory divergence). However, it is largely a high-level restatement of the Collaborative Context Collection mechanism already introduced in Idea 1, without adding novel distinct operational details. It functions as a redundant description of the goals and general strategy of Idea 1.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KhorasaniGB15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a compiler-level software technique (Collaborative Context Collection) to modify execution patterns on SIMD GPU hardware to mitigate inefficiencies caused by control flow divergence.",
+    "title": "Efficient warp execution in presence of divergence with collaborative context collection",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Farzad Khorasani",
+        "display_name": "Farzad Khorasani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rajiv Gupta 0001",
+        "display_name": "Rajiv Gupta",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Laxmi N. Bhuyan",
+        "display_name": "Laxmi N. Bhuyan",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

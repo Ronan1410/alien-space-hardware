@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "Criticality-aware pipeline resource allocation that delays the reservation of processor resources for instructions that are not yet ready to execute or not on the application's critical path, avoiding eager program-order allocation.",
+      "rationale": "This describes a clear technical mechanism (an architectural resource allocation policy). It is specific enough to identify the functional shift away from traditional eager allocation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Long Term Parking (LTP) structure utilizing a simple queue instead of a complex instruction queue to hold unready or non-critical instructions, keeping pipeline resources free for instructions that generate memory-level parallelism until execution is required.",
+      "rationale": "This describes a specific hardware structure (a 'Long Term Parking' buffer) that implements the architectural strategy defined in the first idea. Because the first idea defines the policy and the second defines the hardware component realizing that policy, they are complementary rather than redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__SembrantCHBPSM15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly proposes an architectural modification to out-of-order processor pipelines—specifically altering resource allocation for instruction queues, load-store queues, and register files.",
+    "title": "Long term parking (LTP): criticality-aware resource allocation in OOO processors",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Andreas Sembrant",
+        "display_name": "Andreas Sembrant",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Trevor E. Carlson",
+        "display_name": "Trevor E. Carlson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Erik Hagersten",
+        "display_name": "Erik Hagersten",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David Black-Schaffer",
+        "display_name": "David Black-Schaffer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Arthur Perais",
+        "display_name": "Arthur Perais",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Pierre Michaud",
+        "display_name": "Pierre Michaud",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

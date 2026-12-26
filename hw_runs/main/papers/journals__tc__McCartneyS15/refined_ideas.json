@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A source-to-source program transformation that translates multi-threaded C programs into stackless continuations to eliminate the need for individual thread stacks in resource-constrained embedded systems.",
+      "rationale": "This describes a concrete technical mechanism (a compiler/source-to-source transformation) for memory optimization. It is specific, actionable, and represents a distinct architectural/system-level approach to solving the stack-memory bottleneck in embedded systems. Category: A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A modification mechanism for underlying threading libraries (specifically demonstrated in TinyOS's TOSThreads) that supports legacy application code without modifications while enabling stackless thread execution and lazy thread preemption for memory and power savings.",
+      "rationale": "This idea describes an implementation mechanism (a library modification) that overlaps significantly with the first idea. While the first idea focuses on the transformation itself, this focuses on the integration layer. Because they describe the same underlying mechanism for achieving stackless execution, this is marked redundant and weak. Category: A.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__McCartneyS15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses software support (source-to-source translation and operating system libraries) for managing memory and power constraints in embedded microcontrollers and wireless sensor networks.",
+    "title": "Stackless Multi-Threading for Embedded Systems",
+    "conference": "TC",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:William P. McCartney",
+        "display_name": "William P. McCartney",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nigamanth Sridhar",
+        "display_name": "Nigamanth Sridhar",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

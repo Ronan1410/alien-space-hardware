@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache-coherence mechanism that exploits the commutativity of update operations (such as additions and bitwise logical operations) to allow multiple private caches to simultaneously hold update-only permissions for the same cache line.",
+      "rationale": "This is a Technical Mechanism. It introduces a specific cache coherence state ('update-only') based on the mathematical property of commutativity, enabling a novel multi-writer concurrency model. It is a clear, identifiable, and standalone architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A local caching and buffering strategy where private caches with update-only permission locally buffer and coalesce updates to a cache line without satisfying read requests.",
+      "rationale": "This is a Technical Mechanism describing the internal logic of the coherence protocol. However, it is an implementation detail of the 'update-only' mechanism already described in the first idea and does not represent a distinct, standalone contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reduction mechanism that combines partial updates buffered across private caches to produce the final value upon encountering a subsequent read request, integrating into existing coherence protocols without altering the memory consistency model.",
+      "rationale": "This is a Technical Mechanism describing the resolution phase of the update-only protocol. While it provides useful detail regarding the read-trigger and memory consistency, it is a component of the same underlying mechanism described in the first idea and is redundant for evaluation purposes.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZhangHS15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware cache-coherence technique ('Coup') that integrates into existing coherence protocols, uses inexpensive hardware modifications, and handles private cache permissions and line updates in multi-core processor architectures.",
+    "title": "Exploiting commutativity to reduce the cost of updates to shared data in cache-coherent systems",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guowei Zhang 0002",
+        "display_name": "Guowei Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Webb Horn",
+        "display_name": "Webb Horn",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniel Sánchez 0003",
+        "display_name": "Daniel Sánchez",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

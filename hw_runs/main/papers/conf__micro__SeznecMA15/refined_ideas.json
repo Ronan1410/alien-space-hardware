@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "The IMLI-SIC (Inner Most Loop Iteration - Single Indexed Component) predictor, which augments neural branch predictors by indexing a table using a combination of the program counter (PC) and an Inner Most Loop Iteration (IMLI) counter to capture branch correlations in multidimensional loops.",
+      "rationale": "This represents a concrete technical mechanism (A). It clearly identifies the architectural component, its specific indexing scheme (combining PC and the IMLI counter), its integration with neural branch predictors, and the specific correlation problem it addresses.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The IMLI-OH (Inner Most Loop Iteration - Outcome History) mechanism, which uses the IMLI counter to track and manage long local branch histories, providing an alternative to complex wormhole (WH) branch predictors for identifying and predicting hard-to-predict branches.",
+      "rationale": "This describes a genuine technical mechanism (A) but is underspecified. While it identifies the component and its role in tracking long local branch histories, it omits how the IMLI counter is actually used to index or structure the outcome history.",
+      "quality": "medium",
+      "revised_idea": "The IMLI-OH (Inner Most Loop Iteration - Outcome History) branch predictor mechanism, which utilizes the IMLI counter to index and record long local branch outcome histories, capturing distant loop-correlated branch behaviors without the hardware overhead of wormhole predictors."
+    },
+    {
+      "idea": "A hardware-efficient methodology for managing speculative branch prediction states by utilizing the IMLI counter, simplifying the design requirements for tracking speculative history compared to traditional local history predictors.",
+      "rationale": "This is a high-level claim and intended benefit rather than an identifiable technical mechanism. It asserts that speculative state management is simplified and hardware-efficient using the counter, but fails to describe any concrete mechanism, update rule, or recovery procedure for speculative state tracking.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__SeznecMA15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific architectural mechanisms (IMLI-based predictor components) for processor branch prediction, which is a core component of modern computer architecture and instruction execution hardware.",
+    "title": "The inner most loop iteration counter: a new dimension in branch history",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joshua San Miguel",
+        "display_name": "Joshua San Miguel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jorge Albericio",
+        "display_name": "Jorge Albericio",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

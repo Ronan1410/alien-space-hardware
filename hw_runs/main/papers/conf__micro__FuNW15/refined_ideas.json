@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Coherence Domain Restriction (CDR) is a framework that enables shared memory in massively scalable systems by restricting cache coherence to flexible subsets (domains) of cores and home nodes, such as at the virtual machine, application, or page level.",
+      "rationale": "This is a high-level conceptual framework/objective rather than a specific technical mechanism. It describes the 'what' and 'why' but lacks the implementation details of how the coherence is restricted or managed at the hardware level. It serves as an umbrella for the more specific mechanisms.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Sharer Restriction is a mechanism within the CDR framework that limits the total number of cores allowed to access a specific coherence domain, allowing the storage overhead required for tracking sharers to remain constant even as the total system core count increases.",
+      "rationale": "This is a technical mechanism (Type A) that explains a specific hardware optimization to solve a scaling bottleneck (sharer tracking overhead). It is distinct, identifiable, and provides a clear technical rationale.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Home Restriction is a mechanism within the CDR framework that limits the number and physical location of home nodes participating in a coherence domain, enabling localized communication to improve performance in large-scale systems.",
+      "rationale": "This is a technical mechanism (Type A) that proposes a specific constraint on the directory/home node architecture to improve locality. It is a distinct, reusable architectural strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__FuNW15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel cache coherence framework (CDR) and specific architectural mechanisms (Sharer Restriction and Home Restriction) to manage memory consistency in massive-scale multi-core and warehouse-scale computer architectures.",
+    "title": "Coherence domain restriction on large scale systems",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yaosheng Fu",
+        "display_name": "Yaosheng Fu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tri Minh Nguyen 0003",
+        "display_name": "Tri Minh Nguyen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David Wentzlaff",
+        "display_name": "David Wentzlaff",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

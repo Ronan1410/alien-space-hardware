@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Use of high-level code 'snippets' as a compiler mechanism to express complex language semantics in an architecture-independent intermediate representation (IR), replacing the manual weaving of low-level IR bits.",
+      "rationale": "Classified as A (Technical Mechanism). The idea describes a concrete compiler design technique using high-level code snippets within an intermediate representation to manage complex semantics. However, it remains slightly high-level regarding the exact representation format and integration details, placing it at the boundary, but it clearly defines a reusable software mechanism for compiler IR generation.",
+      "quality": "medium",
+      "revised_idea": "Use of high-level code snippets as a compiler mechanism within an architecture-independent intermediate representation (IR) to express complex language semantics and replace manual low-level IR bit generation."
+    },
+    {
+      "idea": "A compiler-specific specialization and preparation process for high-level code snippets that enables the generation of machine-dependent code while maintaining language-level abstraction.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a specific phase/process in a compiler toolchain (specialization and preparation of snippets for target-dependent code generation). It is closely related to the first idea, representing the downstream processing phase of the same compilation framework. Because it shares the core context of snippet-based IR lowering, it has minor overlap, but it targets a distinct phase (specialization/preparation for machine-dependent code). It is moderately specific.",
+      "quality": "medium",
+      "revised_idea": "A compiler specialization and preparation pipeline for high-level code snippets that translates abstract language semantics into machine-dependent target code."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SimonWUDSW15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper discusses compiler-level mechanisms for generating machine-specific code (low-level IR) from high-level language features, directly impacting how software interacts with hardware architectures.",
+    "title": "Snippets: Taking the High Road to a Low Level",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Doug Simon",
+        "display_name": "Doug Simon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christian Wimmer",
+        "display_name": "Christian Wimmer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bernhard Urban",
+        "display_name": "Bernhard Urban",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gilles Duboscq",
+        "display_name": "Gilles Duboscq",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lukas Stadler",
+        "display_name": "Lukas Stadler",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Thomas Würthinger",
+        "display_name": "Thomas Würthinger",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

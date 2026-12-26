@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache-inspired DRAM resilience architecture that places a small cache next to the I/O pads of a DRAM device to replace memory accesses targeting addresses with permanent faulty cells with accesses to the cache data array.",
+      "rationale": "This describes a specific hardware mechanism (A. Technical Mechanism) for fault tolerance in DRAM. It is a complete, standalone, and actionable architectural concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Bloom filter placed in front of the cache to minimize the energy overhead of accessing cache tags during every read or write operation.",
+      "rationale": "This is a technical mechanism (A. Technical Mechanism). It provides a concrete method for energy reduction. While common in some contexts, it is a reusable design pattern/mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel access mechanism for the cache and DRAM arrays during normal memory accesses that keeps the augmented cache out of the critical path and makes the architecture transparent to existing processor-memory interfaces.",
+      "rationale": "This idea describes the integration strategy for the architecture defined in the first idea. It is redundant with the first idea as it describes a feature/property of that specific architecture rather than a distinct independent technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__OKSPA15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents CIDR, a cache-inspired DRAM resilience architecture designed to handle permanent faults in cost-competitive memory devices at the hardware level.",
+    "title": "CIDR: A Cache Inspired Area-Efficient DRAM Resilience Architecture against Permanent Faults",
+    "conference": "CAL",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Seongil O",
+        "display_name": "Seongil O",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sanghyuk Kwon",
+        "display_name": "Sanghyuk Kwon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Young Hoon Son",
+        "display_name": "Young Hoon Son",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yujin Park",
+        "display_name": "Yujin Park",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

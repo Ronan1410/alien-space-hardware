@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for optimizing memory-bound algorithms by modifying them to explicitly leverage user-addressable near-memory (scratchpads) to reduce the frequency and volume of memory transfers.",
+      "rationale": "This is a technical mechanism (Category A). It describes a concrete design methodology for software-hardware orchestration to minimize off-chip traffic. It is specific, actionable, and represents a clear architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A semi-formalization of the necessary and sufficient computational properties used to predict whether a scratchpad-aware variant of an algorithm will yield a performance boost.",
+      "rationale": "This is an analytical contribution (Category B). It provides a theoretical framework for predictability in hardware-software co-design. While 'semi-formalization' is slightly vague, it represents a reusable analytical method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical performance model for memory-bound computations that predicts speedup by quantifying memory transfers within a two-level memory system.",
+      "rationale": "This is an analytical contribution (Category B). However, it overlaps significantly with the scope of the second idea. While the second idea focuses on prediction of suitability, this focuses on quantitative speedup modeling. Because it is highly related to the previous point, it is rated medium due to the high likelihood of redundancy in a full paper context.",
+      "quality": "medium",
+      "revised_idea": "A quantitative performance model that estimates speedup for memory-bound algorithms by calculating the reduction in data transfers enabled by a two-level memory hierarchy featuring scratchpad integration."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__BenderBHMMP15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research explores the interaction between memory architecture (specifically user-addressable scratchpad/near-memory) and algorithm performance, providing a formalization of computational properties needed to benefit from such hardware.",
+    "title": "k-Means Clustering on Two-Level Memory Systems",
+    "conference": "MEMSYS",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael A. Bender",
+        "display_name": "Michael A. Bender",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jonathan W. Berry",
+        "display_name": "Jonathan W. Berry",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Simon D. Hammond",
+        "display_name": "Simon D. Hammond",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Branden Moore",
+        "display_name": "Branden Moore",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Benjamin Moseley",
+        "display_name": "Benjamin Moseley",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Cynthia A. Phillips",
+        "display_name": "Cynthia A. Phillips",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

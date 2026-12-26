@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A duality-based transformation method for logic circuits that selectively applies operator switching rules to exchange tautology and contradiction checks, generating an equisolvable dual instance without requiring full logic inversion.",
+      "rationale": "Contribution type: Technical Mechanism / Analytical Contribution. The idea identifies a clear, reusable transformation technique (selective operator switching based on duality) that exchanges tautology and contradiction checks to produce an equisolvable dual instance without full logic inversion, making it sufficiently specific and understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A concurrent execution strategy for SAT solving that utilizes the generated dual instance to exploit multi-core architectures, allowing for parallel processing of the original and dual problem representations to reduce total runtime.",
+      "rationale": "Contribution type: Technical Mechanism. While distinct from the transformation method itself, this parallel execution strategy is underspecified: it refers back to 'the generated dual instance' rather than being fully standalone, and it does not explain how the concurrent execution is coordinated (e.g., termination conditions, task scheduling, or solver interaction).",
+      "quality": "medium",
+      "revised_idea": "A concurrent SAT-solving execution strategy that processes an original problem instance alongside a generated dual problem representation in parallel on multi-core architectures to reduce total solving runtime."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isvlsi__AmaruGMCM15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on algorithmic optimization for SAT solving (a core task in EDA/hardware verification) by proposing a methodology that maps logic instances to parallel computing resources.",
+    "title": "Exploiting Circuit Duality to Speed up SAT",
+    "conference": "ISVLSI",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Luca G. Amarù",
+        "display_name": "Luca G. Amarù",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pierre-Emmanuel Gaillardon",
+        "display_name": "Pierre-Emmanuel Gaillardon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alan Mishchenko",
+        "display_name": "Alan Mishchenko",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Maciej J. Ciesielski",
+        "display_name": "Maciej J. Ciesielski",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Giovanni De Micheli",
+        "display_name": "Giovanni De Micheli",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

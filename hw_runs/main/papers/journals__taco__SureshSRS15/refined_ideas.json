@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A linker-based function interception technique that enables software memoization for dynamically linked pure functions in procedural languages (such as C and Fortran) without requiring access to source code.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific, actionable method for implementing memoization via the dynamic linker. The approach is distinct, reusable, and provides a clear technical boundary for implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An environment-variable-driven software memoization framework for computationally expensive transcendental functions that operates independently of specific compiler toolchains or underlying target architectures.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). While the use of environment variables is a valid implementation strategy, this idea overlaps significantly with the first (memoization for functions). Because it describes a generic 'framework' without detailing the core interception or caching mechanism, it is less specific than the first idea. It is retained as a medium contribution because it suggests an architecture-agnostic wrapper approach.",
+      "quality": "medium",
+      "revised_idea": "A software memoization framework that utilizes environment variables to control function interceptors, enabling cross-compiler and cross-architecture memoization of transcendental functions without source code modification."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SureshSRS15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a software-level function memoization framework evaluated across different hardware architectures (x86-64 Intel platforms and ARM Cortex-A9) and connects software execution characteristics directly to hardware performance variations.",
+    "title": "Intercepting Functions for Memoization: A Case Study Using Transcendental Functions",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Arjun Suresh",
+        "display_name": "Arjun Suresh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bharath Narasimha Swamy",
+        "display_name": "Bharath Narasimha Swamy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Erven Rohou",
+        "display_name": "Erven Rohou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

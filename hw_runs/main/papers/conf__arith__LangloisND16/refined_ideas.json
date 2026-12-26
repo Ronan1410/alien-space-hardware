@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A compensation-based floating-point arithmetic technique designed to correct non-reproducible numerical results in parallel finite element computations caused by varying domain decomposition distributions.",
+      "rationale": "This idea represents a technical mechanism (Category A) addressing floating-point non-reproducibility in parallel finite element methods. However, it is high-level and lacks specific algorithmic details about how the compensation is actually performed. It qualifies as a medium contribution because the core technique is identifiable yet underspecified.",
+      "quality": "medium",
+      "revised_idea": "A compensation-based floating-point arithmetic technique that corrects non-reproducible numerical results in parallel finite element computations caused by varying domain decomposition distributions."
+    },
+    {
+      "idea": "A method for achieving numerically reproducible linear system assembly and conjugate gradient resolution (utilizing element-by-element storage mode) across different parallel computing distributions.",
+      "rationale": "This describes a specific technical mechanism (Category A) for reproducible linear system assembly and conjugate gradient resolution using element-by-element storage. Like the first idea, it is somewhat broad regarding the internal algorithmic steps but provides enough concrete context (linear system assembly, conjugate gradient, element-by-element storage mode) to stand as a recognizable medium-tier technical contribution. It is also distinct from the first idea as it targets the solver/assembly phase rather than general floating-point arithmetic compensation.",
+      "quality": "medium",
+      "revised_idea": "A method utilizing element-by-element storage mode to achieve numerically reproducible linear system assembly and conjugate gradient resolution across different parallel computing distributions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__LangloisND16",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses numerical reproducibility challenges in high-performance parallel computing caused by floating-point arithmetic execution orders across different computing distributions, specifically linking parallel domain decomposition and linear system solvers (conjugate gradient) to hardware-level arithmetic behaviors.",
+    "title": "Recovering Numerical Reproducibility in Hydrodynamic Simulations",
+    "conference": "ARITH",
+    "venue_year": 2016,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Philippe Langlois",
+        "display_name": "Philippe Langlois",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rafife Nheili",
+        "display_name": "Rafife Nheili",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christophe Denis",
+        "display_name": "Christophe Denis",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

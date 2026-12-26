@@ -1,0 +1,80 @@
+{
+  "ratings": [
+    {
+      "idea": "A high-performance distributed hash table used as a seed index to support highly parallel seed-and-extend sequence alignment algorithms.",
+      "rationale": "Technical Mechanism. It describes a specific data structure (distributed hash table) applied as a seed index for a specific algorithmic domain (sequence alignment). While it identifies the component and its purpose, it lacks the specific architectural details that make it 'high-performance,' justifying a medium rating.",
+      "quality": "medium",
+      "revised_idea": "A distributed hash table architecture used as a seed index to support parallel seed-and-extend sequence alignment algorithms in distributed memory systems."
+    },
+    {
+      "idea": "A fine-grained parallelism implementation that leverages one-sided communication primitives, such as those provided by Unified Parallel C (UPC).",
+      "rationale": "Technical Mechanism. It identifies a specific implementation approach (fine-grained parallelism) and a specific technical primitive (one-sided communication/UPC). It is a clear mechanism, though it describes a choice of programming model rather than a novel internal algorithm.",
+      "quality": "medium",
+      "revised_idea": "A parallelization implementation for distributed sequence alignment that leverages one-sided communication primitives to enable fine-grained execution and reduce synchronization overhead."
+    },
+    {
+      "idea": "A communication reduction strategy that employs optimizations during distributed hash table construction and software caching schemes during the alignment phase.",
+      "rationale": "Technical Mechanism. This identifies two distinct technical techniques (construction optimization and software caching) applied to specific phases of the workflow. It is more specific than the previous ideas, although the 'optimizations' themselves are not detailed.",
+      "quality": "medium",
+      "revised_idea": "A communication reduction strategy for distributed sequence alignment that combines optimizations during hash table construction with software caching schemes during the alignment phase."
+    },
+    {
+      "idea": "A target sequence preprocessing method that extracts specific properties to enable exact sequence matching while minimizing inter-node communication overhead.",
+      "rationale": "Technical Mechanism. This is a weak contribution because 'specific properties' are not identified. Without knowing what is being extracted or how the preprocessing is performed, the mechanism is not understandable or reusable.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelization strategy for I/O-intensive phases integrated with a load balancing scheme for large-scale distributed execution.",
+      "rationale": "Technical Mechanism. This is a generic statement of research objectives. Most distributed systems aim for load balancing and I/O efficiency, and this idea provides no identifiable or novel mechanism for achieving them.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GeorganasBCORY15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing parallel algorithms and communication patterns—specifically fine-grained parallelism via one-sided communication, software caching, and load balancing—to maximize performance on high-performance distributed computing architectures.",
+    "title": "merAligner: A Fully Parallel Sequence Aligner",
+    "conference": "IPPS",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Evangelos Georganas",
+        "display_name": "Evangelos Georganas",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aydin Buluç",
+        "display_name": "Aydin Buluç",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jarrod Chapman",
+        "display_name": "Jarrod Chapman",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Leonid Oliker",
+        "display_name": "Leonid Oliker",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Daniel Rokhsar",
+        "display_name": "Daniel Rokhsar",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Katherine A. Yelick",
+        "display_name": "Katherine A. Yelick",
+        "position": 5
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

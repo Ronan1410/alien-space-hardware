@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on compiler-level optimizations and workload scheduling strategies specifically designed to mitigate physical hardware degradation (NBTI) in GP-GPUs.",
+  "ideas": [
+    "Fine-grained VLIW slot assignment scheme for wear leveling: A compilation technique that balances instruction stress across processing elements (PEs) within a stream core by adaptively assigning VLIW slots to shift workload toward more reliable units.",
+    "Coarse-grained workload allocation scheme for wear leveling: A scheduling mechanism that distributes compute workloads across different stream cores (SCs) in a GP-GPU based on their specific degradation status to equalize component lifetime.",
+    "Online calibration-based code regeneration: A framework that uses runtime NBTI monitoring to update the health state of GPU components, triggering the regeneration of compiled code to adaptively steer workloads away from degraded hardware units."
+  ]
+}

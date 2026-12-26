@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory consistency model emulation technique for parallel system emulators that leverages hardware transactional execution to enforce sequential consistency at a coarse-grained transaction level, ensuring correct emulated execution under differing guest and host memory models without relying solely on memory fences.",
+      "rationale": "This describes a concrete technical mechanism (Category A). It identifies a specific use of hardware transactional execution to address the problem of consistency model enforcement in emulators. The mechanism is sufficiently detailed to be a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid memory consistency model emulation approach for parallel emulators that dynamically selects between transactional execution and memory fence insertion based on workload characteristics to optimize performance across different thread counts.",
+      "rationale": "This idea describes an optimization strategy based on the mechanism proposed in the first idea. Because the first idea already covers the primary technical contribution (HTE-based enforcement), this hybrid policy is largely redundant (Category A/C). It functions more as an implementation refinement or a specific performance heuristic rather than a distinct, standalone technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__NatarajanZ15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on system emulation, cross-ISA multicore performance, memory consistency models, and the use of hardware-level features like transactional execution and memory fences on modern microprocessors (Intel Haswell).",
+    "title": "Leveraging Transactional Execution for Memory Consistency Model Emulation",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ragavendra Natarajan",
+        "display_name": "Ragavendra Natarajan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Antonia Zhai",
+        "display_name": "Antonia Zhai",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

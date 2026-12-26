@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on task scheduling, workload balancing, and memory locality management (shared cache and remote memory access optimization) for multisocket multicore architectures and NUMA memory systems.",
+  "ideas": [
+    "A load-balanced task allocator designed for multisocket NUMA architectures that splits and stores program datasets evenly across memory nodes and aligns task allocation with the socket hosting the local memory node to reduce remote memory accesses.",
+    "An adaptive DAG packer utilizing an auto-tuning approach to partition an execution DAG into cache-friendly subtrees, which are then executed sequentially within each socket to optimize shared cache utilization.",
+    "A triple-level work-stealing scheduler designed to manage the scheduling hierarchy of both execution subtrees and individual tasks within each subtree across multisocket multicore hardware."
+  ]
+}

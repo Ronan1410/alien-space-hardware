@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A timestamp-based execution model where programmers assign explicit timestamps to short tasks, allowing hardware to resolve dependencies and enforce ordering during speculative, out-of-order execution.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a clear, concrete architectural model (explicit programmer-assigned timestamps with hardware dependency resolution and ordering enforcement) that is understandable, specific, and acts as a foundational mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Speculation-aware hardware task management designed to manage and schedule thousands of tasks ahead of the earliest active task, significantly expanding the speculation window beyond traditional Thread-Level Speculation (TLS) limits.",
+      "rationale": "Classified as A (Technical Mechanism). It details a specific hardware task management and scheduling approach that expands the speculation window by handling thousands of tasks ahead of the active task. It is distinct and actionable as a hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A selective abort mechanism that improves the efficiency of speculative execution by identifying and re-executing only the specific tasks affected by a conflict or violation, rather than requiring a full pipeline or window rollback.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a precise hardware optimization mechanism (selective abort and re-execution of affected tasks to avoid full pipeline rollbacks) that is well-defined, distinct, and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scalable ordered commit protocol for multicore architectures that ensures speculatively executed tasks are retired and their results made permanent in the correct timestamp-defined order across high core counts.",
+      "rationale": "Classified as A (Technical Mechanism). It specifies an ordered commit protocol designed to retire speculative tasks in timestamp order across multicore architectures. It is a distinct, complete technical mechanism and is not redundant with the other mechanism descriptions.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__JeffreySYES15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new computer architecture (Swarm) that implements specific hardware mechanisms for speculative execution, task management, and ordered commits to handle irregular parallelism at scale.",
+    "title": "A scalable architecture for ordered parallelism",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mark C. Jeffrey",
+        "display_name": "Mark C. Jeffrey",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Suvinay Subramanian",
+        "display_name": "Suvinay Subramanian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cong Yan",
+        "display_name": "Cong Yan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Daniel Sánchez 0003",
+        "display_name": "Daniel Sánchez",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

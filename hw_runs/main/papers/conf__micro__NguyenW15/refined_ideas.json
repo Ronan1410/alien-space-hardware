@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A many-core oriented cache architecture that compresses hundreds of cache lines together across multiple lines to maximize the compression ratio beyond single-line compression schemes.",
+      "rationale": "Redundant: This idea describes the functional scope and objective of the compression scheme, but the specific technical mechanism (log-based temporal selection) is more clearly and uniquely defined in Idea 2.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A log-based cache organization mechanism that selects candidate cache lines filled close together in time for joint compression.",
+      "rationale": "Technical Mechanism: This idea provides a concrete, identifiable mechanism (log-based organization) and a specific selection criterion (temporal proximity of cache line fills) to achieve joint compression.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache compression design that jointly compresses cache tags alongside cache data to achieve additional storage savings.",
+      "rationale": "Technical Mechanism: The idea identifies a specific technical approach (joint tag and data compression), but the description is underspecified and uses generic terminology like 'design' and 'storage savings'.",
+      "quality": "medium",
+      "revised_idea": "A cache compression architecture that jointly compresses cache tags and cache data to maximize effective storage utilization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__NguyenW15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware cache architecture (MORC) focusing on cache compression, log-based cache organization, and tag compression to improve application throughput and energy efficiency in manycore processors.",
+    "title": "MORC: a manycore-oriented compressed cache",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tri Minh Nguyen 0003",
+        "display_name": "Tri Minh Nguyen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David Wentzlaff",
+        "display_name": "David Wentzlaff",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

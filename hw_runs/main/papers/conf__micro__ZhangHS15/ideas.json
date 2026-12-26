@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a hardware cache-coherence technique ('Coup') that integrates into existing coherence protocols, uses inexpensive hardware modifications, and handles private cache permissions and line updates in multi-core processor architectures.",
+  "ideas": [
+    "A cache-coherence mechanism that exploits the commutativity of update operations (such as additions and bitwise logical operations) to allow multiple private caches to simultaneously hold update-only permissions for the same cache line.",
+    "A local caching and buffering strategy where private caches with update-only permission locally buffer and coalesce updates to a cache line without satisfying read requests.",
+    "A reduction mechanism that combines partial updates buffered across private caches to produce the final value upon encountering a subsequent read request, integrating into existing coherence protocols without altering the memory consistency model."
+  ]
+}

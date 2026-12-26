@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A computation-splitting architecture for mobile E-Cash systems that bifurcates protocol execution between a constrained, secure hardware environment (e.g., a Secure Element) and a powerful, untrusted mobile application processor.",
+      "rationale": "Classified as A (Technical Mechanism). This idea describes a high-level architectural concept (bifurcating protocol execution between a secure element and an untrusted application processor). However, it remains broad and functions primarily as an architectural design paradigm rather than a sufficiently specific, detailed hardware mechanism or algorithm. It outlines the division of responsibilities without detailing the specific structural interfaces, dataflow protocols, or hardware primitives that enable the split. Therefore, it is incomplete as a concrete hardware contribution.",
+      "quality": "medium",
+      "revised_idea": "A computation-splitting hardware-software architecture for mobile E-Cash systems that bifurcates cryptographic protocol execution by restricting sensitive operations to a resource-constrained Secure Element while offloading non-sensitive operations to an untrusted mobile application processor."
+    },
+    {
+      "idea": "A workload delegation method for privacy-preserving payments where non-sensitive cryptographic operations are offloaded to an untrusted high-performance execution environment, while sensitive operations are restricted to a trusted, resource-constrained environment to mitigate vulnerabilities on generic mobile platforms.",
+      "rationale": "Classified as A (Technical Mechanism). This idea is substantially redundant with the first candidate, describing the exact same workload splitting and delegation strategy between a trusted constrained environment and an untrusted high-performance environment for privacy-preserving payments. Following the redundancy check instructions, since it substantially overlaps with the first idea and provides no distinct technical mechanism or method, it must be marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__ScheirBRPV15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses a security architecture for mobile payment systems by splitting computation between a resource-constrained secure element (trusted) and a high-performance execution platform (untrusted), establishing a direct link between cryptographic protocol design and mobile hardware architecture.",
+    "title": "Anonymous Split E-Cash - Toward Mobile Anonymous Payments",
+    "conference": "TECS",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Marijn Scheir",
+        "display_name": "Marijn Scheir",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Josep Balasch",
+        "display_name": "Josep Balasch",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alfredo Rial",
+        "display_name": "Alfredo Rial",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bart Preneel",
+        "display_name": "Bart Preneel",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ingrid Verbauwhede",
+        "display_name": "Ingrid Verbauwhede",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

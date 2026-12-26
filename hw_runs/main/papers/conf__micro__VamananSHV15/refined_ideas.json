@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Latency-slack exploitation for energy reduction: A method for saving energy in online search datacenters by identifying and slowing down individual processing nodes that return sub-critical results (replies arriving well before the system-wide response deadline), rather than globally scaling power based on load.",
+      "rationale": "This represents a technical mechanism for per-node dynamic power management based on response slack. However, it is rated medium because it describes the high-level policy and objective without detailing the specific control mechanism or queue management used to measure and exploit this slack.",
+      "quality": "medium",
+      "revised_idea": "Latency-slack exploitation for energy reduction: A power management technique for online search datacenters that selectively scales down the processing frequency or power state of individual nodes producing sub-critical results (replies completed prior to the global deadline), replacing coarse global load-based scaling with targeted node-level slack identification."
+    },
+    {
+      "idea": "Earliest Deadline First (EDF) request scheduling for power management: A scheduling strategy that decouples the processing of critical requests from sub-critical requests by using EDF, allowing sub-critical tasks to be safely slowed down to conserve energy without impacting the latency distribution of critical requests.",
+      "rationale": "This represents a strong technical mechanism. It clearly identifies a concrete scheduling technique (EDF request queueing) used specifically to decouple critical and sub-critical request streams, enabling dynamic power reduction without disturbing the critical request latency tail.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__VamananSHV15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on energy management and scheduling policies for datacenter clusters, specifically addressing the interaction between compute and network latency constraints at the hardware/node level.",
+    "title": "TimeTrader: exploiting latency tail to save datacenter energy for online search",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Balajee Vamanan",
+        "display_name": "Balajee Vamanan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hamza Bin Sohail",
+        "display_name": "Hamza Bin Sohail",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jahangir Hasan",
+        "display_name": "Jahangir Hasan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:T. N. Vijaykumar",
+        "display_name": "T. N. Vijaykumar",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

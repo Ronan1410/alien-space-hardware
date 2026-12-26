@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A modified compiler toolchain (LLVM) that automatically generates binaries with randomized execution flow to protect cryptographic software implementations against side-channel power analysis and electromagnetic emission attacks.",
+      "rationale": "This describes a specific technical mechanism (compiler-based code randomization) for a well-defined security objective. It is a reusable technique that provides an identifiable contribution to side-channel protection.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic executable code countermeasure mechanism that removes the requirement for a writable code segment while reducing overhead during execution.",
+      "rationale": "This identifies a technical mechanism; however, it is underspecified. It describes the objective (removing writable code segments, reducing overhead) without defining the 'how'. It is a medium-quality idea that requires more context on the implementation strategy.",
+      "quality": "medium",
+      "revised_idea": "A hardware-assisted mechanism for dynamic code protection that enforces non-writable segments for executable memory while mitigating performance overhead during runtime code updates."
+    },
+    {
+      "idea": "A refresh method for random values used in share-splitting approaches applied to lookup table protection.",
+      "rationale": "This is a technical mechanism (a specific algorithm or logic flow for refreshing masked values). While brief, it is specific enough to constitute a reusable algorithmic component in side-channel resistant architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated compiler backend approach to protect memory spill actions inserted by register allocators during register pressure conditions, eliminating the need for manual assembly inspection.",
+      "rationale": "This is a technical mechanism (a compiler pass targeting register spill security). It provides a concrete, reusable solution for a specific vulnerability (side-channel leakages in memory spills), distinguishing it from mere observation.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__AgostaBPS15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on modifying a compiler toolchain (LLVM) to generate secure binaries that mitigate physical side-channel attacks on low-end embedded microcontroller hardware.",
+    "title": "The MEET Approach: Securing Cryptographic Embedded Software Against Side Channel Attacks",
+    "conference": "TCAD",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Giovanni Agosta",
+        "display_name": "Giovanni Agosta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alessandro Barenghi",
+        "display_name": "Alessandro Barenghi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gerardo Pelosi",
+        "display_name": "Gerardo Pelosi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michele Scandale",
+        "display_name": "Michele Scandale",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

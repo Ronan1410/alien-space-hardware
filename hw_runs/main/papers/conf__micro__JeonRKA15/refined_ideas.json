@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "GPU register file virtualization that decouples architectural registers from physical registers, under-provisioning the physical register file by proactively releasing dead registers from one warp and re-allocating them to other warps across time based on register lifetime variations.",
+      "rationale": "This is a Technical Mechanism. it describes a specific architectural change (decoupling architectural/physical registers) and a concrete optimization logic (proactive release of dead registers) to enable physical under-provisioning. It provides enough detail to understand the method of re-allocation based on register lifetimes without external context.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware register throttling mechanism that manages execution to prevent deadlocks when concurrent thread demands exceed the capacity of an under-provisioned physical register file.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific hardware control component (throttling) and its functional purpose (deadlock prevention in over-subscribed scenarios). It is rated medium because it lacks detail on the specific implementation of 'manages execution' (e.g., warp stalling, instruction dispatch blocking, or feedback signals).",
+      "quality": "medium",
+      "revised_idea": "A hardware register throttling mechanism that manages warp execution flow or instruction dispatch to prevent deadlocks by ensuring that concurrent thread register demands do not exceed the physical capacity of an under-provisioned register file."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__JeonRKA15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents microarchitectural techniques for GPU register file virtualization, directly modifying processor register allocation and hardware capacity to reduce power and area.",
+    "title": "GPU register file virtualization",
+    "conference": "MICRO",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyeran Jeon",
+        "display_name": "Hyeran Jeon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gokul Subramanian Ravi",
+        "display_name": "Gokul Subramanian Ravi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Murali Annavaram",
+        "display_name": "Murali Annavaram",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

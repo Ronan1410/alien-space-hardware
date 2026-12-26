@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A Memory-Disk Integrated System (MDIS) architecture that merges main memory and secondary storage using nonvolatile memory to eliminate page swap operations and data duplication between traditional memory and storage layers.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Medium. The idea describes a clear high-level architectural concept (merging memory and storage via nonvolatile memory), but it lacks specific details on *how* the architecture achieves the elimination of page swaps and data duplication without introducing new bottlenecks.",
+      "quality": "medium",
+      "revised_idea": "A Memory-Disk Integrated System (MDIS) architecture utilizing nonvolatile memory to merge main memory and secondary storage layers, eliminating page swap operations and data duplication."
+    },
+    {
+      "idea": "A virtually decoupled NVRAM module that logically supports conventional main memory and disk storage operations simultaneously while reducing write operations to the NVRAM device.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Medium. It identifies a specific functional component (a virtually decoupled NVRAM module) and its goals (supporting dual operations and reducing writes), but remains somewhat abstract regarding the specific mechanism used to achieve the write reduction.",
+      "quality": "medium",
+      "revised_idea": "A virtually decoupled NVRAM module that logically supports concurrent main memory and disk storage operations while implementing write-reduction techniques for the NVRAM device."
+    },
+    {
+      "idea": "A Nonvolatile Performance Optimizer (NVPO) hardware module composed of four small buffers that exploit spatial and temporal characteristics of static and dynamic data based on program execution behaviors to optimize performance and increase device lifetime.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Strong. This idea is specific, identifies a concrete hardware structure (an NVPO module with four small buffers), explains its operational basis (exploiting spatial and temporal characteristics of static and dynamic data based on execution behavior), and states its explicit purpose (performance optimization and device lifetime extension). It provides enough architectural detail to stand as a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LeeYKWK15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel memory-disk integrated hardware/software system architecture utilizing non-volatile memory (NVRAM/PRAM), featuring a virtually decoupled NVRAM module and a dedicated hardware performance optimizer (NVPO) with spatial and temporal data buffers.",
+    "title": "A New Memory-Disk Integrated System with HW Optimizer",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Do-Heon Lee",
+        "display_name": "Do-Heon Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Su-Kyung Yoon",
+        "display_name": "Su-Kyung Yoon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jung-Geun Kim",
+        "display_name": "Jung-Geun Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Charles C. Weems",
+        "display_name": "Charles C. Weems",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shin-Dug Kim",
+        "display_name": "Shin-Dug Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

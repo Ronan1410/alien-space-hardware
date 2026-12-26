@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A linear hash-sorting technique designed to facilitate external memory model checking by reducing I/O complexity during state space exploration.",
+      "rationale": "This is a Technical Mechanism (A). It specifies a concrete algorithmic approach (linear hash-sorting) to solve a clear architectural bottleneck (external memory I/O in model checking). It is sufficiently specific to be actionable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cached duplicate detection mechanism that minimizes disk I/O operations by maintaining a cache to identify redundant states during the formal verification process.",
+      "rationale": "This is a Technical Mechanism (A). While somewhat generic, it identifies a specific hardware-system strategy (caching states for redundancy checking) to optimize memory hierarchies. It is a reusable concept in system design.",
+      "quality": "medium",
+      "revised_idea": "A cached duplicate detection mechanism that utilizes an in-memory state cache to filter redundant transitions, thereby offloading I/O requests from the disk-resident state space during formal verification."
+    },
+    {
+      "idea": "A dynamic path management technique that optimizes the traversal of state spaces in external memory to improve both I/O throughput and time efficiency.",
+      "rationale": "This is a Weak (W) idea. It describes an objective ('optimize traversal') and a desired outcome ('improve throughput') without defining the actual mechanism or technical approach used to achieve it. It is too vague to constitute a reusable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__WuHSCZ15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on model checking, a critical formal verification technique explicitly mentioned in the context of hardware verification. It proposes algorithms designed to manage the physical constraints of memory (state space explosion) when verifying large-scale systems.",
+    "title": "An I/O Efficient Model Checking Algorithm for Large-Scale Systems",
+    "conference": "TVLSI",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lijun Wu 0001",
+        "display_name": "Lijun Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Huijia Huang",
+        "display_name": "Huijia Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaile Su",
+        "display_name": "Kaile Su",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shaowei Cai 0001",
+        "display_name": "Shaowei Cai",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaosong Zhang 0001",
+        "display_name": "Xiaosong Zhang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

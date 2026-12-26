@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Wide issue clustering in superscalar cores: A microarchitectural approach that utilizes wide clusters (rather than narrow ones) to increase instructions-per-cycle (IPC) without increasing the clock cycle frequency.",
+      "rationale": "This is a technical mechanism (Type A) describing a structural design choice, but it is rated medium because it functions more as a high-level design objective/approach. It lacks the specific implementation details of how the 'wide clusters' are constructed or managed to achieve the stated IPC benefits.",
+      "quality": "medium",
+      "revised_idea": "Wide issue clustering in superscalar cores: A microarchitectural approach that utilizes wide clusters (rather than narrow ones) to increase instructions-per-cycle (IPC) without increasing the clock cycle frequency."
+    },
+    {
+      "idea": "Instruction steering policy for wide issue clusters: A method for distributing workload across a dual-cluster architecture by routing consecutive blocks of 64 instructions to the same cluster to tolerate an intercluster delay of three cycles.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific, identifiable algorithm (routing consecutive 64-instruction blocks) and identifies the exact technical constraint it is designed to mitigate (a three-cycle intercluster delay).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Register write specialization: A method intended to decrease the energy overhead associated with intercluster result communication in a clustered superscalar microarchitecture.",
+      "rationale": "While this identifies a specific technique (Type A), it is rated medium because it only describes the intended goal (decreasing energy overhead) without explaining the actual mechanism of how the register writes are 'specialized'.",
+      "quality": "medium",
+      "revised_idea": "Register write specialization: A method intended to decrease the energy overhead associated with intercluster result communication in a clustered superscalar microarchitecture."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MichaudMS15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on microarchitecture design for superscalar processors, specifically proposing modifications to clustering and register write mechanisms to increase instruction-level parallelism.",
+    "title": "Revisiting Clustered Microarchitecture for Future Superscalar Cores: A Case for Wide Issue Clusters",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Pierre Michaud",
+        "display_name": "Pierre Michaud",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Andrea Mondelli",
+        "display_name": "Andrea Mondelli",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

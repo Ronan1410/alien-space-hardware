@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Heterogeneous LLC Management (HeLM) policy: A cache management mechanism that throttles GPU cache accesses by allowing them to bypass the last-level cache when the application's runtime thread-level parallelism (TLP) is high enough to mask increased memory access latency, thereby reserving cache capacity for cache-sensitive CPU applications.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This is a strong idea because it clearly defines a concrete architecture and cache management policy (HeLM), specifies the triggering condition (high runtime TLP masking latency), and describes the intended outcome (bypassing LLC to reserve capacity for CPU applications). It is specific, actionable, and independent.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Runtime TLP-based latency tolerance measurement: A technique that determines a GPU application's tolerance for cache bypassing by measuring the average number of threads available for issuing at runtime to dynamically identify when an application can sustain increased off-chip memory latency.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea describes a specific runtime measurement technique and metric (average number of issued threads) used to assess latency tolerance. While closely related to the HeLM policy, it represents the underlying sensing/measurement mechanism that enables the policy. It is sufficiently specific and qualifies as a medium-to-strong technical mechanism; however, because it closely overlaps with and serves as the enabling mechanism for the HeLM policy, it is slightly dependent on the broader context, making it a solid medium-to-strong candidate. Let's rate it strong as a standalone dynamic monitoring technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HoleyMYZ15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific cache management policy (HeLM) for heterogeneous multicore processors to optimize the utilization of the shared last-level cache (LLC) and improve energy efficiency.",
+    "title": "Performance-Energy Considerations for Shared Cache Management in a Heterogeneous Multicore Processor",
+    "conference": "TACO",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Anup Holey",
+        "display_name": "Anup Holey",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vineeth Mekkat",
+        "display_name": "Vineeth Mekkat",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pen-Chung Yew",
+        "display_name": "Pen-Chung Yew",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Antonia Zhai",
+        "display_name": "Antonia Zhai",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

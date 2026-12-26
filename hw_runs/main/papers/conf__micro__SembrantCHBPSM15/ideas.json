@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly proposes an architectural modification to out-of-order processor pipelines—specifically altering resource allocation for instruction queues, load-store queues, and register files.",
+  "ideas": [
+    "Criticality-aware pipeline resource allocation that delays the reservation of processor resources for instructions that are not yet ready to execute or not on the application's critical path, avoiding eager program-order allocation.",
+    "A Long Term Parking (LTP) structure utilizing a simple queue instead of a complex instruction queue to hold unready or non-critical instructions, keeping pipeline resources free for instructions that generate memory-level parallelism until execution is required."
+  ]
+}

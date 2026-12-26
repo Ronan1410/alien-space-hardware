@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic hardware architecture (ARTICo3) that allows runtime configuration of a variable number of reconfigurable hardware accelerators and thread replication for performance scaling or fault tolerance.",
+      "rationale": "This describes a specific technical mechanism (A) for reconfigurable hardware. It defines the core functionality (runtime configuration, thread replication) and its purpose, making it a distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An execution scheduler framework for kernel invocation that manages data transfers, optimizes memory transactions, and sequences or parallelizes execution according to runtime configurations.",
+      "rationale": "This represents a technical mechanism (A) for resource management. While it uses high-level terms like 'optimizes,' the description defines the specific responsibilities of the scheduler, distinguishing it as a reusable component in system design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An OpenCL-compatible memory model utilizing shared memory between the host and compute device to eliminate global data transfer overhead, alongside local memories within compute units connected via optimized DMA links.",
+      "rationale": "This is a technical mechanism (A) addressing a well-known bottleneck in heterogeneous computing. It specifies the integration of shared host-device memory and DMA-linked local memories, which are concrete architectural methods.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A local memory architecture that provides a unified continuous memory map from the host side while dividing memory into independent banks from the processing elements side to maximize data-level parallelism.",
+      "rationale": "This idea describes a technical mechanism (A) regarding memory banking and address mapping. It overlaps significantly with the third idea (OpenCL-compatible memory model) as both describe the local memory/DMA subsystem. Because the third idea covers the broader interface (OpenCL compatibility and host/compute interaction), this is considered a redundant refinement of that mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__reconfig__RodriguezVT15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the design of multithreaded hardware accelerators and dynamic reconfiguration mechanisms for embedded FPGAs, involving architecture design, execution scheduling, and memory structures.",
+    "title": "Design of OpenCL-compatible multithreaded hardware accelerators with dynamic support for embedded FPGAs",
+    "conference": "RECONFIG",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alfonso Rodríguez 0002",
+        "display_name": "Alfonso Rodríguez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Juan Valverde",
+        "display_name": "Juan Valverde",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eduardo de la Torre",
+        "display_name": "Eduardo de la Torre",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

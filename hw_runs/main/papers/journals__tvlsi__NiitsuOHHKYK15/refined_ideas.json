@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A self-referenced edge detection mechanism for PWM transceivers that eliminates the need for elaborate phase-locked loops by comparing a self-delayed rising edge (delayed by approximately 0.5 carrier cycles) against a modulated falling edge.",
+      "rationale": "This is a strong contribution (Category A: Technical Mechanism). It describes a specific circuit-level architectural approach to solving a clocking/synchronization problem without requiring traditional, power-hungry PLLs. The mechanism is clearly defined and inherently reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A timing-error measurement and calibration technique that adjusts the length of the self-delay element to enable adaptive data-rate optimization and delay-line calibration.",
+      "rationale": "This is a medium contribution (Category A: Technical Mechanism). It describes a calibration loop that complements the first idea. It is a genuine technical technique but lacks detail regarding the 'measurement' aspect (how the error is sensed) and the control logic for the adjustment.",
+      "quality": "medium",
+      "revised_idea": "A feedback-based calibration circuit that adjusts the tap length of a self-delay element to compensate for timing errors, facilitating adaptive data-rate optimization in PWM transceivers."
+    },
+    {
+      "idea": "An error detection and correction mechanism based on intercycle edge detection to improve the reliability of PWM communication.",
+      "rationale": "This is a weak contribution (Category A/C). It is redundant with the first idea, which already introduces the edge detection mechanism. This statement describes an intended outcome or a high-level application of the previously identified mechanism rather than a distinct, standalone technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__NiitsuOHHKYK15",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific CMOS circuit architecture for PWM transceiver communication, focusing on circuit-level techniques for timing detection and calibration.",
+    "title": "A CMOS PWM Transceiver Using Self-Referenced Edge Detection",
+    "conference": "TVLSI",
+    "venue_year": 2015,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kiichi Niitsu",
+        "display_name": "Kiichi Niitsu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yusuke Osawa",
+        "display_name": "Yusuke Osawa",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Naohiro Harigai",
+        "display_name": "Naohiro Harigai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Daiki Hirabayashi",
+        "display_name": "Daiki Hirabayashi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Osamu Kobayashi",
+        "display_name": "Osamu Kobayashi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Takahiro J. Yamaguchi",
+        "display_name": "Takahiro J. Yamaguchi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haruo Kobayashi 0001",
+        "display_name": "Haruo Kobayashi",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
