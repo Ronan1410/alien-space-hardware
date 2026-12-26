@@ -53,6 +53,7 @@ _DEFAULT_POOL = [
 # Optional free providers, added only when their key is present. Several likely model names
 # are listed for each: a name the provider does not serve is disabled after one request.
 GITHUB_MODELS_BASE = "https://models.github.ai/inference"
+OPTIONAL_MODEL_MAX_FAILURES = 10  # GitHub/Groq models dropped after this many failures with no success
 _GITHUB_POOL = [  # free "low" tier: about 150 requests/day and 15/minute per model
     {"model": "github/openai/gpt-4.1-mini", "rpm": 10},
     {"model": "github/openai/gpt-4o-mini", "rpm": 10},
@@ -360,6 +361,12 @@ def _mark(model, exc, *, exhausted=False, disabled=False, cooldown=0.0, note="")
             state["disabled"] = True
         if cooldown:
             state["cooldown_until"] = time.monotonic() + cooldown
+        if (not state["disabled"] and _provider_of(model) != "gemini" and state["successes"] == 0
+                and state["errors"] >= OPTIONAL_MODEL_MAX_FAILURES):
+            # An optional model that has never answered is broken for this run, not busy.
+            state["disabled"] = True
+            note = (f"{state['errors']} failures and no success; disabled for this run "
+                    f"(last error: {state['last_error'][:200]})")
     if note:
         print(f"  [model pool] {model}: {note}", flush=True)
 
