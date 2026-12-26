@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Semi-two-dimensional (s2D) partitioning for sparse matrix-vector multiplication (SpMV), which utilizes a constraint to confine all communication operations to a single phase, combining the flexible nonzero distribution of 2D partitioning with the structured computation/communication organization of 1D partitioning.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architecture/partitioning scheme (s2D) and provides the core technical mechanism (a constraint to confine communication to a single phase) that distinguishes it from existing 1D and 2D methods.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimal partitioning method for s2D schemes that derives matrix partitions from the input and output vector partitions to minimize the total communication volume.",
+      "rationale": "This is a medium technical contribution. It identifies a specific algorithmic approach (an optimal derivation method) and the technical basis (input/output vector partitions), but it is underspecified because it does not explain the actual mechanism of the derivation or how the optimization is achieved.",
+      "quality": "medium",
+      "revised_idea": "An optimal partitioning method for s2D schemes that minimizes total communication volume by deriving matrix partitions from the input and output vector partitions."
+    },
+    {
+      "idea": "A heuristic s2D partitioning method designed to reduce communication volume while simultaneously accounting for computational load balancing.",
+      "rationale": "This is a weak contribution. It is a generic statement of research objectives (reducing communication and balancing load) without describing a specific, identifiable heuristic or technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KayaaslanUA15",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses parallelization and communication reduction in distributed memory systems, specifically focusing on data partitioning for sparse matrix operations, which directly impacts how algorithms are mapped to distributed hardware architectures and interconnects.",
+    "title": "Semi-two-dimensional Partitioning for Parallel Sparse Matrix-Vector Multiplication",
+    "conference": "IPPS",
+    "venue_year": 2015,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Enver Kayaaslan",
+        "display_name": "Enver Kayaaslan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bora Uçar",
+        "display_name": "Bora Uçar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cevdet Aykanat",
+        "display_name": "Cevdet Aykanat",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
