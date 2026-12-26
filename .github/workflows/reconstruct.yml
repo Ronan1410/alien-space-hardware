@@ -1,0 +1,82 @@
+# Writes the top-ranked atom combinations of a finished pipeline run up as prose proposals,
+# using the free Gemini key stored in this repository's secrets.
+#
+# The CPU-heavy stages (clustering, training, sampling, evaluation) run elsewhere and commit
+# their small outputs under hw_runs/<workspace>/: atoms/reassigned/clusters_0.80.json and
+# results/sample/k3/beta_0.7/results.json. This job needs only those two files.
+# Start it from the Actions tab ("Run workflow") or with the GitHub API.
+
+name: Write up top ideas (reconstruct)
+
+on:
+  workflow_dispatch:
+    inputs:
+      workspace:
+        description: "Run folder under hw_runs/ (e.g. sample4400)"
+        required: true
+      top_k:
+        description: "How many top ideas to write up"
+        default: "20"
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: reconstruct-${{ github.event.inputs.workspace }}
+  cancel-in-progress: false
+
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      WS: hw_runs/${{ github.event.inputs.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install litellm backoff
+
+      - name: Write up the top ideas
+        working-directory: alien-space-of-science-main
+        env:
+          RAW_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TOP_K: ${{ github.event.inputs.top_k }}
+          PYTHONUTF8: "1"
+        run: |
+          export GEMINI_API_KEY="$(printf '%s' "$RAW_KEY" | tr -d '\r\n' \
+            | sed -E 's/^[[:space:]]*(GEMINI_API_KEY[[:space:]]*=[[:space:]]*)?//; s/^["'"'"']//; s/["'"'"'][[:space:]]*$//; s/[[:space:]]+$//')"
+          echo "::add-mask::$GEMINI_API_KEY"
+          ws="$GITHUB_WORKSPACE/$WS"
+          for f in atoms/reassigned/clusters_0.80.json results/sample/k3/beta_0.7/results.json; do
+            [ -f "$ws/$f" ] || { echo "::error::Missing $WS/$f"; exit 1; }
+          done
+          python alien.py reconstruct --method inference \
+            --clusters "$ws/atoms/reassigned/clusters_0.80.json" \
+            --results "$ws/results/sample/k3/beta_0.7/results.json" \
+            --top-k "${TOP_K:-20}" --output-dir "$ws/reconstructions" --max-concurrent 4
+          echo ok > "$ws/reconstructions/DONE"
+
+      - name: Commit the write-ups
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add -f "$WS/reconstructions"
+          git diff --cached --quiet && { echo "Nothing to commit."; exit 0; }
+          git commit -q -m "Write-ups of top ideas: $WS"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin "${{ github.ref_name }}" && git push -q origin "HEAD:${{ github.ref_name }}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
