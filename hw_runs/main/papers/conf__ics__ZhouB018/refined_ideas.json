@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A system-level memoization mechanism for GPUs that transparently intercepts computing requests to identify and reuse previously computed results, reducing computational and data redundancy.",
+      "rationale": "This is a technical mechanism. It identifies the scope (system-level), the target (GPUs), and the primary method (transparent interception for memoization). It is rated medium because while the approach is clear, the specific implementation details of the interception and identification are not fully specified.",
+      "quality": "medium",
+      "revised_idea": "A system-level GPU memoization mechanism that transparently intercepts computing requests to identify and reuse previously computed results to reduce computational and data redundancy."
+    },
+    {
+      "idea": "A partial result reuse mechanism that enables the reuse of GPU computation outputs even when incoming requests feature different input data or different functional requirements.",
+      "rationale": "This is rated weak because it describes a capability or a goal (enabling reuse despite different inputs) rather than a specific technical mechanism. It is also redundant, as the method to achieve this is described in the third idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-assisted pattern recognition approach that analyzes general data-parallel patterns in GPU-accelerated requests to identify and validate reusable computation patterns for partial reuse.",
+      "rationale": "This is a technical mechanism. It specifies the tool (compiler-assisted), the method (pattern recognition of data-parallel patterns), and the objective. It is rated medium because the specific nature of the patterns or the recognition algorithm is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A compiler-assisted pattern recognition approach that analyzes data-parallel patterns in GPU-accelerated requests to identify and validate reusable computation patterns for partial result reuse."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ZhouB018",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GPU resource utilization and performance by implementing a system-level mechanism for computational and data redundancy reuse, utilizing compiler-assisted techniques to manage hardware-accelerated workloads.",
+    "title": "GRU: Exploring Computation and Data Redundancy via Partial GPU Computing Result Reuse",
+    "conference": "ICS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Husheng Zhou",
+        "display_name": "Husheng Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Soroush Bateni",
+        "display_name": "Soroush Bateni",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cong Liu 0005",
+        "display_name": "Cong Liu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

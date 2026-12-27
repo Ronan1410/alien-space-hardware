@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific architectural mechanism for improving the recovery process after speculative execution mispredictions in superscalar processors, focusing on pipeline stalls and Last-level Cache (LLC) miss handling.",
+  "ideas": [
+    "A two-phase recovery mechanism for superscalar processors that eliminates the need for tag broadcasting or register alias table (RAT) walking to recover from speculative mispredictions. The mechanism employs a standard recovery process in its first phase, but triggers a second phase specifically when the processor back-end is stalled by a Last-level Cache (LLC) miss load, treating that load as a misspeculation point to overlap the branch misprediction recovery penalty with the memory access latency."
+  ]
+}
