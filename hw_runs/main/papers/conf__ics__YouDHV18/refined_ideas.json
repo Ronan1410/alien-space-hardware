@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed Kernel Ridge Regression (KRR) methodology that improves weak scaling efficiency by partitioning the input dataset into $p$ subsets, training $p$ independent models in parallel, and selecting the optimal model from the resulting set.",
+      "rationale": "This is a generic description of a distributed parallelization strategy (partitioning, parallel training, and selection). It is redundant as more specific partitioning mechanisms (KKRR and BKRR) are described in the subsequent ideas, and the methodology itself is a standard approach to distributed learning.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "K-means KRR (KKRR), a technique that utilizes K-means clustering as a data partitioning mechanism to improve the scalability and computational speedup of KRR on parallel systems.",
+      "rationale": "Technical Mechanism. This represents a concrete and identifiable technical approach (applying K-means clustering specifically for the partitioning phase of KRR) to solve a scalability problem, making it a reusable research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Balanced KRR (BKRR), a dataset partitioning strategy for distributed KRR designed to improve both accuracy and weak scaling efficiency, including an approach for generating approximate solutions to increase computational speedup.",
+      "rationale": "Technical Mechanism. This identifies a specific named strategy (BKRR) and an objective (balancing for accuracy/scaling) along with a technique (approximate solutions). However, it is rated medium because it does not explain the mechanism used to 'balance' the data or how the 'approximate solutions' are generated.",
+      "quality": "medium",
+      "revised_idea": "Balanced KRR (BKRR), a dataset partitioning strategy for distributed KRR that optimizes for accuracy and weak scaling efficiency, incorporating a method for generating approximate solutions to increase computational speedup."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__YouDHV18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses scalability and weak scaling efficiency of machine learning algorithms when executed on parallel and distributed computing systems, specifically targeting the memory and computational bottlenecks inherent in large-scale hardware architectures.",
+    "title": "Accurate, Fast and Scalable Kernel Ridge Regression on Parallel and Distributed Systems",
+    "conference": "ICS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yang You 0001",
+        "display_name": "Yang You",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:James Demmel",
+        "display_name": "James Demmel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cho-Jui Hsieh",
+        "display_name": "Cho-Jui Hsieh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Richard W. Vuduc",
+        "display_name": "Richard W. Vuduc",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

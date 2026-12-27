@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A scalable memory pool for allocating temporary workspaces for frontal matrices in parallel sparse solvers, designed to avoid the linear memory growth associated with allocating uniform workspaces for every hardware thread in manycore systems.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach (a scalable memory pool) to solve a concrete problem (linear memory growth in manycore systems for sparse solvers) and provides enough detail to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A task scheduling mechanism that respawns tasks when their required memory cannot be allocated from the pool, thereby yielding the hardware thread to other tasks to maintain robust performance within a bounded memory space.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific scheduling algorithm (respawning tasks upon memory allocation failure) to optimize resource utilization and maintain performance under memory constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KimER18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a memory management and task scheduling mechanism specifically designed to address the memory scalability constraints of manycore hardware architectures when executing parallel sparse solvers.",
+    "title": "Tacho: Memory-Scalable Task Parallel Sparse Cholesky Factorization",
+    "conference": "IPPS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kyungjoo Kim",
+        "display_name": "Kyungjoo Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:H. Carter Edwards",
+        "display_name": "H. Carter Edwards",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sivasankaran Rajamanickam",
+        "display_name": "Sivasankaran Rajamanickam",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
