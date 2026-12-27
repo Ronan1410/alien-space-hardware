@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A mapping technique for high-dimensional tensor contraction iteration spaces to GPU threads, addressing variations in tensor dimensionalities and shapes.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a specific technical mapping technique for iteration spaces to threads, but it remains somewhat broad and underspecified regarding the exact mechanics of the mapping algorithm. It qualifies as a medium-quality technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A thread-mapping technique for high-dimensional tensor contraction iteration spaces on GPUs that handles variations in tensor dimensionalities and shapes by restructuring index spaces."
+    },
+    {
+      "idea": "A multi-level data buffering and tiling strategy utilizing GPU shared memory and registers to optimize data access for symmetrized tensor contractions in coupled-cluster methods.",
+      "rationale": "Classified as A (Technical Mechanism). This presents a clear, specific technical mechanism (multi-level buffering and tiling using shared memory and registers) targeted at a specific domain (symmetrized tensor contractions in coupled-cluster methods), making it a strong, reusable architectural optimization idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A loop fusion and register transpose mechanism designed for symmetrized tensor contractions in CCSD(T) to exploit the reuse of intermediate tensors and minimize data movement costs on GPUs.",
+      "rationale": "Classified as A (Technical Mechanism). It defines concrete optimization techniques (loop fusion and register transpose) applied to a specific algorithm (CCSD(T) symmetrized tensor contractions) to address data movement, representing a distinct and strong technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__KimSHPSKS18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing tensor contractions for efficient execution on GPUs, addressing architectural mapping challenges such as thread mapping, shared-memory and register data buffering, multi-level tiling, and loop fusion to reduce data movement costs on accelerator hardware.",
+    "title": "Optimizing Tensor Contractions in CCSD(T) for Efficient Execution on GPUs",
+    "conference": "ICS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinsung Kim",
+        "display_name": "Jinsung Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aravind Sukumaran-Rajam",
+        "display_name": "Aravind Sukumaran-Rajam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changwan Hong",
+        "display_name": "Changwan Hong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ajay Panyala",
+        "display_name": "Ajay Panyala",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rohit Kumar Srivastava",
+        "display_name": "Rohit Kumar Srivastava",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sriram Krishnamoorthy",
+        "display_name": "Sriram Krishnamoorthy",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:P. Sadayappan",
+        "display_name": "P. Sadayappan",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

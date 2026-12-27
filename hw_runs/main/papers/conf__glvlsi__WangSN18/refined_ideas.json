@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A constant-time FPGA implementation of the Niederreiter cryptosystem using binary Goppa codes, designed to protect against timing side-channel analysis.",
+      "rationale": "Classified as A (Technical Mechanism). This idea states a high-level system goal and domain (constant-time Niederreiter cryptosystem on FPGA using Goppa codes), but it lacks the specific architectural details of *how* the constant-time execution is achieved. It acts more as a design objective and topic description rather than a fully specified mechanism, making it medium quality.",
+      "quality": "medium",
+      "revised_idea": "A constant-time FPGA architecture for the Niederreiter cryptosystem using binary Goppa codes, structured to prevent timing side-channel analysis."
+    },
+    {
+      "idea": "A fully parameterized hardware architecture supporting variable security parameter choices—including binary field size, Goppa polynomial degree, and code length—to facilitate time-area trade-offs across applications ranging from smart cards to server accelerators.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a concrete architectural feature (full parameterization of field size, polynomial degree, and code length) that enables specific trade-offs (time-area). However, the specific hardware structural details enabling this parameterization without excessive multiplexing overhead are missing. It remains slightly broad, bordering between medium and strong. We rate it medium due to the lack of internal structural description.",
+      "quality": "medium",
+      "revised_idea": "A parameterized hardware architecture supporting variable binary field sizes, Goppa polynomial degrees, and code lengths to implement time-area trade-offs for the Niederreiter cryptosystem."
+    },
+    {
+      "idea": "An optimized hardware datapath utilizing Gaussian systemizers for matrix systemization, Gao-Mateer additive FFT for polynomial evaluations, merge-sort modules for uniformly distributed permutation generation, and a constant-time Berlekamp-Massey module for decoding.",
+      "rationale": "Classified as A (Technical Mechanism). This idea provides a concrete, highly specific enumeration of the hardware datapath components (Gaussian systemizers, Gao-Mateer additive FFT, merge-sort modules, constant-time Berlekamp-Massey module) that compose the cryptosystem processor. It identifies specific architectural blocks and their roles, satisfying the criteria for a strong, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__WangSN18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly focuses on a modern, FPGA-based hardware implementation of the Niederreiter cryptosystem, detailing specific hardware modules (encryption, decryption, key generation), resource utilization (ALMs, RAM blocks), clock frequency, and architectural optimizations.",
+    "title": "Post-Quantum Cryptography on FPGAs: The Niederreiter Cryptosystem: Extended Abstract",
+    "conference": "GLVLSI",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wen Wang 0007",
+        "display_name": "Wen Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jakub Szefer",
+        "display_name": "Jakub Szefer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ruben Niederhagen",
+        "display_name": "Ruben Niederhagen",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

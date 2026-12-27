@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated High-Level Synthesis (HLS) flow that transforms C-language algorithms into triplicated register-transfer level (RTL) designs to implement Triple Modular Redundancy (TMR) on FPGAs.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a specific, concrete automation flow (HLS-based TMR generation from C to RTL) that constitutes a reusable technical mechanism. It is sufficiently specific to distinguish it from a broad research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design partitioning methodology for TMR systems that employs network flow algorithms to decompose the design into smaller redundant components at either the instruction-level (via the Data Flow Graph) or the C function-level.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It specifies an algorithmic method (network flow) applied to a specific hardware reliability problem (design partitioning for TMR at the DFG or function level). It is distinct from the end-to-end HLS flow in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reliability enhancement technique that integrates logical design partitioning with physical floorplanning to isolate redundant modules on the FPGA fabric.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it combines logical partitioning and physical floorplanning, it remains somewhat high-level regarding *how* the integration and isolation are algorithmically achieved. However, it represents a distinct cross-layer mechanism. Given its slightly broad scope compared to the specific algorithmic details of the first two, it fits a medium rating as an underspecified technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A reliability enhancement technique that coordinates logical design partitioning with physical floorplanning to physically isolate redundant modules across the FPGA fabric."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__AgiakatsikasLMC18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA design, fault tolerance through Triple Modular Redundancy (TMR), High-Level Synthesis (HLS), and physical design techniques like floorplanning for reliability.",
+    "title": "From C to Fault-Tolerant FPGA-Based Systems",
+    "conference": "FCCM",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dimitris Agiakatsikas",
+        "display_name": "Dimitris Agiakatsikas",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ganghee Lee",
+        "display_name": "Ganghee Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Thomas Mitchell",
+        "display_name": "Thomas Mitchell",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ediz Çetin",
+        "display_name": "Ediz Çetin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Oliver Diessel",
+        "display_name": "Oliver Diessel",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

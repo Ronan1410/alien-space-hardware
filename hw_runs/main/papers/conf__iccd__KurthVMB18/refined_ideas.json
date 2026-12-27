@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Compiler-generated prefetching helper threads that use run-time information to proactively issue timely prefetches to fill TLB entries and minimize the rate of TLB misses in heterogeneous SoCs.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a concrete technical mechanism (compiler-generated prefetching helper threads using run-time information for TLB prefetching in heterogeneous SoCs). It is specific enough to be understandable and actionable as a hardware/software co-design mechanism, distinguishing it from a broad topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A variable number of parallel miss-handling helper threads designed to handle TLB misses and reduce miss latency in shared virtual memory systems.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it outlines a mechanism (parallel miss-handling helper threads), it overlaps significantly with the first idea's focus on helper threads for TLB management. Furthermore, it is relatively underspecified regarding how the variable number is determined and managed. However, it represents a distinct hardware/software mechanism for latency reduction. It lacks the architectural context of the first, making it a weaker, partially redundant variant.",
+      "quality": "medium",
+      "revised_idea": "A configurable pool of parallel miss-handling helper threads designed to concurrently process TLB misses and reduce miss latency in shared virtual memory systems."
+    },
+    {
+      "idea": "A lightweight hardware modification to a standard DMA engine that detects and reacts to TLB misses, enabling parallel burst DMA transfers to shared virtual memory without requiring overprovisioned buffering.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific, identifiable hardware modification (DMA engine extension for TLB miss detection/reaction to enable parallel burst transfers without extra buffering). It is clearly defined, addresses a specific architectural bottleneck, and stands as an independent contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__KurthVMB18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses hardware-level architecture in heterogeneous Systems-on-Chip (SoCs), specifically focusing on Translation Lookaside Buffer (TLB) prefetching, miss-handling helper threads, and MMU-aware DMA engine modifications to handle shared virtual memory.",
+    "title": "Scalable and Efficient Virtual Memory Sharing in Heterogeneous SoCs with TLB Prefetching and MMU-Aware DMA Engine",
+    "conference": "ICCD",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Andreas Kurth",
+        "display_name": "Andreas Kurth",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pirmin Vogel",
+        "display_name": "Pirmin Vogel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrea Marongiu",
+        "display_name": "Andrea Marongiu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

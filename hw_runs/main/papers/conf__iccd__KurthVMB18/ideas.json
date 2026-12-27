@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly addresses hardware-level architecture in heterogeneous Systems-on-Chip (SoCs), specifically focusing on Translation Lookaside Buffer (TLB) prefetching, miss-handling helper threads, and MMU-aware DMA engine modifications to handle shared virtual memory.",
+  "ideas": [
+    "Compiler-generated prefetching helper threads that use run-time information to proactively issue timely prefetches to fill TLB entries and minimize the rate of TLB misses in heterogeneous SoCs.",
+    "A variable number of parallel miss-handling helper threads designed to handle TLB misses and reduce miss latency in shared virtual memory systems.",
+    "A lightweight hardware modification to a standard DMA engine that detects and reacts to TLB misses, enabling parallel burst DMA transfers to shared virtual memory without requiring overprovisioned buffering."
+  ]
+}

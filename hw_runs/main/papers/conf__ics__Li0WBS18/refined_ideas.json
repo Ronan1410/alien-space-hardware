@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A warp-consolidation execution model for GPUs that hides the cooperative thread array (CTA) execution hierarchy from the classic execution model and exposes warp-level execution to process individual tasks independently using individual warps.",
+      "rationale": "This is a technical mechanism. It describes a specific modification to the GPU execution model (warp-consolidation) and clearly defines its technical objective (hiding the CTA hierarchy to enable independent warp-level task processing), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to replace traditional inter-warp communication, cooperation, and synchronization (such as shared memory usage, CTA barriers, and cooperative primitives) with more efficient intra-warp alternatives (such as register shuffling, warp voting, and lockstep execution across SIMD lanes).",
+      "rationale": "This is a technical mechanism. It specifies exactly which hardware/software primitives are being replaced and provides the specific alternatives used for the replacement, making the technical approach clear and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__Li0WBS18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel execution model for GPU architectures that modifies how cooperative thread arrays (CTAs) and warps are handled, replacing traditional inter-warp communication, cooperation, and synchronization mechanisms with intra-warp mechanisms across SIMD lanes.",
+    "title": "Warp-Consolidation: A Novel Execution Model for GPUs",
+    "conference": "ICS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ang Li 0006",
+        "display_name": "Ang Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weifeng Liu 0002",
+        "display_name": "Weifeng Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Linnan Wang",
+        "display_name": "Linnan Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kevin J. Barker",
+        "display_name": "Kevin J. Barker",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "An ASIC coprocessor architecture for Elliptic Curve Cryptography that implements the complete addition law of Renes et al., utilizing identical formulas for both point addition and point doubling to reduce side-channel analysis vulnerability and eliminate conditional handling of special cases.",
+      "rationale": "Identified as a technical mechanism (Type A). It clearly specifies an ASIC coprocessor leveraging a concrete mathematical law (Renes et al.) to achieve unified point addition and doubling, addressing side-channel analysis and control-flow hazards. It is specific, actionable, and complete enough to stand as a reusable hardware architecture contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bottom-up hardware design methodology targeting area-constrained applications such as smart cards and RFID tags, optimizing implementation area across each abstraction layer.",
+      "rationale": "Identified as a technical mechanism (Type A), but it is too broad and high-level. It outlines a design objective and a general methodology ('optimizing implementation area across each abstraction layer') without detailing the specific architectural or circuit-level mechanisms used to achieve the optimization. Therefore, it is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A bottom-up hardware design methodology targeting area-constrained applications such as smart cards and RFID tags by optimizing implementation area across each abstraction layer."
+    },
+    {
+      "idea": "A full-word Montgomery Multiplier Arithmetic Logic Unit (MMALU) with built-in adder functionality, coupled with optimized design parameters and modular operation scheduling to minimize register file size.",
+      "rationale": "Identified as a technical mechanism (Type A). It proposes a concrete hardware component (MMALU with built-in adder functionality) and ties it to specific design parameters and operation scheduling to achieve a clear metric improvement (minimizing register file size). It is sufficiently specific and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware Montgomery ladder implementation for point multiplication that incorporates optional execution-order randomization of point operations as a countermeasure against side-channel analysis attacks.",
+      "rationale": "Identified as a technical mechanism (Type A). It specifies a concrete hardware implementation (Montgomery ladder for point multiplication) combined with a specific security countermeasure (execution-order randomization). However, the word 'optional' and the brevity make it slightly borderline on completeness, though it still presents an identifiable microarchitectural security feature.",
+      "quality": "medium",
+      "revised_idea": "A hardware Montgomery ladder implementation for point multiplication that incorporates execution-order randomization of point operations as a countermeasure against side-channel analysis attacks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__PirotteVBM18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design, hardware architecture optimization, and post-synthesis implementation of an ASIC coprocessor for Elliptic Curve Cryptography.",
+    "title": "Design of a Fully Balanced ASIC Coprocessor Implementing Complete Addition Formulas on Weierstrass Elliptic Curves",
+    "conference": "DSD",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Niels Pirotte",
+        "display_name": "Niels Pirotte",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jo Vliegen",
+        "display_name": "Jo Vliegen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lejla Batina",
+        "display_name": "Lejla Batina",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nele Mentens",
+        "display_name": "Nele Mentens",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

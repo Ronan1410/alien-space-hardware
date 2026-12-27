@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Heterogeneous workload distribution strategy that partitions real-time neural network inference processing steps across CPU cores and programmable logic (FPGA) within an embedded system.",
+      "rationale": "Category A (Technical Mechanism). The idea describes a functional partitioning strategy between CPU cores and FPGA fabric for neural network inference. However, it lacks specific algorithmic or architectural details regarding how the partitioning is performed (e.g., granularity, scheduling policy, communication overhead handling), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous workload partitioning strategy for embedded systems that divides real-time neural network inference processing steps between CPU cores and FPGA programmable logic."
+    },
+    {
+      "idea": "Integration of SIMD vectorization (NEON) alongside programmable logic acceleration to optimize individual processing stages of quantized neural networks.",
+      "rationale": "Category A (Technical Mechanism). This proposes combining CPU SIMD vectorization (NEON) with FPGA programmable logic acceleration for quantized neural networks. While it identifies a clear dual-acceleration approach, it remains at a high conceptual level without specifying how the hardware-software co-optimization or synchronization between NEON and FPGA blocks is achieved.",
+      "quality": "medium",
+      "revised_idea": "An optimization methodology combining CPU SIMD vectorization (NEON) and FPGA programmable logic acceleration to process individual stages of quantized neural networks."
+    },
+    {
+      "idea": "An extended Darknet framework implementation supporting end-to-end real-time video capture, object detection via quantized neural network inference at varying quantization levels, and video output on an embedded Zynq UltraScale+ platform.",
+      "rationale": "Category D (Experimental Procedure / System Integration). This describes a software/system integration effort (extending Darknet for video capture, inference, and output on a specific platform) rather than a reusable architectural or algorithmic mechanism. It represents an engineering implementation and experimental setup.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__PreusserGFB18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly involves embedded heterogeneous hardware systems, combining CPU cores with programmable logic (FPGA) and SIMD vector extensions (NEON) to execute quantized neural network inference for real-time video processing on a Zynq UltraScale+ platform.",
+    "title": "Inference of quantized neural networks on heterogeneous all-programmable devices",
+    "conference": "DATE",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thomas B. Preußer",
+        "display_name": "Thomas B. Preußer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Giulio Gambardella",
+        "display_name": "Giulio Gambardella",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nicholas J. Fraser",
+        "display_name": "Nicholas J. Fraser",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michaela Blott",
+        "display_name": "Michaela Blott",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

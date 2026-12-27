@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A high-level synthesis (HLS) infrastructure that incorporates static information flow analysis at the behavioral level to enforce security policies and identify both explicit and implicit information leakage in hardware accelerators.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific, concrete technical mechanism—incorporating static information flow analysis at the behavioral level within an HLS infrastructure to detect explicit and implicit leaks and enforce security policies. It is sufficiently specific to represent a reusable architectural/tool contribution without being a mere generic goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synthesis technique integrated into high-level synthesis designed to eliminate timing channels in generated hardware accelerators in a verifiable manner with reduced performance overhead for high-security tasks.",
+      "rationale": "Classified as A (Technical Mechanism). While it introduces a specialized HLS synthesis technique targeting timing channels verifiably, it heavily overlaps with the first idea regarding security-focused HLS infrastructure and features some high-level objectives ('reduced performance overhead'). However, it specifies a distinct mechanism (eliminating timing channels verifiably during synthesis). Given the close thematic overlap in security-enhanced HLS flows, it provides a complementary method, but could be seen as partially redundant if treated as a monolithic tool. Treating it as a distinct mechanism for timing channel mitigation, it stands as a medium-to-strong technical method, but due to slightly underspecified algorithmic details on *how* verification is achieved, it fits best as a strong technical mechanism detailing a specific sub-problem (timing channels in HLS). Let's evaluate strictly: it defines a specific goal-driven synthesis technique. To avoid redundancy penalties if the paper treats them as a single security HLS framework, the static information flow analysis (Idea 1) is the core engine, while Idea 2 specifically targets timing channels. Let's rate it strong as a distinct synthesis mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__JiangDSZ18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly focuses on hardware security, high-level synthesis (HLS) for hardware accelerators, and generating secure hardware from behavioral specifications.",
+    "title": "High-level synthesis with timing-sensitive information flow enforcement",
+    "conference": "ICCAD",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhenghong Jiang",
+        "display_name": "Zhenghong Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steve Dai",
+        "display_name": "Steve Dai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:G. Edward Suh",
+        "display_name": "G. Edward Suh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhiru Zhang",
+        "display_name": "Zhiru Zhang",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

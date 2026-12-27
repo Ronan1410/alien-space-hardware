@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A runtime system-level approach that exploits task dependency graphs—where nodes represent serial code segments and edges represent control or data dependencies—to reduce data movement and non-uniform memory access (NUMA) effects on shared-memory multiprocessors.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a concrete runtime system approach utilizing task dependency graphs to manage data movement and NUMA effects. However, it remains somewhat broad and lacks specific algorithmic details on how the graph is mapped or scheduled to achieve these reductions, making it incomplete as a fully specified technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A runtime scheduling approach that leverages task dependency graphs, where nodes represent serial code segments and edges denote control or data dependencies, to optimize data placement and reduce non-uniform memory access (NUMA) penalties on shared-memory multiprocessors."
+    },
+    {
+      "idea": "A graph partitioning-based technique applied at the runtime level to optimize parallel application execution and data placement, reducing cache coherence traffic and improving performance on complex shared-memory systems.",
+      "rationale": "Type A (Technical Mechanism). This idea heavily overlaps with the first idea, as both describe runtime graph-based management (task dependency graphs vs. graph partitioning) for optimizing data placement and reducing communication/coherence overheads on shared-memory systems. Under the redundancy check, this overlaps with the first idea and provides a nearly identical underlying mechanism. Furthermore, it is largely redundant and less specific regarding the exact graph structure compared to the first.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__BarreraMALVC18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on mitigating non-uniform memory access (NUMA) effects and reducing coherence traffic on large shared-memory systems by leveraging runtime system metadata and task dependency graphs.",
+    "title": "Reducing Data Movement on Large Shared Memory Systems by Exploiting Computation Dependencies",
+    "conference": "ICS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Isaac Sánchez Barrera",
+        "display_name": "Isaac Sánchez Barrera",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miquel Moretó",
+        "display_name": "Miquel Moretó",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eduard Ayguadé",
+        "display_name": "Eduard Ayguadé",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jesús Labarta",
+        "display_name": "Jesús Labarta",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Marc Casas",
+        "display_name": "Marc Casas",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

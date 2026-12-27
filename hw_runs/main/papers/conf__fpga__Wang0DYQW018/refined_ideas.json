@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A structured compression technique for Long Short-Term Memory (LSTM) weight matrices that replaces sparse matrices with block-circulant matrices, reducing storage complexity from O(k^2) to O(k) while eliminating the irregular memory accesses and unbalanced computation typically caused by unstructured pruning.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong technical mechanism because it clearly defines a specific algorithmic and structural transformation (replacing sparse weight matrices with block-circulant matrices) along with its specific asymptotic complexity reduction and hardware-relevant benefits (eliminating irregular memory accesses). It is self-contained, specific, and constitutes a reusable hardware-software optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An inference acceleration approach using the Fast Fourier Transform (FFT) algorithm to process block-circulant weight matrices, reducing computational complexity from O(k^2) to O(k log k) on FPGA hardware.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong technical mechanism describing how block-circulant matrices are computed using the Fast Fourier Transform (FFT) to achieve a well-defined complexity reduction on FPGA hardware. It forms a distinct, concrete algorithmic hardware acceleration technique complementary to the compression method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 16-bit quantization method applied to the hardware datapath and activation functions to improve resource utilization on FPGAs.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a specific 16-bit quantization method targeting datapaths and activations for FPGA resource improvement. However, it lacks specificity regarding the exact quantization scheme (e.g., fixed-point format, uniform/non-uniform, scaling factors), making it underspecified for a strong rating. It qualifies as a medium technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A 16-bit fixed-point quantization method applied to the hardware datapath and activation functions to improve resource utilization on FPGAs."
+    },
+    {
+      "idea": "An automated framework (C-LSTM) that optimizes and implements a range of LSTM variants on FPGA platforms.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a high-level system framework or tool wrapper rather than a distinct, core technical contribution itself; it serves more as an evaluation platform or container for the underlying compression and acceleration techniques already captured in the first two ideas. Without further architectural details of the framework's internal mechanics, it remains too broad and borders on a system integration objective.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__Wang0DYQW018",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses FPGA hardware implementation, resource utilization, datapath quantization, and hardware accelerator design for LSTM networks.",
+    "title": "C-LSTM: Enabling Efficient LSTM using Structured Compression Techniques on FPGAs",
+    "conference": "FPGA",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuo Wang 0009",
+        "display_name": "Shuo Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhe Li 0001",
+        "display_name": "Zhe Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bo Yuan 0001",
+        "display_name": "Bo Yuan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Qinru Qiu",
+        "display_name": "Qinru Qiu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yun Liang 0001",
+        "display_name": "Yun Liang",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
