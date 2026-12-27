@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A microarchitectural mechanism to prevent side-channel leakage by isolating the side effects of speculative instructions in separate structures, ensuring these effects are only integrated into the processor state upon instruction commitment.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware approach (isolating side effects in separate structures) and a specific control logic (integration only upon instruction commitment) to solve a technical problem (side-channel leakage).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to mitigate covert channels that occur when speculative instructions transmit information to already committed instructions before the speculative instructions themselves are committed.",
+      "rationale": "This idea is weak because it describes the problem/objective (mitigating a specific type of covert channel) rather than the technical mechanism used to achieve it. It is also redundant as Idea 1 provides the actual technical implementation that addresses this scenario.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KhasawnehKSEPA19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new processor microarchitecture model for x86-64 to mitigate side-channel and covert-channel attacks associated with speculative execution.",
+    "title": "SafeSpec: Banishing the Spectre of a Meltdown with Leakage-Free Speculation",
+    "conference": "DAC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Khaled N. Khasawneh",
+        "display_name": "Khaled N. Khasawneh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Esmaeil Mohammadian Koruyeh",
+        "display_name": "Esmaeil Mohammadian Koruyeh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chengyu Song",
+        "display_name": "Chengyu Song",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dmitry Evtyushkin",
+        "display_name": "Dmitry Evtyushkin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dmitry V. Ponomarev",
+        "display_name": "Dmitry V. Ponomarev",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Nael B. Abu-Ghazaleh",
+        "display_name": "Nael B. Abu-Ghazaleh",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
