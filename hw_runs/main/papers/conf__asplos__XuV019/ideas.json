@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a parallel framework for iterative graph analytics and demonstrates a significant reduction in required hardware resources, achieving performance on a single machine that exceeds a four-machine cluster.",
+  "ideas": [
+    "Online pruning of graph exploration that eliminates propagation from vertices determined not to contribute to a point-to-point query's final solution, reducing redundant computation.",
+    "Dynamic direction prediction for point-to-point graph queries, which selects between forward (source-to-destination) or backward (destination-to-source) traversal based on which direction has a lower computational cost.",
+    "A two-phase execution strategy for graph analytics where a preliminary brief traversal in both directions is used to inform the optimal traversal direction and enable pruning, followed by a complete evaluation in the chosen direction until convergence."
+  ]
+}

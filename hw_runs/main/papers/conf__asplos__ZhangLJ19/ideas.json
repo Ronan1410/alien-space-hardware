@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research leverages and extends hardware-based memory protection features (Intel MPX) and architectural mechanisms (page faults and hardware bound tables) to implement memory safety.",
+  "ideas": [
+    "A technique for providing temporal memory safety by repurposing existing hardware-accelerated spatial safety metadata (such as Intel MPX bounds), thereby avoiding the need for additional metadata structures.",
+    "A selective metadata invalidation mechanism that reduces the computational cost of temporal safety enforcement by scanning only a subset of 'hot' hardware bound table pages during memory deallocation.",
+    "A hybrid enforcement strategy that utilizes the hardware page fault mechanism as a fallback to detect use-after-free errors for any dangling pointers not addressed by the selective bounds table scan."
+  ]
+}

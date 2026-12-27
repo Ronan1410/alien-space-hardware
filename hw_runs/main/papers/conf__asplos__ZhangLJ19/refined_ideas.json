@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A technique for providing temporal memory safety by repurposing existing hardware-accelerated spatial safety metadata (such as Intel MPX bounds), thereby avoiding the need for additional metadata structures.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it is underspecified. While it identifies the strategy (repurposing spatial metadata), it does not explain the actual mechanism of how that metadata is repurposed (e.g., via bit-reinterpretation, new table structures, or modified access logic).",
+      "quality": "medium",
+      "revised_idea": "Repurposing existing hardware-accelerated spatial safety metadata (such as Intel MPX bounds) to provide temporal memory safety without requiring additional metadata structures."
+    },
+    {
+      "idea": "A selective metadata invalidation mechanism that reduces the computational cost of temporal safety enforcement by scanning only a subset of 'hot' hardware bound table pages during memory deallocation.",
+      "rationale": "This is a strong technical mechanism (Type A). It is specific, identifies a concrete implementation method (selective scanning of 'hot' pages), and defines the specific context (memory deallocation) and intended benefit.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid enforcement strategy that utilizes the hardware page fault mechanism as a fallback to detect use-after-free errors for any dangling pointers not addressed by the selective bounds table scan.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific, identifiable hybrid approach that uses a known hardware feature (page faults) as a fallback mechanism to ensure correctness.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ZhangLJ19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research leverages and extends hardware-based memory protection features (Intel MPX) and architectural mechanisms (page faults and hardware bound tables) to implement memory safety.",
+    "title": "BOGO: Buy Spatial Memory Safety, Get Temporal Memory Safety (Almost) Free",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tong Zhang",
+        "display_name": "Tong Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dongyoon Lee",
+        "display_name": "Dongyoon Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Context-sensitive fencing (CSF), a microcode-level mechanism that dynamically alters the decoding of the instruction stream to inject micro-ops, such as fences, based on runtime conditions to mitigate speculative execution attacks.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies the specific name (CSF), the implementation level (microcode), the technical approach (dynamic decoding alteration/micro-op injection), and the objective (mitigating speculative attacks).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Specialized fence primitives that permit most dynamic reordering of loads and stores while specifically preventing speculative memory accesses from modifying the visible state of the cache.",
+      "rationale": "This idea is a redundant restatement of the technical properties of the micro-ops mentioned in the first idea. It describes the functional behavior of the 'fences' that the CSF mechanism is designed to inject, rather than providing a distinct technical method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__TaramVT19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a microcode-level hardware defense mechanism involving instruction decoding and new fence primitives to secure processor architecture against speculative execution attacks.",
+    "title": "Context-Sensitive Fencing: Securing Speculative Execution via Microcode Customization",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammadkazem Taram",
+        "display_name": "Mohammadkazem Taram",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ashish Venkat",
+        "display_name": "Ashish Venkat",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dean M. Tullsen",
+        "display_name": "Dean M. Tullsen",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
