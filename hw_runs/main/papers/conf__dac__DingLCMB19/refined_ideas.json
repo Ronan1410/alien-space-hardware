@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A weight quantization technique that constrains neural network weights to a limited combination of powers of 2, allowing the replacement of expensive multiply-accumulate (MAC) operations with low-cost bit-shift and addition operations in hardware.",
+      "rationale": "This is a Technical Mechanism. It describes a specific quantization approach and the resulting hardware implementation benefit (replacing MACs with shifts/adds), making it a clear, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A differentiable optimization framework for determining the optimal number of power-of-2 terms (k) for each individual convolutional filter during model training, providing flexible computational complexity per filter.",
+      "rationale": "This is a Technical Mechanism. It defines a specific method (differentiable optimization) to solve a specific problem (per-filter complexity allocation) and is distinct from the general quantization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__DingLCMB19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a method to optimize neural network inference for customized hardware (FPGA and ASIC) by replacing standard multiply-accumulate (MAC) operations with hardware-efficient bit-shift and addition operations through power-of-2 weight quantization.",
+    "title": "FLightNNs: Lightweight Quantized Deep Neural Networks for Fast and Accurate Inference",
+    "conference": "DAC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ruizhou Ding",
+        "display_name": "Ruizhou Ding",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zeye Liu 0001",
+        "display_name": "Zeye Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ting-Wu Chin",
+        "display_name": "Ting-Wu Chin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Diana Marculescu",
+        "display_name": "Diana Marculescu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:R. D. (Shawn) Blanton",
+        "display_name": "R. D. (Shawn) Blanton",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
