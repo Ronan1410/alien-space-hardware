@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes specific architectural mechanisms for managing stacked DRAM caches in integrated heterogeneous systems (CPUs and GPUs), focusing on memory controller scheduling and cache management techniques.",
+  "ideas": [
+    "A prioritization scheduling mechanism (PrIS) for the DRAMCache controller that favors latency-sensitive CPU requests over high-throughput GPU requests to mitigate performance degradation caused by memory demand disparity.",
+    "A selective and temporal bypassing mechanism (ByE) for CPU requests at the DRAMCache level, which dynamically allows CPU memory accesses to skip the stacked DRAM cache to avoid latency overhead or contention.",
+    "An occupancy control mechanism (Chaining) that uses pseudo-associativity to limit the cache footprint of GPU data within a shared DRAMCache, preventing GPU-heavy workloads from evicting CPU-critical data."
+  ]
+}

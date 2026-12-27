@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on operating system memory management mechanisms (in the Linux kernel), specifically page allocation, migration, compaction, and handling of huge pages to mitigate virtual-to-physical address translation overheads.",
+  "ideas": [
+    "A memory manager design that tracks all unmovable (kernel) pages across memory management subsystems to avoid unnecessary work such as useless page migration during huge page allocation and compaction.",
+    "An informed page allocation and compaction mechanism for operating systems that eliminates redundant overheads caused by poor handling of unmovable pages, thereby reducing the cost of huge page allocation in both host and guest operating systems in virtualized environments."
+  ]
+}

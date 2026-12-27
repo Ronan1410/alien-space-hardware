@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An all-digital, on-chip measurement mechanism for single-event transient (SET) durations that uses the transient pulse itself to gate a high-frequency ring oscillator, converting the temporal duration into a discrete pulse count.",
+      "rationale": "This is a strong technical mechanism (Category A). It describes a clear, reusable circuit architecture that maps a temporal duration to a digital count using a specific gating technique, which is sufficiently detailed to be implementable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A redundant duplex counter architecture designed for area-efficient Single-Event Upset (SEU) protection; it implicitly implements Triple Modular Redundancy (TMR) for a low number of recorded events and transitions to a graceful degradation model as the volume of recorded data increases.",
+      "rationale": "This is a strong technical mechanism (Category A). It defines a specific architectural logic for fault tolerance that balances area efficiency with reliability, distinguishing it as a reusable design pattern for SEU protection.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural organization for on-chip event logging using an array of up/down-counters arranged in a ring topology to support long-term monitoring of hardware reliability in radiation-exposed environments.",
+      "rationale": "This is a medium technical mechanism (Category A). While it describes a clear topology (ring of up/down-counters), it is slightly underspecified compared to the other mechanisms. The description of how the 'ring topology' specifically supports the logging functionality could be more precise.",
+      "quality": "medium",
+      "revised_idea": "An architectural organization for on-chip event logging using a circular array of up/down-counters, where the ring topology facilitates sequential data capture and long-term hardware reliability monitoring in radiation-exposed environments."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__mam__VeeravalliSS17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a digital VLSI circuit architecture for on-chip measurement of single-event transients, including specific oscillator-based measurement circuits and a novel redundant counter architecture for fault tolerance.",
+    "title": "A versatile architecture for long-term monitoring of single-event transient durations",
+    "conference": "MAM",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Varadan Savulimedu Veeravalli",
+        "display_name": "Varadan Savulimedu Veeravalli",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Andreas Steininger",
+        "display_name": "Andreas Steininger",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ulrich Schmid 0001",
+        "display_name": "Ulrich Schmid",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

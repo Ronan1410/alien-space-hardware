@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-directed soft error detection and recovery scheme (Clover) that generates soft-error-tolerant code based on idempotent processing without requiring explicit checkpoints.",
+      "rationale": "Category A (Technical Mechanism). The idea describes a compiler scheme using idempotent code generation for checkpoint-free error tolerance. While it identifies a clear technical approach, it is stated at a high level without detailing the underlying compiler transformations or specific detection mechanisms.",
+      "quality": "medium",
+      "revised_idea": "A compiler-directed error tolerance framework that structures code into idempotent regions, enabling soft-error recovery through region re-execution without explicit checkpointing."
+    },
+    {
+      "idea": "A hybrid soft error detection mechanism that combines hardware acoustic wave detectors (which sense physical particle strikes on the processor) with a selective instruction duplication technique called tail-DMR for region-level error containment.",
+      "rationale": "Category A (Technical Mechanism). The idea details a concrete, hybrid soft-error detection mechanism combining hardware physical particle sensing with compiler-level selective instruction duplication (tail-DMR). The central technical approach is clear, specific, and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An exception-handling recovery mechanism for soft errors that redirects program control to the beginning of the code region where an error is detected by hardware sensors or tail-DMR.",
+      "rationale": "Category A (Technical Mechanism). This idea describes redirecting execution to the beginning of a region upon detection by the sensors or tail-DMR mentioned in Idea 2. It substantially overlaps with Ideas 1 and 2, serving as a standard execution control flow for idempotent region recovery rather than a distinct standalone contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__LiuJLT17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents Clover, a compiler-directed soft error detection and recovery scheme that interfaces with processor-level acoustic wave detectors and hardware instruction duplication techniques to achieve fault tolerance.",
+    "title": "Compiler-Directed Soft Error Detection and Recovery to Avoid DUE and SDC via Tail-DMR",
+    "conference": "TECS",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qingrui Liu",
+        "display_name": "Qingrui Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dongyoon Lee",
+        "display_name": "Dongyoon Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Devesh Tiwari",
+        "display_name": "Devesh Tiwari",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

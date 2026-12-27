@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A prioritization scheduling mechanism (PrIS) for the DRAMCache controller that favors latency-sensitive CPU requests over high-throughput GPU requests to mitigate performance degradation caused by memory demand disparity.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific architectural policy (priority-based scheduling) to solve a clear system-level conflict (memory demand disparity). It is actionable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A selective and temporal bypassing mechanism (ByE) for CPU requests at the DRAMCache level, which dynamically allows CPU memory accesses to skip the stacked DRAM cache to avoid latency overhead or contention.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific logic-gate-level control decision (bypassing) based on traffic characteristics. It provides enough detail to be a reusable design pattern for cache controllers.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An occupancy control mechanism (Chaining) that uses pseudo-associativity to limit the cache footprint of GPU data within a shared DRAMCache, preventing GPU-heavy workloads from evicting CPU-critical data.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It proposes a specific structural constraint (pseudo-associativity based occupancy control) to manage resource contention. It is technically specific and distinct from the scheduling and bypassing mechanisms.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__PatilG17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific architectural mechanisms for managing stacked DRAM caches in integrated heterogeneous systems (CPUs and GPUs), focusing on memory controller scheduling and cache management techniques.",
+    "title": "HAShCache: Heterogeneity-Aware Shared DRAMCache for Integrated Heterogeneous Systems",
+    "conference": "TACO",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Adarsh Patil 0002",
+        "display_name": "Adarsh Patil",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:R. Govindarajan",
+        "display_name": "R. Govindarajan",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

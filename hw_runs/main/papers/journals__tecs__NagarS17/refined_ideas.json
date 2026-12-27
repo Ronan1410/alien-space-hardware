@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache behavior prediction mechanism called 'cache miss paths,' which analyzes a small, fixed-size neighborhood of every memory access with high precision to capture dependencies between adjacent accesses.",
+      "rationale": "Classified as an Analytical Contribution / Technical Mechanism. It introduces a clear concept ('cache miss paths') to capture inter-access dependencies via local neighborhood analysis. However, it is rated medium because it lacks specific details regarding how access neighborhoods are formally defined, tracked, or computed.",
+      "quality": "medium",
+      "revised_idea": "A cache behavior prediction mechanism ('cache miss paths') that captures inter-access dependencies by analyzing a small, fixed-size neighborhood surrounding each memory access."
+    },
+    {
+      "idea": "A technique for predicting loop-based cache behavior that identifies worst-case performance occurring only within specific subsets of the iteration space, rather than applying a single classification to all iterations.",
+      "rationale": "Classified as an Analytical Contribution. The core idea of partitioning the loop iteration space to prevent overly conservative uniform classification is a valid research concept, but it is underspecified as it does not explain the method used to partition or identify these iteration space subsets.",
+      "quality": "medium",
+      "revised_idea": "A loop cache analysis technique that evaluates worst-case execution behavior across targeted subsets of the loop iteration space rather than applying a single uniform classification to all iterations."
+    },
+    {
+      "idea": "A refinement method for Abstract Interpretation-based 'Must' and 'Persistence' cache analyses that uses summarized neighborhood information to resolve precision losses in standard hit-miss classifications.",
+      "rationale": "Classified as an Analytical Contribution. It specifies a clear application of neighborhood information to improve formal Abstract Interpretation (Must and Persistence) cache analyses, but lacks technical details on the abstract domain modification or transfer functions used in the refinement.",
+      "quality": "medium",
+      "revised_idea": "An Abstract Interpretation refinement method for 'Must' and 'Persistence' cache analyses that incorporates summarized local neighborhood information into abstract cache states to eliminate precision loss in hit-miss classifications."
+    },
+    {
+      "idea": "A framework for integrating cache miss path analysis with pipeline analysis to improve the cumulative accuracy of microarchitectural modeling for Worst-Case Execution Time (WCET) estimation.",
+      "rationale": "Classified as a Technical Mechanism / Framework objective. This is a high-level statement of integration between two analysis components without providing the specific technical interface, abstract state composition, or joint modeling mechanism required for a standalone contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__NagarS17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the static analysis and prediction of cache and pipeline behavior to estimate Worst-Case Execution Time (WCET) for real-time embedded systems, which requires modeling the internal state and timing characteristics of hardware microarchitecture.",
+    "title": "Refining Cache Behavior Prediction Using Cache Miss Paths",
+    "conference": "TECS",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kartik Nagar",
+        "display_name": "Kartik Nagar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Y. N. Srikant",
+        "display_name": "Y. N. Srikant",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

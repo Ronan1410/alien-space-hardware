@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A software-based GPU performance estimation framework that utilizes a software rasterizer augmented with a workload characterizer to extract program counter-based performance metrics for predicting hardware behavior.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a concrete framework combining a software rasterizer and a workload characterizer to extract specific metrics for hardware prediction. It is identifiable and sufficiently specific, making it a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A predictive modeling approach using Random Forest regression to correlate software-level workload characteristics, extracted from a software rasterizer, with actual hardware performance metrics to facilitate pre-silicon design space exploration.",
+      "rationale": "Type A/B (Technical Mechanism / Analytical Contribution). This idea overlaps significantly with the first idea regarding the use of the software rasterizer and workload characteristics, but it introduces a distinct methodological component (Random Forest regression for correlation and prediction). However, it is largely a specific instantiation of the framework described in the first idea. Because it describes the core machine learning mechanism used for the prediction step, it can be considered a distinct technical method, but viewed globally alongside the first idea, it represents a closely related component. Retained as medium due to overlap with the primary framework mechanism.",
+      "quality": "medium",
+      "revised_idea": "A Random Forest regression model that correlates software-level workload characteristics derived from a software rasterizer with hardware performance metrics for pre-silicon design space exploration."
+    },
+    {
+      "idea": "An analytical feature ranking technique applied to software-derived workload data to provide architectural insights into GPU performance drivers.",
+      "rationale": "Type C (Experimental Finding) / Type A. This is a broad description of applying a feature ranking technique to yield insights rather than presenting a concrete, reusable analytical framework or mechanism itself. It functions more as an evaluation outcome or observation derived from the data.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__ONealBAWS17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper develops a methodology for pre-silicon GPU performance estimation, which directly addresses hardware design space exploration and performance verification challenges.",
+    "title": "GPU Performance Estimation using Software Rasterization and Machine Learning",
+    "conference": "TECS",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kenneth O'Neal",
+        "display_name": "Kenneth O'Neal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Philip Brisk",
+        "display_name": "Philip Brisk",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ahmed Abousamra",
+        "display_name": "Ahmed Abousamra",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zack Waters",
+        "display_name": "Zack Waters",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Emily Shriver",
+        "display_name": "Emily Shriver",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

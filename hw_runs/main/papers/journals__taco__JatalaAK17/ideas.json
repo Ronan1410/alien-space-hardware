@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes architectural modifications to GPU Streaming Multiprocessors (SMs), including hardware support for scratchpad sharing across thread blocks, a specialized warp scheduling policy (Owner Warp First), and a new hardware instruction (`relssp`) for memory deallocation.",
+  "ideas": [
+    "An architectural mechanism for GPUs that increases thread-level parallelism by launching additional thread blocks per Streaming Multiprocessor (SM) using unutilized scratchpad memory and sharing scratchpad capacity across resident blocks, combined with an 'Owner Warp First' (OWF) warp scheduling policy.",
+    "A hardware instruction (`relssp`) that explicitly releases shared on-chip scratchpad memory upon execution, enabling early dynamic resource deallocation before thread block termination.",
+    "A compiler allocation and static analysis framework that minimizes the access duration of shared scratchpad variables and identifies optimal placement for memory-release instructions (`relssp`) to free scratchpad capacity immediately following its last use along all execution paths."
+  ]
+}

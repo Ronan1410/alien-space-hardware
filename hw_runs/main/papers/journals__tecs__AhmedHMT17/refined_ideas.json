@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A Thermal Isolation Server (TI Server) strategy designed to prevent thermal interference—where task execution on one core heats the processor and reduces service to tasks on other cores via Dynamic Thermal Management—thereby protecting Worst-Case Execution Time (WCET) and meeting timing and thermal constraints in multi-core real-time and mixed-criticality systems.",
+      "rationale": "This describes a technical mechanism (Category A)—a server-based scheduling strategy designed to isolate real-time tasks from thermal interference caused by Dynamic Thermal Management (DTM) in multi-core systems. While the problem context and core concept are clear, the precise operational mechanism (such as budget rules, replenishment policies, or execution control) is underspecified, making it a medium-quality contribution.",
+      "quality": "medium",
+      "revised_idea": "A Thermal Isolation Server (TI Server) execution abstraction for multi-core real-time and mixed-criticality systems that isolates tasks from Dynamic Thermal Management (DTM) throttling caused by adjacent core activity, preventing cross-core thermal interference to preserve Worst-Case Execution Time (WCET) guarantees."
+    },
+    {
+      "idea": "A heuristic design method for configuring Thermal Isolation Servers that ensures both timing constraints of tasks and system thermal constraints are satisfied, maintaining time and space composability across various task models.",
+      "rationale": "This represents a design/analytical method (Category A/B) for offline configuration of server parameters to satisfy joint timing and thermal bounds. It is distinct from the runtime TI Server mechanism itself. However, it is underspecified because the specific algorithmic structure or optimization rules of the heuristic are not detailed in the text.",
+      "quality": "medium",
+      "revised_idea": "A heuristic design method for configuring Thermal Isolation Server parameters that jointly satisfies real-time task timing constraints and system thermal limits, preserving time and space composability across diverse task models."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__AhmedHMT17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses thermal interference and dynamic thermal management (DTM) in multi-core processor platforms, proposing a server-based strategy to manage hardware-level thermal and timing constraints for real-time and mixed-criticality applications.",
+    "title": "On The Design and Application of Thermal Isolation Servers",
+    "conference": "TECS",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Rehan Ahmed",
+        "display_name": "Rehan Ahmed",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pengcheng Huang 0001",
+        "display_name": "Pengcheng Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Max Millen",
+        "display_name": "Max Millen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lothar Thiele",
+        "display_name": "Lothar Thiele",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

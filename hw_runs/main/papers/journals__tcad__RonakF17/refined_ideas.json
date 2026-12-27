@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Multipumping-based resource sharing for flexible DSP macros in Xilinx FPGAs, which uses a higher clock frequency for the DSP block relative to the surrounding circuit to achieve multiple executions per global clock cycle.",
+      "rationale": "This is a technical mechanism (Type A). It describes a concrete architectural optimization (multipumping) with a clear implementation method (asynchronous/dual-clocking) to achieve a specific hardware goal (resource sharing). It is specific to FPGA DSP macros and understandable without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Exploitation of dynamic programmability in modern flexible DSP blocks (such as DSP48E1 macros) to enable resource sharing across the full set of supported runtime operations, rather than restricting multipumping to static resources or fixed-configuration multipliers.",
+      "rationale": "This is a technical mechanism (Type A) focused on the control logic aspect of the system. While it describes a specific strategy (runtime dynamic sharing), it is a refinement of the first idea's multipumping mechanism. It is rated medium because it describes a functional capability but is slightly underspecified regarding the implementation of the control logic to handle these runtime operations.",
+      "quality": "medium",
+      "revised_idea": "A resource-sharing technique for FPGA DSP macros that utilizes dynamic control signals to switch between different operations (e.g., addition, multiplication) within a single multipumped global clock cycle, enabling functional flexibility beyond fixed-configuration sharing."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__RonakF17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses FPGA hardware architectures, specifically the resource sharing and multipumping of flexible digital signal processing (DSP) blocks in Xilinx FPGAs.",
+    "title": "Multipumping Flexible DSP Blocks for Resource Reduction on Xilinx FPGAs",
+    "conference": "TCAD",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Bajaj Ronak",
+        "display_name": "Bajaj Ronak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Suhaib A. Fahmy",
+        "display_name": "Suhaib A. Fahmy",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

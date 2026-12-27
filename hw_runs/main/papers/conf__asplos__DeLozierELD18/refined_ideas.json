@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "The Ordering-Free Region (OFR) serializability model ensures thread atomicity for segments of code between consecutive ordering constructs (such as memory barriers) without requiring explicit programmer-defined locking.",
+      "rationale": "This is a TECHNICAL MECHANISM (A). It defines a clear, formal abstraction for concurrency control that serves as the foundation for the subsequent implementation ideas. It is specific, actionable, and represents a reusable conceptual contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The SOFRITEST tool uses OFR-based analysis to identify concurrency bugs by detecting atomicity violations, with a capability to automatically suggest refinement annotations when the defined OFR granularity is too coarse.",
+      "rationale": "This is a TECHNICAL MECHANISM (A). It describes a specific application of the OFR model for bug detection and a concrete method for iterative annotation refinement. It is distinct from the model itself and provides a reusable diagnostic method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The SOPRO runtime system implements software-only enforcement of OFR serializability, enabling the execution of programs with atomicity guarantees equivalent to serializing OFRs, even when running on hardware architectures that employ weak memory consistency models.",
+      "rationale": "This is a TECHNICAL MECHANISM (A). It specifies a concrete implementation approach (software-only runtime) to enforce the previously defined model. It satisfies the criteria for a distinct, reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__DeLozierELD18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a runtime system and a concurrency testing tool that interact with and modify the execution behavior of parallel programs running on underlying multi-core hardware, specifically addressing how software manages memory consistency and atomicity in the presence of weak memory models.",
+    "title": "SOFRITAS: Serializable Ordering-Free Regions for Increasing Thread Atomicity Scalably",
+    "conference": "ASPLOS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Christian DeLozier",
+        "display_name": "Christian DeLozier",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ariel Eizenberg",
+        "display_name": "Ariel Eizenberg",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brandon Lucia",
+        "display_name": "Brandon Lucia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joseph Devietti",
+        "display_name": "Joseph Devietti",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

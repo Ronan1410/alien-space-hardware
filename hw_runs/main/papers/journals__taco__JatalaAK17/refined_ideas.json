@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "An architectural mechanism for GPUs that increases thread-level parallelism by launching additional thread blocks per Streaming Multiprocessor (SM) using unutilized scratchpad memory and sharing scratchpad capacity across resident blocks, combined with an 'Owner Warp First' (OWF) warp scheduling policy.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific, identifiable hardware and architectural solution (dynamic scratchpad sharing for increased thread block concurrency paired with an Owner Warp First scheduling policy) to mitigate scratchpad underutilization. It contains enough concrete detail to be understood and evaluated as a standalone architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware instruction (`relssp`) that explicitly releases shared on-chip scratchpad memory upon execution, enabling early dynamic resource deallocation before thread block termination.",
+      "rationale": "Classified as A (Technical Mechanism). It introduces a specific new hardware instruction (`relssp`) with a clear functional purpose (explicitly releasing scratchpad allocation early). It is concise, highly specific, and represents a reusable microarchitectural extension.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler allocation and static analysis framework that minimizes the access duration of shared scratchpad variables and identifies optimal placement for memory-release instructions (`relssp`) to free scratchpad capacity immediately following its last use along all execution paths.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a concrete software/compiler methodology (static analysis for variable lifetime minimization and optimal placement of the `relssp` instruction). While it works in tandem with the hardware instruction from the second idea, it represents a distinct and necessary compilation/analysis mechanism, complete with a clear technical objective and function.",
+      "quality": "strong",
+      "revised_idea": null,
+      "idea_as_returned": "A compiler allocation and static analysis framework that minimizes the access duration of shared scratchpad variables and identifies optimal placement for memory-release instructions (`relssp`) to support freeing scratchpad capacity immediately following its last use along all execution paths."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JatalaAK17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes architectural modifications to GPU Streaming Multiprocessors (SMs), including hardware support for scratchpad sharing across thread blocks, a specialized warp scheduling policy (Owner Warp First), and a new hardware instruction (`relssp`) for memory deallocation.",
+    "title": "Scratchpad Sharing in GPUs",
+    "conference": "TACO",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Vishwesh Jatala",
+        "display_name": "Vishwesh Jatala",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jayvant Anantpur",
+        "display_name": "Jayvant Anantpur",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amey Karkare",
+        "display_name": "Amey Karkare",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

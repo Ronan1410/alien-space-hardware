@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Advanced Counter Mode Encryption (ACME): A low-overhead main memory encryption solution designed for non-volatile memories that balances memory overhead, performance, and re-encryption frequency to secure data confidentiality while supporting system availability.",
+      "rationale": "This idea represents a technical mechanism (Type A), but it remains at a high, abstract level of description (balancing overhead, performance, and re-encryption). It functions more as a high-level architectural goal and naming convention rather than detailing a specific, reproducible microarchitectural implementation or algorithm. Therefore, it is incomplete and underspecified, warranting a medium rating.",
+      "quality": "medium",
+      "revised_idea": "Advanced Counter Mode Encryption (ACME): A main memory encryption architecture tailored for non-volatile memories that co-optimizes memory storage overhead, performance latency, and re-encryption frequency to maintain data confidentiality and prevent denial of service."
+    },
+    {
+      "idea": "Counter Write Leveling (CWL): A mechanism integrated into counter mode encryption to reduce the frequency of full memory re-encryptions—thereby mitigating denial of memory service attacks driven by counter overflows—while preserving the underlying security properties of counter mode encryption.",
+      "rationale": "This idea describes a specific technical mechanism (Type A) designed to address a concrete failure mode (counter overflow leading to denial of service in counter-mode encryption). However, it lacks specifics on *how* counter write leveling achieves this reduction in re-encryption frequency (e.g., buffering, delta encoding, or hierarchical structures). Because it identifies a clear functional mechanism with a specific purpose but lacks internal implementation details, it is classified as medium.",
+      "quality": "medium",
+      "revised_idea": "Counter Write Leveling (CWL): A mechanism integrated into counter mode encryption that limits the frequency of full memory re-encryptions to mitigate denial of service attacks caused by counter overflows, while maintaining standard counter mode security guarantees."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__SwamiM18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses hardware-level security, memory architecture, and non-volatile memory technologies (such as phase-change memory), specifically proposing counter mode encryption and counter write leveling for main memory.",
+    "title": "ACME: advanced counter mode encryption for secure non-volatile memories",
+    "conference": "DAC",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shivam Swami",
+        "display_name": "Shivam Swami",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kartik Mohanram",
+        "display_name": "Kartik Mohanram",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

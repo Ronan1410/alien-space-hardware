@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A model-independent reconfigurable co-processing architecture for CNNs utilizing parallel Multiply and Accumulate (MAC) units, caching techniques, and specialized interconnection networks to optimize data parallelism.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a hardware architecture incorporating parallel MAC units, caching, and specialized interconnects for CNN data parallelism. However, it remains somewhat broad and lists standard components rather than detailing a specific, novel architectural topology or scheduling mechanism that distinguishes it clearly.",
+      "quality": "medium",
+      "revised_idea": "A model-independent reconfigurable CNN co-processing architecture utilizing parallel Multiply and Accumulate (MAC) units, local caching, and specialized interconnection networks configured to optimize data parallelism."
+    },
+    {
+      "idea": "A 32-bit Q-format fixed-point quantization scheme implemented within the arithmetic units to reduce hardware resource utilization while maintaining computational accuracy for neural network operations.",
+      "rationale": "Type A (Technical Mechanism). It specifies a concrete implementation detail (32-bit Q-format fixed-point quantization) within arithmetic units for neural network workloads. It is sufficiently specific to represent a distinct technical design choice.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An assembly-type microinstruction control mechanism designed to manage layer-wise parallelism and facilitate the reuse of hardware resources within the co-processing fabric.",
+      "rationale": "Type A (Technical Mechanism). It outlines a control mechanism using assembly-type microinstructions for managing layer-wise parallelism and resource reuse. While recognizable as a microarchitectural control approach, it lacks sufficient detail regarding the microinstruction format or execution flow to be fully evaluated as strong.",
+      "quality": "medium",
+      "revised_idea": "An assembly-type microinstruction control mechanism designed to manage layer-wise parallelism and facilitate hardware resource reuse within the co-processing fabric."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asap__WijeratneJDP18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific FPGA-based reconfigurable co-processor architecture designed for CNN acceleration, including hardware-level optimizations like custom fixed-point quantization and microinstruction-based fabric control.",
+    "title": "Reconfigurable Co-Processor Architecture with Limited Numerical Precision to Accelerate Deep Convolutiosnal Neural Networks",
+    "conference": "ASAP",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sasindu Wijeratne",
+        "display_name": "Sasindu Wijeratne",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sandaruwan Jayaweera",
+        "display_name": "Sandaruwan Jayaweera",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahesh Dananjaya",
+        "display_name": "Mahesh Dananjaya",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ajith Pasqual",
+        "display_name": "Ajith Pasqual",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

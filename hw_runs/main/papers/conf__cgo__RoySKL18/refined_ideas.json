@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A lightweight measurement-based profiling technique (CCProf) that leverages hardware performance monitoring units to directly monitor program execution and identify conflict cache misses on real hardware.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a specific technical mechanism (CCProf) utilizing hardware PMUs to monitor and identify conflict cache misses on real hardware. It is identifiable, specific, and constitutes a reusable profiling method. Rating: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to distinguish capacity cache misses from conflict cache misses in set-associative caches during program execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it describes a specific capability (distinguishing capacity vs. conflict misses), it is quite abstract and underspecified regarding *how* this is achieved compared to the broader CCProf mechanism in the first idea. However, it represents a distinct technical sub-goal. Rating: medium.",
+      "quality": "medium",
+      "revised_idea": "A mechanism to distinguish capacity cache misses from conflict cache misses in set-associative caches during program execution."
+    },
+    {
+      "idea": "A profiling association method that maps detected cache conflict misses to specific program source code lines and data structures to guide cache optimization.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete mapping/association methodology linking low-level cache conflict misses to high-level program artifacts (source lines and data structures). It is sufficiently specific and serves as a reusable technical component of a profiling framework. Rating: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__RoySKL18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on software profiling techniques (CCProf) that utilize hardware performance monitoring units to detect and analyze cache conflict misses in set-associative memory hierarchies, bridging performance profiling with underlying hardware architecture.",
+    "title": "Lightweight detection of cache conflicts",
+    "conference": "CGO",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Probir Roy",
+        "display_name": "Probir Roy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sriram Krishnamoorthy",
+        "display_name": "Sriram Krishnamoorthy",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xu Liu 0001",
+        "display_name": "Xu Liu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

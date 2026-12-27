@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Heterogeneous Convolutional Layers: A structural modification for CNNs that replaces a subset of trainable weight kernels with fixed Gabor filters to reduce the total number of parameters requiring gradient computation and weight updates.",
+      "rationale": "This is a technical mechanism (Type A) that proposes a specific architectural change (hybridizing trainable and fixed kernels). It is clear, actionable, and represents the core contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fractional Training of Fixed Kernels: A training methodology where Gabor-based filters, which are normally static, are partially trained for a small fraction of the total training cycles to recover accuracy losses caused by using fixed weights.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific training strategy to address the accuracy trade-offs of the previous idea. It is distinct from the structural modification itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware Resource Reduction via Filter Fixity: A mechanism to reduce memory access energy and storage requirements by utilizing pre-defined Gabor coefficients that eliminate the need for gradient storage and frequent memory-intensive weight updates for those specific kernels.",
+      "rationale": "This is redundant (Type A). It restates the hardware impact/motivation of the 'Heterogeneous Convolutional Layers' idea without proposing a distinct technical mechanism. It functions as a restatement of the expected outcome of the structural changes.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__SarwarP017",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing hardware-centric metrics such as memory access energy, storage requirements, and training energy efficiency through structural modifications of neural network architectures, published in a leading low-power hardware design venue (ISLPED).",
+    "title": "Gabor filter assisted energy efficient fast learning Convolutional Neural Networks",
+    "conference": "ISLPED",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Syed Shakib Sarwar",
+        "display_name": "Syed Shakib Sarwar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Priyadarshini Panda",
+        "display_name": "Priyadarshini Panda",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaushik Roy 0001",
+        "display_name": "Kaushik Roy",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

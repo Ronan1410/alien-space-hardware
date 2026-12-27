@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A run-time mapping and thread partitioning methodology for heterogeneous MPSoCs that dynamically assigns workloads across CPU and GPU cores to balance energy consumption with application performance requirements.",
+      "rationale": "This is a Technical Mechanism. It describes a workload management methodology for heterogeneous systems. While it clearly identifies the problem (mapping/partitioning) and the target architecture (CPU-GPU MPSoCs), it is rated medium because it describes the goal and the high-level function without explaining the underlying logic, heuristic, or algorithm used to perform the assignment.",
+      "quality": "medium",
+      "revised_idea": "A run-time workload mapping and thread partitioning methodology for heterogeneous MPSoCs that dynamically assigns tasks across CPU and GPU cores by evaluating real-time execution statistics to balance energy consumption with application performance requirements."
+    },
+    {
+      "idea": "A resource optimization mechanism for concurrent OpenCL applications that determines the optimal quantity of active CPU cores and the dynamic voltage and frequency scaling (DVFS) levels for both CPU and GPU components based on real-time performance constraints.",
+      "rationale": "This is a Technical Mechanism. It provides more specific 'knobs' for optimization (core count and DVFS levels) compared to the first idea. However, it is rated medium because it does not specify the optimization technique (e.g., a specific control theory model, a machine learning classifier, or a analytical heuristic) used to determine those 'optimal' levels.",
+      "quality": "medium",
+      "revised_idea": "A resource optimization mechanism for concurrent OpenCL applications that dynamically tunes the number of active CPU cores and the dynamic voltage and frequency scaling (DVFS) levels for both CPU and GPU components to satisfy real-time performance constraints."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__SinghPRMA17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on managing computational resources (CPU/GPU cores and DVFS states) in a heterogeneous MPSoC environment to optimize power consumption and performance for concurrent workloads.",
+    "title": "Energy-Efficient Run-Time Mapping and Thread Partitioning of Concurrent OpenCL Applications on CPU-GPU MPSoCs",
+    "conference": "TECS",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Amit Kumar Singh 0002",
+        "display_name": "Amit Kumar Singh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alok Prakash",
+        "display_name": "Alok Prakash",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Basireddy Karunakar Reddy",
+        "display_name": "Basireddy Karunakar Reddy",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Geoff V. Merrett",
+        "display_name": "Geoff V. Merrett",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bashir M. Al-Hashimi",
+        "display_name": "Bashir M. Al-Hashimi",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

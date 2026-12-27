@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A scalar dependence elimination technique (DeLICM) driven by polyhedral value analysis that removes scalar memory dependencies in static single assignment compiler mid-ends without requiring additional memory allocation.",
+      "rationale": "Type A (Technical Mechanism). This idea presents a specific, identifiable optimization technique (DeLICM) utilizing polyhedral value analysis to remove scalar memory dependencies in SSA compiler mid-ends without extra memory allocation. It is well-defined, specific, and constitutes a strong, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory reference relocation mechanism that maps scalar memory references to unused array locations to eliminate problematic dependencies that hinder polyhedral loop optimizations.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific mechanism (mapping scalar memory references to unused array locations) to enable polyhedral loop optimizations. However, this is largely a variation or part of the overarching DeLICM technique described in the first idea, representing an overlapping mechanism without enough distinct standalone depth. It is redundant and overlaps heavily with the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation forwarding mechanism designed to bypass scalar dependencies caused by compiler canonicalization, inlining, or code generation without increasing memory overhead.",
+      "rationale": "Type A (Technical Mechanism). This describes a computation forwarding mechanism to bypass scalar dependencies. However, it lacks sufficient algorithmic or architectural detail to understand how the forwarding is achieved independently of the broader compiler framework described in the first idea, and it heavily overlaps with the core dependency elimination concept. It is underspecified as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A compiler-based computation forwarding mechanism that bypasses scalar dependencies caused by compiler canonicalization, inlining, or code generation without increasing memory overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__KruseG18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler optimization techniques (polyhedral loop optimizers and scalar dependence removal) designed to improve data movement costs and hardware efficiency in production compilers.",
+    "title": "DeLICM: scalar dependence removal at zero memory cost",
+    "conference": "CGO",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Kruse",
+        "display_name": "Michael Kruse",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tobias Grosser",
+        "display_name": "Tobias Grosser",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

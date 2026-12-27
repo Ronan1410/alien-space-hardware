@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A microservice-based computational memoization architecture for HPC applications that utilizes distributed data sharing to cache fine-scale simulation results and reduce redundant expensive computations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes an architecture utilizing microservices and distributed data sharing for computational memoization to cache simulation results. However, it remains high-level, framing the system-level concept and objective without detailing the underlying data structures, invalidation policies, or exact architectural mechanics. It is a genuine technical mechanism but underspecified, making it a medium candidate.",
+      "quality": "medium",
+      "revised_idea": "A microservice-based computational memoization architecture for HPC applications that utilizes distributed data sharing to cache fine-scale simulation results and reduce redundant expensive computations."
+    },
+    {
+      "idea": "A point-based interpolation strategy for multiscale modeling that constructs interpolation models on-demand from a shared database of previous computation points, replacing the storage of static pre-computed models.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear, distinct technical method: on-demand construction of interpolation models from a shared database of past computation points as an alternative to static pre-computed models. It identifies the operational mechanism (on-demand construction from a shared database) sufficiently to be evaluated as a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for cross-process database synchronization in HPC applications that allows disparate parallel processes to contribute to and consume shared memoization entries to increase the efficiency of multiscale physics simulations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a methodology for cross-process database synchronization to support shared memoization in parallel processes. It overlaps heavily with the distributed data sharing and memoization concepts established in the first idea, and primarily frames a system objective rather than detailing a specific synchronization algorithm or hardware/software primitive. It is redundant with the first idea and lacks the technical specificity required for a strong rating.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__JenkinsSMBCR17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the architectural composition of microservices for high-performance computing (HPC) to handle data memoization, specifically focusing on distributed cross-process sharing of computational results, which relates to parallel system design and resource optimization in large-scale computing environments.",
+    "title": "A Case Study in Computational Caching Microservices for HPC",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:John Jenkins",
+        "display_name": "John Jenkins",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Galen M. Shipman",
+        "display_name": "Galen M. Shipman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jamaludin Mohd-Yusof",
+        "display_name": "Jamaludin Mohd-Yusof",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kipton Barros",
+        "display_name": "Kipton Barros",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Philip H. Carns",
+        "display_name": "Philip H. Carns",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Robert B. Ross",
+        "display_name": "Robert B. Ross",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

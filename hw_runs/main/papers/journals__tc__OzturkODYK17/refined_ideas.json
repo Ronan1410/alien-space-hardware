@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache hierarchy-aware query mapping scheme that distributes batch database queries across multicore processors by grouping them based on shared data affinity, effectively aligning query execution with the boundaries of specific cache levels (e.g., L2 or L3).",
+      "rationale": "This idea represents a technical mechanism (Type A) involving data-affinity-based query grouping aligned with cache boundaries. However, it is high-level and lacks the specific algorithmic details of how affinity is computed or how mapping is enforced, making it underspecified. Therefore, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "A cache hierarchy-aware query mapping scheme that groups batch database queries by shared data affinity and distributes them across multicore processors to align execution with specific L2 or L3 cache boundaries."
+    },
+    {
+      "idea": "A task-to-core mapping methodology that utilizes graph partitioning to identify affinity relationships between queries, combined with an integer linear programming (ILP) formulation to simultaneously optimize for data locality within the cache hierarchy and balance computational load across cores.",
+      "rationale": "This idea describes a technical mechanism (Type A) that is sufficiently specific, outlining a distinct two-part methodology: graph partitioning for query affinity and an ILP formulation for optimizing data locality and load balancing. It is understandable and forms a standalone, reusable research contribution. Therefore, it is rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__OzturkODYK17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on an algorithmic mapping strategy for database query workloads designed to optimize the utilization of hardware-level on-chip cache hierarchies in multicore architectures.",
+    "title": "Cache Hierarchy-Aware Query Mapping on Emerging Multicore Architectures",
+    "conference": "TC",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ozcan Ozturk 0001",
+        "display_name": "Ozcan Ozturk",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Umut Orhan",
+        "display_name": "Umut Orhan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wei Ding 0008",
+        "display_name": "Wei Ding",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Praveen Yedlapalli",
+        "display_name": "Praveen Yedlapalli",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

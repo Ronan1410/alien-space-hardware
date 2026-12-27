@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Implicit self-contained representations of pointers designed to support position independence for pointer-based, dynamic data structures on byte-addressable non-volatile memory.",
+      "rationale": "This idea presents a high-level design objective and concept rather than a concrete technical mechanism. It lacks the necessary structural and operational details explaining how the pointers are represented or decoded, serving as a general umbrella concept for the specific mechanisms evaluated below.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The 'off-holder' representation mechanism to maintain correct pointer locations across different execution address spaces when dynamic data structures are loaded from persistent storage.",
+      "rationale": "This identifies a genuine technical mechanism ('off-holder' representation) for pointer position independence across address spaces. However, it is underspecified because it does not fully describe how the offset relative to the holding structure is computed, stored, or dereferenced.",
+      "quality": "medium",
+      "revised_idea": "A pointer representation mechanism ('off-holder') that encodes pointer locations relative to their holding structures to maintain valid pointer references across different execution address spaces when dynamic data structures are loaded from persistent storage."
+    },
+    {
+      "idea": "The 'Region ID in Value (RIV)' representation mechanism to materialize implicit self-contained pointer representations for efficient data reuse on non-volatile memory.",
+      "rationale": "This describes a specific technical mechanism ('Region ID in Value' or RIV) that embeds region identifiers directly into pointer values to enable self-contained pointers. While the approach is identifiable, it is underspecified as it omits details regarding bit layout, region mapping, or dereference mechanics.",
+      "quality": "medium",
+      "revised_idea": "A pointer representation mechanism ('Region ID in Value' or RIV) that embeds memory region identifiers directly within pointer values to form self-contained pointers for efficient dynamic data structure reuse on non-volatile memory."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ChenZBSW17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses memory architecture and data structures specific to byte-addressable Non-Volatile Memory (NVM), focusing on pointer persistence and address space management across executions.",
+    "title": "Efficient support of position independence on non-volatile memory",
+    "conference": "MICRO",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guoyang Chen",
+        "display_name": "Guoyang Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lei Zhang",
+        "display_name": "Lei Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Richa Budhiraja",
+        "display_name": "Richa Budhiraja",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xipeng Shen",
+        "display_name": "Xipeng Shen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Youfeng Wu",
+        "display_name": "Youfeng Wu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

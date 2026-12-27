@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A BTB-directed instruction prefetching mechanism that uses a unified BTB organization to maintain a logical map of an application's instruction footprint for prefetching.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This provides a high-level summary of the overall mechanism, but it serves as an umbrella statement for the more specific techniques described in the subsequent ideas. While it defines a clear technical approach, it is partially redundant with the more granular breakdown in the other ideas.",
+      "quality": "medium",
+      "revised_idea": "A BTB-directed instruction prefetching mechanism that leverages a unified BTB organization to map an application's instruction footprint for targeted prefetching."
+    },
+    {
+      "idea": "A dual-level control flow tracking strategy that segregates instruction mapping into global control flow (tracking unconditional branches like calls, returns, and traps) and local control flow (summarizing instruction cache block sequences within a region).",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a strong, distinct technical architecture that clearly separates global and local control flow tracking to map instruction footprints. It is specific, understandable on its own, and represents a core architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A spatial encoding technique for local control flow that exploits the high spatial locality of instruction blocks within functions to compress the representation of active code regions within the BTB.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes a specific encoding method optimized for local control flow to compress code region representations in the BTB. It is a well-defined, reusable technical optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware resource allocation strategy that prioritizes BTB capacity for global control flow branches to enable a structured map of an application's instruction working set, facilitating directed prefetching at a storage cost equivalent to conventional BTBs.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This outlines a resource allocation policy that complements the dual-level tracking and spatial encoding strategies. However, it heavily overlaps with the core mechanism described in the first and second ideas regarding how BTB capacity is managed for global control flow, making it partially redundant.",
+      "quality": "medium",
+      "revised_idea": "A hardware resource allocation strategy that prioritizes BTB capacity for global control flow branches to establish a structured map of the instruction working set for directed prefetching within conventional storage limits."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0003GN18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel BTB (Branch Target Buffer) organization and a front-end instruction prefetching architecture directly targeting processor microarchitecture design.",
+    "title": "Blasting through the Front-End Bottleneck with Shotgun",
+    "conference": "ASPLOS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rakesh Kumar 0003",
+        "display_name": "Rakesh Kumar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Boris Grot",
+        "display_name": "Boris Grot",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vijay Nagarajan",
+        "display_name": "Vijay Nagarajan",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

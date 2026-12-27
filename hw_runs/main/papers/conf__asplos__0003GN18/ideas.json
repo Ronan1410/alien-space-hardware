@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a novel BTB (Branch Target Buffer) organization and a front-end instruction prefetching architecture directly targeting processor microarchitecture design.",
+  "ideas": [
+    "A BTB-directed instruction prefetching mechanism that uses a unified BTB organization to maintain a logical map of an application's instruction footprint for prefetching.",
+    "A dual-level control flow tracking strategy that segregates instruction mapping into global control flow (tracking unconditional branches like calls, returns, and traps) and local control flow (summarizing instruction cache block sequences within a region).",
+    "A spatial encoding technique for local control flow that exploits the high spatial locality of instruction blocks within functions to compress the representation of active code regions within the BTB.",
+    "A hardware resource allocation strategy that prioritizes BTB capacity for global control flow branches to enable a structured map of an application's instruction working set, facilitating directed prefetching at a storage cost equivalent to conventional BTBs."
+  ]
+}
