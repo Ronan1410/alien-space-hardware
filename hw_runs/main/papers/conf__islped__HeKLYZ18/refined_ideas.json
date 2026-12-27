@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for actively searching for neural network parameter distributions that exhibit high error tolerance, aimed at improving the robustness of the network when deployed on approximate hardware.",
+      "rationale": "This is categorized as a research objective or motivation rather than a specific technical mechanism. It states what the method aims to do (search for distributions) but does not explain how the search is conducted, making it too generic to be a reusable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A noise-aware training mechanism that incorporates the numerical noise distributions of approximate hardware components into the forward pass during the training phase to enable the learning of weights that are resilient to hardware-induced errors.",
+      "rationale": "This is a technical mechanism. It identifies a specific approach (incorporating hardware noise distributions into the forward pass) to achieve a goal (weight resilience). It is rated medium because while the approach is clear, the specific method of 'incorporation' (e.g., additive noise, stochastic quantization) is slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A noise-aware training mechanism that improves weight resilience to hardware-induced errors by incorporating the numerical noise distributions of approximate hardware components into the forward pass during the training phase."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__HeKLYZ18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on approximate computing and hardware-induced noise (specifically near-threshold computing and approximate multiplication), developing a co-design training framework to optimize neural network energy efficiency on specific hardware implementations.",
+    "title": "AxTrain: Hardware-Oriented Neural Network Training for Approximate Inference",
+    "conference": "ISLPED",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xin He 0011",
+        "display_name": "Xin He",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Liu Ke 0001",
+        "display_name": "Liu Ke",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wenyan Lu",
+        "display_name": "Wenyan Lu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guihai Yan",
+        "display_name": "Guihai Yan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xuan Zhang 0001",
+        "display_name": "Xuan Zhang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
