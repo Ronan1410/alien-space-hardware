@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A batched computation scheme for GPUs that executes the same operation concurrently across multiple matrices within a single computational kernel to mitigate the performance impact of irregularity caused by variable matrix sizes.",
+      "rationale": "This is a Technical Mechanism. It describes a specific execution strategy (batched computation within a single kernel) and the specific problem it solves (performance irregularity from variable matrix sizes), making it a concrete and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A centralized design architecture for linear algebra libraries in which optimizations applied to a core matrix-matrix multiplication (GEMM) kernel automatically propagate to other related BLAS routines.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific architectural pattern for library design that ensures the propagation of optimizations, which is a distinct and reusable technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__AbdelfattahHTD17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software kernels and data layouts specifically to address the execution irregularities and performance constraints of GPU architectures when handling variable-sized workloads.",
+    "title": "Novel HPC techniques to batch execution of many variable size BLAS computations on GPUs",
+    "conference": "ICS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ahmad Abdelfattah",
+        "display_name": "Ahmad Abdelfattah",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Azzam Haidar",
+        "display_name": "Azzam Haidar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Stanimire Tomov",
+        "display_name": "Stanimire Tomov",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

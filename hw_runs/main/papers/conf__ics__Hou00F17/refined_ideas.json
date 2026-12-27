@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A differentiated sorting strategy that applies different methods based on segment length to mitigate thread divergence and workload irregularity on GPU architectures.",
+      "rationale": "This idea is a high-level description of the overall research strategy and is redundant because the specific technical implementations of that strategy are detailed in the subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A register-based sorting mechanism that utilizes N-to-M data-thread binding and in-register data communication to optimize data movement and thread utilization.",
+      "rationale": "Technical mechanism. It identifies a specific and identifiable technical approach (N-to-M data-thread binding and in-register communication) to address specific hardware-level constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A shared memory-based merge method that enables the merging of non-uniform length data chunks using multiple GPU warps.",
+      "rationale": "Technical mechanism. While it identifies the storage medium and the target problem, the specific mechanism for how multiple warps are coordinated to handle the non-uniformity is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A shared memory-based merge mechanism that utilizes multiple GPU warps to process data chunks of non-uniform lengths."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__Hou00F17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an adaptive sorting mechanism specifically designed to optimize performance on GPU hardware by addressing hardware-specific constraints such as thread divergence, register utilization, and shared memory communication across warps.",
+    "title": "Fast segmented sort on GPUs",
+    "conference": "ICS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kaixi Hou",
+        "display_name": "Kaixi Hou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weifeng Liu 0002",
+        "display_name": "Weifeng Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hao Wang 0002",
+        "display_name": "Hao Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wu-chun Feng",
+        "display_name": "Wu-chun Feng",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
