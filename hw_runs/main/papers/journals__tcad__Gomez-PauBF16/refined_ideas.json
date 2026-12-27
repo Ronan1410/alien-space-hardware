@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An efficient production binning methodology for integrated circuits that utilizes alternate measurements to characterize specification bins, avoiding the high cost and time of direct performance measurements.",
+      "rationale": "This idea describes the high-level objective and motivation rather than the specific mechanism. It is a research topic/goal statement. Contribution Type: D (Experimental Procedure/Topic).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A digital encoding strategy for specification bin boundaries in the alternate measurements space using octrees, handling highly nonlinear mappings between specification spaces and alternate measurement spaces regardless of their shape.",
+      "rationale": "This identifies the specific core technical mechanism (octree-based encoding) used to solve the mapping problem. It is a reusable technical mechanism that stands independently from the rest of the framework. Contribution Type: A (Technical Mechanism).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-phase binning framework consisting of a training phase where specification bins are encoded using octrees under realistic variations, and a fast binning phase that evaluates alternate measurements against the generated sparse octree data structure.",
+      "rationale": "This describes the workflow integration of the octree mechanism. While it references the mechanism from the previous point, it explains the operational flow (training vs. inference) which constitutes a system-level contribution. It is slightly redundant but explains the 'how-to' of the system implementation. Contribution Type: A (Technical Mechanism).",
+      "quality": "medium",
+      "revised_idea": "A two-phase binning framework for integrated circuits, featuring a training phase that encodes specification bins into sparse octrees under process variations, and a subsequent fast-inference phase that maps alternate measurements to specification bins using the precomputed octree structure."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__Gomez-PauBF16",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper deals with post-fabrication production binning and specification compliance testing for integrated circuits (ICs), which falls directly under semiconductor device testing and VLSI manufacturing.",
+    "title": "Efficient Production Binning Using Octree Tessellation in the Alternate Measurements Space",
+    "conference": "TCAD",
+    "venue_year": 2016,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Álvaro Gómez-Pau",
+        "display_name": "Álvaro Gómez-Pau",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Luz Balado",
+        "display_name": "Luz Balado",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joan Figueras",
+        "display_name": "Joan Figueras",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
