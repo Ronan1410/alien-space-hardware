@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "Compiler-level implementation of OpenACC data directives, including mechanisms to verify data presence on accelerator devices to optimize host-to-device data movement.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific function (verifying data presence) to achieve a specific goal (optimizing data movement) within a specific framework (OpenACC). However, it is rated medium because the actual mechanism used to perform the verification is not described, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A compiler-level mechanism for optimizing host-to-device data movement by verifying the presence of data on accelerator devices during the implementation of OpenACC data directives."
+    },
+    {
+      "idea": "Management of asynchronous data transfers and memory allocations to coordinate data movement between host and device hardware.",
+      "rationale": "This is a Weak idea as it is a generic statement of a functional requirement or a research objective. It describes a common task in accelerator programming without proposing a specific novel mechanism or technique for how this management is achieved.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Techniques for handling complex memory scenarios in accelerator programming, including data aliasing, device memory reuse, and the management of partially present data.",
+      "rationale": "This is a Weak idea. It lists a set of challenges (aliasing, reuse, partially present data) and claims 'techniques' were used to handle them, but it fails to specify what those techniques actually are. It describes a problem space rather than a technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation of shared memory support between the host and accelerator devices within a unified programming model.",
+      "rationale": "This is a Weak idea. It describes the implementation of a feature (shared memory) rather than a novel technical mechanism. There is no information regarding the underlying approach (e.g., hardware coherence, UVA, or software-managed consistency) that would make this a reusable research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WolfeLKTXCC17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on compiler implementation and memory management models specifically designed to bridge the gap between host and accelerator hardware, addressing physical constraints like memory allocation and data transfer.",
+    "title": "Implementing the OpenACC Data Model",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Wolfe",
+        "display_name": "Michael Wolfe",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seyong Lee",
+        "display_name": "Seyong Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jungwon Kim",
+        "display_name": "Jungwon Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaonan Tian",
+        "display_name": "Xiaonan Tian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rengan Xu",
+        "display_name": "Rengan Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sunita Chandrasekaran",
+        "display_name": "Sunita Chandrasekaran",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Barbara M. Chapman",
+        "display_name": "Barbara M. Chapman",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Data layout transformation from Array-of-Structures (AoS) to Structure-of-Arrays (SoA) to increase SIMD (Single Instruction, Multiple Data) efficiency and memory bandwidth utilization for B-spline orbital evaluations.",
+      "rationale": "This is a technical mechanism (AoS-to-SoA transformation) applied to a specific workload. However, it is rated medium because it describes a standard optimization technique and lacks the specific algorithmic details of how the transformation is uniquely performed for B-spline data.",
+      "quality": "medium",
+      "revised_idea": "Data layout transformation from Array-of-Structures (AoS) to Structure-of-Arrays (SoA) to increase SIMD (Single Instruction, Multiple Data) efficiency and memory bandwidth utilization for B-spline orbital evaluations."
+    },
+    {
+      "idea": "Blocking of Structure-of-Arrays (SoA) objects to optimize cache reuse and sustain throughput across a range of problem sizes.",
+      "rationale": "This is a technical mechanism (blocking/tiling) applied to a specific data layout, but it is underspecified as it does not define the blocking dimensions, the specific strategy, or the target workload.",
+      "quality": "medium",
+      "revised_idea": "Cache-blocking of Structure-of-Arrays (SoA) objects to optimize cache reuse and sustain throughput for B-spline orbital evaluation workloads."
+    },
+    {
+      "idea": "Implementation of nested threading within orbital evaluation kernels to enable strong scaling on multi/many-core shared memory processors.",
+      "rationale": "This is a technical mechanism (nested threading) applied to specific kernels, but it is underspecified because it does not describe the threading hierarchy, the scheduling logic, or how load imbalance is managed.",
+      "quality": "medium",
+      "revised_idea": "A nested threading scheme within orbital evaluation kernels to enable strong scaling on multi/many-core shared memory processors."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MathuriyaLBSK17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software kernels to better utilize specific hardware architectural features, including SIMD units, cache hierarchies, and multi/many-core shared memory processors.",
+    "title": "Optimization and Parallelization of B-Spline Based Orbital Evaluations in QMC on Multi/Many-Core Shared Memory Processors",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Amrita Mathuriya",
+        "display_name": "Amrita Mathuriya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ye Luo 0001",
+        "display_name": "Ye Luo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Anouar Benali",
+        "display_name": "Anouar Benali",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luke Shulenburger",
+        "display_name": "Luke Shulenburger",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jeongnim Kim",
+        "display_name": "Jeongnim Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

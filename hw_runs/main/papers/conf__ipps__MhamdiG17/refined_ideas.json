@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for bounding the maximum number of permissible neuron failures in a neural network using a metric called 'Forward Error Propagation,' which utilizes network topology and the Lipschitz constant of activation functions to avoid combinatorial testing of failure configurations.",
+      "rationale": "This is a strong analytical contribution. It defines a specific metric (Forward Error Propagation) and identifies the mathematical components (Lipschitz constant, network topology) used to derive a theoretical bound, solving a specific problem (avoiding combinatorial testing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault-tolerance framework that distinguishes between 'crash failures' (where neurons cease activity) and 'Byzantine failures' (where neurons transmit arbitrary values), providing distinct bounds for each that incorporate factors such as synaptic weights, layer depth, and synaptic transmission capacity.",
+      "rationale": "This is a strong analytical contribution. It provides a formal framework for fault-tolerance by categorizing failure modes and identifying the specific physical and architectural parameters (weights, depth, capacity) used to calculate their respective bounds.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A quantification technique to determine the minimum required information a neuron needs from its preceding layer, enabling a boosting scheme that reduces latency by preventing neurons from waiting for unnecessary signals.",
+      "rationale": "This is a technical mechanism. While the 'quantification technique' is slightly underspecified, the core contribution—using minimal information requirements to trigger a boosting scheme for latency reduction—is a clear and reusable architectural optimization.",
+      "quality": "medium",
+      "revised_idea": "A latency-reduction boosting scheme based on a quantification technique that determines the minimum information required from a preceding layer before a neuron can compute its output, eliminating unnecessary wait times for non-critical signals."
+    },
+    {
+      "idea": "A methodological approach to quantify the trade-off between memory cost reduction (reducing the resources used to store network parameters) and the resulting accuracy of the neural network.",
+      "rationale": "This is a weak contribution. Quantifying the trade-off between memory and accuracy is a standard evaluation procedure in hardware-for-AI research. It describes a goal/observation rather than a novel technical mechanism or analytical model.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MhamdiG17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research treats neural networks as distributed systems and analyzes their robustness against hardware-like failure modes (crash and Byzantine faults). It specifically addresses the impact of memory cost reduction and communication overhead (waiting for signals), which are critical considerations for hardware implementations of neural networks.",
+    "title": "When Neurons Fail",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:El Mahdi El Mhamdi",
+        "display_name": "El Mahdi El Mhamdi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rachid Guerraoui",
+        "display_name": "Rachid Guerraoui",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
