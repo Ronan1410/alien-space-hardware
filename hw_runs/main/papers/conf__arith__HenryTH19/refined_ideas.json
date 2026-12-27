@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A numerical decomposition technique that enables the emulation of higher-precision arithmetic by representing FP32 numbers as a sum of multiple BF16 values, utilizing the hardware's inherent BF16-input/FP32-accumulation fused-multiply-add capability.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the specific technique (numerical decomposition), the method (representing FP32 as a sum of BF16 values), and the specific hardware structure it exploits (BF16-input/FP32-accumulation FMA).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An iterative refinement method for solving linear systems that uses the residual form to leverage mixed-precision arithmetic units, achieving accuracy comparable to FP64 while utilizing lower-precision hardware primitives.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it identifies the algorithm class (iterative refinement) and the strategy (residual form), it lacks the specific technical details of how the mixed-precision units are orchestrated or how the residual is calculated to achieve the stated accuracy, unlike the first idea.",
+      "quality": "medium",
+      "revised_idea": "An iterative refinement method for solving linear systems that uses the residual form to leverage mixed-precision arithmetic units, achieving accuracy comparable to FP64 while utilizing lower-precision hardware primitives."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__HenryTH19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates the application of specific hardware-level arithmetic primitives (BF16 fused-multiply-add units) to perform higher-precision numerical computations through algorithmic decomposition.",
+    "title": "Leveraging the bfloat16 Artificial Intelligence Datatype For Higher-Precision Computations",
+    "conference": "ARITH",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Greg Henry",
+        "display_name": "Greg Henry",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ping Tak Peter Tang",
+        "display_name": "Ping Tak Peter Tang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexander Heinecke",
+        "display_name": "Alexander Heinecke",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

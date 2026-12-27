@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a specific architectural design (CompRRAE) for a RRAM-based hardware accelerator intended to optimize convolutional neural network inference through computation reduction techniques.",
+  "ideas": [
+    "ReLU-based output sparsity exploitation: A technique that bypasses multiply-accumulate (MAC) computations in an RRAM crossbar by performing early detection of negative activations produced by the Rectified Linear Unit.",
+    "Adaptive MAC approximation: A method for terminating multiply-accumulate operations early when the partial results are determined to have an insignificant impact on the final activation value based on the range of the remaining computations.",
+    "Runtime activation estimation for redundant computation detection: A mechanism that calculates the dynamic maximum and minimum bounds of output activations during the inference process to identify and skip computations that do not significantly contribute to the output result."
+  ]
+}

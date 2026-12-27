@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "ReLU-based output sparsity exploitation: A technique that bypasses multiply-accumulate (MAC) computations in an RRAM crossbar by performing early detection of negative activations produced by the Rectified Linear Unit.",
+      "rationale": "This describes a specific technical mechanism (Category A) for optimizing RRAM crossbar hardware. It is identifiable, specific to the domain of neural network hardware, and provides a clear logic for saving energy/latency.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive MAC approximation: A method for terminating multiply-accumulate operations early when the partial results are determined to have an insignificant impact on the final activation value based on the range of the remaining computations.",
+      "rationale": "This describes a technical mechanism (Category A) for approximate computing. It is distinct from the ReLU-based sparsity exploitation because it relies on the magnitude of partial sums rather than the post-activation value.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Runtime activation estimation for redundant computation detection: A mechanism that calculates the dynamic maximum and minimum bounds of output activations during the inference process to identify and skip computations that do not significantly contribute to the output result.",
+      "rationale": "This idea describes the same core concept as the 'Adaptive MAC approximation' (Category A). Both rely on monitoring partial sums/activations to skip computation. It is redundant with the second idea, which is more concisely and clearly defined as a MAC approximation technique.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__ChenZJT19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural design (CompRRAE) for a RRAM-based hardware accelerator intended to optimize convolutional neural network inference through computation reduction techniques.",
+    "title": "CompRRAE: RRAM-based convolutional neural network accelerator with reduced computations through a runtime activation estimation",
+    "conference": "ASPDAC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xizi Chen",
+        "display_name": "Xizi Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jingyang Zhu",
+        "display_name": "Jingyang Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingbo Jiang",
+        "display_name": "Jingbo Jiang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chi-Ying Tsui",
+        "display_name": "Chi-Ying Tsui",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
