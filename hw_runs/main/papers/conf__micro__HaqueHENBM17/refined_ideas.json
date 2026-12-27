@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A scheduling framework that matches workload heterogeneity to hardware heterogeneity (DVFS or AMP) by starting requests on slow cores and migrating them to faster cores only as they are identified as long-running requests.",
+      "rationale": "This is a technical mechanism. It describes a specific scheduling logic (start-slow, promote-on-duration) to handle workload heterogeneity on heterogeneous hardware, providing a clear and reusable method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A threshold-based scheduling policy derived from control theory that uses individual request progress, system load, resource competition, and latency targets to optimize energy efficiency for a given tail latency (EETL).",
+      "rationale": "This is a technical mechanism/analytical contribution. It identifies the theoretical basis (control theory), the specific input variables used for decision making, and the target optimization goal (EETL), making it sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource contention mechanism for Asymmetric Multicore Processors (AMPs) under high load where, if a requested core speed is unavailable but a faster core is, the longest request currently on a slower core is migrated early to vacate space for other requests.",
+      "rationale": "This is a technical mechanism. It specifies a clear trigger condition (requested speed unavailable, faster core available) and a specific action (migrate the longest request) to resolve resource contention.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__HaqueHENBM17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on processor architecture, specifically utilizing Asymmetric Multicore Processors (AMPs) and per-core Dynamic Voltage and Frequency Scaling (DVFS) to optimize system-level performance and energy.",
+    "title": "Exploiting heterogeneity for tail latency and energy efficiency",
+    "conference": "MICRO",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Md. Enamul Haque",
+        "display_name": "Md. Enamul Haque",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuxiong He",
+        "display_name": "Yuxiong He",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sameh Elnikety",
+        "display_name": "Sameh Elnikety",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Thu D. Nguyen",
+        "display_name": "Thu D. Nguyen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ricardo Bianchini",
+        "display_name": "Ricardo Bianchini",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kathryn S. McKinley",
+        "display_name": "Kathryn S. McKinley",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

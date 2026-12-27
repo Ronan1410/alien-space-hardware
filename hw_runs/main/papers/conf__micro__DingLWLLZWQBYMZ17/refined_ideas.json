@@ -1,0 +1,118 @@
+{
+  "ratings": [
+    {
+      "idea": "Representation of deep neural network (DNN) weight matrices as block-circulant matrices to reduce storage complexity from O(n²) to O(n) while maintaining a regular network structure, avoiding the irregularities associated with weight pruning.",
+      "rationale": "This is a strong technical mechanism (Type A). It proposes a specific optimization technique for weight representation (block-circulant matrices) with a clear technical objective (reducing storage complexity) and a specific advantage (maintaining regular structure compared to pruning).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Application of Fast Fourier Transform (FFT)-based fast multiplication to block-circulant weight matrices, reducing the computational complexity of both inference and training from O(n²) to O(n log n).",
+      "rationale": "This idea is classified as weak because it describes a mathematical consequence or a result (the complexity reduction) rather than a novel technical mechanism. The application of FFT to circulant matrices is a known mathematical property, and the statement is essentially a restatement of the efficiency gained by the representation described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A universal DNN inference engine architecture that utilizes the recursive property of the FFT as its core computing kernel to facilitate small-footprint, highly pipelined, and parallel hardware implementations across FPGA, ASIC, and embedded platforms.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete hardware architecture with a specific computing kernel (recursive FFT) and defines the intended design characteristics (small-footprint, pipelined, parallel).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__DingLWLLZWQBYMZ17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware inference engine architecture and provides implementation results for FPGA, ASIC, and embedded processors, focusing on hardware footprints, pipelining, and energy efficiency.",
+    "title": "CirCNN: accelerating and compressing deep neural networks using block-circulant weight matrices",
+    "conference": "MICRO",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Siyu Liao",
+        "display_name": "Siyu Liao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhe Li 0001",
+        "display_name": "Zhe Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ning Liu 0007",
+        "display_name": "Ning Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Youwei Zhuo",
+        "display_name": "Youwei Zhuo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chao Wang 0051",
+        "display_name": "Chao Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yu Bai 0004",
+        "display_name": "Yu Bai",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Geng Yuan",
+        "display_name": "Geng Yuan",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Xiaolong Ma",
+        "display_name": "Xiaolong Ma",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Yipeng Zhang",
+        "display_name": "Yipeng Zhang",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Jian Tang 0008",
+        "display_name": "Jian Tang",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Qinru Qiu",
+        "display_name": "Qinru Qiu",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Xue Lin 0001",
+        "display_name": "Xue Lin",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Bo Yuan 0001",
+        "display_name": "Bo Yuan",
+        "position": 15
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
