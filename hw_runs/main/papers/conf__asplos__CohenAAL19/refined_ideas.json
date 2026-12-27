@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Fine-grained checkpointing for persistent data structures that ensures consistency and enables rapid recovery in non-volatile memory (NVM) following a system failure.",
+      "rationale": "This is a technical mechanism, but the description is too generic. It describes a research objective or a high-level goal (consistency and rapid recovery) without specifying the actual mechanism or method used to achieve 'fine-grained' checkpointing. It reads as a research topic rather than a concrete contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "In-cache-line logging, an undo-logging technique that enables the recovery of previous states in non-volatile memory without requiring explicit cache-line flushes during normal execution, thereby reducing the latency overhead of ensuring memory write order.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific technique (in-cache-line logging), its category (undo-logging), the specific technical innovation (removing the need for explicit cache-line flushes), and the resulting performance benefit (reduced latency for write ordering).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__CohenAAL19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the performance overheads associated with memory write-ordering and cache-line flushing requirements in non-volatile memory (NVM) architectures by proposing new logging and checkpointing techniques.",
+    "title": "Fine-Grain Checkpointing with In-Cache-Line Logging",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nachshon Cohen",
+        "display_name": "Nachshon Cohen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David T. Aksun",
+        "display_name": "David T. Aksun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hillel Avni",
+        "display_name": "Hillel Avni",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:James R. Larus",
+        "display_name": "James R. Larus",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

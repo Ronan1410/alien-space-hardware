@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A register coalescing mechanism that uses register packing to co-locate narrow-width operands within a single physical register, allowing multiple register reads required by a single instruction to be performed as one physical access.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific optimization technique (register packing of narrow-width operands) and explains the intended architectural benefit (reducing multiple reads to a single physical access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A physical register file architecture that enables coalesced reads across different physical registers by organizing them into mutually exclusive sub-banks.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware structure (sub-banking) and its purpose (enabling coalesced reads across different registers), which is a distinct method from the packing approach described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A register allocation approach for sub-banked register files formulated as a bipartite edge frustration graph coloring problem to maximize the opportunities for coalesced register reads.",
+      "rationale": "This is a strong technical mechanism/algorithm (Type A). It specifies a concrete mathematical formulation (bipartite edge frustration graph coloring) applied to a specific problem (register allocation for sub-banked files) to achieve a clear goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__EsfedenKJWA19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware architecture for GPU register files (CORF and CORF++) and a corresponding compiler-driven register allocation strategy to optimize energy efficiency and instruction throughput.",
+    "title": "CORF: Coalescing Operand Register File for GPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hodjat Asghari Esfeden",
+        "display_name": "Hodjat Asghari Esfeden",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Farzad Khorasani",
+        "display_name": "Farzad Khorasani",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyeran Jeon",
+        "display_name": "Hyeran Jeon",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Daniel Wong 0001",
+        "display_name": "Daniel Wong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nael B. Abu-Ghazaleh",
+        "display_name": "Nael B. Abu-Ghazaleh",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
