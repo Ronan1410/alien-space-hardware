@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Multi-scale structured sparsity (applied at feature map, kernel, and intra-kernel levels) designed to maintain regular network connections for efficient execution on parallel architectures and embedded hardware.",
+      "rationale": "This is a strong technical mechanism (optimization technique). It specifies a multi-level hierarchical approach to structured sparsity and identifies the specific hardware-oriented design goal (maintaining regular connections for parallel architectures).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A particle filtering approach for network pruning that determines the importance of connections and paths by assigning weights based on the misclassification rate of specific connectivity patterns.",
+      "rationale": "This is a strong technical mechanism (algorithm). It identifies a specific algorithmic method (particle filtering) and provides the identifiable mechanism for how it is applied to pruning (weight assignment based on misclassification rates of connectivity patterns).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Intra-kernel strided sparsity that utilizes a constraint to reduce the dimensions of kernel and feature map tensors when implementing convolutions as matrix products.",
+      "rationale": "This idea is weak because it is redundant. It describes the specific technical mechanism of the 'intra-kernel level' which is already explicitly included as a component of the multi-scale structured sparsity approach described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__AnwarHS17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a structured sparsity method specifically designed to avoid the irregular connections typical of standard pruning, explicitly aiming to improve computational efficiency on embedded systems, parallel computing environments, and hardware-based systems.",
+    "title": "Structured Pruning of Deep Convolutional Neural Networks",
+    "conference": "JETC",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sajid Anwar",
+        "display_name": "Sajid Anwar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kyuyeon Hwang",
+        "display_name": "Kyuyeon Hwang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wonyong Sung",
+        "display_name": "Wonyong Sung",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic thread block allocation mechanism that assigns workloads based on register access latency to mitigate performance variability caused by process variation in near-threshold computing (NTC) GPUs.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural action (dynamic thread block allocation), a clear metric for decision-making (register access latency), the target context (NTC GPUs), and the specific problem being addressed (performance variability from process variation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A latency hiding technique that exploits the variation in maximum operating frequencies across different GPU cores to mask excessive register access latencies resulting from process variation.",
+      "rationale": "This idea is a redundant restatement of the first idea. It describes the same underlying goal and context (addressing register latency in the presence of process variation) but is less specific about the actual mechanism, providing the effect (latency hiding) and the lever (frequency variation) rather than the concrete implementation (allocation mechanism) provided in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jolpe__PalBCR17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on GPU architecture, specifically the register file, and addresses physical design challenges like process variation and near-threshold computing.",
+    "title": "Split Latency Allocator: Process Variation-Aware Register Access Latency Boost in a Near-Threshold Graphics Processing Unit",
+    "conference": "JOLPE",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Asmita Pal",
+        "display_name": "Asmita Pal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aatreyi Bal",
+        "display_name": "Aatreyi Bal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Koushik Chakraborty",
+        "display_name": "Koushik Chakraborty",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sanghamitra Roy",
+        "display_name": "Sanghamitra Roy",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
