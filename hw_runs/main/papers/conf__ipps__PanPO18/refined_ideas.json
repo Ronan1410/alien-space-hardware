@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid communication model for GPU clusters that employs global reduction for high-degree vertices and point-to-point transmission for low-degree vertices to optimize the ratio of computation to communication bandwidth.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific communication strategy (hybrid model), the specific components (global reduction and point-to-point), the target conditions (high-degree vs. low-degree vertices), and the intended technical objective (optimizing the computation-to-communication ratio).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-efficient graph representation that leverages the separation of high and low out-degree vertices to reduce the total graph size to one third of a conventional edge list representation.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified and relies on a specific measured result ('one third'). While the approach (separating vertex degrees) is identifiable, the description does not explain the underlying mechanism of how this separation achieves memory efficiency (e.g., via different bit-widths or compression schemes).",
+      "quality": "medium",
+      "revised_idea": "A memory-efficient graph representation that leverages the separation of high and low out-degree vertices to reduce the total graph size."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__PanPO18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research explicitly addresses the hardware constraint of the ratio between computing power and communication bandwidth in GPU clusters, proposing a communication model and data representation to optimize performance on this specific architecture.",
+    "title": "Scalable Breadth-First Search on a GPU Cluster",
+    "conference": "IPPS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuechao Pan",
+        "display_name": "Yuechao Pan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Roger A. Pearce",
+        "display_name": "Roger A. Pearce",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:John D. Owens",
+        "display_name": "John D. Owens",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
