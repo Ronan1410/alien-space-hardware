@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A multiblock data compression mechanism that compresses multiple consecutive data blocks into a single 'zipped block' at both the last-level cache (LLC) and DRAM to exploit data locality spanning across multiple blocks.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach (multiblock compression) and its placement (LLC and DRAM) to achieve a specific goal (exploiting multi-block locality).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache tagging structure designed for indexing zipped blocks in the LLC that allows for direct indexing without incurring redirectional delays.",
+      "rationale": "This is a Technical Mechanism. It specifies a hardware structure (tagging mechanism) and the specific technical benefit it provides (direct indexing/elimination of redirectional delays).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synergistic coordination mechanism that manages and synchronizes the state of zipped blocks between the LLC and DRAM.",
+      "rationale": "This is a Technical Mechanism. However, it is underspecified; 'synergistic coordination mechanism' is a vague term that does not explain the actual method of synchronization or management.",
+      "quality": "medium",
+      "revised_idea": "A coordination mechanism to manage and synchronize the state of zipped blocks between the LLC and DRAM."
+    },
+    {
+      "idea": "A DRAM-level optimization for zipped blocks that implements 'silent writes,' allowing the system to bypass memory access for certain write operations when blocks are compressed.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific optimization ('silent writes') and explains the mechanism (bypassing memory access) and the condition (compressed blocks).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RaghavendraPM17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware mechanism (MBZip) for data compression within the last-level cache (LLC) and DRAM to improve effective memory capacity and reduce latency, directly involving computer architecture and memory technologies.",
+    "title": "MBZip: Multiblock Data Compression",
+    "conference": "TACO",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kanakagiri Raghavendra",
+        "display_name": "Kanakagiri Raghavendra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Biswabandan Panda",
+        "display_name": "Biswabandan Panda",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Madhu Mutyam",
+        "display_name": "Madhu Mutyam",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Exceptionization, a JIT compiler optimization that converts highly biased branches into implicit exception-throwing instructions, allowing the compiler to prune infrequent control flow paths and optimize the frequent path more aggressively.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the method (converting biased branches to implicit exceptions) and the specific goal (pruning infrequent paths for aggressive optimization), making it a reusable and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "De-exceptionization, a mechanism designed to handle cases where a pruned execution path is triggered more frequently than expected, allowing the runtime to adapt to changing branch behavior.",
+      "rationale": "This is a technical mechanism that complements the first idea. However, it is rated medium because it describes the objective (handling frequency changes and adapting) rather than the specific technical implementation of how the de-exceptionization is performed.",
+      "quality": "medium",
+      "revised_idea": "De-exceptionization, a runtime mechanism that restores pruned execution paths when previously biased branches shift in frequency, enabling the system to adapt to changing control-flow behavior."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YangKM17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on JIT compiler optimizations that manipulate branch control flow (branch pruning), which directly affects how software interacts with hardware-level branch prediction and execution pipelines.",
+    "title": "Exceptionization: A Java VM Optimization for Non-Java Languages",
+    "conference": "TACO",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Byung-Sun Yang",
+        "display_name": "Byung-Sun Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jae-Yun Kim",
+        "display_name": "Jae-Yun Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Soo-Mook Moon",
+        "display_name": "Soo-Mook Moon",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

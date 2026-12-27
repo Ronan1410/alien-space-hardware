@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes compiler-level optimizations specifically designed to navigate hardware-specific constraints, such as socket-level frequency scaling in multi-socket-multi-core (MSMC) architectures and the performance implications of frequency changes on mutual-exclusion primitives.",
+  "ideas": [
+    "A mixed compile-time and runtime methodology that employs static analysis to enable the efficient computation of task chunk workloads during runtime execution.",
+    "A dynamic frequency scaling mechanism for multi-socket systems that adjusts the frequency of an entire socket by periodically calculating the aggregate 'remaining' workload of all task chunks assigned to that socket's cores.",
+    "A thread-to-socket mapping strategy that groups threads into specific hardware sockets based on the remaining workload of their respective task chunks to mitigate energy wastage from load imbalance.",
+    "A modeling technique for frequency scaling that accounts for the performance impact on critical threads when executing tasks involving mutual-exclusion (atomic blocks)."
+  ]
+}

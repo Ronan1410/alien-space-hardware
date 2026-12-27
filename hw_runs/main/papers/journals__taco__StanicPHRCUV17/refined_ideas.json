@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "idea": "An integrated vector-scalar architecture that reuses existing scalar hardware to support vector instruction execution, minimizing the area and power overhead typically associated with dedicated vector units.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to reduce overhead. It is rated medium because while the objective and high-level approach (reuse of scalar hardware) are clear, the specific mechanism of how the hardware is reused (e.g., through time-multiplexing or functional unit sharing) is underspecified.",
+      "quality": "medium",
+      "revised_idea": "An integrated vector-scalar architecture that minimizes area and power overhead by reusing existing scalar hardware to execute vector instructions, avoiding the need for dedicated vector units."
+    },
+    {
+      "idea": "A block-based execution model that groups vector computational instructions together to facilitate coordinated execution.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific organization (block-based) for instruction execution. It is rated medium because 'coordinated execution' is a vague term that doesn't fully explain the technical benefit or the hardware implementation of the coordination.",
+      "quality": "medium",
+      "revised_idea": "A block-based execution model for vector processors that groups computational instructions into blocks to enable coordinated execution."
+    },
+    {
+      "idea": "Vector chaining logic optimized to work in coordination with the cache hierarchy through the use of vector memory instructions.",
+      "rationale": "This is a Technical Mechanism. It addresses the interaction between vector chaining and the cache. It is rated medium because it identifies the components involved (chaining logic, cache, memory instructions) but does not describe the actual logic or the specific nature of the optimization.",
+      "quality": "medium",
+      "revised_idea": "Vector chaining logic that integrates with the cache hierarchy via specialized vector memory instructions to optimize data movement and synchronization."
+    },
+    {
+      "idea": "A mechanism to reduce the number of read and write operations to the vector register file to improve energy and performance efficiency.",
+      "rationale": "This is a Weak contribution. It is a generic statement of a research objective or intended improvement. It does not describe the actual mechanism used to achieve the reduction in register file access.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for optimizing complex memory access patterns using memory shape instructions and unified indexed vector loads.",
+      "rationale": "This is a Strong Technical Mechanism. It specifies the exact tools used (memory shape instructions and unified indexed vector loads) to solve a particular problem (complex memory access patterns), making the contribution identifiable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__StanicPHRCUV17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes architectural innovations for processor design, specifically focusing on the integration of vector and scalar units, register file optimizations, and specialized memory access instructions within an ARM core.",
+    "title": "An Integrated Vector-Scalar Design on an In-Order ARM Core",
+    "conference": "TACO",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Milan Stanic",
+        "display_name": "Milan Stanic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oscar Palomar",
+        "display_name": "Oscar Palomar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Timothy Hayes 0001",
+        "display_name": "Timothy Hayes",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ivan Ratkovic",
+        "display_name": "Ivan Ratkovic",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Adrián Cristal",
+        "display_name": "Adrián Cristal",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Osman S. Unsal",
+        "display_name": "Osman S. Unsal",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mateo Valero",
+        "display_name": "Mateo Valero",
+        "position": 6
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

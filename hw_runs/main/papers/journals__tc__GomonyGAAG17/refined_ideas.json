@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "Globally Arbitrated Memory Tree (GAMT): A distributed memory interconnect architecture designed to scale with increasing core counts, addressing the scalability limitations of traditional centralized interconnects.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific architecture (GAMT), the description focuses more on the motivation (scalability) and the high-level goal rather than the specific structural or operational mechanism that enables this scaling. It is underspecified.",
+      "quality": "medium",
+      "revised_idea": "Globally Arbitrated Memory Tree (GAMT), a distributed memory interconnect architecture that employs a tree-based structure to mitigate the scalability limitations of centralized interconnects in high-core-count systems."
+    },
+    {
+      "idea": "Configurable multi-policy arbitration: An RTL-level implementation of a memory interconnect that can be configured with multiple distinct arbitration policies to accommodate diverse bandwidth and latency requirements.",
+      "rationale": "This is a Technical Mechanism, but it is largely redundant and less specific than the 'Per-core mixed arbitration' idea. 'Configurable' is a generic implementation detail rather than a distinct research contribution in this context.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Per-core mixed arbitration: A mechanism that allows individual cores to be assigned different arbitration policies, enabling the support of mixed-time-criticality applications on a shared memory interconnect.",
+      "rationale": "This is a Strong Technical Mechanism. It describes a specific architectural feature (per-core policy assignment) and identifies the precise problem it solves (mixed-time-criticality), making it a reusable and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Worst-case latency analysis for mixed arbitration: A methodological approach for performing worst-case timing analysis in systems that combine different arbitration strategies, specifically Time Division Multiplexing (TDM) and Fixed Bandwidth Slot Priority (FBSP).",
+      "rationale": "This is a Strong Analytical Contribution. It defines a specific methodological framework for timing analysis and names the exact arbitration strategies (TDM and FBSP) being analyzed, providing a clear and reusable technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__GomonyGAAG17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a new memory interconnect architecture (GAMT), an RTL-level implementation of arbitration mechanisms, and specific methodologies for analyzing hardware latency in multi-core embedded systems.",
+    "title": "A Globally Arbitrated Memory Tree for Mixed-Time-Criticality Systems",
+    "conference": "TC",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Manil Dev Gomony",
+        "display_name": "Manil Dev Gomony",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jamie Garside",
+        "display_name": "Jamie Garside",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Benny Akesson",
+        "display_name": "Benny Akesson",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Neil C. Audsley",
+        "display_name": "Neil C. Audsley",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kees Goossens",
+        "display_name": "Kees Goossens",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

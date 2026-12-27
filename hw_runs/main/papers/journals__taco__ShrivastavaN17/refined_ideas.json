@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed compile-time and runtime methodology that employs static analysis to enable the efficient computation of task chunk workloads during runtime execution.",
+      "rationale": "Technical Mechanism: Although it identifies a specific approach (static analysis) and a goal (workload computation), the description of how the compile-time and runtime components interact is underspecified, making it a medium-quality mechanism.",
+      "quality": "medium",
+      "revised_idea": "A workload estimation technique that combines compile-time static analysis with runtime execution data to compute task chunk workloads."
+    },
+    {
+      "idea": "A dynamic frequency scaling mechanism for multi-socket systems that adjusts the frequency of an entire socket by periodically calculating the aggregate 'remaining' workload of all task chunks assigned to that socket's cores.",
+      "rationale": "Technical Mechanism: It describes a concrete optimization mechanism (socket-level DFS) and identifies the specific control metric (aggregate remaining workload) used to drive it.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A thread-to-socket mapping strategy that groups threads into specific hardware sockets based on the remaining workload of their respective task chunks to mitigate energy wastage from load imbalance.",
+      "rationale": "Technical Mechanism: It describes a specific scheduling and placement algorithm (thread-to-socket mapping) driven by a specific workload metric to achieve a technical goal (mitigating energy wastage).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A modeling technique for frequency scaling that accounts for the performance impact on critical threads when executing tasks involving mutual-exclusion (atomic blocks).",
+      "rationale": "Analytical Contribution: It presents a specific analytical framework/model that incorporates a distinct hardware/software phenomenon (atomic block execution) into frequency scaling calculations.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ShrivastavaN17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes compiler-level optimizations specifically designed to navigate hardware-specific constraints, such as socket-level frequency scaling in multi-socket-multi-core (MSMC) architectures and the performance implications of frequency changes on mutual-exclusion primitives.",
+    "title": "Energy-Efficient Compilation of Irregular Task-Parallel Loops",
+    "conference": "TACO",
+    "venue_year": 2017,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Rahul Shrivastava",
+        "display_name": "Rahul Shrivastava",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:V. Krishna Nandivada",
+        "display_name": "V. Krishna Nandivada",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hardware mechanism (MBZip) for data compression within the last-level cache (LLC) and DRAM to improve effective memory capacity and reduce latency, directly involving computer architecture and memory technologies.",
+  "ideas": [
+    "A multiblock data compression mechanism that compresses multiple consecutive data blocks into a single 'zipped block' at both the last-level cache (LLC) and DRAM to exploit data locality spanning across multiple blocks.",
+    "A cache tagging structure designed for indexing zipped blocks in the LLC that allows for direct indexing without incurring redirectional delays.",
+    "A synergistic coordination mechanism that manages and synchronizes the state of zipped blocks between the LLC and DRAM.",
+    "A DRAM-level optimization for zipped blocks that implements 'silent writes,' allowing the system to bypass memory access for certain write operations when blocks are compressed."
+  ]
+}
