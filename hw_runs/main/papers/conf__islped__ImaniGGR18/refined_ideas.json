@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An approximate floating-point multiplication mechanism that reduces hardware complexity by replacing the standard mantissa multiplication with a simple addition of the input mantissas.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architectural approach to approximate multiplication (replacing multiplication with addition), which is a concrete hardware structure.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime accuracy-control mechanism for approximate multipliers that estimates the multiplication error rate by analyzing the first bit of the input mantissas and a configurable number (N) of the most significant bits of the approximate addition result.",
+      "rationale": "This is a technical mechanism (Type A) that provides a specific, identifiable algorithm for error estimation using specific bit-level inputs, making it a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A conditional re-execution strategy that uses a runtime error estimate to dynamically decide whether to accept an approximate multiplication result or trigger a high-precision exact multiplication to maintain a specific quality of service.",
+      "rationale": "This is a technical mechanism (Type A) describing a distinct control-flow strategy. While it relies on the error estimate from the previous idea, the decision-making logic and re-execution policy constitute a separate and identifiable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__ImaniGGR18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel approximate floating-point multiplier architecture and describes its integration into a GPU (AMD Southern Island) to improve energy efficiency.",
+    "title": "RMAC: Runtime Configurable Floating Point Multiplier for Approximate Computing",
+    "conference": "ISLPED",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ricardo Garcia 0003",
+        "display_name": "Ricardo Garcia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Saransh Gupta",
+        "display_name": "Saransh Gupta",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
