@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for mapping software-level thread parallelism to spatial hardware parallelism on an FPGA by synthesizing multi-threaded C code (utilizing Pthreads and a producer-consumer model with FIFO queues) through high-level synthesis (HLS).",
+      "rationale": "This is a Technical Mechanism. It describes a specific, reusable design methodology for translating a particular software concurrency model (Pthreads/Producer-Consumer) into a spatial hardware architecture using HLS, providing sufficient detail to be distinguishable from general HLS usage.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous architecture for CNN inference that partitions computational workloads between an FPGA accelerator, which handles convolution, pooling, and padding, and an embedded ARM processor for remaining tasks.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it describes a generic system configuration. Partitioning standard CNN layers between an FPGA and an ARM processor is a common practice in SoC-FPGA design and does not represent a novel or specific technical contribution without further detail on a unique partitioning algorithm or interface.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A zero-weight-skipping mechanism for convolution operations designed to improve hardware efficiency by bypassing computations that involve zero-valued weights.",
+      "rationale": "This is a Technical Mechanism. While it describes a genuine optimization technique, it is underspecified. It identifies the goal (bypassing zero weights) but does not explain the underlying mechanism (e.g., how zero-detection is handled or how the dataflow is managed to maintain synchronization).",
+      "quality": "medium",
+      "revised_idea": "A zero-weight-skipping hardware mechanism for convolution operations that improves efficiency by detecting zero-valued weights and bypassing the associated multiply-accumulate computations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__socc__KimGLBA17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design, synthesis, and architectural implementation of an FPGA-based hardware accelerator for CNN inference, including hardware-software partitioning and optimization mechanisms.",
+    "title": "FPGA-based CNN inference accelerator synthesized from multi-threaded C software",
+    "conference": "SOCC",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jin Hee Kim",
+        "display_name": "Jin Hee Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Brett Grady",
+        "display_name": "Brett Grady",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ruolong Lian",
+        "display_name": "Ruolong Lian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:John Brothers",
+        "display_name": "John Brothers",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jason Helge Anderson",
+        "display_name": "Jason Helge Anderson",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

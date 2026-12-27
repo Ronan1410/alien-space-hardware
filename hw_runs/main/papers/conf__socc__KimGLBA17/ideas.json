@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes the design, synthesis, and architectural implementation of an FPGA-based hardware accelerator for CNN inference, including hardware-software partitioning and optimization mechanisms.",
+  "ideas": [
+    "A methodology for mapping software-level thread parallelism to spatial hardware parallelism on an FPGA by synthesizing multi-threaded C code (utilizing Pthreads and a producer-consumer model with FIFO queues) through high-level synthesis (HLS).",
+    "A heterogeneous architecture for CNN inference that partitions computational workloads between an FPGA accelerator, which handles convolution, pooling, and padding, and an embedded ARM processor for remaining tasks.",
+    "A zero-weight-skipping mechanism for convolution operations designed to improve hardware efficiency by bypassing computations that involve zero-valued weights."
+  ]
+}
