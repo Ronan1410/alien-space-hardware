@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A Single-Operation-Multiple-Location (SOML) read operation that enables a single read command to perform several small intra-chip read operations to different locations simultaneously, increasing intra-chip parallelism to mitigate the loss of inter-chip parallelism in high-density SSDs.",
+      "rationale": "This is a Technical Mechanism (architecture/hardware operation). The central technical approach is clearly identified: a single command triggers multiple simultaneous intra-chip reads. It is specific, understandable, and distinct from a mere motivation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A read scheduling algorithm specifically designed to manage and optimize the execution of SOML read operations to maximize the utilization of simultaneous intra-chip memory accesses.",
+      "rationale": "This is a Technical Mechanism (algorithm), but it is underspecified. While it identifies the objective (maximizing utilization of simultaneous accesses) and the target (SOML), it does not describe the actual technical logic or approach of the algorithm (the 'how').",
+      "quality": "medium",
+      "revised_idea": "A read scheduling algorithm for SOML operations that maximizes the utilization of simultaneous intra-chip memory accesses."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LiuKJKD19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel read operation and scheduling mechanism for 3D NAND SSD memory architectures to improve intra-chip parallelism.",
+    "title": "SOML Read: Rethinking the Read Operation Granularity of 3D NAND SSDs",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chun-Yi Liu 0002",
+        "display_name": "Chun-Yi Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jagadish Kotra",
+        "display_name": "Jagadish Kotra",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Myoungsoo Jung",
+        "display_name": "Myoungsoo Jung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chita R. Das",
+        "display_name": "Chita R. Das",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

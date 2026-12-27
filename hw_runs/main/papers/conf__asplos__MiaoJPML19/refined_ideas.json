@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A data grouping mechanism for stream analytics that employs sequential access sorting algorithms within High Bandwidth Memory (HBM) to exploit HBM's performance strengths, replacing traditional random-access hashing which is better suited for standard DRAM.",
+      "rationale": "Technical Mechanism. The idea describes a specific algorithmic shift (sorting instead of hashing) tailored to a specific hardware characteristic (HBM sequential access), providing a concrete and reusable optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory management strategy for hybrid memory systems that stores Key Pointer Arrays (KPAs)—compact structures containing only keys and pointers to full records—exclusively in HBM to maximize bandwidth utilization while mitigating HBM's limited capacity.",
+      "rationale": "Technical Mechanism. It specifies a concrete data structure (KPA) and a clear placement policy (HBM exclusive) to solve a known hardware constraint (capacity vs bandwidth), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic resource management approach that optimizes the trade-off between the high bandwidth/limited capacity of HBM and the low bandwidth/high capacity of standard DRAM by dynamically allocating data structures and managing pipeline parallelism.",
+      "rationale": "Technical Mechanism (Attempted). This is a generic statement of a research objective. It describes 'what' is being optimized (the HBM/DRAM trade-off) but does not explain 'how' the dynamic allocation or pipeline management is actually implemented.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__MiaoJPML19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing data processing for hybrid memory architectures (HBM and DDR4), specifically addressing the bandwidth and capacity constraints inherent in 3D-stacked memory technologies.",
+    "title": "StreamBox-HBM: Stream Analytics on High Bandwidth Hybrid Memory",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hongyu Miao 0002",
+        "display_name": "Hongyu Miao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Myeongjae Jeon",
+        "display_name": "Myeongjae Jeon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gennady Pekhimenko",
+        "display_name": "Gennady Pekhimenko",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kathryn S. McKinley",
+        "display_name": "Kathryn S. McKinley",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Felix Xiaozhu Lin",
+        "display_name": "Felix Xiaozhu Lin",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

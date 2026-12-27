@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "A composable storage idiom for hardware accelerators that decouples data fill (write) and access (read) operations, providing a design-independent mechanism for data orchestration that replaces custom on-chip buffering.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural approach (decoupling write and read operations) and a clear structural contribution (a composable storage idiom) to solve the problem of custom on-chip buffering.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained synchronization mechanism for decoupled storage buffers that enables efficient coordination between data producers and consumers, reducing the overhead typical of DMA-managed double-buffered scratchpads.",
+      "rationale": "This is a strong technical mechanism. It describes a specific control-logic contribution (fine-grained synchronization) that addresses a concrete hardware problem (DMA overhead in double-buffered scratchpads).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A framework for the hierarchical composition of storage buffers, allowing complex data movement structures to be constructed from a fundamental, reusable storage idiom.",
+      "rationale": "This is a weak idea because it is redundant with the first idea. The first idea already defines the idiom as 'composable'; describing the framework for its hierarchical composition is a restatement of that inherent property rather than a distinct technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware multi-casting mechanism integrated into a storage idiom to enable the efficient distribution of data from a single buffer to multiple hardware consumers.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware functional structure (multi-casting mechanism) and its application within the proposed architecture (data distribution to multiple consumers).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__PellauerSCCHVKF19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes 'buffets,' a composable storage idiom implemented in RTL for hardware accelerators to handle on-chip buffering, synchronization, and data orchestration.",
+    "title": "Buffets: An Efficient and Composable Storage Idiom for Explicit Decoupled Data Orchestration",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Pellauer",
+        "display_name": "Michael Pellauer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sophia Shao",
+        "display_name": "Sophia Shao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jason Clemons",
+        "display_name": "Jason Clemons",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Neal Clayton Crago",
+        "display_name": "Neal Clayton Crago",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kartik Hegde",
+        "display_name": "Kartik Hegde",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rangharajan Venkatesan",
+        "display_name": "Rangharajan Venkatesan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Stephen W. Keckler",
+        "display_name": "Stephen W. Keckler",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Christopher W. Fletcher",
+        "display_name": "Christopher W. Fletcher",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
