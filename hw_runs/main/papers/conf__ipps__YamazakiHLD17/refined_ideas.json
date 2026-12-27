@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid Krylov subspace method variant that combines the reduction of global collective communication frequency (s-step approach) with the overlapping of communication and computation (pipelining approach) to mitigate both communication frequency and latency overhead.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete algorithmic variant (hybrid Krylov) and identifies the exact combination of techniques (s-step and pipelining) used to solve a specific hardware-related bottleneck (communication frequency and latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for achieving communication-computation overlap by utilizing nonblocking MPI collectives in conjunction with thread-parallel computational kernels.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it describes a generic high-performance computing pattern rather than a novel contribution. Furthermore, it serves as an implementation detail of the 'pipelining approach' already mentioned in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for achieving communication-computation overlap through the use of a shared-memory task scheduler to manage parallel execution.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a broad statement of an approach (task scheduling) without specific technical details on the scheduler's design. It is also redundant as an implementation detail of the pipelining approach described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__YamazakiHLD17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research optimizes parallel algorithms (Krylov subspace methods) for distributed multicore CPU architectures by focusing on reducing communication overhead and maximizing computation-communication overlap.",
+    "title": "Improving Performance of GMRES by Reducing Communication and Pipelining Global Collectives",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ichitaro Yamazaki",
+        "display_name": "Ichitaro Yamazaki",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mark Hoemmen",
+        "display_name": "Mark Hoemmen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Piotr Luszczek",
+        "display_name": "Piotr Luszczek",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
