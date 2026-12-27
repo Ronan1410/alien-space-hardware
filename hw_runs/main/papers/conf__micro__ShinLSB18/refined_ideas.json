@@ -1,0 +1,46 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism to coalesce pending page table walks by reusing unused Page Table Entries (PTEs) that are fetched within the same 64-byte cache line during a single page walk. This leverages the fact that neighboring virtual pages often have their address mappings stored in the same cache line to reduce redundant in-memory page table accesses.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific optimization technique (coalescing walks), the mechanism of action (reusing unused PTEs in a 64-byte cache line), and the underlying principle (spatial locality of address mappings). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ShinLSB18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural mechanisms for the GPU Page Table Walker (PTW) to optimize virtual-to-physical address translation and memory management.",
+    "title": "Neighborhood-Aware Address Translation for Irregular GPU Applications",
+    "conference": "MICRO",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seunghee Shin",
+        "display_name": "Seunghee Shin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael LeBeane",
+        "display_name": "Michael LeBeane",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yan Solihin",
+        "display_name": "Yan Solihin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arkaprava Basu",
+        "display_name": "Arkaprava Basu",
+        "position": 3
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

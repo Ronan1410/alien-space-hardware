@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "The use of permuted diagonal matrices to implement structured sparsity in Deep Neural Networks, providing a hardware-friendly weight representation that eliminates the indexing overhead of unstructured sparsity and the complex arithmetic (e.g., FFTs) required by circulant matrix structures.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific mathematical structure (permuted diagonal matrices) as a weight representation to solve a concrete hardware problem (indexing overhead and arithmetic complexity). It is specific, identifies the approach, and distinguishes itself from existing alternatives.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scalable, multi-processing element (PE) computing engine specifically targeted at the execution of fully connected (FC) layers utilizing permuted diagonal matrix structures.",
+      "rationale": "This is a Technical Mechanism. While it describes a hardware architecture, it is underspecified; it mentions the target (FC layers) and the structure (permuted diagonal), but it does not explain the specific architectural innovations (e.g., dataflow, interconnect, or PE internal logic) that make it scalable or specialized.",
+      "quality": "medium",
+      "revised_idea": "A scalable multi-processing element (PE) computing engine architecture optimized for the hardware execution of fully connected (FC) layers using permuted diagonal matrix structures."
+    },
+    {
+      "idea": "A mechanism for executing structured sparse DNN models that enables the full utilization of input sparsity to reduce computational requirements, addressing a limitation found in previous structured matrix-based approaches.",
+      "rationale": "This is a Weak idea. It is a generic statement of an objective or intended improvement. It mentions a goal (utilizing input sparsity) and a motivation (addressing limitations), but it fails to describe the actual mechanism or technical approach used to achieve this.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__DengLXPQ018",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware architecture (a multi-PE computing engine) implemented in 28nm CMOS technology specifically designed to accelerate DNNs using a custom structured sparse matrix format.",
+    "title": "PermDNN: Efficient Compressed DNN Architecture with Permuted Diagonal Matrices",
+    "conference": "MICRO",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chunhua Deng",
+        "display_name": "Chunhua Deng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Siyu Liao",
+        "display_name": "Siyu Liao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yi Xie 0001",
+        "display_name": "Yi Xie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Keshab K. Parhi",
+        "display_name": "Keshab K. Parhi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Bo Yuan 0001",
+        "display_name": "Bo Yuan",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A data remapping scheme for Multi-Level Cell (MLC) STT-RAM that exploits the asymmetry in access latency and energy between soft and hard bits to optimize memory management for convolutional neural network (CNN) training.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware target (MLC STT-RAM), a specific property being exploited (soft/hard bit asymmetry), and a clear application (CNN training). The approach is specific and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for energy-efficient memory access that leverages bit-level similarity within neural network training data to reduce energy consumption in MLC STT-RAM.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the target and the driver (bit-level similarity), it does not explain how the similarity is leveraged to reduce energy (e.g., via delta-encoding, write-skipping, or compression), making it slightly too generic for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A memory access mechanism for MLC STT-RAM that reduces energy consumption by exploiting bit-level similarity within neural network training data."
+    },
+    {
+      "idea": "A feature map encoding technique designed to compress contiguous sequences of zeros in feature maps to improve memory capacity utilization.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete encoding technique (compression of contiguous zeros) applied to a specific data structure (feature maps) for a clear objective (capacity utilization).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__ZhaoZ18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory technology (MLC STT-RAM), memory architectures, and specific data management mechanisms (remapping and encoding) to optimize hardware performance for CNN training workloads.",
+    "title": "Leveraging MLC STT-RAM for energy-efficient CNN training",
+    "conference": "MEMSYS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hengyu Zhao",
+        "display_name": "Hengyu Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jishen Zhao",
+        "display_name": "Jishen Zhao",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

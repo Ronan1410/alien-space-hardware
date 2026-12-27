@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes architectural mechanisms for the GPU Page Table Walker (PTW) to optimize virtual-to-physical address translation and memory management.",
+  "ideas": [
+    "A mechanism to coalesce pending page table walks by reusing unused Page Table Entries (PTEs) that are fetched within the same 64-byte cache line during a single page walk. This leverages the fact that neighboring virtual pages often have their address mappings stored in the same cache line to reduce redundant in-memory page table accesses."
+  ]
+}
