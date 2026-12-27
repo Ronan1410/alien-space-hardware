@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research develops a code generation framework and algorithmic representations for fast matrix multiplication (FMM) that explicitly optimize for hardware-level constraints, including memory movement, workspace overhead, and parallel execution efficiency on multi-core systems.",
+  "ideas": [
+    "A multi-level representation of Strassen-like fast matrix multiplication (FMM) algorithms using a triple of matrices [U, V, W] and Kronecker products to facilitate the automated generation of algorithms suitable for arbitrary matrix sizes and shapes.",
+    "A mechanism to reduce memory movement and eliminate extra workspace by incorporating the required matrix additions of FMM algorithms directly into the inherent packing and micro-kernel operations of a General Matrix Multiply (GEMM) implementation.",
+    "A parallelization strategy for FMM algorithms that adopts high-performance GEMM loop structures to enable efficient data parallelism, avoiding the overhead associated with task-parallelism implementations.",
+    "A performance model for general fast matrix multiplication algorithms designed to predict the execution performance of different FMM algorithmic variations."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical, memory-efficient algorithm for sparse matrix-sparse matrix multiplication (SPGEMM) designed for execution on many-core architectures.",
+      "rationale": "This is a technical mechanism (algorithm), but it is underspecified. It describes the properties of the algorithm (hierarchical, memory-efficient) but does not explain the underlying mechanism or specific approach used to achieve these properties.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical, memory-efficient algorithm for sparse matrix-sparse matrix multiplication (SPGEMM) designed for execution on many-core architectures."
+    },
+    {
+      "idea": "Thread-scalable data structures designed to enable performance portability of SPGEMM implementations across heterogeneous many-core platforms, specifically targeting GPUs and Intel Knights Landing processors.",
+      "rationale": "This is a technical mechanism (data structures), but it is underspecified. While it defines the target and the goal (scalability and portability), it does not describe the specific technical mechanism or design of the data structures.",
+      "quality": "medium",
+      "revised_idea": "Thread-scalable data structures designed to enable performance portability of SPGEMM implementations across heterogeneous many-core platforms, specifically targeting GPUs and Intel Knights Landing processors."
+    },
+    {
+      "idea": "A method for accelerating SPGEMM by reusing the sparsity structure of input matrices to reduce overhead in practical application scenarios.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific, identifiable technical approach (reusing the sparsity structure of input matrices) applied to a specific problem (reducing overhead in SPGEMM).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__DeveciTR17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the Sparse Matrix-Matrix Multiplication (SPGEMM) kernel for specific many-core hardware architectures (Intel KNL and NVIDIA GPUs), explicitly addressing hardware-related constraints such as memory efficiency, thread scalability, and performance portability.",
+    "title": "Performance-Portable Sparse Matrix-Matrix Multiplication for Many-Core Architectures",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mehmet Deveci",
+        "display_name": "Mehmet Deveci",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christian Trott",
+        "display_name": "Christian Trott",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sivasankaran Rajamanickam",
+        "display_name": "Sivasankaran Rajamanickam",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

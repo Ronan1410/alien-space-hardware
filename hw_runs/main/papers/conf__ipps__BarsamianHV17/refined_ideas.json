@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "The use of space-filling curves, specifically Morton curves, to order redundant cell-based data structures for electric fields and charge densities to enhance data locality and reduce L2 and L3 cache misses.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific algorithm (Morton curves) and applies it to a specific data structure (cell-based fields) to address a clear hardware performance bottleneck (L2/L3 cache misses).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data organization strategy utilizing a Structure of Arrays (SoA) for particle data combined with specific code formulations to enable automatic vectorization of charge accumulation and position update operations.",
+      "rationale": "This is a technical mechanism. While Structure of Arrays (SoA) is a common technique, combining it with specific formulations to enable automatic compiler vectorization for these particular operations is a reusable contribution. It is rated medium because the 'specific code formulations' are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A data organization strategy utilizing a Structure of Arrays (SoA) for particle data, combined with specific loop formulations designed to enable automatic compiler vectorization of charge accumulation and position update operations."
+    },
+    {
+      "idea": "A hybrid MPI/OpenMP parallelization approach for particle loops that utilizes distributed and shared memory paradigms without employing domain decomposition.",
+      "rationale": "This is a technical mechanism describing a specific parallelization strategy. It is rated medium because, while it specifies the paradigm (hybrid MPI/OpenMP) and a key constraint (no domain decomposition), it does not explain the underlying mechanism used to distribute the particle loops in the absence of domain decomposition.",
+      "quality": "medium",
+      "revised_idea": "A hybrid MPI/OpenMP parallelization approach for particle loops that integrates distributed and shared memory paradigms to manage data distribution without relying on domain decomposition."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BarsamianHV17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing data structures and code patterns to improve hardware performance, specifically targeting CPU cache locality (L2/L3 cache misses), SIMD automatic vectorization, and hybrid parallel execution on Intel Haswell architectures.",
+    "title": "Efficient Data Structures for a Hybrid Parallel and Vectorized Particle-in-Cell Code",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yann Barsamian",
+        "display_name": "Yann Barsamian",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sever A. Hirstoaga",
+        "display_name": "Sever A. Hirstoaga",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eric Violard",
+        "display_name": "Eric Violard",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

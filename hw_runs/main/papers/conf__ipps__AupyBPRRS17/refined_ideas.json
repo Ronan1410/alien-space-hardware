@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A co-scheduling approach that jointly optimizes the allocation of Last-Level Cache (LLC) partitions and processor resources (allowing for fractional processor assignment via multi-threading) to minimize the makespan of concurrent applications.",
+      "rationale": "This is a Technical Mechanism. It clearly identifies the specific resources being managed (LLC and processor resources), the optimization goal (minimize makespan), and a specific implementation detail (fractional assignment via multi-threading).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A selection mechanism to determine the optimal subset of applications to be assigned to a shared, partitioned Last-Level Cache versus those that should be restricted to using only their smaller private caches.",
+      "rationale": "This is a Technical Mechanism. It describes a specific decision-making process for application placement. It is rated medium because the specific metrics or logic used to determine the 'optimal subset' are not provided, though the purpose of the mechanism is clear.",
+      "quality": "medium",
+      "revised_idea": "A selection mechanism that determines whether an application should be assigned to a shared, partitioned Last-Level Cache or restricted to its private cache to optimize system-wide resource allocation."
+    },
+    {
+      "idea": "Heuristic algorithms for cache partitioning and processor allocation designed to manage general, non-perfectly parallel applications in multi-core environments.",
+      "rationale": "This is a Technical Mechanism, but it is a broad, redundant restatement of the more specific co-scheduling approach described in the first idea. It reads more like a general research objective than a specific contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__AupyBPRRS17",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves the management and partitioning of hardware resources, specifically the Last-Level Cache (LLC) and processor allocation in multi-core architectures, to optimize system performance.",
+    "title": "Co-Scheduling Algorithms for Cache-Partitioned Systems",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guillaume Pallez",
+        "display_name": "Guillaume Pallez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anne Benoit",
+        "display_name": "Anne Benoit",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Loïc Pottier",
+        "display_name": "Loïc Pottier",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Padma Raghavan",
+        "display_name": "Padma Raghavan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yves Robert",
+        "display_name": "Yves Robert",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Manu Shantharam",
+        "display_name": "Manu Shantharam",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

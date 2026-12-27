@@ -1,0 +1,46 @@
+{
+  "ratings": [
+    {
+      "idea": "A double-layer bottom-up approach for ensuring the reproducibility of blocked LU factorization on GPUs. This method leverages the hierarchical structure of linear algebra libraries by expressing computations through Level-3 BLAS routines and an unblocked variant built upon Level-1/2 BLAS kernels to mitigate floating-point rounding errors and cancellations.",
+      "rationale": "This is a Technical Mechanism. It describes a specific algorithmic approach to achieve numerical reproducibility on GPUs by structuring the computation according to the BLAS hierarchy (Level-3 and unblocked Level-1/2). The method is identifiable, specific, and explains the underlying mechanism for mitigating rounding errors.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__IakymchukQLG17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the numerical reproducibility and stability of linear algebra algorithms (LU factorization) specifically when executed on GPU architectures, focusing on the interaction between floating-point arithmetic, library hierarchies, and parallel hardware execution.",
+    "title": "Towards Reproducible Blocked LU Factorization",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Roman Iakymchuk",
+        "display_name": "Roman Iakymchuk",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Enrique S. Quintana-Ortí",
+        "display_name": "Enrique S. Quintana-Ortí",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Erwin Laure",
+        "display_name": "Erwin Laure",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Stef Graillat",
+        "display_name": "Stef Graillat",
+        "position": 3
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

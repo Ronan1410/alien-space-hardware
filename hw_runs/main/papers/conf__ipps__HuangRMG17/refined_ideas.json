@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-level representation of Strassen-like fast matrix multiplication (FMM) algorithms using a triple of matrices [U, V, W] and Kronecker products to facilitate the automated generation of algorithms suitable for arbitrary matrix sizes and shapes.",
+      "rationale": "This is a Technical Mechanism. It provides a specific mathematical representation ([U, V, W] and Kronecker products) used to achieve a concrete goal (automated generation for arbitrary sizes). The approach is identifiable and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to reduce memory movement and eliminate extra workspace by incorporating the required matrix additions of FMM algorithms directly into the inherent packing and micro-kernel operations of a General Matrix Multiply (GEMM) implementation.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete optimization technique (integrating additions into packing and micro-kernels) to solve a specific hardware/system problem (memory movement and workspace overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelization strategy for FMM algorithms that adopts high-performance GEMM loop structures to enable efficient data parallelism, avoiding the overhead associated with task-parallelism implementations.",
+      "rationale": "This is a Technical Mechanism. While it identifies the approach (using GEMM loop structures instead of task-parallelism), it is slightly underspecified regarding how the FMM's specific recursive structure is mapped to these loops. It is a genuine contribution but lacks the detail of the first two.",
+      "quality": "medium",
+      "revised_idea": "A parallelization strategy for FMM algorithms that leverages high-performance GEMM loop structures to enable data parallelism, thereby avoiding the synchronization and scheduling overhead associated with task-parallelism implementations."
+    },
+    {
+      "idea": "A performance model for general fast matrix multiplication algorithms designed to predict the execution performance of different FMM algorithmic variations.",
+      "rationale": "This is an Analytical Contribution, but it is presented as a generic objective. It does not describe the components, variables, or logic of the model, making it a broad statement of intent rather than a specific technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HuangRMG17",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research develops a code generation framework and algorithmic representations for fast matrix multiplication (FMM) that explicitly optimize for hardware-level constraints, including memory movement, workspace overhead, and parallel execution efficiency on multi-core systems.",
+    "title": "Generating Families of Practical Fast Matrix Multiplication Algorithms",
+    "conference": "IPPS",
+    "venue_year": 2017,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jianyu Huang",
+        "display_name": "Jianyu Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Leslie Rice",
+        "display_name": "Leslie Rice",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Devin Matthews",
+        "display_name": "Devin Matthews",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Robert A. van de Geijn",
+        "display_name": "Robert A. van de Geijn",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
