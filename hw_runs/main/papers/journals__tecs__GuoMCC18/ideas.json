@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on optimizing storage system software and data layout specifically to mitigate physical constraints (write amplification) of NAND flash memory hardware.",
+  "ideas": [
+    "Multi-level garbage collection technique designed to minimize data migration caused by partial page updates, specifically addressing the overhead of updating small-sized object metadata (onodes) stored within a single flash page.",
+    "B+ table tree data structure designed to manage object metadata, reducing the frequency of cascading updates triggered by object data modifications.",
+    "Semantics-Aware Flexible (SAF) data layout for organizing object metadata to minimize the scope and number of flash pages requiring re-writes during metadata updates.",
+    "Selective cache design configured to buffer metadata updates, thereby reducing the cumulative write operations associated with cascading object metadata changes.",
+    "Consistency mechanism for object-based NAND flash devices that enables power failure handling to ensure system integrity during metadata update cycles."
+  ]
+}

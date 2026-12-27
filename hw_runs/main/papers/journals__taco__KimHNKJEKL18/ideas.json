@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes specific architectural modifications to GPU memory management and thread scheduling policies to address data locality and latency issues in multi-GPU systems.",
+  "ideas": [
+    "A data-localization mechanism that identifies exclusively accessed memory blocks and restricts them to a single GPU using coarse-grained page interleaving to minimize cross-GPU traffic.",
+    "An affinity-based thread block scheduling policy designed to co-locate compute tasks with their specific exclusively accessed data residing on the same GPU.",
+    "A dual-addressing mode for GPU memory that utilizes lightweight modifications to virtual-to-physical page mappings to allow selective control over whether data structures use fine-grained or coarse-grained memory interleaving."
+  ]
+}

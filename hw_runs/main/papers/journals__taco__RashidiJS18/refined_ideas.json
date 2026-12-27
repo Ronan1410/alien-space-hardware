@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A latency-reduction mechanism for MLC PCM that re-purposes redundant storage (originally allocated for stuck-at fault correction) to enable a 'relaxed' write/read scheme for intermediate resistance levels.",
+      "rationale": "This describes a specific technical mechanism (A) with a clear architectural intent. It defines the resource being repurposed (fault correction storage) and the outcome (relaxed read/write schemes). It is a distinct, actionable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory architecture modification that simplifies 2-bit MLC PCM into a 'Tri-Level' memory by consolidating intermediate resistance levels to reduce write latency, while utilizing extra storage bits to store metadata for retrieving the original data values.",
+      "rationale": "This idea is redundant with the first idea. Both describe repurposing redundant storage/bits to simplify MLC resistance levels to improve latency. Since the first idea is more concisely focused on the mechanism of 'relaxed' schemes, this version is marked as redundant and weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural integration of a Tri-Level PCM cell with the M-Metric read scheme that adjusts read latency parameters to maintain data integrity and performance despite the reduced resistance range.",
+      "rationale": "This is a medium-rated contribution (A). It specifies the integration of an M-Metric read scheme with the proposed memory architecture. It is slightly underspecified regarding how the M-Metric parameters are derived, but it represents a distinct architectural adjustment to manage the trade-off inherent in the reduced resistance range.",
+      "quality": "medium",
+      "revised_idea": "An architectural integration of a Tri-Level PCM cell with the M-Metric read scheme, which dynamically adjusts read latency parameters to compensate for reduced resistance margins while maintaining data integrity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RashidiJS18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural modification for multi-level cell (MLC) Phase Change Memory (PCM) to improve latency and manage fault tolerance.",
+    "title": "Improving MLC PCM Performance through Relaxed Write and Read for Intermediate Resistance Levels",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Saeed Rashidi",
+        "display_name": "Saeed Rashidi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Majid Jalili 0001",
+        "display_name": "Majid Jalili",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hamid Sarbazi-Azad",
+        "display_name": "Hamid Sarbazi-Azad",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

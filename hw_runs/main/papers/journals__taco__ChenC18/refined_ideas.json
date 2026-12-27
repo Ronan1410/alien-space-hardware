@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained multithreading mechanism for ARM-based multi-core systems that utilizes L1 data cache to store kernel thread contexts, facilitating per-cycle thread switching.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific hardware modification (using L1 cache for context storage) to solve a concrete architectural challenge (latency of thread switching). It is sufficiently specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The Inner Conditional Statement First (ICS-First) mechanism, which modifies thread execution flow to trigger early re-convergence in divergence-intensive kernels.",
+      "rationale": "This is a technical mechanism (Category A). It defines a specific scheduling/flow control policy (ICS-First) to address control flow divergence. It is clear, actionable, and conceptually distinct from the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid execution strategy that integrates SIMT execution model requirements with explicit SIMD vectorization to leverage existing SIMD hardware extensions within multi-core processor cores.",
+      "rationale": "This is a technical mechanism (Category A). It proposes a high-level architectural strategy. While technically sound, it is somewhat broad and underspecified regarding the actual integration logic (how the SIMT-to-SIMD mapping is handled at the hardware level), making it a candidate for refinement.",
+      "quality": "medium",
+      "revised_idea": "A hybrid execution strategy that maps SIMT-based kernel operations to explicit SIMD hardware extensions within multi-core cores by translating thread-level divergence requirements into vector-lane masking or predication."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenC18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents architectural modifications to multi-core processors, including specific cache-based context management and execution control mechanisms, to enable a SIMT execution model.",
+    "title": "Enabling SIMT Execution Model on Homogeneous Multi-Core System",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kuan-Chung Chen",
+        "display_name": "Kuan-Chung Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chung-Ho Chen",
+        "display_name": "Chung-Ho Chen",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

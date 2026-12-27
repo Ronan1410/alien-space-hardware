@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A composable pipe model for embedded systems that defines a structured pipeline for sensor data processing and actuation to manage end-to-end data flow.",
+      "rationale": "This describes a technical mechanism (a structural model for data flow). However, it is underspecified regarding the actual 'composable' properties or the mechanics of the pipe. It is categorized as medium because it identifies a structural design method but lacks the implementation detail required to be strong.",
+      "quality": "medium",
+      "revised_idea": "A composable pipe model for embedded systems that defines structured, modular pipeline abstractions for sensor-to-actuator data flow to enforce consistent processing ordering and connectivity."
+    },
+    {
+      "idea": "A mathematical framework for real-time systems that computes task periods and resource budgets to ensure specific end-to-end timing semantics, specifically 'freshness' (data timeliness) and 'reaction time' (latency between sensor input and physical actuation).",
+      "rationale": "This is a strong analytical contribution. It provides a specific theoretical framework (a formal method) that maps high-level timing constraints (freshness, reaction time) to concrete system parameters (periods, budgets). It is well-defined and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A schedulability analysis methodology that integrates end-to-end latency requirements with task-level constraints to verify that cyber-physical control loops meet the strict timing bounds required for physical hardware stability.",
+      "rationale": "This overlaps significantly with the previous idea regarding the mathematical framework for real-time systems. While it presents itself as a verification methodology, in the context of the provided list, it describes the same analytical outcome as the 'mathematical framework.' It is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ChengWE18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on real-time scheduling and latency analysis for embedded systems controlling physical hardware (drones), establishing a direct connection between software scheduling policies and the physical timing constraints of hardware actuators.",
+    "title": "End-to-End Analysis and Design of a Drone Flight Controller",
+    "conference": "TCAD",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhuoqun Cheng",
+        "display_name": "Zhuoqun Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Richard West",
+        "display_name": "Richard West",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Craig Einstein",
+        "display_name": "Craig Einstein",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

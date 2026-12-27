@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A combined spatial and temporal blocking design technique for High-Level Synthesis (HLS) that enables efficient high-order stencil computations on FPGAs by managing on-chip memory requirements and compute intensity.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural optimization (the combination of spatial and temporal blocking) applied to a specific domain (high-order stencils) using a specific toolset (HLS). It clearly identifies the mechanism and the technical constraints it addresses.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parameterized OpenCL-based design framework for FPGAs that treats the stencil radius as a configurable performance knob, allowing for architecture-level optimization across varying stencil orders.",
+      "rationale": "This is a Technical Mechanism. While it describes a reusable framework, the mechanism for how the 'configurable performance knob' translates to architectural optimization is underspecified, making it lean toward a description of a tool rather than a unique algorithm or structure.",
+      "quality": "medium",
+      "revised_idea": "A parameterized OpenCL-based design framework for FPGAs that uses stencil radius as a configurable architectural parameter to automate hardware resource allocation and performance tuning across varying stencil orders."
+    },
+    {
+      "idea": "A performance modeling methodology for FPGAs that extends the accuracy of first-order stencil prediction models to high-order stencil computations, facilitating predictable hardware resource and performance scaling.",
+      "rationale": "This is an Analytical Contribution. It proposes a reusable modeling methodology. However, it is rated medium because it does not specify the mathematical or structural nature of the extension used to improve the accuracy over first-order models.",
+      "quality": "medium",
+      "revised_idea": "A performance modeling methodology for FPGAs that extends analytical first-order stencil models by incorporating parameters specific to high-order computations to predict resource usage and performance scaling."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ZohouriPM18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on High-Level Synthesis (HLS) design techniques for FPGA architectures to optimize stencil computations, explicitly addressing hardware resource utilization, memory management, and power efficiency on specific FPGA hardware.",
+    "title": "High-Performance High-Order Stencil Computation on FPGAs Using OpenCL",
+    "conference": "IPPS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hamid Reza Zohouri",
+        "display_name": "Hamid Reza Zohouri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Artur Podobas",
+        "display_name": "Artur Podobas",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Satoshi Matsuoka",
+        "display_name": "Satoshi Matsuoka",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

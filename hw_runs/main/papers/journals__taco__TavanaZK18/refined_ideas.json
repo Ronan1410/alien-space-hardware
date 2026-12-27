@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Block-level cooperation for memory endurance: A technique that mitigates premature page retirement in resistive memory by allowing healthy data blocks to support failed blocks, thereby extending the usable lifetime of the physical page.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific architectural optimization technique for NVM endurance. It is well-defined, actionable, and conceptually distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Metadata sharing for error correction: A mechanism integrated with Error Correction Pointers (ECP) where a data block shares its unused metadata capacity with another block that has exceeded its own fault recovery threshold.",
+      "rationale": "Category A (Technical Mechanism). This is a specific, reusable mechanism for leveraging intra-page metadata redundancy. It adds concrete architectural detail to the concept of fault tolerance.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Data layout reorganization for fault recovery: A technique integrated with the Aegis error recovery scheme that reconfigures the physical mapping of data blocks, allowing blocks with low fault counts to assist and restore the functionality of failed blocks within the same page.",
+      "rationale": "Category A (Technical Mechanism). While technically a mechanism, this overlaps significantly with the 'Block-level cooperation' idea. In the context of the set, it is essentially a specific implementation or synonym for the first idea, making it redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__TavanaZK18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents techniques for endurance management in Resistive Random Access Memory (RRAM) by modifying error correction mechanisms and data layout, which is a direct contribution to memory architecture and hardware reliability.",
+    "title": "Block Cooperation: Advancing Lifetime of Resistive Memories by Increasing Utilization of Error Correcting Codes",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammad Khavari Tavana",
+        "display_name": "Mohammad Khavari Tavana",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amir Kavyan Ziabari",
+        "display_name": "Amir Kavyan Ziabari",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David R. Kaeli",
+        "display_name": "David R. Kaeli",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

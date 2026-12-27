@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Unbiased rounding architectures for HUB (Half-Unit-Biased) floating-point addition that eliminate bias by either partially or totally adjusting the rounding logic of the sum results.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific architectural problem (bias in HUB floating-point addition) and a concrete strategy (adjusting rounding logic) to solve it. It is actionable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integrated arithmetic circuit designs for HUB floating-point Fused Multiply-Add (FMA) units that incorporate unbiased rounding, adapting the bias-prevention benefits of the HUB format to standard IEEE-compliant rounding requirements.",
+      "rationale": "This describes a technical mechanism (Category A), but it is a natural extension of the primary mechanism described in the first idea. Given that it applies the same logic to a more complex arithmetic operator (FMA), it overlaps significantly with the first idea. Following the redundancy constraint, it is rated medium as it provides a specific application scope (FMA) but is technically derivative.",
+      "quality": "medium",
+      "revised_idea": "Integrated arithmetic circuit designs for HUB floating-point Fused Multiply-Add (FMA) units that incorporate unbiased rounding by adapting the logic defined for addition to handle the FMA's intermediate product accumulation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__Villalba-Moreno18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific architectural designs for floating-point arithmetic units (addition and FMA) to implement unbiased rounding in the Half-Unit-Biased (HUB) number format.",
+    "title": "Unbiased Rounding for HUB Floating-Point Addition",
+    "conference": "TC",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Julio Villalba",
+        "display_name": "Julio Villalba",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Javier Hormigo",
+        "display_name": "Javier Hormigo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sonia Gonzalez-Navarro",
+        "display_name": "Sonia Gonzalez-Navarro",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

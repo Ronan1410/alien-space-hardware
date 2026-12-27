@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Runtime-orchestrated global dead-block management: A cache management scheme that integrates task-parallelism awareness (start/finish times and data production/consumption regions) into the cache eviction logic to identify and evict dead blocks across multiple cache levels simultaneously.",
+      "rationale": "This is a technical mechanism (Type A) that proposes a specific, actionable logic for cache management by leveraging task-parallelism metadata. It is sufficiently specific to be understood as a distinct architectural approach for cache hierarchy optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cross-level cache controller extension: A modified cache controller architecture for both private and shared cache levels that utilizes static task-scheduling information to trigger proactive evictions of memory blocks identified as dead at specific levels of the cache hierarchy.",
+      "rationale": "This is redundant with the first idea. Both describe the same underlying mechanism: using task-aware scheduling/metadata to perform global or cross-level dead-block eviction. Since the first idea defines the management scheme and the second focuses on the controller implementation, the first is more descriptive of the core contribution, making this one redundant and weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ManivannanPPS18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces architectural modifications to cache controllers and cache hierarchy management mechanisms, directly impacting processor architecture and memory system design.",
+    "title": "Global Dead-Block Management for Task-Parallel Programs",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Madhavan Manivannan",
+        "display_name": "Madhavan Manivannan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miquel Pericàs",
+        "display_name": "Miquel Pericàs",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vassilis Papaefstathiou",
+        "display_name": "Vassilis Papaefstathiou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Per Stenström",
+        "display_name": "Per Stenström",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

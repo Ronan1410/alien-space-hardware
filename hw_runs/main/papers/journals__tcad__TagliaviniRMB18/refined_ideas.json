@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid memory system architecture that partitions data based on error tolerance, storing most significant bits in reliable standard cell memory (SCM) and least significant bits in voltage-scaled, error-prone 6T-SRAM to reduce power consumption.",
+      "rationale": "This is a technical mechanism (Category A). It describes a clear, actionable architectural strategy for memory hierarchy design that is both specific and modular. It provides enough detail to be a reusable concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based voltage scaling scheme for 6T-SRAM that organizes memory banks into multiple independent voltage domains, enabling fine-grained, software-controlled power switching.",
+      "rationale": "This is a technical mechanism (Category A). While it is technically sound, it is a common implementation detail for power management. It is distinct from the first idea because it focuses on the power delivery infrastructure rather than the bit-significance mapping policy.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained power management scheme for 6T-SRAM arrays that partitions memory banks into multiple, independently controllable voltage domains to enable software-driven, per-bank voltage scaling."
+    },
+    {
+      "idea": "A software-hardware interface comprising language constructs and compiler support that allows developers to identify error-tolerant data and code regions, facilitating automated placement of variables into specific memory types based on their significance.",
+      "rationale": "This is a technical mechanism (Category A). It bridges the gap between software semantics and the architectural mechanism defined in the first idea. It is distinct from the first point as it focuses on the programming model/compilation flow rather than the physical architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__TagliaviniRMB18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hybrid memory architecture involving physical hardware components (SCM and 6T-SRAM) and hardware-level control policies for voltage scaling.",
+    "title": "Synergistic HW/SW Approximation Techniques for Ultralow-Power Parallel Computing",
+    "conference": "TCAD",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Giuseppe Tagliavini",
+        "display_name": "Giuseppe Tagliavini",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Davide Rossi 0001",
+        "display_name": "Davide Rossi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrea Marongiu",
+        "display_name": "Andrea Marongiu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

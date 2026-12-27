@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A conversion methodology for heartbeat classification that transforms standard CNN operations (multiply-accumulate, pooling, and softmax) into spiking neural network (SNN) equivalents to reduce computational resource usage.",
+      "rationale": "This represents a technical mechanism (Category A). It describes a specific approach to model conversion. While the domain is heartbeat classification, the transformation methodology is a reusable architectural design method for SNN implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A neural network optimization technique leveraging inherent activation sparsity in SNNs, where neuron and synapse activity decreases as a function of network depth compared to conventional CNNs, enabling power-accuracy trade-offs for embedded hardware.",
+      "rationale": "This idea is rated medium (Category C/A). It describes an empirical relationship (sparsity as a function of depth) and suggests it as an optimization technique. It lacks a concrete description of the 'optimization technique' itself—it describes the observation of sparsity rather than a specific hardware/algorithmic mechanism to exploit it. It is closely related to the first idea regarding SNN advantages but distinct enough to warrant a separate evaluation.",
+      "quality": "medium",
+      "revised_idea": "An optimization strategy for SNNs that exploits the spatial-depth sparsity gradient, where activation frequency decreases across network layers, to implement layer-wise power gating or variable precision compute for embedded hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jolpe__BalajiCDPSC18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing neural network implementation for power-constrained wearable hardware by converting standard CNN operations into energy-efficient spiking equivalents.",
+    "title": "Power-Accuracy Trade-Offs for Heartbeat Classification on Neural Networks Hardware",
+    "conference": "JOLPE",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Adarsha Balaji",
+        "display_name": "Adarsha Balaji",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Federico Corradi",
+        "display_name": "Federico Corradi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Anup Das 0001",
+        "display_name": "Anup Das",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sandeep Pande",
+        "display_name": "Sandeep Pande",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Siebren Schaafsma",
+        "display_name": "Siebren Schaafsma",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Francky Catthoor",
+        "display_name": "Francky Catthoor",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

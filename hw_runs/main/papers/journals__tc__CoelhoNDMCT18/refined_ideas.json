@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An algebraic integer-based computational method for 2D 8×8 DCT that ensures error-free arithmetic across both row-wise and column-wise 1D DCT stages, delaying error-prone operations until the final reconstruction step.",
+      "rationale": "This describes a specific mathematical approach (B: Analytical Contribution) to signal processing hardware. It identifies a clear technical strategy—using algebraic integers to avoid rounding errors during intermediate stages—which is a distinct, reusable methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-efficient final reconstruction step (FRS) for 2D DCT utilizing either expansion factor or dyadic approximation techniques to manage the transition from algebraic integer representations to standard output formats.",
+      "rationale": "This describes a specific technical mechanism (A: Technical Mechanism) that complements the first idea. It identifies concrete techniques (expansion factor/dyadic approximation) to bridge the gap between theoretical representation and standard outputs.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-throughput digital architecture for the proposed 2D DCT algorithm, optimized for FPGA and CMOS implementation, providing a mechanism for real-time error-free image processing.",
+      "rationale": "This is rated as weak. It describes an implementation objective (high throughput, real-time processing) rather than a specific architectural innovation. It essentially restates the application of the previous two ideas without providing unique structural details or design methodologies.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__CoelhoNDMCT18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific digital architecture for 2D DCT computation, including FPGA implementation, synthesis using 180 nm CMOS standard cells, and analysis of power and timing metrics.",
+    "title": "Computation of 2D 8×8 DCT Based on the Loeffler Factorization Using Algebraic Integer Encoding",
+    "conference": "TC",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Diego F. G. Coelho",
+        "display_name": "Diego F. G. Coelho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sushmabhargavi Nimmalapalli",
+        "display_name": "Sushmabhargavi Nimmalapalli",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vassil S. Dimitrov",
+        "display_name": "Vassil S. Dimitrov",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arjuna Madanayake",
+        "display_name": "Arjuna Madanayake",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Renato J. Cintra",
+        "display_name": "Renato J. Cintra",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Arnaud Tisserand",
+        "display_name": "Arnaud Tisserand",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

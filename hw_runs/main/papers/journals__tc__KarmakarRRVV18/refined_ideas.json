@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A constant-time implementation of the Knuth-Yao random walk algorithm for discrete Gaussian sampling, which eliminates timing-based leakage by representing the mapping of input random bits to output sample bits as a fixed Boolean expression.",
+      "rationale": "This is a strong contribution (Category A: Technical Mechanism). It clearly defines a specific algorithmic transformation (representing the Knuth-Yao tree traversal as a fixed Boolean expression) to solve a concrete hardware security problem (timing side-channel leakage).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of bit-slicing to the Knuth-Yao random walk to enable batch processing of multiple Gaussian samples, thereby increasing throughput on standard processor architectures.",
+      "rationale": "This is a medium contribution (Category A: Technical Mechanism). It identifies a specific optimization (bit-slicing) for a specific algorithm. It is highly reusable and technically sound, though slightly less specific regarding the underlying data structure manipulation compared to the first idea.",
+      "quality": "medium",
+      "revised_idea": "The application of bit-slicing to the Knuth-Yao random walk tree traversal to enable SIMD-based batch processing of multiple Gaussian samples, increasing throughput by parallelizing bit-level operations across samples on standard processors."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__KarmakarRRVV18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing cryptographic algorithm execution (discrete Gaussian sampling) for standard processor architectures (Intel i7) to mitigate timing-based side-channel attacks through constant-time implementation techniques.",
+    "title": "Constant-Time Discrete Gaussian Sampling",
+    "conference": "TC",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Angshuman Karmakar",
+        "display_name": "Angshuman Karmakar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sujoy Sinha Roy",
+        "display_name": "Sujoy Sinha Roy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Oscar Reparaz",
+        "display_name": "Oscar Reparaz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Frederik Vercauteren",
+        "display_name": "Frederik Vercauteren",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ingrid Verbauwhede",
+        "display_name": "Ingrid Verbauwhede",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

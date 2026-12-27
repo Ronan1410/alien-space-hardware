@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A compilation methodology that translates OpenMP offloading directives into distributed Spark runtime calls, enabling computer clusters to be addressed as hardware accelerator devices.",
+      "rationale": "This describes a concrete technical mechanism (a compiler/runtime mapping) that provides a novel way to leverage existing programming abstractions (OpenMP) for distributed systems. It is specific and describes a clear technical transformation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication management integration layer that abstracts cluster nodes into the OpenMP accelerator model, allowing for execution offloading from either a local machine or a cluster head-node without requiring hybrid programming models (e.g., MPI/OpenMP).",
+      "rationale": "This is redundant with the first idea. The first idea covers the compilation/translation mechanism; this idea describes the management layer necessary to support that same abstraction. Since the first idea captures the core technical method, this is marked as weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YviquelCA18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a methodology for abstracting a cluster of computers as an accelerator device within the OpenMP programming model, specifically focusing on the mapping of compiler directives to distributed execution runtimes.",
+    "title": "Cluster Programming using the OpenMP Accelerator Model",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hervé Yviquel",
+        "display_name": "Hervé Yviquel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lauro Cruz",
+        "display_name": "Lauro Cruz",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guido Araujo",
+        "display_name": "Guido Araujo",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

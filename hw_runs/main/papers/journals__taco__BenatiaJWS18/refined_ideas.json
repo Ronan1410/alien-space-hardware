@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A cost-sensitive classification system based on Weighted Support Vector Machines (WSVMs) that automatically selects the optimal sparse matrix format for SpMV execution on a per-matrix basis.",
+      "rationale": "This describes a technical mechanism (a classification-based auto-tuner). It is a concrete, reusable approach for solving the format-selection problem in sparse linear algebra.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A meta-format framework (BestSF) that abstracts sparse format selection to optimize GPU hardware throughput (GFLOPS) and energy efficiency (MFLOPS/W) by matching matrix structure to specific GPU kernel implementations.",
+      "rationale": "This idea describes the same core mechanism as the first (selecting sparse formats to optimize execution) but packages it as a framework. It is redundant with the first idea. While the first idea focuses on the SVM mechanism, this one focuses on the goal/framework, making them overlapping representations of the same contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BenatiaJWS18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing Sparse Matrix-Vector Multiplication (SpMV) kernels on GPU hardware, addressing the hardware-specific challenge of selecting the optimal data format to improve performance and energy efficiency on parallel architectures.",
+    "title": "BestSF: A Sparse Meta-Format for Optimizing SpMV on GPU",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Akrem Benatia",
+        "display_name": "Akrem Benatia",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weixing Ji",
+        "display_name": "Weixing Ji",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yizhuo Wang 0001",
+        "display_name": "Yizhuo Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Feng Shi 0009",
+        "display_name": "Feng Shi",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based Flash Translation Layer (FTL) design that computes Error Correcting Codes (ECC) and redundancy bytes concurrently with data transfer to the memory die cache, eliminating computation-induced latency.",
+      "rationale": "This describes a clear technical mechanism (parallelization of ECC computation with data transfer). It is a concrete architectural optimization that is reusable across different storage controller designs.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An FPGA-based RAID 6 storage architecture utilizing an interleaved 8-NAND flash chip configuration to provide fault tolerance against the simultaneous failure of two memory chips while maintaining high-speed data throughput for real-time sensing.",
+      "rationale": "This is a medium-rated contribution. While it describes a technical mechanism (interleaved RAID 6 architecture), the claim of 'maintaining high-speed throughput' is an outcome rather than the mechanism itself. It is specific enough to be considered a viable architectural proposal, though it lacks the lower-level implementation details of the first idea.",
+      "quality": "medium",
+      "revised_idea": "An FPGA-based RAID 6 storage architecture utilizing an interleaved 8-NAND flash chip configuration to provide double-fault tolerance against simultaneous memory chip failure."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__Rodriguez-Olivares18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific FPGA-based architecture for a NAND flash storage system, including hardware-level implementation of a RAID 6 controller and custom Flash Translation Layer (FTL) design for high-throughput data acquisition.",
+    "title": "FPGA-Based Data Storage System on NAND Flash Memory in RAID 6 Architecture for In-Line Pipeline Inspection Gauges",
+    "conference": "TC",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Noé Amir Rodríguez-Olivares",
+        "display_name": "Noé Amir Rodríguez-Olivares",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:A. Gomez-Hernandez",
+        "display_name": "A. Gomez-Hernandez",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luciano Nava-Balanzar",
+        "display_name": "Luciano Nava-Balanzar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hugo Jiménez-Hernández",
+        "display_name": "Hugo Jiménez-Hernández",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jorge Alberto Soto-Cajiga",
+        "display_name": "Jorge Alberto Soto-Cajiga",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Flexible Mixed-Criticality (FMC) model: A scheduling framework that relaxes traditional mixed-criticality constraints by allowing only the individual task currently undergoing an overrun to exhibit high-criticality behavior, while maintaining other high-criticality tasks in their original mode.",
+      "rationale": "This describes a novel scheduling framework (Type A). It is a distinct, reusable mechanism that shifts the standard mode-change paradigm in mixed-criticality systems to a task-local granularity. It is specific, well-defined, and acts as the foundational technical mechanism for the paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Graceful service degradation mechanism: A method for adjusting the execution budgets of low-criticality tasks in response to detected overruns of high-criticality tasks, enabling a balanced trade-off between task safety and system utilization.",
+      "rationale": "This describes a control mechanism (Type A) that complements the FMC model. While the definition is somewhat high-level, it provides a clear technical intent—dynamic budget adjustment based on criticality state—which is a reusable design principle in real-time systems.",
+      "quality": "medium",
+      "revised_idea": "A task-budget scaling mechanism for mixed-criticality systems that dynamically adjusts execution budgets of low-criticality tasks in response to specific high-criticality task overruns to maintain system schedulability during fault events."
+    },
+    {
+      "idea": "Utilization-based schedulability analysis for EDF-VD: A formal test condition for the Earliest Deadline First with Virtual Deadlines (EDF-VD) scheduling algorithm that accounts for the FMC model and serves as a run-time criterion for dynamic service level tuning with minimal computational overhead.",
+      "rationale": "This represents an analytical contribution (Type B). It links the proposed scheduling framework (FMC) to a mathematical schedulability test. It is a necessary component for validating the FMC model and provides a formal, reusable criterion for real-time systems analysis.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ChenGLHHSY18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on task scheduling and resource management models for real-time systems, which directly impacts the hardware execution behavior, resource allocation, and timing predictability of embedded systems.",
+    "title": "Utilization-Based Scheduling of Flexible Mixed-Criticality Real-Time Tasks",
+    "conference": "TC",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Gang Chen 0023",
+        "display_name": "Gang Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nan Guan",
+        "display_name": "Nan Guan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Di Liu 0002",
+        "display_name": "Di Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qingqiang He",
+        "display_name": "Qingqiang He",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kai Huang 0001",
+        "display_name": "Kai Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Todor P. Stefanov",
+        "display_name": "Todor P. Stefanov",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wang Yi 0001",
+        "display_name": "Wang Yi",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

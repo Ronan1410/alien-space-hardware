@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Block multicoloring for parallelization: A decomposition technique used to parallelize the HPCG benchmark, enabling concurrent execution by ensuring data independence across memory-intensive operations.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined parallel decomposition technique. It describes a specific approach to resolving data dependencies that is reusable across different memory-bound workloads.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Requirement-based data mapping: A memory management strategy that aligns data placement with the specific architectural characteristics of the Sunway TaihuLight to enhance effective memory bandwidth utilization.",
+      "rationale": "Category A (Technical Mechanism). This is a methodology for memory optimization. It is rated medium because 'requirement-based' is vague; it lacks the specifics of the underlying mechanism (e.g., how requirements are extracted or how the mapping is enforced) required for a truly strong, standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "Requirement-based data mapping: A memory management strategy that aligns data placement with architectural characteristics of the Sunway TaihuLight architecture to optimize memory bandwidth, utilizing application-specific memory access requirements to direct data tiling and placement."
+    },
+    {
+      "idea": "Customized gather collective communication: A specialized data movement mechanism designed to reduce communication overhead during collective operations, improving performance in memory-bound, large-scale parallel applications.",
+      "rationale": "Category A (Technical Mechanism). This is a targeted communication optimization. It is rated medium because it identifies the goal and the domain but lacks the specific technical detail of the customization (e.g., pipelining, buffer management, or topology-awareness) needed to be considered a fully specified, reusable mechanism.",
+      "quality": "medium",
+      "revised_idea": "Customized gather collective communication: A specialized data movement mechanism that optimizes large-scale collective operations by modifying the gather process to minimize communication latency and overhead in memory-bound parallel workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AoYLYJS18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on software-level optimizations—specifically data mapping, parallelization strategies, and custom collective communication—to maximize the effective memory bandwidth of a specific supercomputing architecture (Sunway TaihuLight).",
+    "title": "Performance Optimization of the HPCG Benchmark on the Sunway TaihuLight Supercomputer",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yulong Ao",
+        "display_name": "Yulong Ao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chao Yang 0002",
+        "display_name": "Chao Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fangfang Liu 0004",
+        "display_name": "Fangfang Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wanwang Yin",
+        "display_name": "Wanwang Yin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lijuan Jiang",
+        "display_name": "Lijuan Jiang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Qiao Sun 0005",
+        "display_name": "Qiao Sun",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

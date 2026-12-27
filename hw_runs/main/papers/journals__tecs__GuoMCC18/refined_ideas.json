@@ -1,0 +1,70 @@
+{
+  "ratings": [
+    {
+      "idea": "Multi-level garbage collection technique designed to minimize data migration caused by partial page updates, specifically addressing the overhead of updating small-sized object metadata (onodes) stored within a single flash page.",
+      "rationale": "A. TECHNICAL MECHANISM. This is a specific architectural optimization for NAND flash management. It clearly identifies the problem (partial page update overhead) and the mechanism (multi-level GC) to address it.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "B+ table tree data structure designed to manage object metadata, reducing the frequency of cascading updates triggered by object data modifications.",
+      "rationale": "A. TECHNICAL MECHANISM. This describes a specific data structure modification tailored for a storage system. It is a distinct, actionable architectural component.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Semantics-Aware Flexible (SAF) data layout for organizing object metadata to minimize the scope and number of flash pages requiring re-writes during metadata updates.",
+      "rationale": "A. TECHNICAL MECHANISM. This defines a specific layout policy (SAF) that creates a clear technical linkage between metadata semantics and flash wear/write amplification reduction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Selective cache design configured to buffer metadata updates, thereby reducing the cumulative write operations associated with cascading object metadata changes.",
+      "rationale": "A. TECHNICAL MECHANISM. While a cache is a common component, the 'selective' policy described specifically targets the reduction of cascading metadata writes, which is a reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Consistency mechanism for object-based NAND flash devices that enables power failure handling to ensure system integrity during metadata update cycles.",
+      "rationale": "A. TECHNICAL MECHANISM. This is a critical architectural requirement for storage systems. It describes a functional goal of the mechanism (power-fail safety) that is essential for object-based flash reliability.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__GuoMCC18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing storage system software and data layout specifically to mitigate physical constraints (write amplification) of NAND flash memory hardware.",
+    "title": "Improving Write Performance and Extending Endurance of Object-Based NAND Flash Devices",
+    "conference": "TECS",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jie Guo 0002",
+        "display_name": "Jie Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chuhan Min",
+        "display_name": "Chuhan Min",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tao Cai 0003",
+        "display_name": "Tao Cai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 3
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

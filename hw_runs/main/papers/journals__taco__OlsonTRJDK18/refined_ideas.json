@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A cross-layer memory management framework that coordinates application-layer object profiling with operating system-level page-to-DRAM mapping to optimize memory energy efficiency.",
+      "rationale": "This idea represents a high-level architectural goal rather than a specific technical mechanism. It describes a system-level objective without detailing the control loop, the interface between layers, or the mapping logic. It serves as a summary of the other two ideas, making it redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Automated object usage pattern profiling integrated into a virtual machine (HotSpot VM) to classify heap objects as 'hot' or 'cold', enabling informed placement decisions within a partitioned heap.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific implementation point (HotSpot VM), a clear functionality (classification of objects into hot/cold categories), and the purpose (heap partitioning). It is sufficiently specific to be a reusable component in systems research.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An OS-level mechanism that receives object-usage metadata from the application layer to map logical memory pages to specific physical DRAM modules based on user-defined power and performance provisioning goals.",
+      "rationale": "This is a technical mechanism (Type A). It defines the interaction between the application layer and the OS, and explicitly describes the function (logical-to-physical mapping based on metadata). It complements the previous idea by describing the enactment phase of the policy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__OlsonTRJDK18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on an OS/VM-level framework that orchestrates memory object placement to influence physical DRAM module energy consumption, establishing a clear bridge between software execution patterns and hardware physical power constraints.",
+    "title": "Cross-Layer Memory Management to Improve DRAM Energy Efficiency",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Matthew Benjamin Olson",
+        "display_name": "Matthew Benjamin Olson",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joseph T. Teague",
+        "display_name": "Joseph T. Teague",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Divyani Rao",
+        "display_name": "Divyani Rao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael R. Jantz",
+        "display_name": "Michael R. Jantz",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kshitij A. Doshi",
+        "display_name": "Kshitij A. Doshi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Prasad A. Kulkarni",
+        "display_name": "Prasad A. Kulkarni",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

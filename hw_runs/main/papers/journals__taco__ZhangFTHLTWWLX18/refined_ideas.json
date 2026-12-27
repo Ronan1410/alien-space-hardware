@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "idea": "Double-sided write driver design: A circuit-level technique that places write drivers on both ends of a bitline and uses selective activation to mitigate IR drop issues caused by wire resistance and sneak currents in crossbar ReRAM structures.",
+      "rationale": "This is a Category A (Technical Mechanism). It defines a specific circuit topology (dual-ended drivers) and a control logic (selective activation) to solve a well-defined physical problem (IR drop in ReRAM). It is highly specific and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "RESET disturbance detection scheme: A circuit-architecture-level mechanism that uses disturbance reference cells to detect potential write disturbance in crossbar ReRAM arrays and triggers conditional refresh operations to maintain data reliability.",
+      "rationale": "This is a Category A (Technical Mechanism). It describes a clear architectural loop—detecting a state via reference cells and triggering a corrective action—to address a specific failure mode in memory arrays.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Region partitioning with address remapping: An architecture-level method that reorganizes memory addressing to exploit the non-uniform access latency inherent in ReRAM bank crossbar structures.",
+      "rationale": "This is a Category A (Technical Mechanism). It describes a system-level technique for memory management to improve latency. While slightly high-level, the intent and the mechanism (mapping to exploit physical latency properties) are distinct and actionable.",
+      "quality": "medium",
+      "revised_idea": "An architecture-level address remapping method that maps memory access patterns to specific ReRAM bank regions based on their physical proximity or latency characteristics to mitigate non-uniform access times."
+    },
+    {
+      "idea": "Data pattern flipping schemes: An architecture-level approach that applies specific bit-flipping operations within different memory regions to optimize the data patterns written to ReRAM, aiming to reduce energy consumption and improve reliability.",
+      "rationale": "This is a Category A (Technical Mechanism). It describes a data-coding technique to optimize write characteristics. It is sufficiently distinct from the other memory-management and circuit-level techniques mentioned.",
+      "quality": "medium",
+      "revised_idea": "A data encoding scheme that applies selective bit-flipping based on memory region to minimize transition density or maximize reliability, tailored to the specific write characteristics of ReRAM."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhangFTHLTWWLX18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific circuit-level, circuit-architecture-level, and architecture-level design modifications for ReRAM (Resistive Random Access Memory) to address hardware-specific challenges like IR drop, write disturbance, and non-uniform latency.",
+    "title": "CACF: A Novel Circuit Architecture Co-optimization Framework for Improving Performance, Reliability and Energy of ReRAM-based Main Memory System",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yang Zhang 0051",
+        "display_name": "Yang Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wei Tong 0001",
+        "display_name": "Wei Tong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yu Hua 0001",
+        "display_name": "Yu Hua",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jingning Liu",
+        "display_name": "Jingning Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhipeng Tan",
+        "display_name": "Zhipeng Tan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chengning Wang",
+        "display_name": "Chengning Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Bing Wu 0001",
+        "display_name": "Bing Wu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zheng Li 0005",
+        "display_name": "Zheng Li",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Gaoxiang Xu",
+        "display_name": "Gaoxiang Xu",
+        "position": 9
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

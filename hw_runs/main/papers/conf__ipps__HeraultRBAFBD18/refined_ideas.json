@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A theoretical model and a set of mathematical constraints designed to minimize 'global waste'—the cumulative overhead from failures and recovery operations—across a shared high-performance computing platform.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION (Category B). It proposes a reusable formal framework for optimization. It is specific enough to be understood as a mathematical approach to resource management without needing the paper's results.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cooperative scheduling policy that optimizes the throughput of multiple concurrent applications by coordinating their checkpoint/restart operations to reduce I/O resource contention.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific operational policy (coordinated scheduling) to address a concrete hardware-level bottleneck (I/O contention). It is a distinct, actionable approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A platform-scale checkpointing optimization method that extends the classical Young/Daly formula by integrating I/O scheduling strategies to account for shared resource bottlenecks rather than treating applications in isolation.",
+      "rationale": "This idea is technically redundant with the combination of the first two ideas (the model from idea 1 and the policy from idea 2). It frames the mechanism as an extension of an existing formula, but it lacks the distinct novelty provided by the specific constraints in idea 1 and the specific scheduling policy in idea 2.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HeraultRBAFBD18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on mitigating physical I/O bandwidth contention and managing fault tolerance mechanisms (checkpoint/restart) within high-performance computing hardware platforms.",
+    "title": "Optimal Cooperative Checkpointing for Shared High-Performance Computing Platforms",
+    "conference": "IPPS",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thomas Hérault",
+        "display_name": "Thomas Hérault",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yves Robert",
+        "display_name": "Yves Robert",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aurelien Bouteiller",
+        "display_name": "Aurelien Bouteiller",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dorian C. Arnold",
+        "display_name": "Dorian C. Arnold",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kurt B. Ferreira",
+        "display_name": "Kurt B. Ferreira",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:George Bosilca",
+        "display_name": "George Bosilca",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

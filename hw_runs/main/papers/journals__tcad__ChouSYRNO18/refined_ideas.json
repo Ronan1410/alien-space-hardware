@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A falsification methodology that uses the boundary sampling of computed 'controlled invariant sets' to generate corner-case initial conditions for testing control system safety.",
+      "rationale": "This is a Technical Mechanism (A). It provides a specific, actionable, and reusable methodology for safety-critical testing that is distinct from standard simulation or random testing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual-game approach—specifically a reachability game for safety specifications—used to identify falsifying system inputs to probe the failure modes of autonomous control designs.",
+      "rationale": "This is an Analytical Contribution (B). It identifies a formal, model-based approach for identifying input-driven failure modes, though it is slightly less specific in implementation than the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A supervisory control mechanism where a pre-computed controlled invariant set acts as a safety monitor, providing a runtime check to enforce safe operation for a given control design.",
+      "rationale": "This is a Technical Mechanism (A). It describes a concrete runtime safety architecture (monitor). It is technically distinct from the test-time falsification methodologies described in the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimization-based heuristic framework for generating falsifying inputs when the system state exists outside the calculated 'winning set' of a reachability game.",
+      "rationale": "This is a Technical Mechanism (A). It provides a specific heuristic for addressing the boundary cases of the reachability analysis described in the second idea. It is distinct enough to be considered a complementary refinement.",
+      "quality": "medium",
+      "revised_idea": "An optimization-based heuristic for generating falsifying inputs by targeting system states that reside outside the 'winning set' of a reachability game, addressing failure modes in regions where safety cannot be guaranteed by the controller."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ChouSYRNO18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses formal verification (falsification) and supervisory control for safety-critical autonomous systems, which are foundational for the development and testing of embedded control hardware in robotics and automotive platforms.",
+    "title": "Using Control Synthesis to Generate Corner Cases: A Case Study on Autonomous Driving",
+    "conference": "TCAD",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Glen Chou",
+        "display_name": "Glen Chou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yunus Emre Sahin",
+        "display_name": "Yunus Emre Sahin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Liren Yang",
+        "display_name": "Liren Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kwesi J. Rutledge",
+        "display_name": "Kwesi J. Rutledge",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Petter Nilsson",
+        "display_name": "Petter Nilsson",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Necmiye Ozay",
+        "display_name": "Necmiye Ozay",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

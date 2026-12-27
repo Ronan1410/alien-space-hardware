@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "NUMA-aware multi-solver CNN design: A framework-level modification that mitigates memory latency by aligning neural network solver execution with specific NUMA domains to reduce remote memory access overhead.",
+      "rationale": "This describes a concrete technical mechanism (A) for workload mapping based on memory topology. It is specific, actionable, and represents a clear architectural optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Topology-independent execution mapping: A method for distributing CNN workloads across multi-socket CPU architectures that remains agnostic to the specific DNN model structure while ensuring scalability.",
+      "rationale": "This is rated as medium. While it describes an architectural mechanism, it is underspecified compared to the first idea. It lacks the technical 'how' (e.g., policy, data movement strategy, or orchestration logic) to distinguish it as a fully mature technical contribution, though it describes a clear, reusable approach.",
+      "quality": "medium",
+      "revised_idea": "Topology-independent execution mapping: An abstraction layer for distributing CNN workloads across multi-socket CPU architectures that decouples workload scheduling from model-specific data structures to maintain scalability across varying memory topologies."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RoySKVSL18",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing deep learning software frameworks to address physical architectural constraints (NUMA memory latency) in multi- and many-core CPU systems.",
+    "title": "NUMA-Caffe: NUMA-Aware Deep Learning Neural Networks",
+    "conference": "TACO",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Probir Roy",
+        "display_name": "Probir Roy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sriram Krishnamoorthy",
+        "display_name": "Sriram Krishnamoorthy",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Abhinav Vishnu",
+        "display_name": "Abhinav Vishnu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dipanjan Sengupta",
+        "display_name": "Dipanjan Sengupta",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xu Liu 0001",
+        "display_name": "Xu Liu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

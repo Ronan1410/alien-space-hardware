@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A DIFT (Dynamic Information Flow Tracking) coprocessor architecture that utilizes ARM CoreSight 'context ID' metadata to enable information flow tracking for multithreaded software applications.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific architectural approach (leveraging ARM CoreSight context IDs for DIFT metadata tagging) to solve the problem of tracking flows in multithreaded environments. It is specific, actionable, and represents a clear, reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based information flow monitoring approach that operates on virtual memory addresses rather than physical memory, facilitating integration with the Linux kernel.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific design choice—operating on virtual memory addresses—which informs how hardware-software interface and memory tagging systems are structured. It is a distinct, reusable design principle for DIFT implementations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware communication mechanism designed to interface a custom DIFT coprocessor with ARM SoC components, specifically optimized to reduce synchronization and data exchange overhead.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). However, it is underspecified. While the intent is clear, it lacks the technical details of the communication mechanism (e.g., bus protocol, buffer structure, or synchronization primitive) that would make it a strong contribution. It is currently a design objective rather than a concrete architecture.",
+      "quality": "medium",
+      "revised_idea": "A hardware communication interface for a DIFT coprocessor that utilizes a specific synchronization and data exchange protocol to minimize overhead when interacting with ARM SoC bus architectures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__reconfig__WahabCAHBLG18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a custom DIFT coprocessor architecture, integrates it with ARM CoreSight components, and evaluates its hardware-level metrics (area and power) on a Xilinx Zynq SoC.",
+    "title": "A small and adaptive coprocessor for information flow tracking in ARM SoCs",
+    "conference": "RECONFIG",
+    "venue_year": 2018,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Muhammad Abdul Wahab",
+        "display_name": "Muhammad Abdul Wahab",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pascal Cotret",
+        "display_name": "Pascal Cotret",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mounir Nasr Allah",
+        "display_name": "Mounir Nasr Allah",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guillaume Hiet",
+        "display_name": "Guillaume Hiet",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Arnab Kumar Biswas",
+        "display_name": "Arnab Kumar Biswas",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Vianney Lapotre",
+        "display_name": "Vianney Lapotre",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Guy Gogniat",
+        "display_name": "Guy Gogniat",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

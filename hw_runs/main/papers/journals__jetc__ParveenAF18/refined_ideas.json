@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-mode SOT-MRAM array architecture that supports both conventional memory storage and intrinsic in-memory logic operations (AND/OR/XOR), enabling the processing of data within the memory array to mitigate von Neumann bottlenecks.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific architectural proposal for multi-functional SOT-MRAM. While the goal is stated, the structural concept of a dual-mode array for in-memory logic is sufficiently concrete to be a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reliability-based design technique for in-memory computing that modulates oxide thickness to adjust and increase the sense margin for logic computations against variations in resistance-area product and tunnel magnetoresistance.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific physical design knob (modulating oxide thickness) to solve a concrete reliability problem in IMC (sense margin variability). It is highly specific and distinct from the architectural proposal in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-level implementation of a bulk bitwise vector operation and an AES data encryption engine integrated directly into an SOT-MRAM array to reduce communication overhead and area footprint compared to traditional CMOS-ASIC and CMOL-based implementations.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A), but it is redundant with the first idea. The first idea covers the architecture for in-memory logic (which includes bitwise operations). Integrating an AES engine is an application of that architecture, not a distinct foundational mechanism. Because the core proposal is already captured by the dual-mode array architecture, this is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__ParveenAF18",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel SOT-MRAM-based hardware architecture designed for in-memory computing, involving specific memory-circuit design, logic implementation, and reliability analysis.",
+    "title": "IMFlexCom: Energy Efficient In-Memory Flexible Computing Using Dual-Mode SOT-MRAM",
+    "conference": "JETC",
+    "venue_year": 2018,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Farhana Parveen",
+        "display_name": "Farhana Parveen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shaahin Angizi",
+        "display_name": "Shaahin Angizi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Deliang Fan",
+        "display_name": "Deliang Fan",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
