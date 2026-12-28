@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An HBM-aware data allocator that utilizes a combination of compile-time code transformation and run-time data distribution to automatically manage High Bandwidth Memory (HBM) usage without user interference.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific, two-part implementation approach (compile-time transformation and run-time distribution) to solve a concrete problem (HBM management).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bandwidth-aware traffic balancer that migrates data based on access hotness to distribute memory traffic across memory nodes proportional to their available bandwidth.",
+      "rationale": "This is a technical mechanism (Type A) that clearly identifies the trigger (access hotness) and the specific logic (migration proportional to available bandwidth) used to achieve the objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical task-stealing scheduler that improves data locality at runtime without requiring a priori knowledge of the program's execution patterns.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it names the mechanism (hierarchical task-stealing), it does not explain the specific logic of the hierarchy that enables data locality or handles the absence of a priori knowledge.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical task-stealing scheduler that improves data locality at runtime without requiring a priori knowledge of the program's execution patterns."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhaoCQWSLLG19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing memory bandwidth usage and data locality for manycore architectures utilizing Bandwidth-Asymmetric Memory (combining HBM and DRAM), which falls directly under memory architectures and processor architecture.",
+    "title": "Bandwidth and Locality Aware Task-stealing for Manycore Architectures with Bandwidth-Asymmetric Memory",
+    "conference": "TACO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Han Zhao 0005",
+        "display_name": "Han Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuxian Qiu",
+        "display_name": "Yuxian Qiu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ming Wu 0007",
+        "display_name": "Ming Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yao Shen",
+        "display_name": "Yao Shen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chao Li 0009",
+        "display_name": "Chao Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
