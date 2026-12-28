@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Lazy determinism for deterministic multithreading (DMT): A mechanism that increases available parallelism by speculatively executing synchronization operations and subsequently validating the resulting order to enforce only the necessary partial ordering required for determinism, rather than the traditional total ordering of all synchronization operations.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the core architectural contribution (Lazy Determinism), the specific method (speculative synchronization and order validation), and the fundamental technical distinction that differentiates it from existing work (enforcing partial ordering instead of total ordering).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Speculative synchronization with validation and recovery: A technique to optimize deterministic execution where synchronization operations are executed speculatively, and if an ordering violation is detected during validation, the affected portion of the computation is restarted to maintain determinism.",
+      "rationale": "This idea is redundant. It describes the implementation mechanics (speculative execution, validation, and recovery) of the 'Lazy Determinism' mechanism described in the first idea. The first idea is more informative as it captures the specific architectural objective of shifting from total to partial ordering.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__MerrifieldRDE19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a new execution model for deterministic multithreading (DMT) and a software/kernel-level implementation to improve parallelism and performance on multicore hardware, specifically targeting synchronization overhead.",
+    "title": "Lazy Determinism for Faster Deterministic Multithreading",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Timothy Merrifield",
+        "display_name": "Timothy Merrifield",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sepideh Roghanchi",
+        "display_name": "Sepideh Roghanchi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joseph Devietti",
+        "display_name": "Joseph Devietti",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jakob Eriksson",
+        "display_name": "Jakob Eriksson",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

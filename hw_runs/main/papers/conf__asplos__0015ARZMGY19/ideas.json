@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a memory management framework (ETC) specifically designed to address memory oversubscription and data movement inefficiencies in GPU architectures, which directly relates to memory hierarchy and architecture.",
+  "ideas": [
+    "Proactive eviction (E): A mechanism that eagerly creates free space in GPU memory by evicting pages before they are strictly needed, designed to hide the latency associated with demand-paging data from the host CPU.",
+    "Memory-aware throttling (T): An adaptive control mechanism that monitors page fault frequencies and dynamically scales GPU parallelism to reduce thrashing costs during memory oversubscription scenarios.",
+    "Capacity compression (C): A technique that applies data compression to GPU memory pages to increase the effective capacity of physical memory, allowing for larger working sets without hardware modifications.",
+    "Workload-aware framework integration: A principled orchestration framework that categorizes applications based on their data-sharing characteristics (regular vs. irregular) to dynamically select and combine proactive eviction, throttling, and compression techniques for optimal performance."
+  ]
+}

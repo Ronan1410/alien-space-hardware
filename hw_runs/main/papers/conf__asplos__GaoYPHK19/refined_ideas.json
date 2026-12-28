@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A buffer sharing dataflow for intra-layer parallelism in tiled neural network accelerators that treats distributed buffers as an idealized shared buffer to minimize data duplication and memory access overhead.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific approach (buffer sharing dataflow treating distributed buffers as an idealized shared buffer), the specific context (intra-layer parallelism in tiled NN accelerators), and the technical benefit (minimizing data duplication and memory access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An alternate layer loop ordering mechanism for inter-layer pipelining that enables fine-grained and timely forwarding of intermediate data to reduce buffer requirements and pipeline delays.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific design method (alternate layer loop ordering) and explains how it achieves its goal (fine-grained forwarding) to solve a clear problem (inter-layer pipelining buffer/delay issues).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for extending inter-layer pipelining techniques to accommodate neural networks with complex Directed Acyclic Graph (DAG) structures.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it is underspecified. While it describes the objective and the target structure (DAG), it does not state the specific mechanism or algorithm used to perform the extension.",
+      "quality": "medium",
+      "revised_idea": "A method for extending inter-layer pipelining techniques to accommodate neural networks with complex Directed Acyclic Graph (DAG) structures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GaoYPHK19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural optimizations (dataflow, buffer management, and loop ordering) specifically for tiled neural network accelerators.",
+    "title": "TANGRAM: Optimized Coarse-Grained Dataflow for Scalable NN Accelerators",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mingyu Gao 0001",
+        "display_name": "Mingyu Gao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xuan Yang",
+        "display_name": "Xuan Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jing Pu",
+        "display_name": "Jing Pu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mark Horowitz",
+        "display_name": "Mark Horowitz",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Christoforos E. Kozyrakis",
+        "display_name": "Christoforos E. Kozyrakis",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

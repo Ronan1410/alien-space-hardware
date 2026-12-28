@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "Proactive eviction (E): A mechanism that eagerly creates free space in GPU memory by evicting pages before they are strictly needed, designed to hide the latency associated with demand-paging data from the host CPU.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific, identifiable optimization technique (eager eviction) and its technical objective (hiding demand-paging latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Memory-aware throttling (T): An adaptive control mechanism that monitors page fault frequencies and dynamically scales GPU parallelism to reduce thrashing costs during memory oversubscription scenarios.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a clear control loop (monitoring page faults to scale parallelism) to solve a specific hardware system problem (thrashing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Capacity compression (C): A technique that applies data compression to GPU memory pages to increase the effective capacity of physical memory, allowing for larger working sets without hardware modifications.",
+      "rationale": "This is a Technical Mechanism (A). While it describes a genuine contribution, it is underspecified compared to the other ideas; 'applying data compression' is a broad approach, and the mechanism lacks detail on the specific implementation or integration into the GPU memory hierarchy.",
+      "quality": "medium",
+      "revised_idea": "A software-based capacity compression technique for GPU memory pages that increases effective physical memory capacity to support larger working sets without requiring hardware modifications."
+    },
+    {
+      "idea": "Workload-aware framework integration: A principled orchestration framework that categorizes applications based on their data-sharing characteristics (regular vs. irregular) to dynamically select and combine proactive eviction, throttling, and compression techniques for optimal performance.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific architectural framework based on a distinct categorization method (regular vs. irregular data-sharing) to orchestrate other mechanisms.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0015ARZMGY19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a memory management framework (ETC) specifically designed to address memory oversubscription and data movement inefficiencies in GPU architectures, which directly relates to memory hierarchy and architecture.",
+    "title": "A Framework for Memory Oversubscription Management in Graphics Processing Units",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chen Li 0015",
+        "display_name": "Chen Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rachata Ausavarungnirun",
+        "display_name": "Rachata Ausavarungnirun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christopher J. Rossbach",
+        "display_name": "Christopher J. Rossbach",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Youtao Zhang",
+        "display_name": "Youtao Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yang Guo 0003",
+        "display_name": "Yang Guo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jun Yang 0002",
+        "display_name": "Jun Yang",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
