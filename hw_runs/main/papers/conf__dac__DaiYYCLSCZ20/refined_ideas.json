@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A stochastic pruning algorithm applied to each layer during CNN training to increase the sparsity of back-propagation gradients without compromising accuracy or convergence rates.",
+      "rationale": "This is a Technical Mechanism. It describes a specific algorithmic approach (stochastic pruning) applied to a specific target (back-propagation gradients) with a clear goal. It is sufficiently specific and distinct from a general research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparse-aware hardware architecture for CNN training designed to exploit both natural sparsity (originating from ReLU or pooling layers) and artificial sparsity (introduced via pruning algorithms).",
+      "rationale": "This is a Technical Mechanism. While it identifies the target (natural and artificial sparsity), it is underspecified regarding the actual hardware mechanism used to 'exploit' this sparsity (e.g., zero-skipping, compression, or indexing).",
+      "quality": "medium",
+      "revised_idea": "A sparse-aware hardware architecture for CNN training that implements mechanisms to exploit both natural sparsity (from ReLU or pooling layers) and artificial sparsity (from pruning algorithms)."
+    },
+    {
+      "idea": "A 1-Dimensional convolution dataflow implemented within a hardware accelerator to support both the forward-propagation and back-propagation phases of CNN training.",
+      "rationale": "This is a Technical Mechanism. A specific dataflow (1D convolution) targeting both phases of training is a concrete and reusable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__DaiYYCLSCZ20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware accelerator architecture and a corresponding dataflow for CNN training, evaluated using 14nm FinFET technology synthesis and a cycle-accurate simulator.",
+    "title": "SparseTrain: Exploiting Dataflow Sparsity for Efficient Convolutional Neural Networks Training",
+    "conference": "DAC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pengcheng Dai",
+        "display_name": "Pengcheng Dai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianlei Yang 0001",
+        "display_name": "Jianlei Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xucheng Ye",
+        "display_name": "Xucheng Ye",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xingzhou Cheng",
+        "display_name": "Xingzhou Cheng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Junyu Luo 0002",
+        "display_name": "Junyu Luo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Linghao Song",
+        "display_name": "Linghao Song",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Weisheng Zhao 0001",
+        "display_name": "Weisheng Zhao",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
