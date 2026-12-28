@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Application of the overlap-add algorithm to partition coefficient arrays in time-domain FIR (TDFIR) filters, enabling the acceleration of large-scale filtering tasks on FPGA hardware.",
+      "rationale": "This is a Technical Mechanism. It describes a specific approach (using overlap-add for coefficient partitioning in TDFIR), which is an unconventional use of the overlap-add algorithm (typically used for signal partitioning in the frequency domain). However, it is rated medium because it does not explain the specific mechanism of how overlap-add is adapted for coefficient arrays in the time domain, leaving the implementation underspecified.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "Application of the overlap-save algorithm to partition input signals in frequency-domain FIR (FDFIR) filters to handle large-scale input arrays within the resource constraints of FPGA devices.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it describes the textbook application of the overlap-save algorithm. Overlap-save is the standard method for implementing block-based FDFIR filters; applying it to handle large arrays is the primary purpose of the algorithm and does not constitute a novel research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__WangTS19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the implementation of hardware accelerators on FPGAs to perform FIR filtering, specifically addressing hardware resource limitations through algorithmic partitioning.",
+    "title": "FPGA-based Acceleration of FT Convolution for Pulsar Search Using OpenCL",
+    "conference": "TRETS",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Haomiao Wang",
+        "display_name": "Haomiao Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Thiagaraj Prabu",
+        "display_name": "Thiagaraj Prabu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Oliver Sinnen",
+        "display_name": "Oliver Sinnen",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
