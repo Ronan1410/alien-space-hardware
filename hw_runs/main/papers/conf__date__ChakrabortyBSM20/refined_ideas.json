@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A technique for steering the physical memory pages of a victim process to specific attacker-chosen DRAM locations by exploiting the Page Frame Cache (PFC), a software cache in Linux-based operating systems that stores recently released page frames.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, identifiable method (exploiting the PFC) to achieve a clear technical goal (physical page steering) in a specific environment (Linux). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for inducing deterministic Rowhammer faults from a user-level privilege by combining Page Frame Cache manipulation with memory hammering to force victim pages into vulnerable physical DRAM locations.",
+      "rationale": "This idea is redundant. It describes the application of the mechanism in Idea 1 (PFC manipulation) combined with the well-known Rowhammer attack. It does not introduce a distinct technical mechanism separate from the page steering described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault analysis technique designed to exploit single-bit flips induced by Rowhammer specifically within the T-tables of the AES block cipher implementation.",
+      "rationale": "This is a Technical Mechanism. It describes a specific fault injection strategy targeting a particular data structure (AES T-tables) using a specific hardware vulnerability (Rowhammer) for the purpose of fault analysis. It is distinct and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ChakrabortyBSM20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on exploiting a hardware vulnerability (Rowhammer) in DRAM to induce physical faults for the purpose of cryptographic fault analysis, directly relating to hardware security and memory technology.",
+    "title": "ExplFrame: Exploiting Page Frame Cache for Fault Analysis of Block Ciphers",
+    "conference": "DATE",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Anirban Chakraborty 0003",
+        "display_name": "Anirban Chakraborty",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sarani Bhattacharya",
+        "display_name": "Sarani Bhattacharya",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sayandeep Saha",
+        "display_name": "Sayandeep Saha",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Debdeep Mukhopadhyay",
+        "display_name": "Debdeep Mukhopadhyay",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
