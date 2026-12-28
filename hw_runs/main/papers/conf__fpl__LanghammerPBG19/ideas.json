@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing the use of FPGA DSP blocks for low-precision (INT8) arithmetic through specific logic correction techniques and architectural organization of multiplier arrays.",
+  "ideas": [
+    "A technique for extracting two INT8 multipliers from a single 18x18 (INT18) DSP multiplier using a minimal amount of soft logic (as little as 7 ALMs) to perform pre- or post-multiplier correction.",
+    "Architectural configurations for signed and unsigned INT8 multiplication that enable two separate multiplications to share a single common input operand.",
+    "A method for organizing large-scale arrays of extracted INT8 multipliers (such as DOT32 product arrays) by tightly coupling the required correction logic to the hardware DSP blocks, thereby minimizing the consumption of global routing and general-purpose soft logic resources."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A technique for extracting two INT8 multipliers from a single 18x18 (INT18) DSP multiplier using a minimal amount of soft logic (as little as 7 ALMs) to perform pre- or post-multiplier correction.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific method (pre- or post-multiplier correction) to achieve hardware repurposing (extracting INT8 from INT18). It is specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Architectural configurations for signed and unsigned INT8 multiplication that enable two separate multiplications to share a single common input operand.",
+      "rationale": "While this describes a specific functional capability (operand sharing in signed/unsigned multiplication), it is underspecified because it does not explain the underlying mechanism or architectural method used to achieve this sharing, making it a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "Architectural configurations for signed and unsigned INT8 multiplication that enable two separate multiplications to share a single common input operand."
+    },
+    {
+      "idea": "A method for organizing large-scale arrays of extracted INT8 multipliers (such as DOT32 product arrays) by tightly coupling the required correction logic to the hardware DSP blocks, thereby minimizing the consumption of global routing and general-purpose soft logic resources.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific organizational method (tightly coupling correction logic to DSP blocks) to solve a scaling problem (routing and resource overhead in arrays).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__LanghammerPBG19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing the use of FPGA DSP blocks for low-precision (INT8) arithmetic through specific logic correction techniques and architectural organization of multiplier arrays.",
+    "title": "Extracting INT8 Multipliers from INT18 Multipliers",
+    "conference": "FPL",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Martin Langhammer",
+        "display_name": "Martin Langhammer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bogdan Pasca 0001",
+        "display_name": "Bogdan Pasca",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gregg Baeckler",
+        "display_name": "Gregg Baeckler",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sergey Gribok",
+        "display_name": "Sergey Gribok",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
