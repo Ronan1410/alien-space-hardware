@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A binarized depthwise separable convolutional neural network architecture that employs $\\pm1$ binarized kernels to transform standard dot-product and accumulation-based convolution operations into efficient bit-wise XNOR and bit-count operations.",
+      "rationale": "This is a Technical Mechanism. It clearly identifies the architectural modification (binarized depthwise separable CNN) and the specific hardware-level optimization (replacing MAC operations with XNOR and popcount), making it a specific and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A trainable threshold group binarization activation function designed to facilitate the binarization process within a deep convolutional neural network.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific component (a trainable threshold group binarization function), it is underspecified as it does not explain the logic or mathematical mechanism of the 'group binarization' or how the thresholds are trained.",
+      "quality": "medium",
+      "revised_idea": "A binarization activation function utilizing trainable group-based thresholds to optimize the quantization process within deep convolutional neural networks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__YangHF19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the FPGA implementation of a neural network, specifically optimizing computation by converting standard arithmetic operations into bit-wise XNOR and bit-count operations to improve energy efficiency and reduce resource usage on embedded hardware.",
+    "title": "Binarized Depthwise Separable Neural Network for Object Tracking in FPGA",
+    "conference": "GLVLSI",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Li Yang 0009",
+        "display_name": "Li Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhezhi He",
+        "display_name": "Zhezhi He",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Deliang Fan",
+        "display_name": "Deliang Fan",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
