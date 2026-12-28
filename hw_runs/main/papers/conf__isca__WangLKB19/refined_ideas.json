@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Multifunction Adaptive Channels (MFACs): A channel design approach that modulates communication link behavior to improve energy efficiency in manycore on-chip networks.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined architectural proposal. It specifies an identifiable design mechanism (modulated communication behavior) aimed at a specific metric (energy efficiency) within a defined domain (NoCs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive Error Detection/Correction and Retransmission Control: A reliability mechanism integrated into the NoC architecture that dynamically manages error handling and data resending to enhance fault tolerance.",
+      "rationale": "Category A (Technical Mechanism). This describes a standard architectural approach to reliability. While conceptually sound, it is relatively generic in its current phrasing, lacking specific insight into the 'adaptive' logic that would distinguish it from existing ECC/ARQ schemes.",
+      "quality": "medium",
+      "revised_idea": "NoC-integrated adaptive error detection and retransmission control: A mechanism that dynamically adjusts error handling overhead and retransmission thresholds based on real-time link reliability metrics to optimize fault tolerance."
+    },
+    {
+      "idea": "Stress-Relaxing Bypass Feature: An architectural control mechanism that dynamically powers off specific NoC components based on operating conditions to mitigate physical hardware degradation such as overheating and fatigue.",
+      "rationale": "Category A (Technical Mechanism). This is a concrete architectural feature (bypass control) with a clear, specific target (mitigating physical degradation/aging). It is sufficiently distinct from the other mechanisms.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Q-Learning-based Dynamic Control Policy: A reinforcement learning-based management framework that orchestrates the concurrent operation of MFACs, reliability mechanisms, and bypass features to optimize NoC performance, energy, and area trade-offs.",
+      "rationale": "Category A (Technical Mechanism). This acts as a system-level controller (orchestrator). It is the overarching mechanism that integrates the other components, providing a clear functional purpose (multi-objective optimization via RL).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__WangLKB19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a holistic design framework for Network-on-Chip (NoC) architectures, specifically introducing architectural innovations in channel design, reliability mechanisms, and dynamic power management for manycore processors.",
+    "title": "IntelliNoC: a holistic design framework for energy-efficient and reliable on-chip communication for manycores",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ke Wang 0030",
+        "display_name": "Ke Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ahmed Louri",
+        "display_name": "Ahmed Louri",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Avinash Karanth",
+        "display_name": "Avinash Karanth",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Razvan C. Bunescu",
+        "display_name": "Razvan C. Bunescu",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

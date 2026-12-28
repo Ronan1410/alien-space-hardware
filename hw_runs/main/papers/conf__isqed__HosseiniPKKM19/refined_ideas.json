@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A scalable BNN hardware architecture using fused bit-wise XNOR and population-count instructions to execute multiple multiply-accumulate operations on packed, 1-bit weight and feature-map entries.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a strong, concrete architectural contribution detailing a specific mechanism (fused XNOR and pop-count instructions for packed 1-bit MAC operations) that is fully understandable and reusable as a standalone hardware concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A configurable hardware design methodology that optimizes energy efficiency by tuning the number of processing engines (PEs) and the memory width relative to the application requirements.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. The idea describes a design methodology for optimizing energy efficiency via tuning PEs and memory width. However, it lacks specific algorithmic or structural details on how this tuning is performed, making it underspecified. It qualifies as a medium-quality idea.",
+      "quality": "medium",
+      "revised_idea": "A configurable hardware design methodology that tunes the number of processing engines (PEs) and memory width relative to application requirements to optimize energy efficiency."
+    },
+    {
+      "idea": "The 'Pool-Skipping' technique, which reduces energy consumption by identifying and skipping computations associated with Max-Pool layers in BNNs.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. Although named distinctively as 'Pool-Skipping', this idea overlaps heavily with the primary algorithmic optimization concept of skipping redundant or zero/pooling computations already inherent in optimized BNN accelerators, and it provides very little structural mechanism compared to the first idea. However, as an identified optimization technique, it is slightly broad. Looking at redundancy, it represents an optimization target within the BNN accelerator domain. While it has a clear mechanism (skipping max-pool computations), it borders on medium due to high-level description, but can stand as a distinct algorithmic optimization mechanism.",
+      "quality": "medium",
+      "revised_idea": "The 'Pool-Skipping' technique, which reduces energy consumption by dynamically identifying and bypassing computations associated with Max-Pool layers in BNN hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isqed__HosseiniPKKM19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a custom hardware architecture, specifically detailing the design of processing engines (PEs) and memory configurations for Binarized Neural Network (BNN) acceleration on FPGA and ASIC platforms.",
+    "title": "Minimizing Classification Energy of Binarized Neural Network Inference for Wearable Devices",
+    "conference": "ISQED",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Morteza Hosseini",
+        "display_name": "Morteza Hosseini",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hirenkumar Paneliya",
+        "display_name": "Hirenkumar Paneliya",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Uttej Kallakuri",
+        "display_name": "Uttej Kallakuri",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mohit Khatwani",
+        "display_name": "Mohit Khatwani",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tinoosh Mohsenin",
+        "display_name": "Tinoosh Mohsenin",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

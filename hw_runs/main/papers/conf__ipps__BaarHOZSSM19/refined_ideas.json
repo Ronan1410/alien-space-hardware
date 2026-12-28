@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "Formulating parallel data-to-core distribution under redundant subcomputation sharing (such as sequence alignment site repeats) as a judicious hypergraph partitioning problem, where data elements and shared patterns are mapped to optimize core-level computational overlap and memory footprint.",
+      "rationale": "This describes a concrete analytical framework and optimization strategy. It is a technical mechanism that transforms a compute-distribution problem into a hypergraph partitioning problem to minimize redundant work and memory pressure. It is specific, actionable, and represents a reusable technical methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel judicious hypergraph partitioning algorithm and implementation tailored for hypergraphs where all vertices possess equal degree, designed to efficiently compute balanced workload distributions across multi-core systems.",
+      "rationale": "This is a technical mechanism (algorithm/implementation). However, it relies on the framework established in the first idea. While the constraint (equal degree vertices) provides a specific optimization target, it is essentially the algorithmic implementation of the previous idea's concept. Because the first idea defines the 'what' and 'why' of the mapping and this defines the 'how' for a specific class of graphs, it qualifies as a medium-rated contribution that refines the application scope of the core theory.",
+      "quality": "medium",
+      "revised_idea": "A parallel hypergraph partitioning algorithm optimized for uniform-degree vertices, designed to minimize compute-distribution imbalance and memory overhead in multi-core systems."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BaarHOZSSM19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses data distribution and workload mapping across parallel processor cores, optimizing core assignment to minimize redundant computation and reduce memory consumption under non-independent task costs.",
+    "title": "Data Distribution for Phylogenetic Inference with Site Repeats via Judicious Hypergraph Partitioning",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ivo Baar",
+        "display_name": "Ivo Baar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lukas Hübner",
+        "display_name": "Lukas Hübner",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Peter Oettig",
+        "display_name": "Peter Oettig",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Adrian Zapletal",
+        "display_name": "Adrian Zapletal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sebastian Schlag",
+        "display_name": "Sebastian Schlag",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Alexandros Stamatakis",
+        "display_name": "Alexandros Stamatakis",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Benoit Morel",
+        "display_name": "Benoit Morel",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

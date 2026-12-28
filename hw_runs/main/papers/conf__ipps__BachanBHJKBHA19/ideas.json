@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper describes a communication framework (UPC++) that optimizes hardware utilization for distributed systems by implementing specific mechanisms for asynchronous memory access and remote communication, directly targeting performance on high-performance computing (HPC) hardware (Cray XC40).",
+  "ideas": [
+    "Future-based asynchrony management: A mechanism for coordinating distributed communication tasks that enables non-blocking operations, allowing computation to overlap with remote data transfers to hide latency.",
+    "Distributed objects: A data abstraction layer that provides a global naming or addressing scheme for objects across separate compute nodes, facilitating transparent access in distributed memory environments.",
+    "Generalized Remote Procedure Call (RPC) architecture: A communication mechanism that allows the execution of functions on remote nodes, designed to minimize overhead and enable aggressive asynchrony in irregular application workloads.",
+    "Low-overhead Remote Memory Access (RMA): A communication primitive that enables one-sided data movement (Put/Get operations) between nodes, specifically optimized to reduce latency and improve bandwidth utilization on high-performance interconnects compared to standard message-passing interfaces."
+  ]
+}

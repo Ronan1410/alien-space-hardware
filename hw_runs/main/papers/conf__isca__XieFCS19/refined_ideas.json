@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Object-oriented VR programming model: A software-level approach that exploits data sharing between left and right stereoscopic views by grouping rendering objects into batches based on their texture sharing levels to increase local memory data locality.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Medium. The idea describes a texture-sharing batching mechanism for stereoscopic VR rendering. However, it is framed primarily at the software programming model level and lacks specific architectural or low-level implementation details regarding how local memory data locality is achieved or managed.",
+      "quality": "medium",
+      "revised_idea": "Object-oriented VR rendering model: A software-level mechanism that groups rendering objects into batches based on texture-sharing levels between left and right stereoscopic views to improve local memory data locality."
+    },
+    {
+      "idea": "Object-aware runtime batch distribution engine: A mechanism designed to dynamically distribute rendering batches across multiple GPU models (GPMs) to mitigate workload imbalances inherent in traditional software-level composition mechanisms.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Medium. It presents a dynamic runtime mechanism for distributing rendering workloads across multiple GPUs. While it defines the objective (mitigating workload imbalance), it lacks sufficient technical detail on the distribution policy, tracking mechanism, or interface to be considered a strong, self-contained hardware/system contribution.",
+      "quality": "medium",
+      "revised_idea": "Object-aware runtime batch distribution engine: A dynamic scheduling mechanism that distributes rendering batches across multiple GPU models to mitigate workload imbalances in software-level composition."
+    },
+    {
+      "idea": "Distributed hardware composition unit: A hardware-level component designed to consolidate rendering outputs while accounting for the physical topology of NUMA-based multi-GPU systems to reduce remote memory access traffic across limited-bandwidth interconnects like NVLink.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Strong. This idea clearly defines a specific hardware component (distributed hardware composition unit) with an identifiable technical function (consolidating rendering outputs aware of NUMA topology) and a clear target optimization (reducing remote memory access traffic across interconnects like NVLink). It is sufficiently specific and describes a genuine hardware architecture mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__XieFCS19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a software-hardware co-design framework (OO-VR) to manage workload distribution and data locality in NUMA-based multi-GPU systems, addressing physical hardware constraints such as inter-GPU link bandwidth and memory access patterns.",
+    "title": "OO-VR: NUMA friendly object-oriented VR rendering framework for future NUMA-based multi-GPU systems",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chenhao Xie 0001",
+        "display_name": "Chenhao Xie",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xin Fu 0001",
+        "display_name": "Xin Fu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mingsong Chen 0001",
+        "display_name": "Mingsong Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

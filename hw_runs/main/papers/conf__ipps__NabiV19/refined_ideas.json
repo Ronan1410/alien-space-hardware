@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid FPGA memory architecture that utilizes both stream buffers and static buffers to facilitate continuous data streaming from DRAM while supporting arbitrary stencil offsets.",
+      "rationale": "This idea represents a clear Technical Mechanism. It describes a hybrid memory architecture and specifies how stream buffers (for continuous DRAM data streaming) and static buffers (for supporting arbitrary stencil offsets) work together to resolve stencil access bottlenecks.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory allocation strategy for FPGAs that employs a combination of Block RAM and Distributed RAM to manage data access requirements for irregular stencil shapes and complex boundary conditions.",
+      "rationale": "This idea represents a Technical Mechanism, but it is underspecified. While it identifies the memory resources used (Block RAM and Distributed RAM) and the target problem (irregular stencils and boundary conditions), it does not explain the specific mapping rules or allocation logic.",
+      "quality": "medium",
+      "revised_idea": "An FPGA memory allocation strategy that maps data for irregular stencil shapes and complex boundary conditions across a combination of Block RAM and Distributed RAM to fulfill heterogeneous access requirements."
+    },
+    {
+      "idea": "A formal modeling framework for determining optimal on-chip buffer configurations for memory-bound stencil computations on FPGA hardware.",
+      "rationale": "This idea represents an Analytical Contribution, but it is underspecified. It specifies the objective of the framework (determining optimal on-chip buffer configurations for memory-bound stencils), but lacks details regarding the underlying mathematical formulations, optimization techniques, or constraints.",
+      "quality": "medium",
+      "revised_idea": "A formal modeling framework that formulates memory bandwidth and capacity constraints to determine optimal on-chip buffer configurations for memory-bound FPGA stencil computations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__NabiV19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific FPGA-based architectural framework (Smache) for managing memory access patterns, utilizing on-chip memory resources (Block RAM and Distributed RAM) to optimize data streaming for scientific computing stencils.",
+    "title": "Smart-Cache: Optimising Memory Accesses for Arbitrary Boundaries and Stencils on FPGAs",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Syed Waqar Nabi",
+        "display_name": "Syed Waqar Nabi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wim Vanderbauwhede",
+        "display_name": "Wim Vanderbauwhede",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

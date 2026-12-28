@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A push cache hierarchy (PHI) that integrates simple compute logic into each cache level to buffer, coalesce, and push sparse, commutative updates from cores toward main memory, avoiding high synchronization costs.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a concrete architectural mechanism—the push cache hierarchy (PHI) with in-cache compute logic for buffering, coalescing, and pushing sparse, commutative updates. It is sufficiently specific, identifiable, and stands alone as a reusable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism within the cache hierarchy that exploits spatial locality by selectively deferring updates with poor spatial locality and batching them to achieve sequential main memory transfers.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific sub-mechanism/policy within the cache hierarchy (deferring and batching poorly localized updates for sequential transfers). However, it substantially overlaps with and acts as a specific implementation detail or feature of the broader push cache hierarchy (PHI) introduced in the first idea. Following the redundancy guidelines, because it describes a refinement of the same underlying architecture and offers no distinct independent method beyond the core PHI mechanism, it is treated as redundant and rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__MukkaraB019",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces PHI, a specialized cache hierarchy and compute logic architecture integrated into cache levels to support synchronization- and bandwidth-efficient scatter updates, representing direct computer architecture and memory hierarchy research.",
+    "title": "PHI: Architectural Support for Synchronization- and Bandwidth-Efficient Commutative Scatter Updates",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Anurag Mukkara",
+        "display_name": "Anurag Mukkara",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nathan Beckmann",
+        "display_name": "Nathan Beckmann",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniel Sánchez 0003",
+        "display_name": "Daniel Sánchez",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

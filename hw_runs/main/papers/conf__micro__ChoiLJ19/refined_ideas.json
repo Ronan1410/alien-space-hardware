@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An architecture and compiler co-design scheme that leverages processor store buffers to hold committed stores speculatively, enabling crash consistency in energy-harvesting systems without requiring unconventional hardware modifications like voltage monitors or non-volatile flip-flops.",
+      "rationale": "Classified as Type A (Technical Mechanism). This idea presents a clear, specific architectural and compiler-based mechanism (using processor store buffers to hold committed stores speculatively for crash consistency) that is understandable, distinguishable, and represents a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-based program partitioning technique that divides programs into recoverable code regions sized according to the store buffer capacity, ensuring that speculative stores do not overflow the buffer before being released to non-volatile memory at region boundaries.",
+      "rationale": "Classified as Type A (Technical Mechanism). This describes a specific, concrete compiler technique (region partitioning based on store buffer capacity) that directly supports the broader architecture. It is sufficiently detailed to stand as a distinct technical mechanism without redundancy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An execution overlap technique that conceals non-volatile memory write latencies at region boundaries by executing the speculative instructions of the next code region concurrently with the store buffer release process of the current region.",
+      "rationale": "Classified as Type A (Technical Mechanism). This provides a specific microarchitectural/execution optimization technique (overlapping next-region execution with buffer draining to hide NVM write latency) that is distinct, technically sound, and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ChoiLJ19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents an architecture/compiler co-design scheme (CoSpec) that utilizes commodity processor store buffers and non-volatile memory to achieve crash consistency for energy-harvesting systems without requiring unconventional hardware modifications.",
+    "title": "CoSpec: Compiler Directed Speculative Intermittent Computation",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jongouk Choi",
+        "display_name": "Jongouk Choi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qingrui Liu",
+        "display_name": "Qingrui Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

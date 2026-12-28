@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid parallelism approach for deep neural network training across an array of hardware accelerators that combines different tensor partitioning strategies rather than relying strictly on default data or model parallelism.",
+      "rationale": "This idea is an Experimental Finding/Topic summary. It describes the high-level objective of the research but is redundant as the specific mechanisms of this 'hybrid parallelism' (the partitioning methodology and the search algorithm) are better defined in the subsequent ideas. It lacks the technical detail to stand alone as a unique mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tensor partitioning methodology for deep neural network training accelerators that divides feature map tensors, kernel tensors, gradient tensors, and error tensors across multiple accelerator units.",
+      "rationale": "This is a Technical Mechanism. It identifies the specific data structures (feature maps, kernels, gradients, and error tensors) that are being partitioned. However, it is rated medium because it does not explain the specific logic or strategy used to perform the division (e.g., sharding dimensions, tiling, or mapping to the accelerator grid), making it slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A multidimensional tensor partitioning methodology for DNN accelerators that enables hybrid parallelism by simultaneously dividing feature map, kernel, gradient, and error tensors across a distributed accelerator array."
+    },
+    {
+      "idea": "A communication cost model for deep neural network accelerator arrays that quantifies the sources and amounts of data movement incurred during training to minimize off-chip communication.",
+      "rationale": "This is an Analytical Contribution. While it identifies a reusable framework (a cost model) and its purpose (minimizing off-chip movement), the idea is medium because it does not provide the underlying logic, mathematical parameters, or the specific abstraction level used to quantify that movement.",
+      "quality": "medium",
+      "revised_idea": "An analytical communication cost model for DNN accelerator arrays that quantifies hierarchical data movement (on-chip vs. off-chip) based on tensor partitioning configurations to identify optimal training throughput bottlenecks."
+    },
+    {
+      "idea": "A hierarchical layer-wise dynamic programming search method with linear time complexity used to determine optimal layer-wise parallelism and data partitioning configurations for deep neural network training on accelerator arrays.",
+      "rationale": "This is a Strong Technical Mechanism. It provides a specific algorithmic approach (dynamic programming), a structural constraint (hierarchical and layer-wise), a clear efficiency metric (linear time complexity), and a well-defined application (optimizing parallelism configurations).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__SongMZQLC19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on hardware accelerator arrays for deep neural network training, proposing architectural dataflow organization, tensor partitioning strategies, and communication models to optimize performance and energy efficiency across multiple accelerators.",
+    "title": "HyPar: Towards Hybrid Parallelism for Deep Learning Accelerator Array",
+    "conference": "HPCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Linghao Song",
+        "display_name": "Linghao Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiachen Mao",
+        "display_name": "Jiachen Mao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Youwei Zhuo",
+        "display_name": "Youwei Zhuo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Li 0001",
+        "display_name": "Hai Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

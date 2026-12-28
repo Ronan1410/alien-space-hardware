@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-stage exact minimum cut framework that utilizes a parallel inexact algorithm to establish a tight initial upper bound, enabling more aggressive graph reduction and pruning.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear, multi-stage algorithmic framework combining a parallel inexact method for upper bounding with aggressive graph reduction. It is specific, actionable, and represents a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Parallelization of the Nagamochi, Ono, and Ibaraki (NOI) graph contraction routines for shared-memory architectures to accelerate the reduction of graph size while maintaining exact minimum cut properties.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It specifies a concrete algorithmic parallelization (NOI contraction) targeting a specific architecture (shared-memory) for a well-defined hardware/algorithm acceleration goal while preserving correctness.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of bound-dependent graph reduction techniques that leverage an existing minimum cut estimate to eliminate edges and vertices significantly faster than traditional methods like Padberg-Rinaldi or NOI.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It describes a specific methodological enhancement (bound-dependent reduction leveraging cut estimates to prune vertices/edges faster than baseline algorithms). It is sufficiently specific to stand as a technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Optimization of graph-specific data structures to minimize the computational overhead of repeated graph contraction and reduction operations in a parallel execution environment.",
+      "rationale": "Contribution Type: A (Technical Mechanism). However, it is stated at a somewhat generic level compared to the other specific algorithmic mechanisms in the set, lacking concrete details about the data structure design itself. It sits on the border of a broad optimization goal, but qualifies as a medium-tier technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "The design of specialized graph data structures to reduce computational overhead during repeated graph contraction and reduction in parallel execution environments."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HenzingerN019",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the design and engineering of algorithms and data structures specifically optimized for shared-memory parallel hardware architectures.",
+    "title": "Shared-Memory Exact Minimum Cuts",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Monika Henzinger",
+        "display_name": "Monika Henzinger",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alexander Noe",
+        "display_name": "Alexander Noe",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christian Schulz 0003",
+        "display_name": "Christian Schulz",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

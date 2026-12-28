@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes specific ISA-extensions and hardware-level memory access mechanisms (decoupled-streams) to optimize cache policies and memory latency in wide-issue OOO processor architectures.",
+  "ideas": [
+    "ISA-level memory stream primitives: The introduction of ISA extensions that express common memory access patterns (such as affine and indirect access) as explicit primitives to decouple memory address generation from core execution.",
+    "FIFO-based decoupled-stream interface: A hardware mechanism for managing stream-based memory access that utilizes a FIFO-based interface to facilitate communication between the processor core and specialized memory hardware.",
+    "Decoupled memory access specialization: A hardware architecture that utilizes memory stream information to perform semi-binding of addresses, enabling the hardware to remove redundant address computations and optimize the memory interface independently of core execution.",
+    "Pattern-aware cache policy management: A mechanism that leverages higher-level memory stream information to inform and optimize cache replacement and management policies."
+  ]
+}

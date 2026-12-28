@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU-based graph contraction method that partitions a graph into levels of independent sets (non-adjacent nodes) with similar scores, enabling simultaneous node contraction with minimal thread coordination.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific algorithmic approach for graph processing on GPUs by leveraging independent set partitioning to resolve synchronization bottlenecks. It is sufficiently specific, actionable, and conceptually complete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A GPU-optimized witness path search mechanism that utilizes shared memory to store local neighborhoods and employs a hash table to detect path overlaps during search operations.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific hardware-aware implementation strategy (shared memory for neighborhood caching and hash tables for collision detection) that is reusable in other graph search implementations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid strategy to mitigate low-parallelism bottlenecks in graph processing by halting the contraction process early and switching to an all-pairs shortest path (APSP) computation on the remaining subgraph.",
+      "rationale": "This is a technical mechanism (Category A). It defines a heuristic-based hybrid execution strategy to balance compute intensity across the phases of a graph algorithm. While simple, it represents a distinct algorithmic optimization decision.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__KarimiKM19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing graph algorithms specifically for GPU architectures, utilizing hardware-specific features like shared memory and addressing parallel execution challenges such as thread coordination and load balancing in low-parallelism regions.",
+    "title": "GPU road network graph contraction and SSSP query",
+    "conference": "ICS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Roozbeh Karimi",
+        "display_name": "Roozbeh Karimi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David M. Koppelman",
+        "display_name": "David M. Koppelman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chris J. Michael 0001",
+        "display_name": "Chris J. Michael",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

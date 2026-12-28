@@ -1,0 +1,75 @@
+{
+  "ratings": [
+    {
+      "idea": "Flash Threshold Logic (FTL) cell: A standard cell design that implements a binary perceptron (threshold logic gate) by using the programmable threshold voltages of floating-gate (flash) transistors to represent weights.",
+      "rationale": "Technical Mechanism. The idea clearly defines a concrete circuit/cell concept where the weights of a threshold logic gate are mapped directly to the programmable threshold voltages of floating-gate transistors in a standard cell implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Edge-triggered threshold logic abstraction: Designing the FTL cell to function as a multi-input, edge-triggered flip-flop that computes a threshold function on the clock edge, allowing for direct integration into automated ASIC synthesis flows.",
+      "rationale": "Technical Mechanism. It specifies an architectural and sequential design technique: integrating the threshold computation directly into an edge-triggered register stage to enable compatibility with standard synchronous ASIC synthesis flows.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Post-fabrication logic obfuscation: Using programmable flash transistors within threshold gates to define the logic function after manufacturing, preventing the discovery of the circuit's purpose by the foundry or through physical reverse engineering.",
+      "rationale": "High-level application / motivation. Applying reconfigurable threshold gates to logic obfuscation is an application use-case rather than a distinct, identifiable security mechanism or architecture.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Robustness-oriented weight selection algorithm: A modified perceptron learning algorithm adapted to select floating-gate threshold voltages that not only satisfy the target logic function but also maximize the circuit's resilience to process variations.",
+      "rationale": "Technical Mechanism (Algorithm). It describes a genuine algorithmic adaptation of perceptron learning for hardware variation resilience, but leaves the exact optimization formulation and margin maximization approach underspecified.",
+      "quality": "medium",
+      "revised_idea": "A modified perceptron learning algorithm for flash threshold logic gates that determines floating-gate threshold voltages by optimizing for maximum noise and process-variation margins while satisfying the target Boolean function."
+    },
+    {
+      "idea": "Post-fabrication timing error correction: Utilizing the reconfigurable nature of programmable threshold logic gates to adjust circuit behavior after manufacturing to resolve timing violations.",
+      "rationale": "Generic objective / application. It states an intended use of reconfigurability to fix timing errors without detailing the method, algorithm, or circuit mechanism used to identify, retarget, and eliminate the timing violations.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__WagleSYKV19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design, implementation, and programming of a novel standard cell (FTL) using floating-gate transistors for ASIC synthesis, involving circuit design, semiconductor device characteristics, and hardware security.",
+    "title": "Threshold Logic in a Flash",
+    "conference": "ICCD",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ankit Wagle",
+        "display_name": "Ankit Wagle",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gian Singh",
+        "display_name": "Gian Singh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jinghua Yang",
+        "display_name": "Jinghua Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sunil P. Khatri",
+        "display_name": "Sunil P. Khatri",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sarma B. K. Vrudhula",
+        "display_name": "Sarma B. K. Vrudhula",
+        "position": 4
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

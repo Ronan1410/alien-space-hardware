@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly addresses computer architecture evaluation, cache state warming, memory reuse distances, and simulation speedups within a cycle-accurate architectural simulator (gem5).",
+  "ideas": [
+    "Directed statistical warming for computer architecture simulation, which collects a selective set of key reuse distances (specifically the most recent reuse distance for each unique memory location in a detailed region) instead of large randomized sets, significantly reducing warm-up memory references.",
+    "Time traveling methodology for simulation acceleration that combines virtualized fast-forwarding to identify key cachelines in the future with virtualized directed profiling going backward in time to collect reuse distances at near-native hardware speed."
+  ]
+}

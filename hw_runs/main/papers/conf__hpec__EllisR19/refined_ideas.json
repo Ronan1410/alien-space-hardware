@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Formulating sparse deep neural network inference using portable, hardware-optimized sparse matrix-matrix multiplication (SpGEMM) kernels from the Kokkos Kernels library to accelerate layer computations on multi-core and many-core architectures.",
+      "rationale": "Classified as a Technical Mechanism. The idea describes mapping sparse DNN layer execution onto Kokkos Kernels SpGEMM to achieve hardware portability across multi-core and many-core architectures. However, it lacks details on specific algorithmic adjustments, data structure transformations, or kernel-level optimizations required for this formulation.",
+      "quality": "medium",
+      "revised_idea": "Mapping sparse deep neural network layer computations onto portable SpGEMM kernels from the Kokkos Kernels library to enable performance-portable sparse inference on heterogeneous multi-core and many-core architectures."
+    },
+    {
+      "idea": "A distributed data-parallel execution framework for sparse deep neural network inference that integrates node-level multithreaded sparse linear algebra routines with MPI-based communication across multiple compute nodes.",
+      "rationale": "Classified as a Technical Mechanism. The idea outlines a hybrid distributed execution framework combining node-level multithreaded sparse linear algebra with MPI communication for sparse DNN inference. While the overall system architecture is identifiable, it lacks technical details regarding load balancing, batch partitioning, or communication-computation overlap.",
+      "quality": "medium",
+      "revised_idea": "A multi-node execution framework for sparse deep neural network inference that integrates node-level multithreaded sparse linear algebra routines with MPI-based data-parallel communication across compute nodes."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__EllisR19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on accelerating sparse deep neural network inference by mapping sparse matrix operations onto specific high-performance processor architectures (Intel Skylake and Knights Landing) using Kokkos Kernels and distributed multi-node scaling.",
+    "title": "Scalable Inference for Sparse Deep Neural Networks using Kokkos Kernels",
+    "conference": "HPEC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:J. Austin Ellis",
+        "display_name": "J. Austin Ellis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sivasankaran Rajamanickam",
+        "display_name": "Sivasankaran Rajamanickam",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

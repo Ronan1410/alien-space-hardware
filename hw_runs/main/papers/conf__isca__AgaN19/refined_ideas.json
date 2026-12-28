@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A page management partitioning mechanism that divides page management actions between an application running in a secure enclave and the operating system to obfuscate the page fault channel.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific architectural division of page management responsibilities between a secure enclave application and the OS to mitigate side-channel leaks (page fault channels). It is identifiable, specific, and constitutes a concrete technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A customized Oblivious RAM (ORAM) construct adapted specifically for page management interactions between secure applications and the operating system to maintain oblivious demand paging.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a tailored ORAM construct for a specific hardware/system interface (secure applications and OS page management). It outlines both the mechanism and its intended security property (oblivious demand paging) with sufficient specificity to distinguish it as a reusable hardware-software security primitive.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory partitioning scheme designed to reduce the frequency of page management interactions with the operating system, thereby lowering the overhead of oblivious demand paging in secure enclaves.",
+      "rationale": "Contribution Type: A (Technical Mechanism). However, this idea heavily overlaps with the first idea's page management partitioning concept and frames the contribution around reducing interaction frequency rather than providing a distinct mechanism. Under redundancy checks, this overlaps with the more comprehensive security partitioning mechanism in idea 1 while offering less specific architectural detail.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__AgaN19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses hardware security in secure processors (such as Intel SGX), focusing on protecting page-level address traces and memory management channels from side-channel attacks.",
+    "title": "InvisiPage: oblivious demand paging for secure enclaves",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shaizeen Aga",
+        "display_name": "Shaizeen Aga",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Satish Narayanasamy",
+        "display_name": "Satish Narayanasamy",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

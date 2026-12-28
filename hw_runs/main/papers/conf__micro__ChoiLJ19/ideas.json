@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents an architecture/compiler co-design scheme (CoSpec) that utilizes commodity processor store buffers and non-volatile memory to achieve crash consistency for energy-harvesting systems without requiring unconventional hardware modifications.",
+  "ideas": [
+    "An architecture and compiler co-design scheme that leverages processor store buffers to hold committed stores speculatively, enabling crash consistency in energy-harvesting systems without requiring unconventional hardware modifications like voltage monitors or non-volatile flip-flops.",
+    "A compiler-based program partitioning technique that divides programs into recoverable code regions sized according to the store buffer capacity, ensuring that speculative stores do not overflow the buffer before being released to non-volatile memory at region boundaries.",
+    "An execution overlap technique that conceals non-volatile memory write latencies at region boundaries by executing the speculative instructions of the next code region concurrently with the store buffer release process of the current region."
+  ]
+}

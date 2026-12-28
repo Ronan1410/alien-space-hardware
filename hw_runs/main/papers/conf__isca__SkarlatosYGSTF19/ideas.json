@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper focuses on microarchitectural security, specifically targeting hardware-based Trusted Execution Environments (Intel SGX) and side-channel vulnerabilities related to processor execution units and branch prediction units.",
+  "ideas": [
+    "Microarchitectural Replay Attack mechanism: A technique that enables the denoising of microarchitectural side channels by forcing a victim process to repeatedly execute a page-faulting instruction, effectively allowing for the observation of architectural state changes across multiple execution replays.",
+    "Instruction-level execution unit port contention monitoring: A methodology for detecting fine-grained processor activity, such as the invocation of specific instructions (e.g., divide instructions), by observing resource contention on execution unit ports within a single victim run.",
+    "Page-fault-based single-stepping: A technique that utilizes deliberate page faults to trap and pause the execution of an enclave, allowing for the observation of transient microarchitectural states or cache access patterns in security-sensitive code paths like AES implementations."
+  ]
+}

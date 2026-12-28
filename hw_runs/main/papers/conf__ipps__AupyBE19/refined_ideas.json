@@ -1,0 +1,65 @@
+{
+  "ratings": [
+    {
+      "idea": "A formal model for Burst-Buffers and application I/O transfers designed to analyze and mitigate Parallel File System (PFS) contention.",
+      "rationale": "Contribution Type: B (Analytical Contribution). Rationale: It outlines a formal mathematical or analytical model to analyze system-level I/O contention, serving as a reusable analytical framework for storage systems. It is specific enough to be evaluated as a theoretical model.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A theoretical proof establishing that the general problem of partitioning Burst-Buffer resources to ensure performance fairness among multiple concurrent applications is NP-complete.",
+      "rationale": "Contribution Type: B (Analytical Contribution). Rationale: It provides a formal complexity proof (NP-completeness) regarding resource partitioning and fairness, which is a rigorous and reusable theoretical contribution in computer systems and resource management.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A polynomial-time algorithm for determining the optimal Burst-Buffer size in a static allocation model, where specific storage segments are dedicated to an application for its entire duration to prevent I/O-related performance degradation.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: It describes a concrete algorithmic mechanism (a polynomial-time algorithm for optimal sizing) under a defined static allocation constraint. The input specifies both the objective and the operational model clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A polynomial-time algorithm for calculating optimal Burst-Buffer sizing in a dynamic allocation model, where storage resources are pooled and accessible by any application to eliminate slowdowns caused by resource contention.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: Similar to the previous idea, this specifies a concrete polynomial-time algorithm for dynamic allocation and sizing. However, it strongly overlaps conceptually and methodologically with the static allocation sizing algorithm (both address optimal burst-buffer sizing via polynomial-time algorithms, differing only in the underlying resource model). To avoid redundant proliferation of distinct algorithmic contributions that share the exact same structural template, this is marked weak due to redundancy with the previous stronger algorithmic formulation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for identifying and minimizing the performance overhead associated with static hardware buffer partitioning compared to flexible dynamic allocation strategies.",
+      "rationale": "Contribution Type: D (Experimental Procedure) / B. Rationale: This reads primarily as an evaluation methodology or high-level comparison framework rather than a distinct technical mechanism or analytical model. It describes the comparative study setup between static and dynamic allocation rather than a standalone reproducible technique or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__AupyBE19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on the architectural management and resource allocation of Burst-Buffers, which are physical high-throughput storage components in HPC systems, to optimize the performance bottleneck between compute nodes and parallel file systems.",
+    "title": "Sizing and Partitioning Strategies for Burst-Buffers to Reduce IO Contention",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guillaume Pallez",
+        "display_name": "Guillaume Pallez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Olivier Beaumont",
+        "display_name": "Olivier Beaumont",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lionel Eyraud-Dubois",
+        "display_name": "Lionel Eyraud-Dubois",
+        "position": 2
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

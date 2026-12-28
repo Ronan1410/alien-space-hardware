@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An s-step thick-restart Lanczos variant that generates multiple basis vectors simultaneously to reduce communication costs during large-scale eigenvalue computations.",
+      "rationale": "Category A (Technical Mechanism). The idea describes a specific algorithmic optimization to a standard numerical method (Lanczos) with the clear technical objective of communication reduction via block processing. It is self-contained and identifies the mechanism clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized matrix powers kernel designed to reduce communication and computational overhead by incorporating the properties of an explicit external deflation matrix within parallel eigensolvers.",
+      "rationale": "Category A (Technical Mechanism). This proposes a specific kernel-level optimization. While highly technical, it is distinct from the Lanczos variant in the first idea, as it focuses on the kernel computation involving a deflation matrix rather than the Lanczos restart logic itself.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__YamazakiBLD19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper targets the reduction of communication and computational costs on parallel supercomputing systems (the Cori supercomputer at NERSC) through algorithmic design (matrix powers kernels and thick-restart Lanczos methods), directly connecting parallel numerical methods to physical cluster communication performance.",
+    "title": "Matrix Powers Kernels for Thick-Restart Lanczos with Explicit External Deflation",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ichitaro Yamazaki",
+        "display_name": "Ichitaro Yamazaki",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhaojun Bai",
+        "display_name": "Zhaojun Bai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ding Lu",
+        "display_name": "Ding Lu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jack J. Dongarra",
+        "display_name": "Jack J. Dongarra",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

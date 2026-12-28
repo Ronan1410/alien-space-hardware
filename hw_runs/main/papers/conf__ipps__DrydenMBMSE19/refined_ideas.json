@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A spatial decomposition strategy for CNN training that partitions input and output feature maps across processing units to overcome the memory and scaling limitations of traditional batch-level data-parallelism.",
+      "rationale": "This describes a specific technical mechanism (A) for partitioning data to address a well-defined hardware constraint. It is actionable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid parallelization approach for convolutional layers that combines sample-based and spatial-based decomposition to optimize workload distribution and memory utilization.",
+      "rationale": "This is a technical mechanism (A). While it overlaps with the first idea, it represents a distinct strategy (hybrid vs. pure spatial). It is clear and sufficiently specific to be considered a reusable design approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical performance model for CNNs that evaluates the trade-offs between different parallelization 'knobs' (such as decomposition types and degrees) to automatically select optimal execution strategies for specific hardware configurations.",
+      "rationale": "This is an analytical contribution (B). It provides a framework for design-space exploration. It is a reusable methodology for hardware-software co-design.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__DrydenMBMSE19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on parallelization strategies (spatial and sample decomposition) and performance modeling to optimize CNN training under memory and scaling constraints, which directly impacts the mapping and scheduling of workloads onto parallel hardware architectures.",
+    "title": "Improving Strong-Scaling of CNN Training by Exploiting Finer-Grained Parallelism",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nikoli Dryden",
+        "display_name": "Nikoli Dryden",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Naoya Maruyama",
+        "display_name": "Naoya Maruyama",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tom Benson",
+        "display_name": "Tom Benson",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tim Moon",
+        "display_name": "Tim Moon",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Marc Snir",
+        "display_name": "Marc Snir",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Brian Van Essen",
+        "display_name": "Brian Van Essen",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

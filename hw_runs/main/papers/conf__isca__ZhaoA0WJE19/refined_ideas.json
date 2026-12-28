@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Adaptive memory-side GPU last-level cache (LLC) reconfiguration: A mechanism that dynamically switches between shared and private LLC slices based on a performance model to balance cache miss rates against bandwidth requirements for sharing-intensive workloads.",
+      "rationale": "Classified as A (Technical Mechanism). This is a well-defined, specific architectural mechanism detailing how memory-side GPU LLC slices adaptively switch between shared and private modes using a performance model. It represents a standalone, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "NoC power-gating for cache-mode adaptation: An energy-saving technique for a hierarchical two-stage crossbar interconnect that power-gates and bypasses the second stage of the NoC when the LLC is configured in private cache mode.",
+      "rationale": "Classified as A (Technical Mechanism). It outlines a specific power-saving circuit/architectural technique (power-gating and bypassing the second stage of a crossbar NoC) tied directly to a specific operational mode. It is sufficiently specific and actionable as a technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hierarchical two-stage crossbar NoC topology: A GPU interconnection architecture designed to optimize power and area efficiency while maintaining bisection bandwidth, serving as a platform to support adaptive LLC partitioning strategies.",
+      "rationale": "Classified as A (Technical Mechanism). Although it describes a topology, the description leans slightly broad ('designed to optimize power and area efficiency'), but it provides enough architectural specifics (hierarchical two-stage crossbar, maintaining bisection bandwidth, supporting adaptive LLC partitioning) to qualify as a moderate technical mechanism, though it closely interacts with the NoC power-gating idea. Evaluating it independently, it contains a clear structural concept.",
+      "quality": "medium",
+      "revised_idea": "Hierarchical two-stage crossbar NoC topology: A GPU interconnection architecture utilizing a two-stage crossbar design to maintain bisection bandwidth while providing structural support for adaptive LLC partitioning and power-gating strategies."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ZhaoA0WJE19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on GPU cache architecture, cache partitioning schemes (private vs. shared), and the co-design of Network-on-Chip (NoC) interconnects for energy efficiency and performance optimization.",
+    "title": "Adaptive memory-side last-level GPU caching",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xia Zhao 0004",
+        "display_name": "Xia Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Almutaz Adileh",
+        "display_name": "Almutaz Adileh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhibin Yu 0001",
+        "display_name": "Zhibin Yu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhiying Wang 0003",
+        "display_name": "Zhiying Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

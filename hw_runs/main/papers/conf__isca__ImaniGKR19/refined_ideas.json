@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A fully-digital scalable processing-in-memory (PIM) architecture that natively supports floating-point precision computation to enable accurate deep neural network training without relying on analog/mixed-signal circuits or multi-bit Non-Volatile Memory.",
+      "rationale": "This describes a technical mechanism (Type A). It defines a specific architectural category (digital PIM) with a clear, exclusionary constraint (avoiding analog/mixed-signal/multi-bit NVM) to achieve a functional goal (FP training). It is specific enough to identify the design space.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware communication mechanism between neighboring memory blocks designed to reduce internal data movement within the processing-in-memory architecture during neural network workloads.",
+      "rationale": "This is a technical mechanism (Type A). While it describes the purpose, it lacks the specific methodology of the 'communication mechanism' (e.g., bus-based, point-to-point, asynchronous buffer, etc.), making it currently underspecified.",
+      "quality": "medium",
+      "revised_idea": "A neighbor-to-neighbor hardware interconnect integrated into PIM memory blocks, designed to facilitate direct data transfer and reduce global bus dependency during neural network weight movement."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ImaniGKR19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a fully-digital scalable processing-in-memory (PIM) hardware architecture designed to support floating-point arithmetic and accelerate both training and inference phases of deep neural networks.",
+    "title": "FloatPIM: in-memory acceleration of deep neural network training with high precision",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Saransh Gupta",
+        "display_name": "Saransh Gupta",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yeseong Kim",
+        "display_name": "Yeseong Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

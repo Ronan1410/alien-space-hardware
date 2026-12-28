@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A signature-based cache tag management engine that generates shortened tag address signatures, enabling multiple compressed blocks from arbitrary addresses to share a single tag entry while utilizing signature matching with low false-positive probability to access physical cache lines.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea describes a concrete architectural mechanism (a signature-based cache tag management engine using shortened tag signatures and signature matching) that is specific, understandable, and represents a clear, reusable microarchitectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tag-appended data mechanism that stores full tag addresses alongside data blocks to verify signature matches and detect false positives during cache access.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a concrete verification mechanism (storing full tag addresses alongside data blocks) to support the signature matching scheme. While closely related to the first idea, it represents a distinct hardware implementation detail required for correctness (false-positive detection) and is specific enough to be a standalone mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A superblock marker mechanism embedded in cache tag entries to identify compressed cache blocks originating from neighboring physical addresses within the same physical cache line.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This is a specific hardware structural addition (superblock markers embedded in cache tag entries) designed for a clear microarchitectural purpose (identifying compressed blocks from neighboring addresses). It is specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__HongABHN19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly proposes a hardware-based cache compression framework and architectural mechanisms (signature engines, tag data storage, and block markers) to manage cache line capacity and tag overheads.",
+    "title": "Touché: Towards Ideal and Efficient Cache Compression By Mitigating Tag Area Overheads",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seokin Hong",
+        "display_name": "Seokin Hong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bülent Abali",
+        "display_name": "Bülent Abali",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alper Buyuktosunoglu",
+        "display_name": "Alper Buyuktosunoglu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael B. Healy",
+        "display_name": "Michael B. Healy",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

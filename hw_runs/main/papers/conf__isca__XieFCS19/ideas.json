@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper proposes a software-hardware co-design framework (OO-VR) to manage workload distribution and data locality in NUMA-based multi-GPU systems, addressing physical hardware constraints such as inter-GPU link bandwidth and memory access patterns.",
+  "ideas": [
+    "Object-oriented VR programming model: A software-level approach that exploits data sharing between left and right stereoscopic views by grouping rendering objects into batches based on their texture sharing levels to increase local memory data locality.",
+    "Object-aware runtime batch distribution engine: A mechanism designed to dynamically distribute rendering batches across multiple GPU models (GPMs) to mitigate workload imbalances inherent in traditional software-level composition mechanisms.",
+    "Distributed hardware composition unit: A hardware-level component designed to consolidate rendering outputs while accounting for the physical topology of NUMA-based multi-GPU systems to reduce remote memory access traffic across limited-bandwidth interconnects like NVLink."
+  ]
+}

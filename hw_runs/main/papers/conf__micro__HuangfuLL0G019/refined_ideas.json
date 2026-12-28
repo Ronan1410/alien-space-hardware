@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An intra-rank hardware design utilizing an algorithm-specific address mapping, bandwidth-aware data mapping, and Individual Chip Select (ICS) on off-the-shelf DRAM components to improve parallelism and fine-grained random memory access for small databases.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, concrete hardware and mapping mechanism (algorithm-specific address mapping, bandwidth-aware data mapping, and Individual Chip Select) applied to off-the-shelf DRAM components to improve fine-grained memory access parallelism. It is sufficiently specific and actionable as a hardware/architectural technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Inter-rank scaling designs utilizing polling-based communication, interrupt-based communication, and Non-Volatile DIMM (NVDIMM) solutions to accommodate large genomic databases across multiple DRAM ranks.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes architectural scaling designs (polling vs. interrupt-based communication combined with NVDIMMs) for multi-rank systems. While broad, it identifies specific communication mechanisms and memory technologies to address cross-rank scaling for large databases, representing a plausible medium-level architectural approach.",
+      "quality": "medium",
+      "revised_idea": "An inter-rank scaling design utilizing polling-based communication, interrupt-based communication, and NVDIMM solutions to coordinate data transfer and storage across multiple DRAM ranks for large genomic databases."
+    },
+    {
+      "idea": "An algorithm-specific data compression technique designed to reduce memory footprints, expand available space for data mapping, and decrease communication overhead in memory-centric accelerators.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This introduces a data compression technique targeted at memory-centric accelerators. However, it lacks specificity regarding *how* the compression is algorithm-specific or what the mechanism entails, making it somewhat generic.",
+      "quality": "medium",
+      "revised_idea": "An algorithm-specific data compression technique tailored for memory-centric accelerators to reduce memory footprints and decrease communication overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__HuangfuLL0G019",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a Dual-Inline Memory Module (DIMM) based Near Data Processing (NDP) hardware accelerator utilizing off-the-shelf DRAM components for DNA seeding algorithms, directly addressing memory architecture, bandwidth utilization, and data mapping at the hardware level.",
+    "title": "MEDAL: Scalable DIMM based Near Data Processing Accelerator for DNA Seeding Algorithm",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenqin Huangfu",
+        "display_name": "Wenqin Huangfu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xueqi Li 0001",
+        "display_name": "Xueqi Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuangchen Li",
+        "display_name": "Shuangchen Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xing Hu 0001",
+        "display_name": "Xing Hu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Peng Gu 0008",
+        "display_name": "Peng Gu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

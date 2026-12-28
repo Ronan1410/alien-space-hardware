@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed load-balancing protocol for complete graphs where, in each time step, two randomly selected nodes equalize their token counts to floor and ceiling values of their average, reaching near-perfect balance in O(n log n + n log Δ) steps.",
+      "rationale": "TECHNICAL MECHANISM: This specifies a concrete, self-contained randomized distributed load-balancing algorithm (pairwise random selection on a complete graph with discrete floor/ceiling averaging) along with its convergence guarantee, making it understandable and reusable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical framework for high-probability bounds in randomized load-balancing processes, utilizing mixing time analysis to derive asymptotically tight bounds on the convergence time relative to the initial maximum load discrepancy (Δ).",
+      "rationale": "ANALYTICAL CONTRIBUTION: While this describes a genuine theoretical contribution distinct from the protocol itself, it is underspecified because it only names mixing time analysis at a high level without explaining the specific analytical method, reduction, or bounding technique used to establish the high-probability convergence bounds.",
+      "quality": "medium",
+      "revised_idea": "An analytical framework for high-probability bounds in randomized load-balancing processes, utilizing mixing time analysis to derive asymptotically tight bounds on the convergence time relative to the initial maximum load discrepancy (Δ)."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BerenbrinkFKK19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a load-balancing mechanism for nodes in a complete graph, which is a fundamental problem in parallel computer architecture, distributed systems, and interconnect design for managing workload distribution across processing units.",
+    "title": "Tight & Simple Load Balancing",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Petra Berenbrink",
+        "display_name": "Petra Berenbrink",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tom Friedetzky",
+        "display_name": "Tom Friedetzky",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dominik Kaaser",
+        "display_name": "Dominik Kaaser",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peter Kling",
+        "display_name": "Peter Kling",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

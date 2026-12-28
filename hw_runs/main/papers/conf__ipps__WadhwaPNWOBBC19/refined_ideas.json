@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An end-to-end control plane architecture (iez) that transparently and adaptively directs client write operations to a selected set of I/O servers to balance data placement without requiring modifications to applications.",
+      "rationale": "This describes a concrete technical mechanism (Architecture type A) with a clear objective (adaptive load balancing) and a constraint (application transparency). It is well-defined and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A global data placement mechanism leveraging real-time load information from distributed storage servers to optimize system-wide bandwidth allocation across multiple concurrent applications and job runs.",
+      "rationale": "This describes a technical mechanism (Type A). However, it overlaps significantly with the 'iez' architecture mentioned in the first idea. Because 'iez' is presented as the primary end-to-end architecture, this mechanism is essentially a component or policy subset of the former, making it redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A trace-based optimization technique designed to minimize I/O request latency between clients and servers by optimizing client-centric data movement for single-application workloads.",
+      "rationale": "This is a technical mechanism (Type A). While it lacks specific implementation details on how the trace analysis is performed, it identifies a clear technique (trace-based optimization) and a distinct target (single-application latency reduction) separate from the load-balancing focus of the previous ideas.",
+      "quality": "medium",
+      "revised_idea": "A trace-based optimization technique that analyzes I/O request patterns to minimize latency by optimizing client-side data movement for single-application workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WadhwaPNWOBBC19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses distributed storage systems, parallel file systems, and I/O load balancing in high-performance computing (HPC) systems, directly impacting hardware-level resource contention, interconnect bandwidth utilization, and storage server performance.",
+    "title": "iez: Resource Contention Aware Load Balancing for Large-Scale Parallel File Systems",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bharti Wadhwa",
+        "display_name": "Bharti Wadhwa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Arnab Kumar Paul",
+        "display_name": "Arnab Kumar Paul",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sarah Neuwirth",
+        "display_name": "Sarah Neuwirth",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Feiyi Wang",
+        "display_name": "Feiyi Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sarp Oral",
+        "display_name": "Sarp Oral",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ali Raza Butt",
+        "display_name": "Ali Raza Butt",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jon Bernard",
+        "display_name": "Jon Bernard",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kirk W. Cameron",
+        "display_name": "Kirk W. Cameron",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

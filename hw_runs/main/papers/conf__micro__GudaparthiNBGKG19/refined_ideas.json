@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A wire-aware CNN accelerator architecture (WAX) that employs a deep and distributed memory hierarchy to prioritize data movement over short wires in the common case, utilizing an H-tree interconnect for operations beyond individual tiles.",
+      "rationale": "Category A (Technical Mechanism). This is a strong, distinct architectural contribution describing a specific wiring and memory organization strategy (distributed memory hierarchy favoring short wires with an H-tree interconnect) for CNN acceleration.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tile-based hardware organization combining an array of computational units with small register sets placed adjacent to cache subarrays, where register shift operations enable high operand reuse with minimal wire traversal overhead.",
+      "rationale": "Category A (Technical Mechanism). This represents a strong, specific microarchitectural mechanism (colocating small register sets with cache subarrays and using register shifts to achieve operand reuse and low wire overhead) that is sufficiently distinct from the high-level WAX architecture description.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A family of data mappings and dataflows (including WAXFlow-3) designed to achieve high operand reuse within a distributed register and cache memory hierarchy for CNN workloads.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific dataflow and mapping family tailored to the underlying distributed memory hierarchy. While closely related to the architecture, it constitutes a distinct software/mapping-level technical mechanism that complements the hardware structure.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GudaparthiNBGKG19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly focuses on designing a wire-aware CNN hardware accelerator architecture (WAX) featuring a distributed memory hierarchy, tile-based compute units, register shift operations, and dataflows to optimize energy efficiency and data movement.",
+    "title": "Wire-Aware Architecture and Dataflow for CNN Accelerators",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sumanth Gudaparthi",
+        "display_name": "Sumanth Gudaparthi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Surya Narayanan",
+        "display_name": "Surya Narayanan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rajeev Balasubramonian",
+        "display_name": "Rajeev Balasubramonian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Edouard Giacomin",
+        "display_name": "Edouard Giacomin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hari Kambalasubramanyam",
+        "display_name": "Hari Kambalasubramanyam",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Pierre-Emmanuel Gaillardon",
+        "display_name": "Pierre-Emmanuel Gaillardon",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified store-queue/buffer/cache mechanism that caches data already written back to memory within the store-buffer structure to exploit free data movement, leveraging existing store operations for correctness.",
+      "rationale": "This describes a concrete architectural mechanism (Category A). It specifies a unique data-handling approach that modifies existing store-buffer structures to act as a secondary cache, which is a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hit prediction technique using existing memory dependence predictors to forecast store-buffer hits, allowing the system to selectively disable parallel L1 cache and TLB probes to save dynamic energy.",
+      "rationale": "This is a concrete technical mechanism (Category A) utilizing existing hardware structures (memory dependence predictors) to perform a specific control action (gating L1/TLB probes). It is distinct from the first idea and clearly defined.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic entry allocation scheme that adjusts entries between the store-queue, buffer, and cache components to achieve high data reuse and prevent processor stalls.",
+      "rationale": "This describes a resource management mechanism (Category A). It is rated medium because it lacks the specific logic or policy (e.g., threshold-based, occupancy-based) required to make it a fully specified contribution, though it identifies a clear technical objective.",
+      "quality": "medium",
+      "revised_idea": "A dynamic resource allocation scheme that adjusts entries between the store-queue, buffer, and cache components based on current occupancy to optimize data reuse and mitigate processor stalls."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__AlvesRBK19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses processor microarchitecture, specifically optimizing the store-buffer, L1 cache, and TLB structures for energy efficiency and performance.",
+    "title": "Filter caching for free: the untapped potential of the store-buffer",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ricardo Alves 0001",
+        "display_name": "Ricardo Alves",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alberto Ros 0001",
+        "display_name": "Alberto Ros",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David Black-Schaffer",
+        "display_name": "David Black-Schaffer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Stefanos Kaxiras",
+        "display_name": "Stefanos Kaxiras",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Development of a storage-efficient sparse tensor representation specifically designed to facilitate load-balanced execution of the MTTKRP operation on massively parallel GPU architectures.",
+      "rationale": "This idea describes a technical mechanism (a sparse tensor data representation) aimed at load balancing for a specific tensor operation (MTTKRP) on GPUs. However, it remains high-level, stating the objective and the target application without detailing the structural mechanics of the representation itself (e.g., index organization, pointer arrays, or mapping strategies). It falls into category A (Technical Mechanism) but is underspecified. Rated as medium.",
+      "quality": "medium",
+      "revised_idea": "A storage-efficient sparse tensor representation and associated mapping strategy designed to facilitate load-balanced execution of the MTTKRP operation on massively parallel GPU architectures by aligning data structures with irregular parallelism."
+    },
+    {
+      "idea": "A strategy for mitigating performance bottlenecks in sparse tensor computations by adapting data structures to better align with the irregular parallelism requirements of GPUs, as opposed to direct ports of CPU-centric formats like Compressed Sparse Fiber (CSF).",
+      "rationale": "This idea describes a general performance mitigation strategy and high-level design philosophy (adapting data structures away from CPU-centric CSF formats for GPU parallelism). It is largely redundant with the first idea, as both address adapting sparse tensor data structures for GPU parallelism during operations like MTTKRP. Furthermore, it operates more at the level of a research motivation and objective (Category A/C overlap, but lacking a distinct concrete mechanism beyond what is already stated in the first idea). Rated as weak due to redundancy and generality.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__Nisa0SVS19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on GPU kernel optimization, addressing hardware-specific performance bottlenecks related to parallelism and storage format efficiency for sparse tensor operations.",
+    "title": "Load-Balanced Sparse MTTKRP on GPUs",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Israt Nisa",
+        "display_name": "Israt Nisa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiajia Li 0001",
+        "display_name": "Jiajia Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aravind Sukumaran-Rajam",
+        "display_name": "Aravind Sukumaran-Rajam",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Richard W. Vuduc",
+        "display_name": "Richard W. Vuduc",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:P. Sadayappan",
+        "display_name": "P. Sadayappan",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

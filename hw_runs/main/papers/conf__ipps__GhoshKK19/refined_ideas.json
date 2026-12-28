@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A graph data structure employing 'macro-nodes' (or fat nodes) to aggregate genomic sequences, designed to minimize the frequency and volume of inter-processor communication during graph traversal and contig generation in distributed memory environments.",
+      "rationale": "This describes a specific technical mechanism (data structure modification) for a clear objective (minimizing inter-processor communication). It is a distinct, reusable architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelization strategy for genome assembly that reduces the I/O and communication footprint by optimizing the data transition and synchronization between the k-mer counting and contig generation phases.",
+      "rationale": "This is a medium-rated contribution. It identifies an optimization target (data transition and synchronization), but lacks the technical specifics of 'how' the optimization is achieved, making it a description of a strategy rather than a concrete mechanism.",
+      "quality": "medium",
+      "revised_idea": "A parallelization strategy for genome assembly that optimizes data transition and synchronization barriers between k-mer counting and contig generation to reduce I/O and communication overhead."
+    },
+    {
+      "idea": "An algorithmic approach to mitigate the performance impact of irregular memory access footprints and data movement in large-scale distributed systems by restructuring the assembly pipeline's underlying data structures.",
+      "rationale": "This is weak because it is redundant with the first idea. The 'restructuring of data structures' is the mechanism already defined by the 'macro-nodes' concept in the first idea. It describes a goal without providing a distinct technical approach.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GhoshKK19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing performance for distributed memory hardware architectures, specifically addressing hardware-centric constraints such as communication overhead, I/O footprints, and irregular memory access patterns.",
+    "title": "PaKman: Scalable Assembly of Large Genomes on Distributed Memory Machines",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Priyanka Ghosh",
+        "display_name": "Priyanka Ghosh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sriram Krishnamoorthy",
+        "display_name": "Sriram Krishnamoorthy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Anantharaman Kalyanaraman",
+        "display_name": "Anantharaman Kalyanaraman",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

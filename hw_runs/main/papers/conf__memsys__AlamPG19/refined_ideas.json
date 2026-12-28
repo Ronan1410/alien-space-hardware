@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory protection mechanism that opportunistically leverages data compression to increase error correction strength by using the reclaimed storage space to upgrade from a baseline Single Error Correcting, Double Error Detecting (SECDED) code to stronger ECC schemes.",
+      "rationale": "This is a technical mechanism (Type A) that clearly describes a concrete architectural approach: using compressed storage savings dynamically to upgrade ECC strength from SECDED. It is specific, understandable, and represents a reusable hardware/system-level optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of data compression to reduce the Hamming weight of cache lines in magnetic memories to specifically mitigate the asymmetric error probability where 1→0 bit-flips are significantly more frequent than 0→1 flips.",
+      "rationale": "This is a technical mechanism (Type A) targeting a specific physical/circuit phenomenon (asymmetric error probabilities in magnetic memories) using a concrete method (Hamming weight reduction via compression). It is distinct from the first idea because it focuses on asymmetry and specific bit-flip characteristics rather than general ECC strength upgrades.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__AlamPG19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific error correction and data compression architecture for STT-RAM (Spin-Transfer Torque Random Access Memory), focusing on memory reliability and hardware overhead.",
+    "title": "Compression with multi-ECC: enhanced error resiliency for magnetic memories",
+    "conference": "MEMSYS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Irina Alam",
+        "display_name": "Irina Alam",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Saptadeep Pal",
+        "display_name": "Saptadeep Pal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Puneet Gupta 0001",
+        "display_name": "Puneet Gupta",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

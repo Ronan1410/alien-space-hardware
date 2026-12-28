@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "NCQ-aware I/O dispatch control: A scheduling mechanism that regulates the submission of I/O requests from concurrent workloads to the storage device, designed to minimize NCQ conflicts and increase device utilization by ensuring a more balanced distribution of requests within the hardware command queue.",
+      "rationale": "Identified as a technical mechanism (Type A). It presents a specific scheduling approach to regulate I/O request submission, minimizing NCQ conflicts and balancing command queue distribution. It provides enough operational detail to qualify as a strong, distinct contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Workload-specific evaluation model for I/O scheduling: A methodological framework for quantifying workload characteristics to inform dispatch decisions, enabling existing I/O schedulers to adapt request flow based on the underlying storage device's command queueing behavior.",
+      "rationale": "Identified as an analytical/methodological contribution (Type B/A). It outlines a reusable framework for workload characterization to inform dispatch decisions and adapt request flows. While somewhat broad, it defines an identifiable methodological mechanism. However, it significantly overlaps with the core mechanism of the first idea (I/O scheduling and dispatch control based on queueing behavior). Under the redundancy check, since it describes a supporting methodological component for the primary scheduling mechanism without detailing a distinct algorithmic technique independent of it, it is classified as redundant/weaker compared to the specific dispatch control mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__Fan0IC0XG19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing I/O scheduling in operating systems to account for hardware-level Native Command Queueing (NCQ) constraints in solid-state drives, establishing a direct connection between software scheduling and storage hardware performance.",
+    "title": "NCQ-Aware I/O Scheduling for Conventional Solid State Drives",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hao Fan 0006",
+        "display_name": "Hao Fan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Song Wu 0001",
+        "display_name": "Song Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shadi Ibrahim",
+        "display_name": "Shadi Ibrahim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ximing Chen",
+        "display_name": "Ximing Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiang Xiao 0001",
+        "display_name": "Jiang Xiao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haibing Guan",
+        "display_name": "Haibing Guan",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

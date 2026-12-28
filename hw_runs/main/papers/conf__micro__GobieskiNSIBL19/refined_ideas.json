@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Vector-dataflow execution architecture for ultra-low-power embedded systems that exploits dataflows across a sequence of vector instructions to amortize instruction fetch and decode overheads over an entire vector of operations.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific hardware architecture approach—vector-dataflow execution—aimed at amortizing instruction fetch and decode overheads across vector operations. It is sufficiently specific, identifiable, and stands alone as a core architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A value forwarding mechanism from producer instructions directly to consumer instructions within a vector-dataflow architecture to avoid costly vector register file accesses.",
+      "rationale": "Classified as A (Technical Mechanism). This is a distinct sub-mechanism (value forwarding between producer and consumer instructions) designed to optimize energy efficiency by bypassing the vector register file. It is clearly defined and non-redundant with the overarching architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Code scheduling and execution control mechanisms designed to avoid dead register writes, thereby eliminating unnecessary vector register write operations to improve energy efficiency.",
+      "rationale": "Classified as A (Technical Mechanism). This idea introduces specific code scheduling and execution control mechanisms targeting dead register writes to eliminate redundant writes. It is distinct from instruction-level value forwarding and the macro-architecture, providing a complete and reusable optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GobieskiNSIBL19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents MANIC, a new processor architecture designed for ultra-low-power embedded systems, focusing on vector-dataflow execution, register file access minimization, and energy efficiency.",
+    "title": "MANIC: A Vector-Dataflow Architecture for Ultra-Low-Power Embedded Systems",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Graham Gobieski",
+        "display_name": "Graham Gobieski",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amolak Nagi",
+        "display_name": "Amolak Nagi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nathan Serafin",
+        "display_name": "Nathan Serafin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mehmet Meric Isgenc",
+        "display_name": "Mehmet Meric Isgenc",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nathan Beckmann",
+        "display_name": "Nathan Beckmann",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Brandon Lucia",
+        "display_name": "Brandon Lucia",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

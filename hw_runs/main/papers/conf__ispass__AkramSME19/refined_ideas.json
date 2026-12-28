@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid memory emulation platform utilizing commodity NUMA servers, where thread-local sockets emulate DRAM and remote sockets emulate non-volatile memory (NVM).",
+      "rationale": "This describes an experimental setup/procedure (Category D) rather than a novel technical mechanism. While it creates a testbed, it is a configuration of existing hardware rather than a reusable architecture or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory allocation and management scheme using standard C library routines to provision heap memory across DRAM and NVM sockets to support managed languages and garbage collection.",
+      "rationale": "This describes an objective or a functional requirement rather than a specific technical mechanism (Category A). It lacks detail on how the heap is partitioned or managed (e.g., policy, metadata, or mapping logic).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of write-rationing garbage collection configurations designed to limit write operations to non-volatile memory in order to improve device lifetimes.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific architectural optimization (write-rationing) applied to a target domain (garbage collection) to solve a specific problem (NVM lifetime). It is actionable and distinct from the other items.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispass__AkramSME19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on software-level emulation of hybrid memory architectures (combining DRAM and non-volatile memory) using commodity NUMA hardware to support managed languages and garbage collection, bridging software memory management with physical memory hardware constraints.",
+    "title": "Emulating and Evaluating Hybrid Memory for Managed Languages on NUMA Hardware",
+    "conference": "ISPASS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shoaib Akram 0001",
+        "display_name": "Shoaib Akram",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jennifer B. Sartor",
+        "display_name": "Jennifer B. Sartor",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kathryn S. McKinley",
+        "display_name": "Kathryn S. McKinley",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

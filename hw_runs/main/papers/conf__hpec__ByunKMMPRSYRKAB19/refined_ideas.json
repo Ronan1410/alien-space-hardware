@@ -1,0 +1,117 @@
+{
+  "ratings": [
+    {
+      "idea": "A file-based communication architecture for large-scale parallel jobs that utilizes local filesystems instead of a central filesystem to eliminate filesystem overload and resource contention.",
+      "rationale": "This is a technical mechanism describing a specific architectural approach to solving scalability issues in parallel computing. It identifies the problem (contention) and the proposed structural solution (decentralized local filesystems). It is rated medium because it lacks detail on the coordination or synchronization logic required to manage these local files.",
+      "quality": "medium",
+      "revised_idea": "A decentralized communication architecture for large-scale parallel jobs that utilizes node-local filesystems for inter-process message exchange, bypassing central filesystem metadata overhead and resource contention."
+    },
+    {
+      "idea": "A message transfer mechanism for inter-node communication that relies on the secure copy protocol (scp) and local file system permissions for security without requiring additional ports or security measures beyond standard HPC configurations.",
+      "rationale": "This describes an implementation choice using standard existing protocols (scp) and OS-level configurations rather than a novel research contribution. While it addresses security, it lacks a new technical mechanism or algorithmic innovation, essentially functioning as a specific configuration of existing tools.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__ByunKMMPRSYRKAB19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses cluster computing infrastructure and interconnect/message communication bottlenecks in high-performance computing (HPC) systems, presenting a file-based communication architecture using local filesystems to mitigate central filesystem resource contention.",
+    "title": "Large Scale Parallelization Using File-Based Communications",
+    "conference": "HPEC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chansup Byun",
+        "display_name": "Chansup Byun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anna Klein",
+        "display_name": "Anna Klein",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Peter Michaleas",
+        "display_name": "Peter Michaleas",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Julie Mullen",
+        "display_name": "Julie Mullen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Andrew Prout",
+        "display_name": "Andrew Prout",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Antonio Rosa",
+        "display_name": "Antonio Rosa",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Siddharth Samsi",
+        "display_name": "Siddharth Samsi",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Charles Yee",
+        "display_name": "Charles Yee",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Albert Reuther",
+        "display_name": "Albert Reuther",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jeremy Kepner",
+        "display_name": "Jeremy Kepner",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:William Arcand",
+        "display_name": "William Arcand",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:David Bestor",
+        "display_name": "David Bestor",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Bill Bergeron",
+        "display_name": "Bill Bergeron",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Vijay Gadepally",
+        "display_name": "Vijay Gadepally",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Michael Houle 0001",
+        "display_name": "Michael Houle",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Matthew Hubbell",
+        "display_name": "Matthew Hubbell",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Michael Jones 0001",
+        "display_name": "Michael Jones",
+        "position": 16
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A pattern-based displacement prediction mechanism for Racetrack Memory (RM) that anticipates the length and direction of the next required domain shift. By proactively moving the ferromagnetic nanowire domains to a predicted position (preshifting), the mechanism reduces the serialized access latency inherent in RM's tape-like structure.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a clear, concrete architectural solution to a specific bottleneck in Racetrack Memory (serialized shift latency) through a predictive preshifting approach. It is sufficiently specific and actionable as a research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The adaptation of hardware prefetching policies to function as RM header management controllers. Rather than traditional data prefetching into higher cache levels, this technique repurposes prediction logic to control the physical positioning of read/write heads within a multi-bit memory cell, specifically targeting workloads with low spatial locality where simple 'stay-at-last-accessed' heuristics are ineffective.",
+      "rationale": "This idea overlaps significantly with the first idea; both describe the same underlying mechanism of using prediction logic to control physical domain/head positioning in Racetrack Memory to mitigate latency. As the first idea is already categorized as strong, this description is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ColasoPFGP19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the architectural management and performance optimization of Racetrack Memory (RM), a specific spintronic hardware technology, through the development of hardware-level prediction mechanisms.",
+    "title": "Architecting Racetrack Memory Preshift through Pattern-Based Prediction Mechanisms",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Adrian Colaso",
+        "display_name": "Adrian Colaso",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pablo Prieto",
+        "display_name": "Pablo Prieto",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pablo Abad",
+        "display_name": "Pablo Abad",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:José-Ángel Gregorio",
+        "display_name": "José-Ángel Gregorio",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Valentin Puente",
+        "display_name": "Valentin Puente",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

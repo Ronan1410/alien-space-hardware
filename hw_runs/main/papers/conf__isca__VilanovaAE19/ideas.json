@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware architecture modification using simultaneous multithreaded (SMT) execution resources to colocate virtual machines and hypervisors on separate hardware threads, replacing traditional context switches with thread stall/resume events and inter-thread register access.",
+  "ideas": [
+    "An SMT-based nested virtualization architecture that colocates virtual machines and hypervisors on separate hardware threads of a single core, utilizing replicated thread execution resources to replace costly register context switches during VM traps with simple thread stall and resume events.",
+    "An inter-thread communication mechanism that allows a hypervisor to directly access and manipulate the registers of subordinate virtual machines by sharing an in-core physical register file across hardware threads."
+  ]
+}

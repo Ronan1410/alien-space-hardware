@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "Future-based asynchrony management: A mechanism for coordinating distributed communication tasks that enables non-blocking operations, allowing computation to overlap with remote data transfers to hide latency.",
+      "rationale": "Technical mechanism (communication coordination), but weak because it only restates the standard, textbook concept of futures for overlapping computation and communication without specifying any identifiable design, implementation mechanism, or novel technique.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Distributed objects: A data abstraction layer that provides a global naming or addressing scheme for objects across separate compute nodes, facilitating transparent access in distributed memory environments.",
+      "rationale": "Technical mechanism (data abstraction), but weak because it describes a broad, well-known distributed memory abstraction without specifying how global naming, addressing, or remote access is implemented or improved.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Generalized Remote Procedure Call (RPC) architecture: A communication mechanism that allows the execution of functions on remote nodes, designed to minimize overhead and enable aggressive asynchrony in irregular application workloads.",
+      "rationale": "Technical mechanism (communication architecture), but weak because it pairs a generic definition of RPC with a statement of intended improvement ('minimize overhead and enable aggressive asynchrony') while omitting the actual architectural or algorithmic mechanism used to achieve those goals.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Low-overhead Remote Memory Access (RMA): A communication primitive that enables one-sided data movement (Put/Get operations) between nodes, specifically optimized to reduce latency and improve bandwidth utilization on high-performance interconnects compared to standard message-passing interfaces.",
+      "rationale": "Technical mechanism (communication primitive), but weak because it describes standard one-sided Put/Get RMA semantics and states a generic optimization objective ('reduce latency and improve bandwidth utilization') without explaining what specific optimization or hardware/software method is introduced.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BachanBHJKBHA19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a communication framework (UPC++) that optimizes hardware utilization for distributed systems by implementing specific mechanisms for asynchronous memory access and remote communication, directly targeting performance on high-performance computing (HPC) hardware (Cray XC40).",
+    "title": "UPC++: A High-Performance Communication Framework for Asynchronous Computation",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:John Bachan",
+        "display_name": "John Bachan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Scott B. Baden",
+        "display_name": "Scott B. Baden",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Steven Hofmeyr",
+        "display_name": "Steven Hofmeyr",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mathias Jacquelin",
+        "display_name": "Mathias Jacquelin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Amir Kamil",
+        "display_name": "Amir Kamil",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Dan Bonachea",
+        "display_name": "Dan Bonachea",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Paul Hargrove",
+        "display_name": "Paul Hargrove",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hadia Ahmed",
+        "display_name": "Hadia Ahmed",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents hardware architectural modifications for GPU architectures, specifically introducing computational hardware into the last-level cache (LLC) and bookkeeping hardware for instruction offloading to mitigate on-chip data transfer overhead.",
+  "ideas": [
+    "A Near Data Computing (NDC) offloading mechanism for GPU architectures that identifies frequently occurring Load-Compute-Store instruction chains in applications and offloads them to compute units closer to the data source to minimize on-chip data movement.",
+    "An architectural technique (LLC-Compute) that augments last-level caches (LLCs) with dedicated computational hardware to directly execute offloaded instructions near the memory hierarchy.",
+    "A hardware-based offloading technique (Omni-Compute) that utilizes simple bookkeeping hardware to enable GPU cores to execute instructions offloaded by other GPU cores."
+  ]
+}

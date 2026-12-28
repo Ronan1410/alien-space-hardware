@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of static program analysis logic as a hardware-level state machine that validates binary properties, such as memory safety and control flow integrity, during the load process.",
+      "rationale": "This describes a concrete technical mechanism (Type A). It defines the architectural approach (FSM-based validation) and the specific context (load-time binary inspection). It is the most specific and clear representation of the paper's core contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A streaming hardware-based validation mechanism that utilizes scratch-pad memory to perform whole-binary examination on-the-fly, ensuring that only binaries meeting security criteria are loaded into the program store.",
+      "rationale": "This describes the same underlying mechanism as the first idea but focuses on the storage/streaming implementation. Due to the redundancy with the first idea, which captures the logic more fundamentally, this is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A non-bypassable hardware enforcement architecture that links static analysis directly to the device's functional load path, requiring no dependency on software-based verification.",
+      "rationale": "This describes a design philosophy or property (non-bypassable enforcement) rather than a concrete mechanism. It overlaps significantly with the first idea. It is more abstract and less descriptive of the 'how' than the state-machine-based implementation.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__McMahanCDHS19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a hardware-based state machine for program binary analysis integrated directly into an embedded system's load path, which falls under hardware architecture and security.",
+    "title": "Bouncer: static program analysis in hardware",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Joseph McMahan",
+        "display_name": "Joseph McMahan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael Christensen 0001",
+        "display_name": "Michael Christensen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kyle Dewey",
+        "display_name": "Kyle Dewey",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ben Hardekopf",
+        "display_name": "Ben Hardekopf",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Timothy Sherwood",
+        "display_name": "Timothy Sherwood",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

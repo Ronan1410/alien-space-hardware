@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A randomized distributed algorithm for estimating the size (specifically a constant factor of log n) of a sparse expander network while tolerating up to O(n^1-δ) Byzantine nodes.",
+      "rationale": "Type: B (Analytical Contribution). The idea describes a specific algorithmic bound and mechanism for network size estimation under adversarial conditions, providing enough technical specificity regarding the fault tolerance bounds and target metric to be a reusable theoretical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Byzantine-resilient estimation mechanism designed to function under a 'full information model,' maintaining protocol integrity even when adversarial nodes have unbounded computational power and complete visibility of the network's state and random choices.",
+      "rationale": "Type: A/B (Technical Mechanism / Analytical Contribution). While it describes a resilience property under a specific adversarial model, the description borders on a system model assumption rather than a concrete, standalone algorithmic or architectural mechanism, making it somewhat underspecified as a reusable technical method.",
+      "quality": "medium",
+      "revised_idea": "A Byzantine-resilient estimation mechanism operating under a full information model that maintains protocol integrity against computationally unbounded adversaries with complete network state and randomness visibility."
+    },
+    {
+      "idea": "A localized coordination protocol for network discovery that achieves consensus among a (1 - ε) fraction of honest nodes using O(log^3 n) rounds, small message sizes, and low per-node computational costs, suitable for resource-constrained distributed environments.",
+      "rationale": "Type: A (Technical Mechanism). This is a concrete algorithmic protocol with clear complexity bounds (O(log^3 n) rounds) and resource constraints, representing a strong, standalone algorithmic contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for preventing Byzantine nodes from spoofing the existence or absence of nodes in bounded-degree expander networks, where local topological views are typically indistinguishable.",
+      "rationale": "Type: A (Technical Mechanism). The idea outlines a specific defensive technique against node spoofing in bounded-degree expander networks, identifying the core challenge (indistinguishable local views) and the countermeasure, making it a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ChatterjeeP019",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses Byzantine fault tolerance and network size estimation in sparse, bounded-degree networks. These algorithmic foundations are critical for the design of resilient hardware communication infrastructures, such as large-scale Networks-on-Chip (NoCs) and distributed hardware controllers, where local views are limited and hardware-level faults must be mitigated with minimal message and computational overhead.",
+    "title": "Network Size Estimation in Small-World Networks Under Byzantine Faults",
+    "conference": "IPPS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Soumyottam Chatterjee",
+        "display_name": "Soumyottam Chatterjee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gopal Pandurangan",
+        "display_name": "Gopal Pandurangan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Peter Robinson 0002",
+        "display_name": "Peter Robinson",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

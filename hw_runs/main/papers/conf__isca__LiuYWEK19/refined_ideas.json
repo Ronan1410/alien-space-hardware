@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-compiler co-design approach (AxMemo) that replaces long sequences of instructions in multi-input code blocks with hash and lookup operations to exploit data similarity and redundancy in cyber-physical workloads.",
+      "rationale": "This describes the high-level mechanism (AxMemo). It is a Technical Mechanism (Type A) that defines the core contribution of the work. It is specific enough to be understood as a distinct architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-cost hashing mechanism using Cyclic Redundancy Checking (CRC) to generate unique signatures for multi-input combinations of variable sizes and types.",
+      "rationale": "This describes a specific implementation detail of the memoization process. While a useful Technical Mechanism (Type A), it is a sub-component of the broader AxMemo architecture. It is sufficiently specific to stand as an individual contribution to the technique of hashing for memoization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-level memoization lookup architecture that utilizes small dedicated SRAM alongside spare storage in the last-level cache to improve lookup table hit rates.",
+      "rationale": "This is a Technical Mechanism (Type A). It provides a concrete architectural structure for the lookup component of the AxMemo system. It is distinct from the hashing mechanism and the compiler-level methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiuYWEK19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-compiler co-design (AxMemo) that introduces custom processor mechanisms—specifically utilizing Cyclic Redundancy Checking for hashing, dedicated SRAM, and last-level cache spare storage—to execute approximate code memoization at the hardware level.",
+    "title": "AxMemo: hardware-compiler co-design for approximate code memoization",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhenhong Liu",
+        "display_name": "Zhenhong Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amir Yazdanbakhsh",
+        "display_name": "Amir Yazdanbakhsh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dong Kai Wang",
+        "display_name": "Dong Kai Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hadi Esmaeilzadeh",
+        "display_name": "Hadi Esmaeilzadeh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

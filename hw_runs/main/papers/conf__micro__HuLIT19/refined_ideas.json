@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic multi-resolution storage system architecture (Varifocal Storage) implemented within a storage device to adjust dataset resolutions internally, mitigating performance bottlenecks associated with preparing and transferring data for approximate compute kernels.",
+      "rationale": "This idea describes a concrete hardware and system architecture (Varifocal Storage) for internal dataset resolution adjustment to alleviate storage-compute transfer bottlenecks. It represents an identifiable technical mechanism (Type A). However, it remains somewhat high-level regarding the specific internal implementation of the resolution adjustment mechanism, making it a solid medium rather than strong.",
+      "quality": "medium",
+      "revised_idea": "A dynamic multi-resolution storage system architecture (Varifocal Storage) integrated inside a storage device that adjusts dataset resolutions internally using embedded operators, reducing data preparation and transfer overheads for approximate compute kernels."
+    },
+    {
+      "idea": "An in-storage quality control mechanism (Autofocus) integrated into the storage device to maintain data precision and quality requirements for approximate computing applications.",
+      "rationale": "This describes a functional in-storage mechanism (Autofocus) for quality and precision management (Type A). However, it lacks specific architectural details on how quality control is enforced or measured, overlapping closely with the overarching storage architecture described in the first idea. It is categorized as weak due to its high-level, functional-objective description.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An in-device filtering mechanism (iFilter) that enables programs to dynamically adapt to diverse datasets directly inside the storage hardware.",
+      "rationale": "This introduces a specific named mechanism (iFilter) for in-device filtering and dataset adaptation (Type A). Like the previous idea, it states a functional capability without specifying the underlying hardware structures, algorithms, or execution flow, making it insufficiently specific as a standalone technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A storage controller design that preserves raw datasets while utilizing complementary operators within the storage controller to dynamically generate lower-resolution datasets without exceeding conventional storage system costs.",
+      "rationale": "This idea outlines a specific architectural strategy: combining raw dataset preservation with complementary storage controller operators to dynamically generate lower-resolution data on-the-fly (Type A). It provides a clearer methodological approach (using controller operators alongside raw data preservation) than the high-level goals in the other ideas, qualifying it as a strong technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__HuLIT19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents Varifocal Storage, a dynamic multi-resolution storage system implemented via a prototype solid-state drive (SSD) controller and hardware mechanisms to adjust dataset resolutions directly within the storage device for approximate computing.",
+    "title": "Dynamic Multi-Resolution Data Storage",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu-Ching Hu",
+        "display_name": "Yu-Ching Hu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Murtuza Lokhandwala",
+        "display_name": "Murtuza Lokhandwala",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Te I",
+        "display_name": "Te I",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hung-Wei Tseng 0001",
+        "display_name": "Hung-Wei Tseng",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

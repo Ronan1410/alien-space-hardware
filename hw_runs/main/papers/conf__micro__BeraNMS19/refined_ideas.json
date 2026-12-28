@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A bandwidth-adaptive hardware prefetching mechanism (DSPatch) that dynamically adjusts prefetch aggressiveness based on runtime DRAM bandwidth utilization, increasing prefetch coverage when headroom exists and throttling for accuracy when bandwidth utilization is near peak.",
+      "rationale": "Category A (Technical Mechanism). This idea presents a clear, specific architectural mechanism (DSPatch) that adapts prefetch aggressiveness dynamically based on a well-defined runtime metric (DRAM bandwidth utilization). It is fully understandable as a standalone microarchitectural concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A spatial pattern prefetching technique that represents program memory accesses on a physical page as a bit-pattern anchored to an initial trigger access, utilizing two distinct spatial access bit-patterns biased toward coverage and accuracy respectively.",
+      "rationale": "Category A (Technical Mechanism). It details a specific spatial pattern representation (bit-patterns anchored to a trigger access) and a dual-pattern strategy targeting coverage versus accuracy. It is a concrete technical concept, though closely related to the final idea.",
+      "quality": "medium",
+      "revised_idea": "A spatial pattern prefetching technique that represents program memory accesses on a physical page as a bit-pattern anchored to an initial trigger access, utilizing two distinct spatial access bit-patterns biased toward coverage and accuracy respectively."
+    },
+    {
+      "idea": "A dual spatial pattern prefetching architecture designed to function either as a standalone hardware prefetcher or as a lightweight adjunct spatial prefetcher complementing delta-based signature pattern prefetchers.",
+      "rationale": "Category A (Technical Mechanism). This describes an architectural deployment mode (standalone or adjunct) for spatial pattern prefetchers. However, it substantially overlaps with the core spatial prefetching mechanism defined in the second idea, representing a compositional usage rather than a distinct new technical method, making it redundant under strict redundancy checks.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__BeraNMS19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware prefetching mechanism (DSPatch) designed for out-of-order processor cores to address main memory latency and adapt to DRAM bandwidth utilization.",
+    "title": "DSPatch: Dual Spatial Pattern Prefetcher",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anant Nori",
+        "display_name": "Anant Nori",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sreenivas Subramoney",
+        "display_name": "Sreenivas Subramoney",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

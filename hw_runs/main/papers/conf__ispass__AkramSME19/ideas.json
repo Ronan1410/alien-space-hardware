@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on software-level emulation of hybrid memory architectures (combining DRAM and non-volatile memory) using commodity NUMA hardware to support managed languages and garbage collection, bridging software memory management with physical memory hardware constraints.",
+  "ideas": [
+    "A hybrid memory emulation platform utilizing commodity NUMA servers, where thread-local sockets emulate DRAM and remote sockets emulate non-volatile memory (NVM).",
+    "A memory allocation and management scheme using standard C library routines to provision heap memory across DRAM and NVM sockets to support managed languages and garbage collection.",
+    "The integration of write-rationing garbage collection configurations designed to limit write operations to non-volatile memory in order to improve device lifetimes."
+  ]
+}

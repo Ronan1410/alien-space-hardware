@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "ISA-level memory stream primitives: The introduction of ISA extensions that express common memory access patterns (such as affine and indirect access) as explicit primitives to decouple memory address generation from core execution.",
+      "rationale": "This describes a specific architectural mechanism (ISA extensions for memory stream abstraction) that functions as a distinct technical contribution. Type: A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "FIFO-based decoupled-stream interface: A hardware mechanism for managing stream-based memory access that utilizes a FIFO-based interface to facilitate communication between the processor core and specialized memory hardware.",
+      "rationale": "This provides a specific hardware implementation detail (FIFO-based buffering) for the decoupled-stream architecture. It is a technical mechanism. Type: A.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Decoupled memory access specialization: A hardware architecture that utilizes memory stream information to perform semi-binding of addresses, enabling the hardware to remove redundant address computations and optimize the memory interface independently of core execution.",
+      "rationale": "This overlaps significantly with the concepts introduced in the first and second ideas (ISA primitives and decoupled-stream hardware). It describes the high-level goal and effect of the system rather than a distinct new mechanism, making it redundant. Type: A (Redundant).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Pattern-aware cache policy management: A mechanism that leverages higher-level memory stream information to inform and optimize cache replacement and management policies.",
+      "rationale": "This describes a specific technical mechanism (integrating stream data into cache controllers). It is distinct from the address generation and communication mechanisms described in the other ideas. Type: A.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__WangN19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific ISA-extensions and hardware-level memory access mechanisms (decoupled-streams) to optimize cache policies and memory latency in wide-issue OOO processor architectures.",
+    "title": "Stream-based memory access specialization for general purpose processors",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhengrong Wang",
+        "display_name": "Zhengrong Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tony Nowatzki",
+        "display_name": "Tony Nowatzki",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

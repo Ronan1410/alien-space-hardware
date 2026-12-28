@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A Near Data Computing (NDC) offloading mechanism for GPU architectures that identifies frequently occurring Load-Compute-Store instruction chains in applications and offloads them to compute units closer to the data source to minimize on-chip data movement.",
+      "rationale": "This is a Technical Mechanism (Category A). It specifies a clear input condition (Load-Compute-Store chains) and a specific architectural action (offloading to near-data units) to achieve a defined optimization goal. It is sufficiently specific to be considered a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural technique (LLC-Compute) that augments last-level caches (LLCs) with dedicated computational hardware to directly execute offloaded instructions near the memory hierarchy.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies a specific architectural modification (augmenting LLC with compute logic) to achieve near-memory processing. It is distinct from the first idea as it targets a specific cache-centric hardware structure rather than a general NDC chain-offloading mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based offloading technique (Omni-Compute) that utilizes simple bookkeeping hardware to enable GPU cores to execute instructions offloaded by other GPU cores.",
+      "rationale": "This is a Technical Mechanism (Category A). However, it is rated as Medium because 'simple bookkeeping hardware' is underspecified. The idea describes a functional concept without detailing the mechanism of the bookkeeping, making it difficult to assess the technical novelty or feasibility of the orchestration.",
+      "quality": "medium",
+      "revised_idea": "An architectural technique that uses dedicated bookkeeping hardware to facilitate inter-core instruction offloading, enabling GPU cores to execute tasks offloaded by other cores to balance workload."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__PattnaikTKJMKSD19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents hardware architectural modifications for GPU architectures, specifically introducing computational hardware into the last-level cache (LLC) and bookkeeping hardware for instruction offloading to mitigate on-chip data transfer overhead.",
+    "title": "Opportunistic computing in GPU architectures",
+    "conference": "ISCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashutosh Pattnaik",
+        "display_name": "Ashutosh Pattnaik",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xulong Tang",
+        "display_name": "Xulong Tang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Onur Kayiran",
+        "display_name": "Onur Kayiran",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Adwait Jog",
+        "display_name": "Adwait Jog",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Asit K. Mishra",
+        "display_name": "Asit K. Mishra",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Anand Sivasubramaniam",
+        "display_name": "Anand Sivasubramaniam",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Chita R. Das",
+        "display_name": "Chita R. Das",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
