@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An in-memory computing primitive that utilizes ROM-embedded RAM to store lookup tables (LUTs) directly within a memory array. This mechanism enables the local evaluation of complex mathematical functions, such as high-order polynomials and transcendental functions, required by neuro-synaptic models without incurring additional area overhead.",
+      "rationale": "Technical Mechanism. The idea describes a specific hardware primitive (ROM-embedded RAM for LUTs) and explains exactly how it is used to enable local evaluation of complex functions. It is specific, identifiable, and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A distributed 2-D processing architecture composed of an array of Processing Elements (PEs), where each PE is integrated with its own local ROM-embedded RAM. This design facilitates localized computation, reducing the energy and performance penalties of the von Neumann bottleneck by minimizing data transfers between physically separate memory and computation units.",
+      "rationale": "Technical Mechanism. While this describes an architecture, it is redundant with the first idea. It simply applies the previously defined ROM-embedded RAM primitive to a standard 2-D PE array without introducing a novel dataflow, scheduling, or interconnection mechanism. The benefits cited are generic goals of near-memory computing rather than a specific technical innovation.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__AgrawalAR19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware architecture (SPARE) for Spiking Neural Network acceleration, specifically focusing on in-memory computing, memory technology (ROM-embedded RAM, STT-MRAM, SRAM), and the design of distributed Processing Elements (PEs).",
+    "title": "SPARE: Spiking Neural Network Acceleration Using ROM-Embedded RAMs as In-Memory-Computation Primitives",
+    "conference": "TC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Amogh Agrawal",
+        "display_name": "Amogh Agrawal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aayush Ankit",
+        "display_name": "Aayush Ankit",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaushik Roy 0001",
+        "display_name": "Kaushik Roy",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
