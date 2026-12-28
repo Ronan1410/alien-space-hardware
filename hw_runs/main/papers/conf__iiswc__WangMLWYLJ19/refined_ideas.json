@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "An analytical framework for the detailed execution time breakdown of distributed deep learning training workloads, designed to isolate whether performance bottlenecks originate from computation (GPU and memory access) or communication (weight and gradient transfers).",
+      "rationale": "This is an analytical contribution (Category B). While it identifies a clear objective and a reusable type of contribution (a framework for time decomposition), it lacks the specific mathematical model, formal method, or derivation that defines the mechanism of the breakdown, making it underspecified for a strong rating.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for optimizing distributed training performance by mapping specific software training architectures (such as AllReduce or Parameter Server) to available hardware interconnect technologies (such as high-speed NVLink or varying Ethernet bandwidths).",
+      "rationale": "This is a technical mechanism (Category A) focused on optimization. Although the mapping concept is a valid technical approach, the idea does not specify the actual algorithm, heuristic, or decision-making logic used to perform the mapping, which is necessary for a strong rating.",
+      "quality": "medium",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__WangMLWYLJ19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research investigates the performance of deep learning workloads in relation to hardware configurations, specifically analyzing the impact of GPU interconnects (NVLink) and Ethernet bandwidth on distributed training architectures.",
+    "title": "Characterizing Deep Learning Training Workloads on Alibaba-PAI",
+    "conference": "IISWC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mengdi Wang 0001",
+        "display_name": "Mengdi Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chen Meng",
+        "display_name": "Chen Meng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guoping Long",
+        "display_name": "Guoping Long",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chuan Wu 0001",
+        "display_name": "Chuan Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jun Yang 0052",
+        "display_name": "Jun Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wei Lin 0016",
+        "display_name": "Wei Lin",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yangqing Jia",
+        "display_name": "Yangqing Jia",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
