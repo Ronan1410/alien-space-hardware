@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A set of new PCM commands that enable parallelism among partitions within a single bank to resolve read-write bank conflicts without requiring changes to the PCM logic or its interface.",
+      "rationale": "This is a technical mechanism (architecture/protocol). It specifies a concrete approach (new command set) to achieve a specific goal (partition-level parallelism for read-write conflict resolution) under defined constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Circuit modifications to PCM write drivers that introduce a new operating mode allowing write drivers to work jointly with sense amplifiers, thereby resolving read-read bank conflicts within a bank.",
+      "rationale": "This is a technical mechanism (circuit design). It describes specific hardware modifications and a new operational mode to address a particular hardware conflict (read-read bank conflicts).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory controller access scheduling mechanism that prioritizes requests exploiting partition-level parallelism while maintaining starvation-freedom and adhering to the memory's running-average-power-limit (RAPL).",
+      "rationale": "This is a technical mechanism (algorithm/logic). It defines a specific scheduling approach with clearly identifiable objectives and multiple technical constraints (starvation-freedom and RAPL).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__Song0MK19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes specific circuit modifications to memory drivers and new memory controller scheduling mechanisms for Phase Change Memory (PCM) to enable partition-level parallelism.",
+    "title": "Enabling and Exploiting Partition-Level Parallelism (PALP) in Phase Change Memories",
+    "conference": "TECS",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shihao Song",
+        "display_name": "Shihao Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anup Das 0001",
+        "display_name": "Anup Das",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nagarajan Kandasamy",
+        "display_name": "Nagarajan Kandasamy",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes specific circuit modifications to memory drivers and new memory controller scheduling mechanisms for Phase Change Memory (PCM) to enable partition-level parallelism.",
+  "ideas": [
+    "A set of new PCM commands that enable parallelism among partitions within a single bank to resolve read-write bank conflicts without requiring changes to the PCM logic or its interface.",
+    "Circuit modifications to PCM write drivers that introduce a new operating mode allowing write drivers to work jointly with sense amplifiers, thereby resolving read-read bank conflicts within a bank.",
+    "A memory controller access scheduling mechanism that prioritizes requests exploiting partition-level parallelism while maintaining starvation-freedom and adhering to the memory's running-average-power-limit (RAPL)."
+  ]
+}
