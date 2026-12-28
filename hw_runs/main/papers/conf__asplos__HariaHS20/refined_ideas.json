@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for managing persistent memory durability that reduces the performance overhead of strict cacheline flush ordering by combining out-of-place updates (such as shadow paging) with space-efficient structural sharing.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific hardware/system bottleneck (cacheline flush ordering overhead in persistent memory) and proposes a concrete technical solution combining two identifiable techniques: out-of-place updates and structural sharing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A composable interface for persistent datastructures that enables atomic updates across multiple, potentially distinct, datastructures to ensure failure atomicity.",
+      "rationale": "This is a Technical Mechanism. It describes a reusable interface for a specific systems problem (cross-structure failure atomicity). However, it is rated medium because it is underspecified; it describes the goal and the form (a composable interface) but does not explain the underlying mechanism that enables the composability or the atomicity.",
+      "quality": "medium",
+      "revised_idea": "A composable interface for persistent datastructures that enables atomic updates across multiple, potentially distinct, datastructures to ensure failure atomicity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HariaHS20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research optimizes software data structures specifically to address the hardware-level performance characteristics and consistency constraints of Persistent Memory (PM), such as cacheline flush ordering and the behavior of Intel Optane hardware.",
+    "title": "MOD: Minimally Ordered Durable Datastructures for Persistent Memory",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Swapnil Haria",
+        "display_name": "Swapnil Haria",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mark D. Hill",
+        "display_name": "Mark D. Hill",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael Swift 0001",
+        "display_name": "Michael Swift",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
