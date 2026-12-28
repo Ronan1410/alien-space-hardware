@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An FPGA-based simulation architecture that utilizes the Latency-Insensitive Bounded Dataflow Network (LI-BDN) formalism to decouple the timing of the FPGA host from the target RTL design, allowing the simulator to be decomposed into independently optimizable subcomponents while maintaining bit- and cycle-exact results.",
+      "rationale": "Technical Mechanism. It describes a specific architecture and its underlying formalism (LI-BDN) used to achieve timing decoupling and component decomposability while preserving cycle-exactness.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A model-checking verification flow (LIME) designed to verify that optimized hardware simulation subcomponents adhere to specific correctness specifications and guarantee forward progress.",
+      "rationale": "Technical Mechanism. While it identifies a specific verification flow (LIME) and its objectives (correctness and forward progress), it is underspecified regarding the specific model-checking methodology or formalisms employed.",
+      "quality": "medium",
+      "revised_idea": "A model-checking verification flow (LIME) that verifies the correctness and forward progress of optimized hardware simulation subcomponents against formal specifications."
+    },
+    {
+      "idea": "A resource-optimization technique for FPGA simulation that reduces LUT utilization by mapping multi-ported, combinationally read memories to simulation models implemented via time-multiplexed block RAMs.",
+      "rationale": "Technical Mechanism. It provides a specific, identifiable optimization technique involving the mapping of multi-ported combinational memories to time-multiplexed block RAMs to reduce resource utilization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__MagyarBKSBA19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA-based simulation, RTL design, and the optimization of hardware resources (LUTs and block RAM) for simulating multi-core SoCs.",
+    "title": "Golden Gate: Bridging The Resource-Efficiency Gap Between ASICs and FPGA Prototypes",
+    "conference": "ICCAD",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Albert Magyar",
+        "display_name": "Albert Magyar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David Biancolin",
+        "display_name": "David Biancolin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:John Koenig",
+        "display_name": "John Koenig",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sanjit A. Seshia",
+        "display_name": "Sanjit A. Seshia",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jonathan Bachrach",
+        "display_name": "Jonathan Bachrach",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Krste Asanovic",
+        "display_name": "Krste Asanovic",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

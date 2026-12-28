@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid DRAM cache organization that provisions both Tag-Inside-Cacheline (TIC) and Tag-Outside-Cacheline (TOC) metadata structures to simultaneously leverage the low hit latency of TIC and the low miss bandwidth of TOC.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural organization (hybrid TIC/TOC) and explains the technical trade-off it addresses (hit latency vs. miss bandwidth).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A DRAM cache dirtiness bit technique that carries dirty status information from the DRAM cache to the last-level cache (LLC) to prune redundant bandwidth-consuming updates for lines already known to be dirty.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware technique (propagating dirtiness bits to the LLC) and a clear objective (reducing redundant bandwidth updates).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Preemptive Dirty Marking (PDM) mechanism that predicts which cache lines will be written and proactively marks them as dirty during the installation process to avoid the bandwidth overhead of the initial dirty-bit update.",
+      "rationale": "This is a strong technical mechanism. It introduces a specific named mechanism (PDM), explains the operational flow (marking during installation), and the technical benefit (avoiding initial update overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Program Counter (PC)-based write predictor used to identify lines that are likely to be written, providing the necessary prediction to support preemptive dirty marking.",
+      "rationale": "This idea is weak because it is redundant to the PDM mechanism described in the previous idea. It describes an implementation detail (using a PC for prediction) without introducing a novel prediction algorithm or structure that distinguishes it as a standalone contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__YoungCQ19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory architecture, specifically designing hybrid DRAM caching organizations and hardware-level metadata management techniques to optimize performance in hybrid DRAM and 3D-XPoint memory systems.",
+    "title": "TicToc: Enabling Bandwidth-Efficient DRAM Caching for Both Hits and Misses in Hybrid Memory Systems",
+    "conference": "ICCD",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vinson Young",
+        "display_name": "Vinson Young",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zeshan Chishti",
+        "display_name": "Zeshan Chishti",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Moinuddin K. Qureshi",
+        "display_name": "Moinuddin K. Qureshi",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
