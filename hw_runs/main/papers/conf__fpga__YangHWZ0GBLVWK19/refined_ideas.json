@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A parameter-efficient convolutional neural network architecture that replaces spatial convolutions with efficient shift operations and utilizes only $1 \\times 1$ convolutions to significantly reduce parameter and operation counts.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete architectural change (replacing spatial convolutions with shift operations and $1 \\times 1$ convolutions) that provides a reusable method for reducing computational complexity.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-precision quantization strategy for neural networks that employs 1-bit weights and 4-bit activations to exploit the efficiency of FPGA hardware while maintaining high accuracy.",
+      "rationale": "This is a technical mechanism (quantization strategy). However, it is rated medium because it specifies the target precision (the 'what') but does not describe the actual quantization method or mechanism (the 'how') used to achieve this precision while maintaining accuracy.",
+      "quality": "medium",
+      "revised_idea": "A low-precision quantization strategy for neural networks employing 1-bit weights and 4-bit activations to optimize FPGA hardware efficiency."
+    },
+    {
+      "idea": "An algorithm-hardware co-design methodology that utilizes high-level synthesis to develop customized FPGA computing units specifically optimized for neural networks featuring simplified operators (such as shift operations) and ultra-low precision.",
+      "rationale": "This is rated weak because it is a generic description of a design flow. Using High-Level Synthesis (HLS) to implement operators is a standard procedure. Furthermore, the specific optimizations mentioned (shift operations and low precision) are already covered by the first two ideas, making this a redundant description of the implementation process rather than a distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__YangHWZ0GBLVWK19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and implementation of a custom FPGA accelerator, including the development of specialized computing units and the use of high-level synthesis to map a specific neural network architecture onto hardware.",
+    "title": "Synetgy: Algorithm-hardware Co-design for ConvNet Accelerators on Embedded FPGAs",
+    "conference": "FPGA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yifan Yang",
+        "display_name": "Yifan Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qijing Huang 0001",
+        "display_name": "Qijing Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bichen Wu",
+        "display_name": "Bichen Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tianjun Zhang",
+        "display_name": "Tianjun Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Liang Ma 0003",
+        "display_name": "Liang Ma",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Giulio Gambardella",
+        "display_name": "Giulio Gambardella",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Michaela Blott",
+        "display_name": "Michaela Blott",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Luciano Lavagno",
+        "display_name": "Luciano Lavagno",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Kees A. Vissers",
+        "display_name": "Kees A. Vissers",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:John Wawrzynek",
+        "display_name": "John Wawrzynek",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Kurt Keutzer",
+        "display_name": "Kurt Keutzer",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
