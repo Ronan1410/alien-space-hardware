@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for true random number generation that leverages DRAM cells as an entropy source by intentionally reducing the row activation latency (tRCD) below manufacturer-recommended specifications to induce stochastic read errors or activation failures.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete method (reducing tRCD below specs) to exploit a specific hardware phenomenon (stochastic read errors in DRAM) for a clear purpose (TRNG). It is specific and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for aggregating data from multiple DRAM cells to increase the throughput and decrease the latency of the generated random numbers.",
+      "rationale": "This is a Technical Mechanism, but it is too generic. 'Aggregating data' to increase throughput is a general objective rather than a specific technical contribution; it lacks the detail of how the aggregation is performed to make it a reusable mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__KimPHOM19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves manipulating physical DRAM timing parameters (row activation latency) and leveraging memory cell behavior/errors for hardware security (True Random Number Generation).",
+    "title": "D-RaNGe: Using Commodity DRAM Devices to Generate True Random Numbers with Low Latency and High Throughput",
+    "conference": "HPCA",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid parallel execution framework for triangle counting that combines the Message Passing Interface (MPI) for distributed-memory parallelism and Cilk for shared-memory parallelism.",
+      "rationale": "Technical Mechanism. While this describes a concrete implementation, combining MPI and Cilk is a standard programming pattern in high-performance computing. Without a specific novel coordination mechanism between the two, this is an implementation choice rather than a reusable research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical graph partitioning mechanism that employs two-dimensional (2D) Cartesian block partitioning to distribute data across distributed-memory processes, and subsequent one-dimensional (1D) rowwise partitioning within those blocks for shared-memory execution.",
+      "rationale": "Technical Mechanism. This is a strong contribution because it describes a specific, identifiable, and reusable data distribution strategy. It clearly explains the hierarchy (2D Cartesian for distributed memory and 1D rowwise for shared memory), making it understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of a linear algebra formulation for triangle counting to enable its decomposition and scalable implementation on distributed-memory systems.",
+      "rationale": "Analytical Contribution. The use of linear algebra (specifically matrix multiplication) to count triangles is a well-known mathematical property. This statement describes a broad approach or motivation rather than a specific, novel technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__AcerYRWC19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a hybrid parallel algorithm specifically designed to map graph computations onto distributed-memory and shared-memory hardware architectures, utilizing specific partitioning strategies to optimize hardware performance and scaling.",
+    "title": "Scalable Triangle Counting on Distributed-Memory Systems",
+    "conference": "HPEC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seher Acer",
+        "display_name": "Seher Acer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abdurrahman Yasar",
+        "display_name": "Abdurrahman Yasar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sivasankaran Rajamanickam",
+        "display_name": "Sivasankaran Rajamanickam",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael M. Wolf",
+        "display_name": "Michael M. Wolf",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ümit V. Çatalyürek",
+        "display_name": "Ümit V. Çatalyürek",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
