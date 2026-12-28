@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid LiDAR-camera calibration methodology that combines automated detection of planar board corners from LiDAR frames with user-provided pixel annotations in camera frames to establish sensor correspondences.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific, identifiable methodology for sensor correspondence by combining two distinct processes: automated LiDAR corner detection and manual camera pixel annotation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A calibration approach that reduces hardware target requirements by utilizing only the top corner of a planar board, eliminating the need for high-precision polygon targets or checkerboards with varying reflectivity areas.",
+      "rationale": "This idea is a redundant restatement (Weak) of the primary methodology described in the first idea. It describes a specific implementation detail or an advantage of the proposed methodology rather than a standalone, distinct technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of genetic algorithms to optimize the estimation of intrinsic and extrinsic transformation parameters, providing a flexible framework that supports multiple optical models, including pinhole and fisheye cameras.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the optimization method (genetic algorithms) and the functional scope (multi-model support), it does not explain the specific algorithmic implementation or how the genetic algorithm is uniquely tailored to this problem.",
+      "quality": "medium",
+      "revised_idea": "A genetic algorithm-based optimization framework for estimating intrinsic and extrinsic transformation parameters that supports multiple optical models, including pinhole and fisheye cameras."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__LyuBE019",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the physical calibration of sensor hardware (LiDAR and cameras), specifically focusing on overcoming physical constraints related to calibration equipment and noise to establish precise spatial transforms for sensor fusion in autonomous systems.",
+    "title": "An Interactive LiDAR to Camera Calibration",
+    "conference": "HPEC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yecheng Lyu",
+        "display_name": "Yecheng Lyu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lin Bai 0002",
+        "display_name": "Lin Bai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahdi Elhousni",
+        "display_name": "Mahdi Elhousni",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xinming Huang 0001",
+        "display_name": "Xinming Huang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-objective optimization approach for selecting approximate multipliers in DNN accelerators. Using the NSGA-II algorithm, the method selects multipliers from a predefined library for hardware computing elements to minimize both energy consumption and classification error, allowing a single approximate multiplier to be reused across multiple DNN layers.",
+      "rationale": "This is a strong technical mechanism (optimization technique) that clearly identifies the algorithm used (NSGA-II), the specific objectives (energy and error), the source of components (predefined library), and the architectural constraint/benefit (multiplier reuse across layers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A post-training weight updating scheme to compensate for errors introduced by approximate hardware. This mechanism adjusts the weights of a pre-trained deep neural network to mitigate the inaccuracies caused by using approximate multipliers, thereby avoiding the high computational cost of full network retraining.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the objective (error compensation) and the timing (post-training), but it lacks the specific technical details of the adjustment method itself (e.g., how the weights are calculated or updated) to be considered a strong contribution.",
+      "quality": "medium",
+      "revised_idea": "A post-training weight updating mechanism that mitigates inaccuracies caused by approximate multipliers by adjusting the weights of a pre-trained deep neural network, providing a lower-cost alternative to full network retraining."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__MrazekVSHS19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and optimization of DNN hardware accelerators, specifically through the selection of approximate multipliers and the management of hardware-induced errors in low-power electronics.",
+    "title": "ALWANN: Automatic Layer-Wise Approximation of Deep Neural Network Accelerators without Retraining",
+    "conference": "ICCAD",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vojtech Mrazek",
+        "display_name": "Vojtech Mrazek",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zdenek Vasícek",
+        "display_name": "Zdenek Vasícek",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lukás Sekanina",
+        "display_name": "Lukás Sekanina",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Muhammad Abdullah Hanif",
+        "display_name": "Muhammad Abdullah Hanif",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Muhammad Shafique 0001",
+        "display_name": "Muhammad Shafique",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
