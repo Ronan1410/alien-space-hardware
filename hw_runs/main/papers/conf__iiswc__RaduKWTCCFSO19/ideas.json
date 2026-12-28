@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research addresses the interaction between neural network model compression (channel pruning) and the performance of hardware-specific optimized libraries (cuDNN, Arm Compute Library, TVM) on embedded GPUs, specifically focusing on how pruning affects the selection of optimized execution kernels.",
+  "ideas": [
+    "Performance-aware channel pruning for convolutional neural networks that accounts for the optimization heuristics used by neural network libraries (such as cuDNN, TVM, or Arm Compute Library). This approach avoids pruning channels into configurations that trigger inefficient library routines, instead targeting tensor shapes that leverage highly optimized execution paths on embedded GPUs."
+  ]
+}

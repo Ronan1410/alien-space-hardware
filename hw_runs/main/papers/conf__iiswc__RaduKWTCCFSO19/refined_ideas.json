@@ -1,0 +1,71 @@
+{
+  "ratings": [
+    {
+      "idea": "Performance-aware channel pruning for convolutional neural networks that accounts for the optimization heuristics used by neural network libraries (such as cuDNN, TVM, or Arm Compute Library). This approach avoids pruning channels into configurations that trigger inefficient library routines, instead targeting tensor shapes that leverage highly optimized execution paths on embedded GPUs.",
+      "rationale": "This is a technical mechanism (an optimization algorithm). It provides a specific, identifiable approach—pruning channels based on library-specific tensor shape heuristics—to achieve performance goals, rather than just stating a general objective.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__RaduKWTCCFSO19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the interaction between neural network model compression (channel pruning) and the performance of hardware-specific optimized libraries (cuDNN, Arm Compute Library, TVM) on embedded GPUs, specifically focusing on how pruning affects the selection of optimized execution kernels.",
+    "title": "Performance Aware Convolutional Neural Network Channel Pruning for Embedded GPUs",
+    "conference": "IISWC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Valentin Radu",
+        "display_name": "Valentin Radu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kuba Kaszyk",
+        "display_name": "Kuba Kaszyk",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuan Wen",
+        "display_name": "Yuan Wen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jack Turner",
+        "display_name": "Jack Turner",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:José Cano 0001",
+        "display_name": "José Cano",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Elliot Crowley",
+        "display_name": "Elliot Crowley",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Björn Franke",
+        "display_name": "Björn Franke",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Amos J. Storkey",
+        "display_name": "Amos J. Storkey",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Michael F. P. O'Boyle",
+        "display_name": "Michael F. P. O'Boyle",
+        "position": 8
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
