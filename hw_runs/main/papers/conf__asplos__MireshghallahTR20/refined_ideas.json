@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An offline learning framework that determines additive noise distributions (specifically Laplace distributions) to minimize the mutual information between input data and communicated intermediate results without modifying the architecture or weights of a pre-trained neural network.",
+      "rationale": "Technical Mechanism: This is a strong contribution as it describes a specific, non-intrusive algorithmic framework with a clearly identified method (offline learning of Laplace distributions) and a well-defined optimization objective (mutual information minimization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A privacy-accuracy trade-off mechanism implemented via a loss function that includes a tunable parameter to provide controlled, asymmetric optimization between information degradation and inference accuracy.",
+      "rationale": "Weak: This is a redundant restatement of a component of the framework described in the first idea. The loss function is an implementation detail used to achieve the optimization objective defined in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A distributed inference execution model that splits the computation between an edge device and a cloud server, where the edge device injects a sampled noise tensor into intermediate data tensors before transmission to preserve privacy during communication.",
+      "rationale": "Technical Mechanism: This describes a system-level execution model and dataflow. It is rated medium because it describes the architectural setup and the high-level action (noise injection) but lacks specific details on the splitting mechanism or the hardware-specific implementation of the noise injection.",
+      "quality": "medium",
+      "revised_idea": "A distributed inference execution model that splits the computation between an edge device and a cloud server, where the edge device injects a sampled noise tensor into intermediate data tensors before transmission to preserve privacy during communication."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__MireshghallahTR20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the division of computation between edge devices and the cloud to balance computation and communication, specifically considering the impact on network performance (Wi-Fi/LTE) and the use of edge hardware (mobile GPUs).",
+    "title": "Shredder: Learning Noise Distributions to Protect Inference Privacy",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Niloofar Mireshghallah",
+        "display_name": "Niloofar Mireshghallah",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohammadkazem Taram",
+        "display_name": "Mohammadkazem Taram",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Prakash Ramrakhyani",
+        "display_name": "Prakash Ramrakhyani",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ali Jalali",
+        "display_name": "Ali Jalali",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dean M. Tullsen",
+        "display_name": "Dean M. Tullsen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hadi Esmaeilzadeh",
+        "display_name": "Hadi Esmaeilzadeh",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

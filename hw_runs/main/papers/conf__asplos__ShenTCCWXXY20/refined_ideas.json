@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A multitasking architecture for hardware enclaves that uses software-based isolation to allow multiple processes to share a single address space, thereby reducing the overhead of context switching between enclaves.",
+      "rationale": "This is a high-level description of the system's goal and architectural layout. It is redundant with Idea 2, which describes the specific technical mechanism (SFI via MPX) used to achieve this isolation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-domain software fault isolation (SFI) scheme that leverages hardware Memory Protection Extensions (MPX) to enforce isolation between multiple execution domains within a single shared address space.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the approach (SFI), the specific hardware leverage (MPX), and the intended technical outcome (multi-domain isolation in a shared address space).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An independent verification mechanism designed to validate the security guarantees and isolation integrity of a multi-domain software fault isolation scheme.",
+      "rationale": "This is primarily a research objective or a statement of a goal. It mentions a 'verification mechanism' but does not describe the actual method, algorithm, or framework used to perform the verification, making it too generic to be a reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ShenTCCWXXY20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the architectural constraints of Intel SGX (a hardware security feature) by proposing a software-based isolation mechanism that leverages hardware Memory Protection Extensions (MPX) to enable efficient multitasking within a single enclave address space.",
+    "title": "Occlum: Secure and Efficient Multitasking Inside a Single Enclave of Intel SGX",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Youren Shen",
+        "display_name": "Youren Shen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongliang Tian",
+        "display_name": "Hongliang Tian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yu Chen 0004",
+        "display_name": "Yu Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kang Chen 0001",
+        "display_name": "Kang Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Runji Wang",
+        "display_name": "Runji Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yi Xu",
+        "display_name": "Yi Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yubin Xia",
+        "display_name": "Yubin Xia",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shoumeng Yan",
+        "display_name": "Shoumeng Yan",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
