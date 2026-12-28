@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A variation-aware framework that employs runtime prediction to detect if operands will excite long latency paths (LLPs), subsequently applying dynamic bitwidth truncation by zeroing least-significant bits to reduce path delay and mitigate timing failures caused by process variation.",
+      "rationale": "This is a Technical Mechanism. It clearly identifies a specific approach (runtime prediction combined with LSB zeroing) to solve a specific hardware problem (process variation timing failures) and explains the causal link between the mechanism and the benefit.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A path distribution shaping technique designed to isolate long latency paths (LLPs) into a single pipeline stage, facilitating the integration of dynamic precision-reduction mechanisms within pipelined processor architectures.",
+      "rationale": "This is a Technical Mechanism. It describes a distinct architectural design method (path distribution shaping) for structural isolation of critical paths to enable further optimizations. It is specific and independent of the runtime mechanism described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__TsiokanosMK19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses physical design challenges (timing failures and transistor variability) in 45nm CMOS technology, specifically proposing architectural modifications to a floating-point unit (FPU) to improve power efficiency and reliability.",
+    "title": "Low-Power Variation-Aware Cores based on Dynamic Data-Dependent Bitwidth Truncation",
+    "conference": "DATE",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ioannis Tsiokanos",
+        "display_name": "Ioannis Tsiokanos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lev Mukhanov",
+        "display_name": "Lev Mukhanov",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Georgios Karakonstantis",
+        "display_name": "Georgios Karakonstantis",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

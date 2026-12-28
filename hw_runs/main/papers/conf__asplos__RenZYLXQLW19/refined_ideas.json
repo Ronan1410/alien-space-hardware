@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A joint weight pruning and quantization framework for Deep Neural Networks (DNNs) that utilizes the Alternating Direction Method of Multipliers (ADMM) to solve the non-convex optimization problem of simultaneous model compression.",
+      "rationale": "Technical Mechanism: This is a strong contribution as it specifies a concrete algorithmic framework (ADMM) applied to a specific optimization problem (joint pruning and quantization) for model compression.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-aware optimization strategy that prioritizes the compression of convolutional layers over fully-connected layers to maximize computation reduction and energy efficiency in embedded hardware.",
+      "rationale": "Technical Mechanism: While it describes an optimization strategy, it is underspecified because it does not explain the underlying mechanism or criteria used to perform the prioritization (the 'how').",
+      "quality": "medium",
+      "revised_idea": "A hardware-aware optimization strategy that prioritizes the compression of convolutional layers over fully-connected layers to maximize computation reduction and energy efficiency in embedded hardware."
+    },
+    {
+      "idea": "The 'break-even pruning ratio' concept, which identifies the minimum pruning ratio required for a specific layer to ensure that the resulting irregular sparsity does not cause hardware performance degradation.",
+      "rationale": "Analytical Contribution: This provides a reusable analytical concept/metric that defines a specific technical relationship between sparsity levels and hardware performance thresholds.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__RenZYLXQLW19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an algorithm-hardware co-design framework for DNN model compression. It explicitly addresses hardware-level constraints, such as energy efficiency and the performance overhead caused by irregular sparsity in pruned models, to facilitate efficient embedded hardware implementations.",
+    "title": "ADMM-NN: An Algorithm-Hardware Co-Design Framework of DNNs Using Alternating Direction Methods of Multipliers",
+    "conference": "ASPLOS",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ao Ren",
+        "display_name": "Ao Ren",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tianyun Zhang",
+        "display_name": "Tianyun Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shaokai Ye",
+        "display_name": "Shaokai Ye",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiayu Li",
+        "display_name": "Jiayu Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wenyao Xu",
+        "display_name": "Wenyao Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xue Lin 0001",
+        "display_name": "Xue Lin",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

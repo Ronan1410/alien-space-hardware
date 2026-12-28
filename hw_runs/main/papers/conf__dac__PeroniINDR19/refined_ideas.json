@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An approximate instruction reuse mechanism for GPGPU cores that utilizes lookup tables to bypass the floating-point pipeline for inputs resulting in exact or low-error matches, while routing high-error matches to exact hardware to maintain accuracy.",
+      "rationale": "This is a Technical Mechanism. It clearly describes a specific architectural optimization (approximate reuse via LUTs), the target hardware (GPGPU floating-point pipeline), and the control logic for maintaining accuracy (routing based on error thresholds).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-table parallel lookup architecture designed to accelerate the identification of reusable computations by allowing incoming instruction inputs to be searched across multiple lookup tables simultaneously.",
+      "rationale": "This is a Technical Mechanism, but it is redundant. It describes a specific hardware implementation detail (parallelism) of the lookup process already introduced in the first idea. It does not provide a distinct technical contribution beyond the primary mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__PeroniINDR19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural modifications to GPGPU cores, specifically integrating lookup tables and a parallel lookup mechanism to alter the execution pipeline for approximate computing.",
+    "title": "ARGA: Approximate Reuse for GPGPU Acceleration",
+    "conference": "DAC",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daniel Peroni",
+        "display_name": "Daniel Peroni",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hamid Nejatollahi",
+        "display_name": "Hamid Nejatollahi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nikil Dutt",
+        "display_name": "Nikil Dutt",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
