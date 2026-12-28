@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Load-focused value prediction mechanism: A microarchitectural technique that restricts value prediction exclusively to load instructions rather than all instructions, substantially reducing pressure on shared processor resources such as the physical register file and lowering predictor hardware cost.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea outlines a clear microarchitectural restriction (limiting value prediction to load instructions) to address resource pressure and hardware cost. However, it serves as the foundational concept that is subsequently refined into specific implementations in the same paper (such as AVPP). Considered on its own, it is a high-level scoping choice rather than a fully detailed mechanism, but it contains enough architectural specificity to be a valid medium-strength concept before considering redundancy.",
+      "quality": "medium",
+      "revised_idea": "Load-focused value prediction mechanism: A microarchitectural technique that restricts value prediction exclusively to load instructions to reduce pressure on shared processor resources like the physical register file and lower predictor hardware cost."
+    },
+    {
+      "idea": "Address-first Value-next Predictor with Value Prefetching (AVPP): A low-cost load value prediction mechanism that first predicts the target load address—exploiting its higher predictability—and subsequently uses a small, non-speculative Value Table indexed by the predicted address to predict the load value.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This is a strong, highly specific technical mechanism. It clearly defines the structural components (Address-first predictor, non-speculative Value Table indexed by predicted address) and the operational flow for load value prediction. It is distinct, understandable on its own, and represents the core reusable contribution of the work.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Value table prefetching for load value prediction: A method to increase the hit rate and coverage of the Value Table by predicting the load address of a future instance of the same load instruction and prefetching its corresponding value into the table.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a specific microarchitectural optimization (prefetching into the Value Table using predicted future load addresses). While closely related to AVPP, it details a specific enhancement technique for table coverage. It is clear and technically sound, meriting a strong rating as an optimization mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A structured taxonomy of value predictor policies: A classification framework for evaluating different value predictor update policies, predictor availability rules, and the handling of in-flight pending updates.",
+      "rationale": "Contribution Type: A/B (Taxonomy/Classification Framework). This represents a descriptive categorization framework rather than a concrete hardware architecture, circuit, algorithm, or analytical model. While it organizes design choices, it lacks a reusable technical mechanism or analytical derivation. It falls into a generic classification or overview category.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__OrosaAM19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on processor architecture improvements, specifically load value prediction, hardware cost reduction in superscalar/out-of-order processors, physical register file pressure, and energy efficiency.",
+    "title": "AVPP: Address-first Value-next Predictor with Value Prefetching for Improving the Efficiency of Load Value Prediction",
+    "conference": "TACO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rodolfo Azevedo",
+        "display_name": "Rodolfo Azevedo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A Processing-In-Memory (PIM) graph processing architecture that reorders vertex processing order to enable batched and overlapped inter-cube communication, eliminating irregular data movements.",
+      "rationale": "Type A (Technical Mechanism). This is a strong contribution because it defines a specific architectural mechanism—reordering vertex processing to enable batched and overlapped inter-cube communication—which directly addresses a known bottleneck in graph processing (irregular data movements) with a clear technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A streamlined inter-cube communication mechanism utilizing heterogeneous cores dedicated to different memory access types.",
+      "rationale": "Type A (Technical Mechanism). This idea introduces a concrete architectural approach (using heterogeneous cores dedicated to specific memory access types) to streamline communication. However, it lacks sufficient detail regarding how these cores coordinate or interface with the memory stacks, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A streamlined inter-cube communication mechanism utilizing heterogeneous cores dedicated to different memory access types to manage and optimize data transfer flows."
+    },
+    {
+      "idea": "A hybrid execution model that overlaps local computation with inter-node communication to bridge the discrepancy between inter-cube and inter-node bandwidth, applicable to asynchronous iterative algorithms tolerant of bounded stale values.",
+      "rationale": "Type A (Technical Mechanism / Execution Model). This is strong because it outlines a specific execution model (overlapping local computation with inter-node communication) designed for a well-defined class of algorithms (asynchronous iterative algorithms tolerant of bounded stale values) to solve a clear architectural mismatch (bandwidth discrepancy).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Zhuo0Z0NWQ19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific Processing-In-Memory (PIM) hardware architecture and execution model (GraphQ) for graph processing, detailing communication optimizations across memory cubes and nodes, memory-compute scaling, and heterogeneous core utilization.",
+    "title": "GraphQ: Scalable PIM-Based Graph Processing",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Youwei Zhuo",
+        "display_name": "Youwei Zhuo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chao Wang 0051",
+        "display_name": "Chao Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mingxing Zhang",
+        "display_name": "Mingxing Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rui Wang 0014",
+        "display_name": "Rui Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dimin Niu",
+        "display_name": "Dimin Niu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

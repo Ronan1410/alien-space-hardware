@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A speculative taint tracking mechanism that allows the selective forwarding of results from speculative instructions reading potential secrets, provided those results are prevented from reaching microarchitectural covert channels.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, identifiable architectural mechanism (speculative taint tracking with selective forwarding conditioned on covert channel prevention). It is sufficiently specific to be understood and evaluated as a standalone hardware security technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware mechanisms designed to block multiple classes of speculative microarchitectural covert channels, including channels created by implicit flow on speculative machines.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is too broad and high-level, functioning more as a research goal or motivation statement rather than a concrete technical mechanism. It lacks the specifics of how the hardware mechanisms operate.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A microarchitectural mechanism for performance optimization that disables protection on speculatively accessed data at the earliest safe point, defined as when the instruction producing the protected data becomes non-speculative.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a clear, concrete microarchitectural policy and trigger condition for optimizing performance while maintaining security. It is understandable, specific, and constitutes a valid standalone technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A formal analysis framework for hardware security that enforces a non-interference property specifically with respect to speculatively accessed data.",
+      "rationale": "Contribution Type: B (Analytical Contribution). This defines a specific analytical framework and security property (non-interference adapted for speculative execution) that provides a reusable theoretical/formal contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__YuYK0TF19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-based protection mechanism (Speculative Taint Tracking) and a novel microarchitecture to mitigate speculative execution attacks by managing data flow and blocking covert channels within the processor.",
+    "title": "Speculative Taint Tracking (STT): A Comprehensive Protection for Speculatively Accessed Data",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiyong Yu",
+        "display_name": "Jiyong Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mengjia Yan 0001",
+        "display_name": "Mengjia Yan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Artem Khyzha",
+        "display_name": "Artem Khyzha",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Adam Morrison 0001",
+        "display_name": "Adam Morrison",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Christopher W. Fletcher",
+        "display_name": "Christopher W. Fletcher",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

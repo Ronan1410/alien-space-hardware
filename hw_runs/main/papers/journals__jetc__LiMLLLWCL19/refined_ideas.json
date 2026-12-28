@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "Thread batch enabled memory partitioning (TEMP): An architectural scheme that groups multiple thread blocks sharing the same page set into a thread batch, utilizing a page coloring mechanism to bind stream multiprocessors (SMs) to dedicated memory banks to improve memory access parallelism.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This idea describes a concrete architectural scheme (TEMP) combining thread grouping and page coloring to bind SMs to dedicated memory banks. The central technical approach is identifiable, specific, and understandable as a standalone hardware/architectural optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Thread batch-aware scheduling (TBAS): A scheduling scheme designed to improve GPU memory access locality and reduce contention on memory controllers and interconnection networks.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. While it describes a scheduling scheme, the specific algorithmic details of how TBAS achieves memory locality and reduces contention are underspecified compared to TEMP, making it a medium-quality contribution that outlines a goal and a high-level approach without detailing the exact scheduling policy.",
+      "quality": "medium",
+      "revised_idea": "Thread batch-aware scheduling (TBAS): A GPU scheduling scheme that prioritizes thread batches sharing common page sets to improve memory access locality and reduce contention on memory controllers and interconnection networks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__LiMLLLWCL19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes an integrated architectural scheme involving memory partitioning, thread batching, and scheduling mechanisms to optimize GPU memory access parallelism, DRAM energy efficiency, and memory controller performance.",
+    "title": "Thread Batching for High-performance Energy-efficient GPU Memory Design",
+    "conference": "JETC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Bing Li 0017",
+        "display_name": "Bing Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mengjie Mao",
+        "display_name": "Mengjie Mao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaoxiao Liu 0001",
+        "display_name": "Xiaoxiao Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tao Liu 0023",
+        "display_name": "Tao Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zihao Liu 0015",
+        "display_name": "Zihao Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wujie Wen",
+        "display_name": "Wujie Wen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hai Li 0001",
+        "display_name": "Hai Li",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

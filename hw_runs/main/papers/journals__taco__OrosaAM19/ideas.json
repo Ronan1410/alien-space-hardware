@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper focuses on processor architecture improvements, specifically load value prediction, hardware cost reduction in superscalar/out-of-order processors, physical register file pressure, and energy efficiency.",
+  "ideas": [
+    "Load-focused value prediction mechanism: A microarchitectural technique that restricts value prediction exclusively to load instructions rather than all instructions, substantially reducing pressure on shared processor resources such as the physical register file and lowering predictor hardware cost.",
+    "Address-first Value-next Predictor with Value Prefetching (AVPP): A low-cost load value prediction mechanism that first predicts the target load address—exploiting its higher predictability—and subsequently uses a small, non-speculative Value Table indexed by the predicted address to predict the load value.",
+    "Value table prefetching for load value prediction: A method to increase the hit rate and coverage of the Value Table by predicting the load address of a future instance of the same load instruction and prefetching its corresponding value into the table.",
+    "A structured taxonomy of value predictor policies: A classification framework for evaluating different value predictor update policies, predictor availability rules, and the handling of in-flight pending updates."
+  ]
+}

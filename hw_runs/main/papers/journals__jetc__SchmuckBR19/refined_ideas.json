@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Rematerialization of hypervectors: A technique that uses simple logical operations to compute composite hypervectors on the fly, reducing memory footprint by eliminating the need to store individual seed hypervectors in memory.",
+      "rationale": "Classified as A (Technical Mechanism). The idea clearly specifies a concrete technical approach (using simple logical operations to compute composite hypervectors on the fly) and its direct hardware/system benefit (reducing memory footprint by eliminating seed storage). It is specific, understandable on its own, and not redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Binarized back-to-back bundling: A method for aggregating hypervectors over time that maintains binary components throughout the training process, thereby removing the requirement for multi-bit counters and reducing hardware resource usage during on-chip learning.",
+      "rationale": "Classified as A (Technical Mechanism). It details a specific algorithmic and architectural method (maintaining binary components during aggregation) that directly avoids a known hardware bottleneck (multi-bit counters) for on-chip learning. The mechanism is clear, distinct, and complete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Combinational associative memory: An associative memory architecture designed to accelerate classification by reducing the latency of distance metric calculations between query hypervectors and learned hypervectors to a single cycle.",
+      "rationale": "Classified as A (Technical Mechanism). It proposes a specific hardware architecture (combinational associative memory) and defines its exact functional optimization (single-cycle distance metric calculation for classification). It is distinct from the other two ideas and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__SchmuckBR19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific hardware-oriented optimizations (rematerialization, binarized bundling, and combinational associative memory) for implementing hyperdimensional computing on FPGAs using VHDL.",
+    "title": "Hardware Optimizations of Dense Binary Hyperdimensional Computing: Rematerialization of Hypervectors, Binarized Bundling, and Combinational Associative Memory",
+    "conference": "JETC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Manuel Schmuck",
+        "display_name": "Manuel Schmuck",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Abbas Rahimi",
+        "display_name": "Abbas Rahimi",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

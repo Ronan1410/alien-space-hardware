@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly addresses GPU architecture, specifically managing concurrent kernel execution, streaming multiprocessor resource allocation (cooperative thread arrays), and hardware bandwidth partitioning across DRAM and Network-on-Chip (NoC) resources.",
+  "ideas": [
+    "A coordinated GPU resource allocation approach that jointly manages cooperative thread array (CTA) combinations and bandwidth partitioning to mitigate memory contention during concurrent kernel execution.",
+    "A dynamic runtime detection mechanism that classifies co-running GPU kernels as either latency-sensitive or bandwidth-intensive to guide hardware resource allocation.",
+    "A hardware resource partitioning scheme utilizing a variation of dominant resource fairness (DRF) to allocate DRAM bandwidth, L2-to-L1 Network-on-Chip (NoC) bandwidth, and streaming multiprocessor CTA resources according to the specific demands of co-running kernels."
+  ]
+}

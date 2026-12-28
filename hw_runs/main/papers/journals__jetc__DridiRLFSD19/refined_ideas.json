@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A Network-on-Chip (NoC) router architecture (Double Arbiter and Switching router, or DAS) that jointly uses wormhole switching for low-criticality communication flows and store-and-forward switching with virtual channels for high-criticality flows to meet hard real-time deadlines while maximizing remaining bandwidth.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined, specific hardware architecture (DAS router) combining two distinct switching mechanisms and virtual channels to address mixed-criticality NoC design constraints. It is clear, standalone, and represents a concrete architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A formal communication time analysis method tailored for high-criticality flows utilizing store-and-forward switching mode with virtual channels, alongside an adapted wormhole communication time analysis with share policy for low-criticality flows.",
+      "rationale": "Category B (Analytical Contribution). This presents an identifiable, reusable analytical framework and formal timing derivation tailored to the specific switching policies introduced in the architecture, making it a strong theoretical and analytical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Application of model checking verification techniques to automatically prove specific functional and timing properties of the mixed-criticality NoC router required for safety-critical system designs.",
+      "rationale": "Category A/B (Technical/Methodological Mechanism). While it describes the application of verification, it is framed generally as applying an existing technique (model checking) to prove properties of the proposed router. Without specifying the unique formulation or invariant generation mechanism that makes the verification approach novel, it remains somewhat broad and method-dependent. Rated medium because it lacks specific algorithmic or technical depth regarding the verification method itself.",
+      "quality": "medium",
+      "revised_idea": "Application of model checking verification techniques to automatically prove specific functional and timing properties of the mixed-criticality NoC router required for safety-critical system designs."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__DridiRLFSD19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design, implementation evaluation (via 28nm SOI synthesis and cycle-accurate simulation), and formal verification of a Network-on-Chip (NoC) router architecture tailored for mixed-criticality real-time many-core systems.",
+    "title": "Design and Multi-Abstraction-Level Evaluation of a NoC Router for Mixed-Criticality Real-Time Systems",
+    "conference": "JETC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mourad Dridi",
+        "display_name": "Mourad Dridi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stéphane Rubini",
+        "display_name": "Stéphane Rubini",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mounir Lallali",
+        "display_name": "Mounir Lallali",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Martha Johanna Sepúlveda",
+        "display_name": "Martha Johanna Sepúlveda",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Frank Singhoff",
+        "display_name": "Frank Singhoff",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jean-Philippe Diguet",
+        "display_name": "Jean-Philippe Diguet",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

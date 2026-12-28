@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic data race detection mechanism (PUSh) that prevents the sharing of global objects unless explicit sharing policies are defined by the programmer.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong, concrete technical mechanism describing a specific architecture/policy enforcement approach for data race prevention via explicit programmer-defined sharing policies.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-supported memory protection scheme that enforces object sharing policies using conventional Memory Management Units (MMUs) and x86 memory protection keys (MPKs) as a performance optimization.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This represents a strong, distinct architectural implementation leveraging existing hardware features (MMUs and MPKs) to enforce the sharing policies specified by the PUSh mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A happens-before tracking mechanism applied to dynamic, potentially unordered sharing policy changes to verify that modifications to object sharing permissions are correctly ordered.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific algorithmic/hardware tracking mechanism (happens-before tracking applied to dynamic policy changes) that is distinct from the core policy enforcement and memory protection schemes.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZhouT19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a dynamic data race detection checker (PUSh) that leverages conventional Memory Management Units (MMUs) and architectural hardware features like x86 memory protection keys (MPKs) to enforce sharing policies.",
+    "title": "PUSh: Data Race Detection Based on Hardware-Supported Prevention of Unintended Sharing",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Diyu Zhou 0001",
+        "display_name": "Diyu Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuval Tamir",
+        "display_name": "Yuval Tamir",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

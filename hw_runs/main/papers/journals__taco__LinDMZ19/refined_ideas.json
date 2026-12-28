@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A coordinated GPU resource allocation approach that jointly manages cooperative thread array (CTA) combinations and bandwidth partitioning to mitigate memory contention during concurrent kernel execution.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea describes a high-level technical approach for joint GPU resource management (CTA combinations and bandwidth partitioning), but it remains at the level of a broad design objective or architectural concept without detailing the specific algorithmic mechanism or control policy used to coordinate these resources.",
+      "quality": "medium",
+      "revised_idea": "A coordinated GPU resource allocation approach that jointly manages cooperative thread array (CTA) combinations and bandwidth partitioning to mitigate memory contention during concurrent kernel execution."
+    },
+    {
+      "idea": "A dynamic runtime detection mechanism that classifies co-running GPU kernels as either latency-sensitive or bandwidth-intensive to guide hardware resource allocation.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea specifies a functional mechanism (runtime classification into latency-sensitive vs. bandwidth-intensive) that feeds into resource allocation. However, it lacks details on the specific metrics, monitoring overhead, or classification heuristics used to make this determination.",
+      "quality": "medium",
+      "revised_idea": "A dynamic runtime detection mechanism that classifies co-running GPU kernels as either latency-sensitive or bandwidth-intensive to guide hardware resource allocation."
+    },
+    {
+      "idea": "A hardware resource partitioning scheme utilizing a variation of dominant resource fairness (DRF) to allocate DRAM bandwidth, L2-to-L1 Network-on-Chip (NoC) bandwidth, and streaming multiprocessor CTA resources according to the specific demands of co-running kernels.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea outlines a specific technical implementation—adapting dominant resource fairness (DRF) to concurrently manage DRAM bandwidth, NoC bandwidth, and CTA resources based on kernel demands. It provides sufficient architectural and algorithmic specificity to qualify as a strong, reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LinDMZ19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses GPU architecture, specifically managing concurrent kernel execution, streaming multiprocessor resource allocation (cooperative thread arrays), and hardware bandwidth partitioning across DRAM and Network-on-Chip (NoC) resources.",
+    "title": "Coordinated CTA Combination and Bandwidth Partitioning for GPU Concurrent Kernel Execution",
+    "conference": "TACO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhen Lin",
+        "display_name": "Zhen Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongwen Dai",
+        "display_name": "Hongwen Dai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mike Mantor",
+        "display_name": "Mike Mantor",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Huiyang Zhou",
+        "display_name": "Huiyang Zhou",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

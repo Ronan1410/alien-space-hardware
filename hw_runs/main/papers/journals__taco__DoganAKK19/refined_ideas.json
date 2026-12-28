@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An in-hardware 'moving computation to data' (MC) synchronization model that pins shared data to dedicated cores and serializes the execution of critical code sections at those specific cores to eliminate cache line ping-pong and improve data locality.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear, concrete hardware-software synchronization model that addresses cache line ping-pong by pinning shared data and serializing critical sections at dedicated cores. It is specific, identifiable, and understandable without the original paper, satisfying the criteria for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synchronization communication mechanism using in-hardware messages for both blocking and non-blocking inter-core interaction, which bypasses the standard hardware cache coherence protocol to reduce synchronization overhead.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a distinct hardware communication mechanism utilizing in-hardware messaging for blocking and non-blocking synchronization that bypasses cache coherence protocols. Although related to the first idea in addressing synchronization, it targets the communication/messaging layer rather than the computation-pinning model and is sufficiently detailed to stand as an independent technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__DoganAKK19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware-based architectural model (Moving Compute to Data) and communication mechanism to optimize thread synchronization and cache coherence in multicore processors.",
+    "title": "Accelerating Synchronization Using Moving Compute to Data Model at 1, 000-core Multicore Scale",
+    "conference": "TACO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Halit Dogan",
+        "display_name": "Halit Dogan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Masab Ahmad",
+        "display_name": "Masab Ahmad",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brian Kahne",
+        "display_name": "Brian Kahne",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Omer Khan",
+        "display_name": "Omer Khan",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

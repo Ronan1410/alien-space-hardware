@@ -1,0 +1,66 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid parallelization strategy for multi-GPU deep learning training that combines data parallelism and model parallelism by allocating more than one compute device per data parallel worker to accelerate individual training steps and reduce communication overhead at scale.",
+      "rationale": "The idea describes a high-level parallelization strategy/objective (combining data and model parallelism by assigning multiple devices per worker) rather than a concrete technical mechanism, algorithm, or hardware architecture. It outlines a conceptual system-level approach and its intended benefit (reducing communication overhead) without specifying the underlying mapping algorithm, synchronization mechanism, or structural implementation. Therefore, it falls under Category A (Technical Mechanism, broadly) but remains too underspecified and generic to be considered strong. It is rated medium because it identifies a clear system-level design approach that could be refined into a concrete scheduling or mapping algorithm.",
+      "quality": "medium",
+      "revised_idea": "A hybrid parallelization strategy for multi-GPU deep learning training that combines data and model parallelism by allocating multiple compute devices per data parallel worker to coordinate tensor partitioning and gradient synchronization across distributed nodes."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__PalEZFZMNG19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses multi-GPU parallelization strategies, communication overhead, and scaling bottlenecks across compute devices for deep learning training, connecting high-level training workflows to multi-device hardware performance.",
+    "title": "Optimizing Multi-GPU Parallelization Strategies for Deep Learning Training",
+    "conference": "MICRO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Saptadeep Pal",
+        "display_name": "Saptadeep Pal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Eiman Ebrahimi",
+        "display_name": "Eiman Ebrahimi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arslan Zulfiqar",
+        "display_name": "Arslan Zulfiqar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yaosheng Fu",
+        "display_name": "Yaosheng Fu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Victor Zhang",
+        "display_name": "Victor Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Szymon Migacz",
+        "display_name": "Szymon Migacz",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:David W. Nellans",
+        "display_name": "David W. Nellans",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Puneet Gupta 0001",
+        "display_name": "Puneet Gupta",
+        "position": 7
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

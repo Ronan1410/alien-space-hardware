@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A spill-aware superword-level parallelism binary translation technique (saSLP) that combines short guest SIMD instructions and registers to exploit the wider vector parallelism, register capacity, and advanced instructions of host architectures.",
+      "rationale": "This idea represents a clear technical mechanism (Contribution Type A: Technical Mechanism). It specifies an identifiable binary translation approach (saSLP) that targets specific architectural mismatches (guest SIMD to wider host vector parallelism and register capacity) while being mindful of register spills. It is sufficiently specific to distinguish it from a broad research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A translation approach utilizing host vector gather instructions to vectorize data-irregular applications from guest ISAs that lack native support for such operations.",
+      "rationale": "This idea describes a concrete technical mechanism (Contribution Type A: Technical Mechanism) that addresses a well-defined compilation/translation challenge: mapping data-irregular guest applications to host vector gather instructions when the guest ISA lacks native support. It is specific, actionable, and distinct from the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiuHWFH19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on dynamic binary translation techniques for mapping guest SIMD instruction sets (ARMv8 NEON) onto host hardware architectures with wider vector registers and advanced instructions (x86 AVX2 and AVX-512), directly tying software compilation/translation mechanisms to underlying hardware ISA asymmetry.",
+    "title": "Exploiting SIMD Asymmetry in ARM-to-x86 Dynamic Binary Translation",
+    "conference": "TACO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yu-Ping Liu",
+        "display_name": "Yu-Ping Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ding-Yong Hong",
+        "display_name": "Ding-Yong Hong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jan-Jan Wu",
+        "display_name": "Jan-Jan Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sheng-Yu Fu",
+        "display_name": "Sheng-Yu Fu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wei-Chung Hsu",
+        "display_name": "Wei-Chung Hsu",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

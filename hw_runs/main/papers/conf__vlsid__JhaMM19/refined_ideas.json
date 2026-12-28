@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An analytical evaluation demonstrating that parameter-reducing deep neural network compression techniques increase the number of activations, which subsequently expands the overall memory footprint and exacerbates on-chip and off-chip data movement.",
+      "rationale": "Experimental finding (Type C). While it describes a measured result, it identifies a specific, reusable technical trade-off between parameter reduction, activation counts, and memory movement, which justifies a medium rating.",
+      "quality": "medium",
+      "revised_idea": "A technical trade-off in deep neural network compression where reducing the number of parameters increases the activation count, thereby expanding the memory footprint and increasing on-chip and off-chip data movement."
+    },
+    {
+      "idea": "An evaluation methodology measuring the 'activations to parameters ratio' and 'memory-footprint to model size ratio' during GPU inference to quantify the impact of compact DNN structures on memory bandwidth and arithmetic intensity.",
+      "rationale": "Experimental procedure/methodology (Type D). The idea introduces a reusable and identifiable technique (using specific ratios) to quantify hardware performance impacts, qualifying it as a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "An evaluation methodology that uses 'activations-to-parameters' and 'memory-footprint-to-model-size' ratios to quantify the impact of compact DNN structures on memory bandwidth and arithmetic intensity during GPU inference."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__vlsid__JhaMM19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates the physical hardware implications (memory footprint, on-chip/off-chip data movement, memory bandwidth, and energy efficiency) of software-level deep neural network compression techniques when executed on GPU hardware.",
+    "title": "The Ramifications of Making Deep Neural Networks Compact",
+    "conference": "VLSID",
+    "venue_year": 2019,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nandan Kumar Jha",
+        "display_name": "Nandan Kumar Jha",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sparsh Mittal",
+        "display_name": "Sparsh Mittal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Govardhan Mattela",
+        "display_name": "Govardhan Mattela",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
