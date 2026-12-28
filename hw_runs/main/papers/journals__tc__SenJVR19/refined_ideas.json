@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Sparsity-aware ISA and micro-architectural extensions that dynamically detect zero-value operands and skip dependent instruction sequences to reduce redundant computations.",
+      "rationale": "This idea represents a high-level research objective or topic rather than a specific technical mechanism. It serves as a summary of the subsequent ideas, making it redundant and underspecified compared to the concrete components described in the other entries.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Sparsity Register File (SpRF) designed to track and maintain the zero-status of registers within the processor.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific hardware structure (SpRF) and its clearly defined functional role in the architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Sparsity-Aware Skip Address (SASA) Table that identifies instruction sequences eligible for skipping and defines the specific SpRF register conditions that trigger the skip.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific hardware structure (SASA Table) and the logic used to identify instruction sequences and trigger conditions.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to modify the program counter during the instruction fetch stage, allowing redundant instructions to be bypassed entirely to avoid pipeline stalls associated with instruction squashing.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific micro-architectural implementation (PC modification at the fetch stage) to achieve the goal of instruction bypassing.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__SenJVR19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific micro-architectural and ISA extensions, including a new register file (SpRF) and a specialized table (SASA), to modify processor behavior and instruction fetch logic.",
+    "title": "SparCE: Sparsity Aware General-Purpose Core Extensions to Accelerate Deep Neural Networks",
+    "conference": "TC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sanchari Sen",
+        "display_name": "Sanchari Sen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shubham Jain 0004",
+        "display_name": "Shubham Jain",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Swagath Venkataramani",
+        "display_name": "Swagath Venkataramani",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Anand Raghunathan",
+        "display_name": "Anand Raghunathan",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
