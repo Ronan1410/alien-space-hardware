@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An impossibility result for real-time reliable broadcast protocols where failure/error detection mechanisms are decoupled from the broadcast algorithm, necessitating an integrated approach for systems with strict real-time deadlines.",
+      "rationale": "This is an analytical contribution. It identifies a fundamental theoretical constraint (an impossibility result) that defines a design requirement for a specific class of real-time systems. It is a standalone, reusable finding in distributed computer systems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A self-crashing mechanism for distributed processes that masks and bounds communication losses, allowing the system to maintain reliability by ensuring correct processes terminate in a controlled manner under high message loss rates.",
+      "rationale": "This is a technical mechanism, but it is somewhat underspecified. While the concept of transforming omission failures into crashes is clear, the specific logic or thresholding mechanism that triggers the crash is not described.",
+      "quality": "medium",
+      "revised_idea": "A self-crashing mechanism for distributed processes that converts excessive message omission failures into process crashes, enabling the system to bound communication losses and maintain reliability by ensuring processes terminate in a controlled manner when loss thresholds are exceeded."
+    },
+    {
+      "idea": "A protocol (RT-ByzCast) that achieves Byzantine-resilient communication by aggregating digital signatures within a sliding time-window, enabling bounded-delay message delivery in the presence of faults and network uncertainties.",
+      "rationale": "This is a technical mechanism/algorithm. It identifies a specific protocol and its core operational principles (signature aggregation combined with a sliding time-window) to solve a specific problem (bounded-delay Byzantine resilience).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__KozhayaDV19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses Byzantine-resilient reliable broadcast in cyber-physical systems, which are inherently hardware-dependent. It proposes specific algorithmic mechanisms (self-crashing, digital signature aggregation) to handle physical-layer communication uncertainties and message losses in distributed embedded systems.",
+    "title": "RT-ByzCast: Byzantine-Resilient Real-Time Reliable Broadcast",
+    "conference": "TC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:David Kozhaya",
+        "display_name": "David Kozhaya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jeremie Decouchant",
+        "display_name": "Jeremie Decouchant",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Paulo Veríssimo",
+        "display_name": "Paulo Veríssimo",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

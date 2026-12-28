@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated feature construction flow for FPGA HLS that identifies and extracts power-influential features directly from HLS synthesis reports, bypassing the need for time-consuming RTL-level implementation for power estimation.",
+      "rationale": "This describes a technical mechanism (a feature extraction methodology) that provides a clear, reusable approach to a specific hardware design problem. It is sufficiently specific and avoids being a generic objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A machine-learning-based power modeling framework that correlates high-level synthesis results to FPGA power consumption, enabling generic and accurate power inference across diverse design implementations.",
+      "rationale": "This represents an analytical contribution (a predictive model). While it is a strong contribution, it is functionally dependent on the feature construction method described in the first idea. It is distinct enough in its purpose (inference) to be classified as a separate technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A power-oriented design space exploration (DSE) algorithm that leverages a trained power model to approximate the latency-power Pareto frontier, reducing the computational overhead by requiring full HLS flow execution for only a subset of the design space.",
+      "rationale": "This is a technical mechanism (an optimization algorithm). It successfully integrates the previous contributions into an application-level method for DSE. It is distinct from the feature extraction and modeling framework, focusing on the search strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__0007ZSZ20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a framework for power modeling and design space exploration specifically for FPGA-based high-level synthesis (HLS), which directly impacts hardware design workflows and physical power estimation.",
+    "title": "HL-Pow: A Learning-Based Power Modeling Framework for High-Level Synthesis",
+    "conference": "ASPDAC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhe Lin 0007",
+        "display_name": "Zhe Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jieru Zhao",
+        "display_name": "Jieru Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sharad Sinha",
+        "display_name": "Sharad Sinha",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wei Zhang 0012",
+        "display_name": "Wei Zhang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

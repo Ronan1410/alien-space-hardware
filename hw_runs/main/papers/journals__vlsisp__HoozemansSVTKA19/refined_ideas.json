@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "The ALMAIF interface specification provides a standardized mechanism for heterogeneous execution platforms to communicate with OpenCL-compliant kernels, enabling transparent task distribution across distinct processing elements.",
+      "rationale": "This describes a technical mechanism (a standard interface/abstraction layer) for heterogeneous computing. It is a specific, actionable contribution that facilitates cross-platform execution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous SoC platform architecture that integrates VLIW (ρ-VEX) and Transport Triggered Architecture (TCE) processing cores, allowing developers to execute video processing workloads on optimized hardware targets while maintaining a unified OpenCL programming interface.",
+      "rationale": "This is a technical mechanism describing a specific heterogeneous SoC architecture. It identifies the integration strategy and the goal of maintaining a unified programming model, representing a distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A portability layer for OpenCL kernels on FPGA-based SoC designs using the pocl (Portable OpenCL) framework, which abstracts underlying processing element differences to reduce application porting effort.",
+      "rationale": "This is redundant with the first idea. The ALMAIF interface described in the first entry is the mechanism for the 'standardized mechanism' and 'transparent task distribution,' while this entry describes a similar abstraction goal using an existing framework (pocl) without detailing a novel technical method to achieve that abstraction.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__HoozemansSVTKA19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a heterogeneous System-on-Chip (SoC) platform on FPGA, integrating specific processor architectures (VLIW and TTA) and hardware-software interface specifications.",
+    "title": "ALMARVI Execution Platform: Heterogeneous Video Processing SoC Platform on FPGA",
+    "conference": "VLSISP",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Joost Hoozemans",
+        "display_name": "Joost Hoozemans",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jeroen van Straten",
+        "display_name": "Jeroen van Straten",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Timo Viitanen",
+        "display_name": "Timo Viitanen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kati Tervo",
+        "display_name": "Kati Tervo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jirí Kadlec",
+        "display_name": "Jirí Kadlec",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zaid Al-Ars",
+        "display_name": "Zaid Al-Ars",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

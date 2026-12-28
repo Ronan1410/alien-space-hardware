@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A self-aware resource allocation framework for heterogeneous multipressor SoCs that utilizes priority-based adaptation to manage non-partitionable shared memory resources.",
+      "rationale": "This describes a high-level architectural framework (Technical Mechanism). While it identifies the core objective and the high-level approach (priority-based adaptation), it lacks the specific control logic or algorithmic details needed to be a 'strong' standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A resource allocation framework for heterogeneous SoCs that uses a priority-based adaptation loop to govern access to non-partitionable shared memory resources based on real-time feedback."
+    },
+    {
+      "idea": "A self-monitoring mechanism where heterogeneous cores assess their own intrinsic health relative to diverse target performance objectives.",
+      "rationale": "This is a Technical Mechanism. However, it is underspecified. It describes the 'what' (self-assessment of health) but fails to provide the 'how' (the metric used for health or the feedback interface), making it difficult to implement or reuse without more context.",
+      "quality": "medium",
+      "revised_idea": "A core-level monitoring mechanism that evaluates intrinsic health metrics against specific target performance objectives to inform system-wide resource management."
+    },
+    {
+      "idea": "A runtime configuration scheme for priority-based adaptation that accommodates distinct sensitivities of heterogeneous QoS targets with respect to memory allocation and regulates best-effort core priorities.",
+      "rationale": "This idea is redundant with the first idea. It describes the same 'priority-based adaptation' mechanism but adds a specific policy detail (accommodating QoS sensitivity). Since the first idea captures the architectural framework, this is a redundant restatement of the policy layer.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SongAL19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on resource management and memory allocation for heterogeneous multicore Systems-on-Chip (SoCs), addressing hardware-level shared resource contention and QoS targets.",
+    "title": "A Self-aware Resource Management Framework for Heterogeneous Multicore SoCs with Diverse QoS Targets",
+    "conference": "TACO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yang Song 0006",
+        "display_name": "Yang Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Olivier Alavoine",
+        "display_name": "Olivier Alavoine",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bill Lin 0001",
+        "display_name": "Bill Lin",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

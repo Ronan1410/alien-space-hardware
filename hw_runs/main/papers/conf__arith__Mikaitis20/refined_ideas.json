@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of systematic rounding errors in GCC's ISO 18037 fixed-point implementation, specifically the failure to apply round-to-nearest mode during constant conversion, type conversion to lower precision, and multiplication result handling.",
+      "rationale": "This is an Experimental Finding (Category C). It reports an observation regarding software implementation flaws rather than proposing a new hardware architecture, algorithm, or formal model. While it identifies specific bugs, it does not provide a reusable technical mechanism or design method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Documentation of precision loss in mixed-precision fixed-point arithmetic operations, specifically occurring during the preparation of operands prior to the execution of the arithmetic operation itself.",
+      "rationale": "This is an Experimental Finding (Category C). It describes a phenomenon observed during analysis but fails to present a concrete technical solution or an analytical model that can be generalized. It is also highly redundant with the first idea, as it describes the same category of precision-loss issues within the same scope.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__Mikaitis20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper analyzes compiler implementation deficiencies in fixed-point arithmetic, which is a critical software-level interface for embedded hardware (specifically ARM processors) used to ensure numerical accuracy in hardware-constrained systems.",
+    "title": "Issues with rounding in the GCC implementation of the ISO 18037: 2008 standard fixed-point arithmetic",
+    "conference": "ARITH",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mantas Mikaitis",
+        "display_name": "Mantas Mikaitis",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

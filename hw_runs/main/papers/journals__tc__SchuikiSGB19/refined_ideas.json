@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A loosely coupled co-processor architecture combining RISC-V control cores with near-memory acceleration engines (NTX) to minimize host-accelerator task offloading overhead during neural network training.",
+      "rationale": "This is a Technical Mechanism (Category A). It clearly defines the structural components (RISC-V cores + NTX engines) and the intended architectural goal (minimizing offloading overhead). It is sufficiently specific to be evaluated as a distinct design choice.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An IEEE 754 compliant floating-point datapath optimized for near-memory compute engines to execute high-precision convolution operations and gradient backpropagation.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies a specific hardware block (FP datapath) and the target operations. It is a reusable component for near-memory compute research.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integration of deep learning training accelerators into the unutilized residual silicon area of the logic base die in 3D-stacked memory modules such as Hybrid Memory Cubes (HMCs).",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a specific physical design strategy (utilizing under-utilized logic base die area). It provides a concrete architectural implementation path.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data-center scale mesh interconnect architecture composed of 3D-stacked memory devices with integrated near-memory accelerators for parallel, scalable deep neural network training.",
+      "rationale": "This is a Technical Mechanism (Category A). It proposes a system-level interconnect topology. While related to the other ideas, it scales the contribution to the data-center/interconnect level, which is distinct from the component-level accelerators or 3D-stacking techniques previously mentioned.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__SchuikiSGB19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a dedicated hardware architecture (NTX) integrated into the logic base die of a Hybrid Memory Cube (HMC) near-memory architecture, including RISC-V core-coprocessor coupling, custom floating-point data path design, and data center mesh scaling.",
+    "title": "A Scalable Near-Memory Architecture for Training Deep Neural Networks on Large In-Memory Datasets",
+    "conference": "TC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Fabian Schuiki",
+        "display_name": "Fabian Schuiki",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael Schaffner",
+        "display_name": "Michael Schaffner",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Frank K. Gürkaynak",
+        "display_name": "Frank K. Gürkaynak",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Integration of dynamic partial reconfiguration (DPR) into pipelined customized loop accelerators (CLAs) to allow a single hardware area to host multiple kernel variants, effectively reducing the overall resource requirements for supporting large kernel sets.",
+      "rationale": "This describes a technical mechanism (Category A). It specifies a concrete architectural approach (DPR integration into CLAs) to solve a resource constraint problem. It is distinct and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware design methodology for loop accelerators where functional units and configuration memory are structured as reconfigurable areas, allowing for kernel-specific hardware implementation without requiring dedicated, static resources for every kernel in the target application.",
+      "rationale": "This is redundant with the first idea. While framed as a 'methodology,' it describes the same underlying architectural mechanism as the DPR-based CLA integration but with less specificity regarding the implementation mechanism (DPR).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource optimization strategy for FPGA-based acceleration that employs a trade-off between hardware area and kernel initiation interval (II), where area footprint is reduced by intentionally increasing the scheduling latency (II) of the implemented kernels.",
+      "rationale": "This is an analytical/design strategy (Category A/B). It identifies a specific design trade-off mechanism (Area vs. II scheduling) as an optimization technique. It is a reusable technical concept independent of the specific DPR mechanism mentioned in the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__PaulinoFC19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on FPGA-based hardware design, specifically the architectural optimization of Customized Loop Accelerators (CLAs) using Dynamic Partial Reconfiguration (DPR) on a Virtex-7 device.",
+    "title": "Dynamic Partial Reconfiguration of Customized Single-Row Accelerators",
+    "conference": "TVLSI",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nuno Miguel Cardanha Paulino",
+        "display_name": "Nuno Miguel Cardanha Paulino",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:João Canas Ferreira",
+        "display_name": "João Canas Ferreira",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:João M. P. Cardoso",
+        "display_name": "João M. P. Cardoso",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Thermal-Aware Least-Recently Written (TA-LRW) replacement policy: A cache management mechanism that distributes write operations across non-adjacent cache blocks to mitigate heat accumulation and prevent temperature-induced retention and write failures in STT-MRAM caches.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies a specific policy-based intervention (a modified replacement policy) to address a concrete physical failure mode (heat-induced failure in STT-MRAM). It is a coherent, standalone architectural proposal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Distant write spatial scheduling: A policy-level constraint that forces a minimum physical distance (e.g., at least three blocks in an 8-way associative cache) between consecutive write operations to reduce localized heat buildup and the resulting STT-MRAM cell error rate.",
+      "rationale": "This is redundant with the TA-LRW policy. While it provides more specific implementation detail (the distance constraint), it describes the same mechanism for achieving the same objective. Per the instructions, the less informative, redundant idea is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__CheshmikhaniFMA19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific cache replacement policy (TA-LRW) designed to address physical reliability and thermal issues inherent in STT-MRAM memory technology at the hardware architecture level.",
+    "title": "TA-LRW: A Replacement Policy for Error Rate Reduction in STT-MRAM Caches",
+    "conference": "TC",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Elham Cheshmikhani",
+        "display_name": "Elham Cheshmikhani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hamed Farbeh",
+        "display_name": "Hamed Farbeh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seyed Ghassem Miremadi",
+        "display_name": "Seyed Ghassem Miremadi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hossein Asadi 0001",
+        "display_name": "Hossein Asadi",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

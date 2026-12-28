@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Modular software-hardware decoupling architecture: A framework that splits the system into a hardware-independent core framework and hardware-dependent vendor implementations (drivers, native libraries, and kernel), enabling separate lifecycle management for software and hardware-specific components.",
+      "rationale": "This is a technical mechanism (Category A) representing an architectural design pattern. It is the primary contribution upon which the other ideas rely. It is clearly defined and provides a reusable system-level architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Versioned inter-process communication (IPC) interfaces: The use of stable, versioned IPC interfaces to facilitate communication between the core framework and hardware-dependent vendor layers, providing a mechanism for backward compatibility across independent update cycles.",
+      "rationale": "This is a technical mechanism (Category A) that supports the decoupling architecture. It provides a specific method for solving the interface stability problem inherent in modular systems. While related to the first idea, it is a distinct mechanism required for implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "API compliance suite verification: The application of two distinct API compliance suites to enforce and validate backward compatibility requirements for cross-layer communication between core framework and hardware-vendor software layers.",
+      "rationale": "This is primarily an experimental procedure or methodology (Category D). While verifying compatibility is important, describing the use of 'compliance suites' is an operational detail of a development process rather than a novel, reusable hardware/software architecture or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Component-based image packaging: A software deployment methodology that repackages system components into separate, independent images based on the modular architecture, allowing targeted updates for specific components, such as those subject to post-launch security vulnerabilities.",
+      "rationale": "This is a software engineering deployment method rather than a computer architecture or hardware-related contribution. It is a derivative process enabled by the core modular architecture (Idea 1) and does not represent a new technical mechanism in the context of hardware/system design.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__YimMHB19",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a modular architectural framework (Treble) specifically designed to decouple platform-independent software from hardware-dependent vendor implementations (device drivers, native libraries, and kernel code) to facilitate independent updates.",
+    "title": "Treble: Fast Software Updates by Creating an Equilibrium in an Active Software Ecosystem of Globally Distributed Stakeholders",
+    "conference": "TECS",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Keun Soo Yim",
+        "display_name": "Keun Soo Yim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Iliyan Malchev",
+        "display_name": "Iliyan Malchev",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrew Hsieh",
+        "display_name": "Andrew Hsieh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dave Burke",
+        "display_name": "Dave Burke",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

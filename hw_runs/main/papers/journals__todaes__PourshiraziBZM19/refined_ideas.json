@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A writeback-aware set-balancing mechanism for LLC management that identifies high-writeback cache sets and utilizes underutilized sets as auxiliary storage for evicted dirty lines to redistribute write pressure.",
+      "rationale": "This is a strong contribution. It describes a specific architectural mechanism (a set-balancing policy) with a clear objective (redistributing write pressure) and a concrete method (using underutilized sets as auxiliary storage for dirty lines). It is a well-defined technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A writeback-aware cache replacement policy that selectively prevents the eviction of dirty cache blocks based on their likelihood of being highly reused, thereby reducing total LLC writebacks to the underlying PCM-based main memory.",
+      "rationale": "This idea overlaps significantly with the first. Both address LLC writeback reduction through policy adjustments. While the first describes a structural redistribution mechanism, this describes a replacement priority logic. Given that both propose managing dirty line lifetimes, the first is more specific in its implementation mechanism. This idea is rated medium because it lacks detail on the 'likelihood of reuse' estimation method, making it a common variation of existing write-back policies.",
+      "quality": "medium",
+      "revised_idea": "A cache replacement policy that selectively prevents the eviction of dirty cache blocks by prioritizing their retention based on reuse frequency metrics to reduce total LLC writebacks to PCM-based main memory."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__PourshiraziBZM19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a cache management architecture specifically designed to address the physical limitations (write latency, energy consumption, and endurance) of Phase Change Memory (PCM) when used as main memory.",
+    "title": "Writeback-Aware LLC Management for PCM-Based Main Memory Systems",
+    "conference": "TODAES",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Bahareh Pourshirazi",
+        "display_name": "Bahareh Pourshirazi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Majed Valad Beigi",
+        "display_name": "Majed Valad Beigi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhichun Zhu",
+        "display_name": "Zhichun Zhu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gokhan Memik",
+        "display_name": "Gokhan Memik",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

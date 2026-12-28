@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An integrated runtime decision-making approach for heterogeneous multicores that combines a performance and power prediction model with low-complexity heuristics to select optimal core types and DVFS configurations for concurrent applications.",
+      "rationale": "This describes a technical mechanism (a control algorithm). It is strong because it defines the core components (prediction models + heuristics) and the specific target (DVFS/core selection for heterogeneous multicores) without being a mere experimental setup.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance prediction mechanism that projects standalone application profiling data onto the current system status to estimate execution rates under dynamic multi-application workloads.",
+      "rationale": "This describes a technical mechanism (an analytical framework for workload estimation). It is classified as medium because, while it provides a useful methodology, it lacks specific detail regarding the 'projection' mechanism, making it somewhat abstract.",
+      "quality": "medium",
+      "revised_idea": "A performance prediction mechanism that estimates multi-application execution rates by scaling standalone application profile data based on current system resource occupancy and contention status."
+    },
+    {
+      "idea": "A power prediction methodology utilizing platform-specific parameters determined once per system, maintaining independence from the specific application mix to estimate power consumption across heterogeneous configurations.",
+      "rationale": "This is a technical/analytical contribution (a power modeling framework). It is rated medium because it describes the abstraction strategy but lacks the specific modeling approach (e.g., linear regression, lookup tables, or hardware counters) that would make it a concrete mechanism.",
+      "quality": "medium",
+      "revised_idea": "A power prediction methodology that estimates consumption for heterogeneous configurations using pre-characterized, platform-specific parameters that remain invariant to the specific application mix."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__TzilisTS19",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses runtime resource management, performance prediction, and energy efficiency for heterogeneous multicore processors using Dynamic Voltage and Frequency Scaling (DVFS).",
+    "title": "Energy-Efficient Runtime Management of Heterogeneous Multicores using Online Projection",
+    "conference": "TACO",
+    "venue_year": 2019,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Stavros Tzilis",
+        "display_name": "Stavros Tzilis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pedro Trancoso",
+        "display_name": "Pedro Trancoso",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ioannis Sourdis",
+        "display_name": "Ioannis Sourdis",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
