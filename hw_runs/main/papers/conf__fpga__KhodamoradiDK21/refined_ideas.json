@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A streaming dataflow architecture for Spiking Neural Networks (SNNs) that replaces traditional tick-batching (processing discrete time-step batches) with continuous sample processing. This mechanism is designed to improve memory utilization and support applications involving signals with large temporal dimensions.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific architectural change (continuous sample processing vs. tick-batching) to address a concrete hardware bottleneck (memory utilization for large temporal dimensions). The approach is well-defined and distinguishable from general SNN research.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware architecture for SNNs that incorporates support for fixed axonal and synaptic delays, allowing these delay parameters to be configured on a per-layer basis.",
+      "rationale": "This is a Technical Mechanism. While it describes a useful hardware feature (per-layer configurable delays), it is rated medium because it is underspecified; it identifies 'what' the architecture does but does not explain the 'how' (e.g., the specific buffer structure or timing mechanism used to implement these delays).",
+      "quality": "medium",
+      "revised_idea": "A hardware architecture for Spiking Neural Networks (SNNs) that implements a mechanism for per-layer configurable fixed axonal and synaptic delays."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__KhodamoradiDK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific FPGA accelerator architecture (S2N2) for Spiking Neural Networks, focusing on hardware dataflow (streaming vs. tick-batching), memory utilization, and the implementation of axonal and synaptic delays.",
+    "title": "S2N2: A FPGA Accelerator for Streaming Spiking Neural Networks",
+    "conference": "FPGA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alireza Khodamoradi",
+        "display_name": "Alireza Khodamoradi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kristof Denolf",
+        "display_name": "Kristof Denolf",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ryan Kastner",
+        "display_name": "Ryan Kastner",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
