@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Object-level memory allocation and migration for hybrid NVM-DRAM systems, which replaces page-granularity migration to reduce overheads related to DRAM bandwidth contention and the maintenance of TLB and cache consistency.",
+      "rationale": "Technical Mechanism. While it proposes a specific change in granularity (object-level vs page-level), this idea serves as a high-level objective or summary. It is redundant because the specific technical methods to achieve this object-level control are detailed more informatively in the subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data placement mechanism that utilizes a profiling tool to characterize object-level memory access patterns across different execution phases, combined with a performance/energy model to guide initial static allocation and runtime dynamic migration between NVM and DRAM.",
+      "rationale": "Technical Mechanism. This is a strong contribution that describes a concrete technical flow: using a profiling tool for phase characterization and a performance/energy model to drive both static and dynamic memory placement.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for integrating hybrid memory management into applications via specialized programming interfaces and static code instrumentation to automatically transform application source code for object-level memory control.",
+      "rationale": "Technical Mechanism. This describes a concrete implementation method (API + static instrumentation) for the automatic transformation of source code to enable hardware-level memory control, which is a distinct and reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LiuLLJHZ20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory architecture for hybrid systems combining Non-Volatile Memory (NVM) and DRAM, specifically addressing data placement and migration mechanisms.",
+    "title": "Object-Level Memory Allocation and Migration in Hybrid Memory Systems",
+    "conference": "TC",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Haikun Liu",
+        "display_name": "Haikun Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Renshan Liu",
+        "display_name": "Renshan Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bingsheng He",
+        "display_name": "Bingsheng He",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yu Zhang 0027",
+        "display_name": "Yu Zhang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

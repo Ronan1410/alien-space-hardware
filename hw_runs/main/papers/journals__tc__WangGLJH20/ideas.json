@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research describes a hardware framework (FPDeep) specifically designed for FPGA clusters, detailing architectural approaches to parallelism, memory management (on-chip vs. off-chip/neighboring), and interconnect topology (1D array).",
+  "ideas": [
+    "A distributed CNN training approach that utilizes a hybrid of model and layer parallelism to allow for cluster scaling without the performance penalties associated with increasing mini-batch sizes.",
+    "A workload and weight partitioning scheme for distributed clusters that balances computation and storage by storing excess weights in neighboring devices rather than in local off-chip memory.",
+    "A fine-grained pipelined architecture for CNN training that maximizes parallelism and minimizes the time features must be cached for back-propagation, enabling the use of on-chip memory exclusively for convolution layers.",
+    "The use of a 1D array interconnect topology for FPGAs in a distributed cluster to provide a simple and widely applicable interconnection structure for scalable training."
+  ]
+}

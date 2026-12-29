@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel coprocessor architecture for the FV (Fan-Vercauteren) homomorphic encryption scheme that utilizes hierarchical pipeline processing and parallel building blocks to accelerate function evaluation.",
+      "rationale": "Technical Mechanism. The idea describes a specific architectural approach (hierarchical pipeline and parallel blocks) targeted at a specific cryptographic scheme, making it a distinct and identifiable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-coprocessor instantiation strategy that enables simultaneous execution of multiple homomorphic computations by deploying multiple parallel coprocessor units within a single FPGA.",
+      "rationale": "Technical Mechanism. This is essentially a description of hardware replication or parallel instantiation, which is a standard FPGA implementation practice rather than a novel research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-bandwidth hardware/software communication mechanism leveraging 512-bit XDMA (Direct Memory Access) features to reduce data transfer overhead for data-intensive encryption workloads.",
+      "rationale": "Experimental Procedure. The use of XDMA is a choice of a standard vendor-provided IP core. Specifying a 512-bit width is a configuration parameter, not a novel mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A time-shared off-chip data transfer strategy designed to efficiently feed data to multiple parallel coprocessors through optimized data movement from external memory.",
+      "rationale": "Technical Mechanism. This describes a specific data orchestration strategy to solve the memory bottleneck in multi-core systems. It is a genuine contribution, but the description is underspecified regarding the actual mechanism of time-sharing.",
+      "quality": "medium",
+      "revised_idea": "A time-shared off-chip data transfer mechanism that coordinates data movement from external memory to multiple parallel coprocessors to minimize memory access bottlenecks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__TuranRV20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design of a domain-specific hardware accelerator (coprocessor) on an FPGA, detailing architectural optimizations such as hierarchical pipelining, parallel building blocks, and hardware/software communication interfaces.",
+    "title": "HEAWS: An Accelerator for Homomorphic Encryption on the Amazon AWS FPGA",
+    "conference": "TC",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Furkan Turan",
+        "display_name": "Furkan Turan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sujoy Sinha Roy",
+        "display_name": "Sujoy Sinha Roy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ingrid Verbauwhede",
+        "display_name": "Ingrid Verbauwhede",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
