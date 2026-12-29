@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Fused sparse matrix multiplication and ReLU kernels designed to reduce memory traffic during sparse deep neural network (SpDNN) inference.",
+      "rationale": "The idea identifies a specific technical mechanism (kernel fusion of SpMM and ReLU) and its objective, but it is underspecified as it does not detail the underlying method (such as a specific scheduling, tiling, or dataflow technique) used to implement the fusion to achieve the reduction in memory traffic.",
+      "quality": "medium",
+      "revised_idea": "Fused sparse matrix multiplication and ReLU kernels designed to reduce memory traffic during sparse deep neural network (SpDNN) inference."
+    },
+    {
+      "idea": "A GPU memory optimization strategy for SpDNN kernels that maximizes data reuse by storing input feature maps in shared memory and sparse weights in registers.",
+      "rationale": "This is a strong technical mechanism because it provides a specific and complete data-placement strategy, explicitly mapping specific data types (feature maps and weights) to specific levels of the GPU memory hierarchy (shared memory and registers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-GPU parallelism strategy for SpDNN inference that scales throughput by duplicating model weights across GPUs and statically partitioning the input feature maps among them.",
+      "rationale": "This is a strong technical mechanism because it defines a clear and specific parallelism strategy (weight duplication combined with static input partitioning) for multi-GPU systems.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__HidayetogluPMEX20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on GPU performance optimization, specifically regarding memory hierarchy utilization (shared memory and registers) and multi-GPU data partitioning strategies for sparse neural network inference.",
+    "title": "At-Scale Sparse Deep Neural Network Inference With Efficient GPU Implementation",
+    "conference": "HPEC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mert Hidayetoglu",
+        "display_name": "Mert Hidayetoglu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Carl Pearson",
+        "display_name": "Carl Pearson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vikram S. Mailthody",
+        "display_name": "Vikram S. Mailthody",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Eiman Ebrahimi",
+        "display_name": "Eiman Ebrahimi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jinjun Xiong",
+        "display_name": "Jinjun Xiong",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rakesh Nagi",
+        "display_name": "Rakesh Nagi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wen-Mei W. Hwu",
+        "display_name": "Wen-Mei W. Hwu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

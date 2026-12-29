@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes an accelerator architecture (SpArch) specifically designed for sparse matrix multiplication, featuring hardware components like a streaming-based merger, a specialized scheduler, and a row prefetcher with buffer replacement policies.",
+  "ideas": [
+    "A highly parallelized streaming-based merger that pipelines the multiplication and merging stages of partial matrices, enabling immediate on-chip merging to improve data locality.",
+    "A condensed matrix representation designed to reduce the number of intermediate partial matrices produced during sparse matrix-matrix multiplication, thereby minimizing DRAM access.",
+    "A Huffman tree-based scheduler that improves the scalability of a matrix merger when processing large-scale sparse matrices.",
+    "A row prefetcher utilizing a near-optimal buffer replacement policy to mitigate the increased input matrix read overhead associated with condensed matrix representations."
+  ]
+}

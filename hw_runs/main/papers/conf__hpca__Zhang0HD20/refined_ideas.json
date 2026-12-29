@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A highly parallelized streaming-based merger that pipelines the multiplication and merging stages of partial matrices, enabling immediate on-chip merging to improve data locality.",
+      "rationale": "This is a technical mechanism. It describes a specific architectural approach (pipelining multiplication and merging in a streaming-based merger) to achieve a clear goal (data locality), making it a standalone, identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A condensed matrix representation designed to reduce the number of intermediate partial matrices produced during sparse matrix-matrix multiplication, thereby minimizing DRAM access.",
+      "rationale": "This is a technical mechanism (data representation). While the objective and the impact are clear, the term 'condensed' is underspecified and does not explain the actual method of representation, making it incomplete as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A condensed matrix representation for sparse matrix-matrix multiplication that reduces the number of generated intermediate partial matrices to minimize DRAM access."
+    },
+    {
+      "idea": "A Huffman tree-based scheduler that improves the scalability of a matrix merger when processing large-scale sparse matrices.",
+      "rationale": "This is a technical mechanism. It specifies a concrete algorithmic approach (Huffman tree-based scheduling) applied to a specific hardware component to solve a scalability problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A row prefetcher utilizing a near-optimal buffer replacement policy to mitigate the increased input matrix read overhead associated with condensed matrix representations.",
+      "rationale": "This is a technical mechanism. It identifies a specific hardware structure (row prefetcher) and a strategy (near-optimal buffer replacement), but the term 'near-optimal' is vague and lacks the technical detail needed for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A row prefetcher employing a near-optimal buffer replacement policy to mitigate the input matrix read overhead introduced by condensed matrix representations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__Zhang0HD20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes an accelerator architecture (SpArch) specifically designed for sparse matrix multiplication, featuring hardware components like a streaming-based merger, a specialized scheduler, and a row prefetcher with buffer replacement policies.",
+    "title": "SpArch: Efficient Architecture for Sparse Matrix Multiplication",
+    "conference": "HPCA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhekai Zhang",
+        "display_name": "Zhekai Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hanrui Wang 0002",
+        "display_name": "Hanrui Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Song Han 0003",
+        "display_name": "Song Han",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:William J. Dally",
+        "display_name": "William J. Dally",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

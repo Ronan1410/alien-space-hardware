@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Formulation of multi-source Breadth-First Search (BFS) algorithms as a series of sparse matrix-matrix multiplications within the GraphBLAS framework, allowing graph traversal to be executed via linear algebra primitives.",
+      "rationale": "This is a strong technical mechanism. It provides a specific, identifiable method for mapping a graph traversal algorithm (multi-source BFS) to a concrete linear algebra primitive (sparse matrix-matrix multiplication) within a defined framework (GraphBLAS).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Utilization of GraphBLAS masking and submatrix extraction techniques to implement complex graph queries, including path-based operations, data aggregation, and attribute filtering on property graphs.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the 'utilization' of existing framework features to achieve a goal rather than a novel mechanism. It qualifies as medium because it identifies the specific primitives used (masking, submatrix extraction) for a specific domain (property graphs), but lacks detailed implementation logic.",
+      "quality": "medium",
+      "revised_idea": "A method for implementing property graph queries—including path-based operations, data aggregation, and attribute filtering—by leveraging GraphBLAS masking and submatrix extraction techniques."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__ElekesNSADS20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research evaluates the performance and methodology of mapping graph algorithms (specifically BFS) to linear algebra primitives (sparse matrix-matrix multiplication) using the GraphBLAS standard. This mapping is highly relevant to the development of high-performance computing (HPC) software and the design of hardware accelerators optimized for sparse linear algebra and graph processing.",
+    "title": "A GraphBLAS solution to the SIGMOD 2014 Programming Contest using multi-source BFS",
+    "conference": "HPEC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Márton Elekes 0001",
+        "display_name": "Márton Elekes",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Attila Nagy",
+        "display_name": "Attila Nagy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dávid Sándor",
+        "display_name": "Dávid Sándor",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:János Benjamin Antal",
+        "display_name": "János Benjamin Antal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Timothy A. Davis 0001",
+        "display_name": "Timothy A. Davis",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Gábor Szárnyas",
+        "display_name": "Gábor Szárnyas",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid computing architecture (PIM-CapsNet) that partitions neural network workloads by utilizing GPU on-chip computing for CNN-type layers while offloading the routing procedure to an off-chip Processing-In-Memory (PIM) accelerator.",
+      "rationale": "This is a high-level architectural partitioning strategy. While it describes a system layout, it lacks a specific novel mechanism beyond the workload split, and it is substantially redundant as the core technical contribution is detailed in the second idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A PIM-based acceleration mechanism for the routing procedure of Capsule Networks that leverages 3D stacked memory to minimize data movement and maximize parallel processing, specifically to address synchronization overhead and the management of unshareable intermediate variables.",
+      "rationale": "This is a strong technical mechanism. It specifies the hardware implementation (3D stacked memory), the target operation (CapsNet routing), and the specific technical problems it solves (synchronization overhead and unshareable variable management).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__ZhangSX0ZF20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hybrid hardware architecture (PIM-CapsNet) that combines GPU computing with a Processing-In-Memory (PIM) accelerator using 3D stacked memory to optimize the execution of Capsule Networks.",
+    "title": "Enabling Highly Efficient Capsule Networks Processing Through A PIM-Based Architecture Design",
+    "conference": "HPCA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xingyao Zhang 0002",
+        "display_name": "Xingyao Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chenhao Xie 0001",
+        "display_name": "Chenhao Xie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jing Wang 0055",
+        "display_name": "Jing Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weigong Zhang",
+        "display_name": "Weigong Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xin Fu 0001",
+        "display_name": "Xin Fu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

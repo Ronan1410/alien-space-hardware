@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Derivation of a theoretical lower bound for off-chip communication in any convolutional layer to establish the absolute minimum memory access required.",
+      "rationale": "This is an analytical contribution (Type B) that provides a reusable mathematical framework (a theoretical lower bound) for evaluating memory access in convolutional layers.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dataflow design optimized to reach the derived theoretical lower bound for off-chip communication in convolutional layers.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified because it does not describe the specific nature of the dataflow (e.g., weight-stationary, row-stationary). It describes the goal of the design rather than the mechanism itself.",
+      "quality": "medium",
+      "revised_idea": "A dataflow design that reaches the derived theoretical lower bound for off-chip communication in convolutional layers."
+    },
+    {
+      "idea": "A workload and storage mapping scheme designed to minimize on-chip communication within a CNN accelerator.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the type of mechanism (mapping scheme), it lacks the technical details of the mapping strategy itself, making it a statement of intent.",
+      "quality": "medium",
+      "revised_idea": "A workload and storage mapping scheme that minimizes on-chip communication within a CNN accelerator."
+    },
+    {
+      "idea": "A communication-optimal CNN accelerator architecture employing a three-level memory hierarchy to minimize total communication energy and ensure the system is computation-dominant.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific, identifiable hardware structure (a three-level memory hierarchy) used to achieve a technical objective.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__0003HW20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a CNN accelerator architecture, including dataflow organization, memory hierarchy, and theoretical bounds for memory access communication.",
+    "title": "Communication Lower Bound in Convolution Accelerators",
+    "conference": "HPCA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaoming Chen 0003",
+        "display_name": "Xiaoming Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yinhe Han 0001",
+        "display_name": "Yinhe Han",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yu Wang 0002",
+        "display_name": "Yu Wang",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

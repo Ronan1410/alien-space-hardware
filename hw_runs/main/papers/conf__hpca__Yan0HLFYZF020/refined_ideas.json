@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid hardware architecture employing two distinct processing engines: one optimized to alleviate the irregular execution patterns of the GCN Aggregation phase and another designed to leverage the regular execution patterns of the Combination phase.",
+      "rationale": "This is a Technical Mechanism. It defines a specific architectural structure (hybrid engines) and maps them to specific computational characteristics (irregular vs. regular) of the GCN workload phases. It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized programming model designed to exploit fine-grained parallelism to better map GCN workloads onto a hybrid hardware architecture.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. While it identifies the contribution (a programming model), it does not explain the specific primitives or mapping techniques used to exploit the parallelism, making it lean toward a generic statement of intent.",
+      "quality": "medium",
+      "revised_idea": "A programming model that exploits fine-grained parallelism to map GCN workloads onto a hybrid hardware architecture."
+    },
+    {
+      "idea": "An inter-engine pipeline mechanism that enables inter-phase fusion, allowing the Aggregation and Combination phases of a GCN to be executed as a combined stream rather than sequential, isolated stages.",
+      "rationale": "This is a Technical Mechanism. It describes a specific dataflow optimization (inter-phase fusion via a pipeline) that transforms the execution model from sequential to streaming. It is distinct from the high-level architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A priority-based off-chip memory access coordination mechanism used to optimize off-chip bandwidth utilization by managing the competing memory requests of the hybrid processing engines.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete method (priority-based coordination) to solve a specific hardware problem (bandwidth contention between heterogeneous engines).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__Yan0HLFYZF020",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the architecture and design of HyGCN, a specialized hardware accelerator for Graph Convolutional Neural Networks (GCNs), including specific processing engines and memory access mechanisms.",
+    "title": "HyGCN: A GCN Accelerator with Hybrid Architecture",
+    "conference": "HPCA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mingyu Yan",
+        "display_name": "Mingyu Yan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lei Deng 0003",
+        "display_name": "Lei Deng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xing Hu 0001",
+        "display_name": "Xing Hu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ling Liang 0003",
+        "display_name": "Ling Liang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yujing Feng",
+        "display_name": "Yujing Feng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaochun Ye",
+        "display_name": "Xiaochun Ye",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zhimin Zhang 0004",
+        "display_name": "Zhimin Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dongrui Fan",
+        "display_name": "Dongrui Fan",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
