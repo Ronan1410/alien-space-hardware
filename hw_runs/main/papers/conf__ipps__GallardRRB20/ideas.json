@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing software kernels to specifically address hardware-level constraints, including SIMD vectorization, L2 cache capacity, and memory access patterns via data layout modifications.",
+  "ideas": [
+    "Use of a 'Loop-over-GEMM' approach to implement tensor contractions by mapping them to highly optimized matrix multiplication functions, thereby leveraging SIMD hardware capabilities.",
+    "Application of a sum factorization technique to restructure numerical kernels, reducing the memory footprint to fit within the L2 cache and improving cache locality.",
+    "Implementation of a hybrid Array-of-Structure-of-Array (AoSoA) data layout to resolve memory access conflicts between the requirements of matrix multiplication kernels and those of point-wise functions."
+  ]
+}

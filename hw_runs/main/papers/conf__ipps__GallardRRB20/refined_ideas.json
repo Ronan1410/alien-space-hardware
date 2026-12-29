@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Use of a 'Loop-over-GEMM' approach to implement tensor contractions by mapping them to highly optimized matrix multiplication functions, thereby leveraging SIMD hardware capabilities.",
+      "rationale": "This is a technical mechanism (A) that provides a specific algorithmic mapping strategy (Loop-over-GEMM) to exploit SIMD hardware for tensor contractions.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Application of a sum factorization technique to restructure numerical kernels, reducing the memory footprint to fit within the L2 cache and improving cache locality.",
+      "rationale": "This is a technical mechanism (A) that describes a specific algorithmic optimization (sum factorization) applied to numerical kernels to improve cache performance.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation of a hybrid Array-of-Structure-of-Array (AoSoA) data layout to resolve memory access conflicts between the requirements of matrix multiplication kernels and those of point-wise functions.",
+      "rationale": "This is a technical mechanism (A) that specifies a concrete data layout (AoSoA) and its intended purpose in resolving specific memory access pattern conflicts.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GallardRRB20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software kernels to specifically address hardware-level constraints, including SIMD vectorization, L2 cache capacity, and memory access patterns via data layout modifications.",
+    "title": "Vectorization and Minimization of Memory Footprint for Linear High-Order Discontinuous Galerkin Schemes",
+    "conference": "IPPS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jean-Matthieu Gallard",
+        "display_name": "Jean-Matthieu Gallard",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Leonhard Rannabauer",
+        "display_name": "Leonhard Rannabauer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Anne Reinarz",
+        "display_name": "Anne Reinarz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael Bader",
+        "display_name": "Michael Bader",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

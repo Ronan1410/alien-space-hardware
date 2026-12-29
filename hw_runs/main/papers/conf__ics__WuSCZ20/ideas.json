@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing application-level execution and runtime behavior (restructuring, adaptation, and offloading strategies) to specifically exploit the architectural advantages and mitigate the data movement bottlenecks of in-memory processing systems.",
+  "ideas": [
+    "Locality-aware application restructuring: A technique to restructure GPU application code to align data locality with the requirements of in-memory processing, preventing inefficient offloading of routines that do not benefit from the architecture.",
+    "Runtime workload balancing for heterogeneous memory-processor systems: A mechanism for runtime adaptation that balances workloads between GPUs and in-memory processors by accounting for the significantly reduced data transfer latency of in-memory units.",
+    "Aggressive loop offloading: A strategy to maximize the utilization of in-memory processors by proactively offloading computational loops to reduce the volume of data movement between the processor and main memory.",
+    "On-demand shared-memory transfer: A mechanism to enable the offloading of application routines that depend on internal GPU shared memory by transferring required data from the GPU to the in-memory processor on an as-needed basis."
+  ]
+}
