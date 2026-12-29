@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A batching mechanism for Hyperdimensional Computing (HDC) that decomposes the training process into independent sub-components, enabling parallel execution and the overlapping of computation with data movement to hide latency.",
+      "rationale": "Technical Mechanism; it describes a specific architectural scheduling/batching approach (decomposition for parallel execution and latency hiding) applied to the HDC training process.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "On-chip hardware acceleration for HDC encoding implemented using low-power digital circuits integrated directly within Flash planes, leveraging the internal parallelism of the flash hierarchy to encode multiple data points in parallel.",
+      "rationale": "Weak; this idea is redundant as it describes the component-level implementation detail (encoding in Flash planes) that is already integrated into the more comprehensive system-level architecture described in Idea 3.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical in-storage computing architecture that distributes HDC encoding across Flash plane circuits and aggregates the results using a top-level FPGA accelerator, allowing the entire training process to occur within the storage subsystem.",
+      "rationale": "Technical Mechanism; it provides a specific, identifiable system-level architecture involving a multi-level distribution of tasks between Flash plane hardware and an FPGA.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__GuptaMIRYTAR20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific in-storage computing (ISC) architecture involving the design of on-chip digital circuits within Flash planes and a top-level FPGA accelerator to accelerate Hyperdimensional Computing (HDC).",
+    "title": "THRIFTY: Training with Hyperdimensional Computing across Flash Hierarchy",
+    "conference": "ICCAD",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Saransh Gupta",
+        "display_name": "Saransh Gupta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Justin Morris",
+        "display_name": "Justin Morris",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ranganathan Ramkumar",
+        "display_name": "Ranganathan Ramkumar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jeffrey Yu",
+        "display_name": "Jeffrey Yu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Aniket Tiwari",
+        "display_name": "Aniket Tiwari",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Baris Aksanli",
+        "display_name": "Baris Aksanli",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

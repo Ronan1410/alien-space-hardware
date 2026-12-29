@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A fixed-priority scheduling (FPS) approach for Time-Sensitive Networks (TSN) that leverages the gate control features of IEEE 802.1Qbv switches to prioritize control packets over non-control packets, reducing worst-case delays inherent in standard FIFO queues.",
+      "rationale": "This is a technical mechanism. It specifies a concrete scheduling approach (FPS) and the hardware mechanism used to implement it (IEEE 802.1Qbv gate control) to address a specific problem (worst-case delays).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A frame-level response time analysis for TSN that provides a tighter bound on timing guarantees compared to conventional packet-level analysis, enabling more precise schedulability verification.",
+      "rationale": "This is an analytical contribution. While it identifies a clear shift in analysis granularity (frame-level vs. packet-level) to improve bounds, it is underspecified as it does not describe the method or mathematical basis used to derive these tighter bounds.",
+      "quality": "medium",
+      "revised_idea": "A frame-level response time analysis method for TSN that derives tighter timing bounds for schedulability verification by analyzing transmission patterns at the frame level rather than the individual packet level."
+    },
+    {
+      "idea": "A co-design optimization framework that jointly determines real-time controller parameters (sampling periods and poles) and network scheduling to minimize settling time while ensuring the system satisfies schedulability constraints.",
+      "rationale": "This is a technical mechanism (optimization framework). It identifies the specific variables being optimized (sampling periods, poles, and scheduling) and the objective function (settling time), making it a complete and reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__Dai00JH020",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on Time-Sensitive Networking (TSN) and specifically targets the hardware implementation of IEEE 802.1Qbv switches, leveraging their gate control features to optimize scheduling and reduce worst-case delays caused by FIFO queues.",
+    "title": "Fixed-Priority Scheduling and Controller Co-Design for Time-Sensitive Networks",
+    "conference": "ICCAD",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaotian Dai 0001",
+        "display_name": "Xiaotian Dai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuai Zhao 0004",
+        "display_name": "Shuai Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yu Jiang 0001",
+        "display_name": "Yu Jiang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xun Jiao 0002",
+        "display_name": "Xun Jiao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaobo Sharon Hu",
+        "display_name": "Xiaobo Sharon Hu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wanli Chang 0001",
+        "display_name": "Wanli Chang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
