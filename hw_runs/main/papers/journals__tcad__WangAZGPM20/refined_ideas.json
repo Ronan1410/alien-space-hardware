@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipelined mapping strategy for CNN inference on heterogeneous multicore processors that assigns distinct convolutional layers to different core clusters and restricts the parallelization of kernels to the assigned cluster to reduce inter-cluster communication overhead.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete mapping strategy (layer-to-cluster assignment) and a specific constraint (restricting kernel parallelization to the assigned cluster) to achieve a technical goal (reducing communication overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance-prediction model that estimates the execution time of individual convolutional layers across various heterogeneous core configurations (differing in core type and count) using only the structural descriptors of the convolutional layers.",
+      "rationale": "This is an Analytical Contribution. It describes a reusable model with clear inputs (structural descriptors) and outputs (execution time across configurations), providing a technical framework for performance estimation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design space exploration algorithm used to determine the optimal distribution of CNN layers across heterogeneous hardware clusters to create a balanced pipeline for maximized throughput.",
+      "rationale": "This is rated weak because it describes a research objective or a generic task (design space exploration for balancing a pipeline) rather than a specific technical mechanism. It does not explain the logic, heuristic, or method the algorithm uses to find the optimal distribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__WangAZGPM20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing CNN inference on ARM big.LITTLE heterogeneous multicore processor architectures, specifically addressing communication overhead and hardware resource allocation (mapping layers to clusters).",
+    "title": "High-Throughput CNN Inference on Embedded ARM Big.LITTLE Multicore Processors",
+    "conference": "TCAD",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Siqi Wang",
+        "display_name": "Siqi Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gayathri Ananthanarayanan",
+        "display_name": "Gayathri Ananthanarayanan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yifan Zeng",
+        "display_name": "Yifan Zeng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Neeraj Goel",
+        "display_name": "Neeraj Goel",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Anuj Pathania",
+        "display_name": "Anuj Pathania",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tulika Mitra",
+        "display_name": "Tulika Mitra",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
