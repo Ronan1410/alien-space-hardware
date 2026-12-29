@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical parallelization strategy for N-body particle interactions that maps onto GPU architectures by using target batching to provide outer-level parallelism and the direct sum form of the barycentric particle-cluster approximation to provide inner-level parallelism.",
+      "rationale": "This is a strong technical mechanism (Algorithm/Optimization). It clearly identifies a two-level parallelization approach (target batching for outer-level and barycentric particle-cluster approximation for inner-level) specifically tailored for GPU architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A distributed memory tree construction mechanism that utilizes recursive coordinate bisection for domain decomposition and MPI remote memory access (RMA) to build locally essential trees on individual processing ranks.",
+      "rationale": "This is a strong technical mechanism (Algorithm/Implementation). It specifies a concrete method for distributed memory tree construction by combining recursive coordinate bisection with MPI RMA for building locally essential trees.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__VaughnWK20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a high-performance implementation of the Barycentric Lagrange Treecode (BLTC) optimized for GPU and distributed memory architectures, specifically detailing how to map computational patterns (target batching and direct sum forms) to hardware parallelism and using MPI RMA for distributed tree construction.",
+    "title": "A GPU-Accelerated Barycentric Lagrange Treecode",
+    "conference": "IPPS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nathan Vaughn",
+        "display_name": "Nathan Vaughn",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Leighton Wilson",
+        "display_name": "Leighton Wilson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Robert Krasny",
+        "display_name": "Robert Krasny",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

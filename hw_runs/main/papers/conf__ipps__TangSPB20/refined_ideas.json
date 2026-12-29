@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory-saving strategy for tensor product linear systems that computes the system on-the-fly during matrix-vector dot product operations to mitigate the gap between instruction throughput and memory bandwidth.",
+      "rationale": "This is a strong technical mechanism (optimization technique) that identifies a specific method (on-the-fly computation) to address a known hardware bottleneck (memory bandwidth vs. throughput) for a specific mathematical workload.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A GPU-accelerated tiled data streaming mechanism where warp threads cooperatively load adjacency and edge label matrices into registers and shared memory, with tiles further shared across warps within a thread block to maximize data reuse.",
+      "rationale": "This is a strong technical mechanism (dataflow/streaming optimization) that specifies the hardware entities involved (warp threads, registers, shared memory) and the specific cooperative strategy used to achieve data reuse.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical sparse matrix storage format that utilizes a coordinate format to track non-empty tiles and bitmaps to represent the distribution of nonzero elements within each individual tile.",
+      "rationale": "This is a strong technical mechanism (data structure) that describes a concrete, reusable hierarchical format with specific implementation details (coordinate format for tiles and bitmaps for intra-tile sparsity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A partition-based reordering algorithm that aggregates nonzero elements of a graph to increase tile density, thereby improving the efficiency of tiled sparse storage formats.",
+      "rationale": "This is a strong technical mechanism (algorithm) that specifies a method (partition-based reordering) and its direct objective (increasing tile density) to optimize a specific type of storage format.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__TangSPB20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a linear solver specifically for GPU architectures, addressing memory bandwidth bottlenecks and utilizing hardware-specific features such as warps, shared memory, and registers.",
+    "title": "A High-Throughput Solver for Marginalized Graph Kernels on GPU",
+    "conference": "IPPS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu-Hang Tang",
+        "display_name": "Yu-Hang Tang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oguz Selvitopi",
+        "display_name": "Oguz Selvitopi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Doru-Thom Popovici",
+        "display_name": "Doru-Thom Popovici",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Aydin Buluç",
+        "display_name": "Aydin Buluç",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

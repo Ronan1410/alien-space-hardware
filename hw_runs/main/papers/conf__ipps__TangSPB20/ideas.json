@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing a linear solver specifically for GPU architectures, addressing memory bandwidth bottlenecks and utilizing hardware-specific features such as warps, shared memory, and registers.",
+  "ideas": [
+    "A memory-saving strategy for tensor product linear systems that computes the system on-the-fly during matrix-vector dot product operations to mitigate the gap between instruction throughput and memory bandwidth.",
+    "A GPU-accelerated tiled data streaming mechanism where warp threads cooperatively load adjacency and edge label matrices into registers and shared memory, with tiles further shared across warps within a thread block to maximize data reuse.",
+    "A hierarchical sparse matrix storage format that utilizes a coordinate format to track non-empty tiles and bitmaps to represent the distribution of nonzero elements within each individual tile.",
+    "A partition-based reordering algorithm that aggregates nonzero elements of a graph to increase tile density, thereby improving the efficiency of tiled sparse storage formats."
+  ]
+}

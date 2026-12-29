@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A monitoring library that enables MPI applications to perform runtime introspection, allowing the program to query the state of the monitoring system to inform its own execution.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. While it identifies the capability (runtime introspection via querying), it does not explain the underlying technical approach or how the application interacts with the monitoring state (e.g., via shared memory, API calls, or side-channels).",
+      "quality": "medium",
+      "revised_idea": "A monitoring library that enables MPI applications to perform runtime introspection by providing a mechanism for the application to query the monitoring system's state to inform its own execution."
+    },
+    {
+      "idea": "A mechanism to track the decomposition of MPI collective communications into their underlying point-to-point messages, providing visibility into the actual communication patterns used by the system.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific, identifiable method—tracking the decomposition of collectives into point-to-point messages—to provide visibility into communication patterns.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A session-based monitoring system that allows for the selective suspension and restarting of the monitoring process, limiting performance tracking to specific code regions to minimize monitoring overhead.",
+      "rationale": "This is a strong technical mechanism (A). It describes a specific technique (session-based suspension and restarting) used to address a specific problem (monitoring overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for reducing communication latency by using runtime introspection data to dynamically reorder MPI ranks, optimizing the mapping of processes to the underlying communication fabric.",
+      "rationale": "This is a strong technical mechanism (A). It describes a concrete optimization technique (dynamic rank reordering) and specifies the data source (runtime introspection data) and the goal (optimizing mapping to the communication fabric).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__JeannotS20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on reducing communication overhead in MPI applications through rank reordering, which is a technique used to optimize the mapping of software processes to the physical network topology of the hardware.",
+    "title": "Improving MPI Application Communication Time with an Introspection Monitoring Library",
+    "conference": "IPPS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Emmanuel Jeannot",
+        "display_name": "Emmanuel Jeannot",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Richard Sartori",
+        "display_name": "Richard Sartori",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

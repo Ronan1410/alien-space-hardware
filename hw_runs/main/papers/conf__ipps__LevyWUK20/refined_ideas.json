@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An explicit memory reuse mechanism for RDMA that utilizes a dedicated allocator specifically for registered memory to reduce the frequency and overhead of registering memory with the Network Interface Controller (NIC).",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a specific hardware/software architectural component (a dedicated allocator for registered memory) to solve a well-known overhead in RDMA. The approach is identifiable and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for amortizing the high cost of NIC memory registration by registering large memory regions that are subsequently reused across multiple smaller user requests.",
+      "rationale": "This is a Technical Mechanism (Category A), but it is redundant with the first idea. It describes the high-level strategy (large region registration) that is implemented by the mechanism mentioned in the first idea (the dedicated allocator). The first idea is more specific regarding the implementation structure.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__LevyWUK20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the performance overhead of memory registration with a Network Interface Controller (NIC) in RDMA communication, focusing on the interface between memory management and hardware interconnects.",
+    "title": "The Case for Explicit Reuse Semantics for RDMA Communication",
+    "conference": "IPPS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Scott Levy",
+        "display_name": "Scott Levy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Patrick M. Widener",
+        "display_name": "Patrick M. Widener",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Craig D. Ulmer",
+        "display_name": "Craig D. Ulmer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Todd Kordenbrock",
+        "display_name": "Todd Kordenbrock",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
