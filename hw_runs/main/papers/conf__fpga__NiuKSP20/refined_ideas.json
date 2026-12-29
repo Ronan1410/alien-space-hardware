@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A flexible dataflow mechanism for sparse spectral CNN accelerators that optimizes data reuse by choosing between kernel reuse or activation reuse to minimize off-chip memory bandwidth requirements.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete architectural approach (a flexible dataflow switching between kernel and activation reuse) to solve a specific problem (off-chip bandwidth in sparse spectral CNNs). The mechanism is identifiable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scheduling algorithm designed to optimize on-chip memory access for multiple sparse kernels to minimize read conflicts during hardware execution.",
+      "rationale": "This is a Technical Mechanism. While it describes a useful contribution (a scheduling algorithm for conflict reduction), it is underspecified. It states the objective (minimizing read conflicts) but does not explain the underlying logic or method used to achieve this optimization.",
+      "quality": "medium",
+      "revised_idea": "A scheduling algorithm that minimizes on-chip memory read conflicts during the hardware execution of multiple sparse kernels."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__NiuKSP20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents an FPGA-based hardware accelerator design, focusing on architectural dataflow and memory scheduling mechanisms to address bandwidth and storage constraints in sparse CNNs.",
+    "title": "Reuse Kernels or Activations?: A Flexible Dataflow for Low-latency Spectral CNN Acceleration",
+    "conference": "FPGA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yue Niu 0001",
+        "display_name": "Yue Niu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rajgopal Kannan",
+        "display_name": "Rajgopal Kannan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ajitesh Srivastava",
+        "display_name": "Ajitesh Srivastava",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Viktor Prasanna 0001",
+        "display_name": "Viktor Prasanna",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
