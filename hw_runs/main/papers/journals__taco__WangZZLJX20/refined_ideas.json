@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A conflict-free hardware scheduling technique (WaveScheduler) that dispatches sub-matrix tiles of a sparse adjacency matrix to multiple parallel FPGA pipelines to eliminate inter-pipeline read and write conflicts on on-chip BRAM.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific name (WaveScheduler), a specific method (sub-matrix tile dispatching), and a clear technical problem it solves (BRAM read/write conflicts).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A row- and column-wise matrix tiling and partitioning formulation that maps sparse graph adjacency matrices to multiple hardware pipelines while maintaining load balance.",
+      "rationale": "This is a strong technical mechanism/analytical contribution (Type A/B). It specifies the exact method (row- and column-wise tiling and partitioning) and the specific goal (maintaining load balance in multiple pipelines).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A degree-aware vertex index renaming optimization designed to improve workload balancing across multiple execution pipelines in hardware graph accelerators.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific optimization technique (degree-aware vertex index renaming) and its intended purpose (workload balancing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data re-organization optimization technique tailored to enable sequential off-chip memory access patterns for multiple hardware pipelines.",
+      "rationale": "This is a medium technical mechanism (Type A). While it identifies a mechanism (data re-organization) and a goal (sequential memory access), it is underspecified because it does not explain *how* the reorganization is performed (e.g., the specific mapping or data structure change).",
+      "quality": "medium",
+      "revised_idea": "A data re-organization optimization technique tailored to enable sequential off-chip memory access patterns for multiple hardware pipelines."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WangZZLJX20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on FPGA-based graph processing accelerators, addressing on-chip BRAM read/write conflicts across multiple hardware pipelines during Sparse Matrix Vector Multiplication (SpMV).",
+    "title": "A Conflict-free Scheduler for High-performance Graph Processing on Multi-pipeline FPGAs",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qinggang Wang",
+        "display_name": "Qinggang Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Long Zheng 0003",
+        "display_name": "Long Zheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jieshan Zhao",
+        "display_name": "Jieshan Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jingling Xue",
+        "display_name": "Jingling Xue",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

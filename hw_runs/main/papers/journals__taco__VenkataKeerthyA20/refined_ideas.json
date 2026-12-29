@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An intermediate representation-based encoding infrastructure (IR2VEC) that models source code entities as relationships to build a seed embedding vocabulary, producing language- and machine-independent program representations in continuous space.",
+      "rationale": "Technical Mechanism. It describes a specific infrastructure (IR2VEC) and the technical approach (modeling entities as relationships to create a seed vocabulary) to achieve a clear outcome (language-independent representations).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A symbolic encoding method derived from a seed embedding vocabulary combined with flow-aware information to capture both the syntax and semantics of input programs for non-sequential model training.",
+      "rationale": "Technical Mechanism. While it represents a genuine contribution by adding flow-aware information to the embedding, it is underspecified regarding how the flow-aware information is integrated with the vocabulary.",
+      "quality": "medium",
+      "revised_idea": "A symbolic encoding method that integrates a seed embedding vocabulary with flow-aware information to capture program syntax and semantics for non-sequential model training."
+    },
+    {
+      "idea": "A flow-aware encoding technique that augments symbolic program representations with control/data flow information to improve parallel program optimization tasks such as heterogeneous device mapping and thread coarsening.",
+      "rationale": "Technical Mechanism. This is redundant with Idea 2, as both describe the process of augmenting symbolic representations with flow-aware/control/data flow information. Idea 2 is more comprehensive as it links the method to the seed vocabulary.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__VenkataKeerthyA20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents program embeddings based on LLVM IR for parallel program optimization tasks, specifically targeting hardware-related compilation decisions such as heterogeneous device mapping and thread coarsening across different hardware platforms.",
+    "title": "IR2VEC: LLVM IR Based Scalable Program Embeddings",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:S. VenkataKeerthy",
+        "display_name": "S. VenkataKeerthy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rohit Aggarwal",
+        "display_name": "Rohit Aggarwal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shalini Jain 0002",
+        "display_name": "Shalini Jain",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Maunendra Sankar Desarkar",
+        "display_name": "Maunendra Sankar Desarkar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ramakrishna Upadrasta",
+        "display_name": "Ramakrishna Upadrasta",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Y. N. Srikant",
+        "display_name": "Y. N. Srikant",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

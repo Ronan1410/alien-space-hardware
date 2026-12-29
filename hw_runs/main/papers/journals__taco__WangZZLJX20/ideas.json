@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper focuses on FPGA-based graph processing accelerators, addressing on-chip BRAM read/write conflicts across multiple hardware pipelines during Sparse Matrix Vector Multiplication (SpMV).",
+  "ideas": [
+    "A conflict-free hardware scheduling technique (WaveScheduler) that dispatches sub-matrix tiles of a sparse adjacency matrix to multiple parallel FPGA pipelines to eliminate inter-pipeline read and write conflicts on on-chip BRAM.",
+    "A row- and column-wise matrix tiling and partitioning formulation that maps sparse graph adjacency matrices to multiple hardware pipelines while maintaining load balance.",
+    "A degree-aware vertex index renaming optimization designed to improve workload balancing across multiple execution pipelines in hardware graph accelerators.",
+    "A data re-organization optimization technique tailored to enable sequential off-chip memory access patterns for multiple hardware pipelines."
+  ]
+}

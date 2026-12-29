@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A bit-slicing technique specifically designed for ReRAM-based outer products to enhance precision during the weight gradient and update steps of neural network training, distinguishing it from conventional bit-slicing used for matrix-vector multiplication.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific operation (outer products), a specific hardware target (ReRAM), a clear goal (precision for gradients/updates), and provides a technical differentiator from existing methods (matrix-vector multiplication bit-slicing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An ISA-programmable training accelerator architecture (PANTHER) with integrated compiler support, allowing ReRAM-based hardware to support diverse training algorithms and multiple neural network layer types, such as fully-connected and convolutional layers.",
+      "rationale": "This is a technical mechanism (architecture/ISA), but it is currently described at a high level. While the concept of an ISA-programmable ReRAM accelerator is a contribution, the description lacks the specific technical detail of how the ISA or compiler achieves this flexibility, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A programmable ReRAM-based training accelerator architecture featuring a dedicated ISA and integrated compiler support to enable the execution of diverse training algorithms and multiple neural network layer types, including fully-connected and convolutional layers."
+    },
+    {
+      "idea": "A crossbar architecture utilizing multiple hardware variants tailored to the specific computational requirements of different neural network training algorithms.",
+      "rationale": "This is a weak contribution. It is a generic statement of design intent ('tailored to requirements') without specifying what the hardware variants are or how they are tailored. It describes a broad objective rather than a specific, reusable technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__AnkitHCAMFSMHR20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a programmable hardware accelerator (PANTHER) using ReRAM crossbars, introducing a specific bit-slicing technique for outer products and an ISA/compiler framework for training neural networks.",
+    "title": "PANTHER: A Programmable Architecture for Neural Network Training Harnessing Energy-Efficient ReRAM",
+    "conference": "TC",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aayush Ankit",
+        "display_name": "Aayush Ankit",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Izzat El Hajj",
+        "display_name": "Izzat El Hajj",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sai Rahul Chalamalasetti",
+        "display_name": "Sai Rahul Chalamalasetti",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sapan Agarwal",
+        "display_name": "Sapan Agarwal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Matthew J. Marinella",
+        "display_name": "Matthew J. Marinella",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Martin Foltin",
+        "display_name": "Martin Foltin",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:John Paul Strachan",
+        "display_name": "John Paul Strachan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dejan Milojicic",
+        "display_name": "Dejan Milojicic",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Wen-Mei W. Hwu",
+        "display_name": "Wen-Mei W. Hwu",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Kaushik Roy 0001",
+        "display_name": "Kaushik Roy",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

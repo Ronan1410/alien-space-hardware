@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A kernel fusion technique using a MegaKernel approach to integrate multiple stages of fast convolution algorithms (such as Winograd or FFT) into a single monolithic kernel, enabling the reuse of intermediate data across different computation tasks.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific approach (MegaKernel), a specific application domain (fast convolution algorithms), and a clear technical benefit (intermediate data reuse), making it a standalone and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mapping algorithm that assigns diverse computation tasks with varying memory and computational profiles to GPU thread blocks to mitigate shared memory limitations during kernel fusion.",
+      "rationale": "This is a technical mechanism, but it is rated medium because the actual logic or heuristic of the mapping algorithm is underspecified. It describes what the algorithm does and why, but not how it achieves the mapping.",
+      "quality": "medium",
+      "revised_idea": "A profile-aware mapping algorithm that assigns computation tasks to GPU thread blocks based on their specific memory and computational requirements to optimize shared memory utilization during kernel fusion."
+    },
+    {
+      "idea": "A task scheduler designed to orchestrate the execution of fused computation tasks within a GPU kernel by fetching and executing them according to their established dependency relationships.",
+      "rationale": "This is a technical mechanism. While the concept of dependency-based scheduling is common, implementing it within a GPU kernel is a specific challenge. It is rated medium because the mechanism for managing dependencies within the SIMT execution model is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A GPU-kernel-level task scheduler that manages the execution order of fused computation tasks based on their dependency graph to ensure correct data flow within a monolithic kernel."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__JiaLLLY20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing algorithm execution on GPUs by addressing hardware-specific constraints, specifically managing shared memory limitations through a specialized kernel fusion and task mapping strategy for thread blocks.",
+    "title": "Enabling Efficient Fast Convolution Algorithms on GPUs via MegaKernels",
+    "conference": "TC",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Liancheng Jia",
+        "display_name": "Liancheng Jia",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yun Liang 0001",
+        "display_name": "Yun Liang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiuhong Li",
+        "display_name": "Xiuhong Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Liqiang Lu",
+        "display_name": "Liqiang Lu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shengen Yan",
+        "display_name": "Shengen Yan",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

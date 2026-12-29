@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Single Instruction Multi-Thread Express (SIMT-X) microarchitecture: A CPU processor design that integrates Graphics Processing Units (GPUs)-style Single-Instruction Multi-Threading execution across multiple threads of a single program to enhance throughput while preserving out-of-order execution latency benefits.",
+      "rationale": "Technical Mechanism. This describes a concrete microarchitecture with a clearly identified approach (integrating SIMT into an OoO CPU) and a specific goal. It is sufficiently distinct and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "SIMD back-end utilization for SIMT execution: A microarchitectural approach that leverages existing Single Instruction Multiple Data (SIMD) hardware structures to provide combined CPU and GPU-like processing on a single core with minimal overhead.",
+      "rationale": "Technical Mechanism. This idea describes an implementation detail of the SIMT-X architecture mentioned in the first idea. Per the redundancy check, since it describes the same underlying mechanism (using SIMD for SIMT processing within the same context), it is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Restricted out-of-order execution mechanism via limited register mapping: A technique that captures aggressive out-of-order execution benefits by employing at most two concurrent register mappings per architectural register to handle partial dependencies while supporting a general-purpose Instruction Set Architecture (ISA).",
+      "rationale": "Technical Mechanism. This is a highly specific technical contribution. It identifies a precise constraint (maximum of two mappings per architectural register) to solve a specific problem (partial dependencies in OoO execution) for a general-purpose ISA.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__TinoCS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a general-purpose CPU microarchitecture (SIMT-X) that combines GPU-style SIMT execution with out-of-order execution and SIMD back-ends, directly contributing to processor architecture and microarchitecture design.",
+    "title": "SIMT-X: Extending Single-Instruction Multi-Threading to Out-of-Order Cores",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Anita Tino",
+        "display_name": "Anita Tino",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Caroline Collange",
+        "display_name": "Caroline Collange",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

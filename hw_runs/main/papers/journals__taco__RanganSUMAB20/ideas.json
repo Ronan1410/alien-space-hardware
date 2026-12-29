@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a profile-guided code optimization technique (Zeroploit) targeting shader programs executed on modern GPUs, connecting compiler optimizations directly to hardware-level execution efficiency and memory fetch reduction.",
+  "ideas": [
+    "A profile-guided code optimization technique (Zeroploit) that targets shader programs by exploiting dynamic register operand value locality, specifically the high likelihood of zero-valued operands in multiply and logical-and operations.",
+    "A code versioning transformation method that splits targeted code regions into a zero-specialized fast path and a default slow path to preserve functional correctness while enabling dynamic instruction and memory fetch reduction.",
+    "A dynamic execution pruning strategy for fast paths that skips the backward slice of an operand when its only use is in a zero-specialized instruction, and zero-specializes the forward slice of instructions originating from that operation."
+  ]
+}

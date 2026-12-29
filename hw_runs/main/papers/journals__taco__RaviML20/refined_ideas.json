@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Slack-control Approximation: A hardware timing approximation mechanism that controls the computation timing of individual operations within a processor core.",
+      "rationale": "Classified as A (Technical Mechanism). The idea describes a concrete architectural concept—controlling computation timing of individual operations via slack control—but it lacks sufficient detail on how the slack is measured, controlled, or applied to be considered fully specified.",
+      "quality": "medium",
+      "revised_idea": "Slack-control Approximation: A hardware timing approximation mechanism that dynamically controls the computation timing of individual operations within a processor core based on available path slack."
+    },
+    {
+      "idea": "Dynamic Pre-L1 Load Approximation: A hardware mechanism designed to approximate load operations prior to cache access.",
+      "rationale": "Classified as A (Technical Mechanism). While it identifies a specific hardware function (approximating load operations prior to L1 cache access), it provides almost no architectural detail on how the approximation is performed or integrated into the load pipeline.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-cognizant Approximation Tuning: An application tuning mechanism implemented via a gradient descent algorithm to optimize execution efficiency along a steepest error versus execution efficiency gradient under prescribed error tolerances.",
+      "rationale": "Classified as A (Technical Mechanism). This is a strong contribution because it clearly defines a specific algorithmic method (gradient descent along a steepest error vs. execution efficiency gradient) for application tuning under specific constraints (prescribed error tolerances), making it a reusable and identifiable technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RaviML20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents SHASTA, a hardware-software architecture for approximate computing that integrates processor hardware mechanisms—specifically timing approximation on an out-of-order core and pre-cache load approximation—with hardware-cognizant application tuning.",
+    "title": "SHASTA: Synergic HW-SW Architecture for Spatio-temporal Approximation",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Gokul Subramanian Ravi",
+        "display_name": "Gokul Subramanian Ravi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joshua San Miguel",
+        "display_name": "Joshua San Miguel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mikko H. Lipasti",
+        "display_name": "Mikko H. Lipasti",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

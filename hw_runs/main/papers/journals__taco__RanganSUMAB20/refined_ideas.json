@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A profile-guided code optimization technique (Zeroploit) that targets shader programs by exploiting dynamic register operand value locality, specifically the high likelihood of zero-valued operands in multiply and logical-and operations.",
+      "rationale": "Identified as a technical mechanism (Type A). It clearly specifies the core optimization technique (Zeroploit), the target domain (shader programs), the exploited property (dynamic register operand value locality, specifically zeros in multiply and logical-and operations), and is sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A code versioning transformation method that splits targeted code regions into a zero-specialized fast path and a default slow path to preserve functional correctness while enabling dynamic instruction and memory fetch reduction.",
+      "rationale": "Identified as a technical mechanism (Type A). It details a concrete compiler/code transformation method (versioning into a zero-specialized fast path and default slow path) to preserve correctness while achieving specific instruction and memory fetch reductions, making it a strong standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic execution pruning strategy for fast paths that skips the backward slice of an operand when its only use is in a zero-specialized instruction, and zero-specializes the forward slice of instructions originating from that operation.",
+      "rationale": "Identified as a technical mechanism (Type A). It specifies a precise runtime/execution pruning strategy (skipping backward slices for single-use operands in zero-specialized instructions and zero-specializing forward slices) that complements the previous transformation mechanism without being redundant, as it defines the execution-time policy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RanganSUMAB20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a profile-guided code optimization technique (Zeroploit) targeting shader programs executed on modern GPUs, connecting compiler optimizations directly to hardware-level execution efficiency and memory fetch reduction.",
+    "title": "Zeroploit: Exploiting Zero Valued Operands in Interactive Gaming Applications",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ram Rangan",
+        "display_name": "Ram Rangan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mark Stephenson",
+        "display_name": "Mark Stephenson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aditya Ukarande",
+        "display_name": "Aditya Ukarande",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shyam Murthy",
+        "display_name": "Shyam Murthy",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Virat Agarwal",
+        "display_name": "Virat Agarwal",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Marc Blackstein",
+        "display_name": "Marc Blackstein",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

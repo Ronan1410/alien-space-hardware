@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A structure-aware asynchronous processing mechanism that utilizes an extracted 'graph sketch'—comprising the paths between high-degree vertices in power-law graphs—to act as a fast bridge for state propagations, allowing these critical paths to be processed more frequently to increase GPU concurrency.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific, identifiable approach (the 'graph sketch' of paths between high-degree vertices) and explains how it is used (as a fast bridge for state propagation) to achieve a specific hardware goal (increasing GPU concurrency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A forward-backward intra-path processing method that asynchronously handles vertices along a path to accelerate state propagation and minimize data access costs.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies a specific processing pattern (forward-backward traversal), it does not explain the underlying implementation or how this specific pattern achieves the stated improvements in data access costs, making it less complete than a strong contribution.",
+      "quality": "medium",
+      "revised_idea": "A forward-backward intra-path processing method that asynchronously handles vertices along a path to accelerate state propagation and minimize data access costs."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhangLGJHLH20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes algorithmic and structural optimizations specifically designed to maximize data parallelism, increase GPU utilization, and reduce data access costs in iterative graph processing.",
+    "title": "AsynGraph: Maximizing Data Parallelism for Efficient Iterative Graph Processing on GPUs",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yu Zhang 0027",
+        "display_name": "Yu Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lin Gu 0002",
+        "display_name": "Lin Gu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kan Hu",
+        "display_name": "Kan Hu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haikun Liu",
+        "display_name": "Haikun Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bingsheng He",
+        "display_name": "Bingsheng He",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
