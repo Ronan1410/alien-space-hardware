@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for predicting on-chip thermal and IR drop distributions by mapping power maps to temperature or voltage maps using convolutional encoder-decoder networks as image-to-image and sequence-to-sequence translation tasks.",
+      "rationale": "This is a technical mechanism. It specifies the model architecture (convolutional encoder-decoder) and the mathematical framing of the problem (image-to-image and sequence-to-sequence translation) for a specific hardware analysis task. It is sufficiently specific to be reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A full-chip static IR drop prediction mechanism (IREDGe) that utilizes a combination of power maps, power grid distribution patterns, and power pad distribution patterns as inputs to a generative network.",
+      "rationale": "This is a technical mechanism. While it shares a general framework with the first idea, it introduces specific, critical technical details regarding the input feature set (power grid and power pad distribution patterns) necessary for IR drop prediction, distinguishing it from general power mapping.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A full-chip temperature estimation mechanism (ThermEDGe) capable of predicting both static and dynamic temperature contours from input power maps.",
+      "rationale": "This is a technical mechanism, but it is redundant. The core technical approach (predicting temperature from power maps) is already covered by the first idea. It adds no new architectural or algorithmic detail beyond naming the mechanism 'ThermEDGe'.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design-independent training approach for physical analysis predictors, where the models are trained once for a specific semiconductor technology and packaging solution, allowing them to be reused across different designs without retraining.",
+      "rationale": "This is a technical mechanism focusing on the training methodology. It provides a clear, reusable strategy for achieving generalizability across different chip designs by shifting the training dependency to the technology and packaging level.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__ChhabriaAPPJS21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on accelerating critical physical design verification tasks—specifically thermal and IR drop (power grid) analysis—for integrated circuits (IC).",
+    "title": "Thermal and IR Drop Analysis Using Convolutional Encoder-Decoder Networks",
+    "conference": "ASPDAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vidya A. Chhabria",
+        "display_name": "Vidya A. Chhabria",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vipul Ahuja",
+        "display_name": "Vipul Ahuja",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ashwath Prabhu",
+        "display_name": "Ashwath Prabhu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nikhil Patil",
+        "display_name": "Nikhil Patil",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Palkesh Jain",
+        "display_name": "Palkesh Jain",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sachin S. Sapatnekar",
+        "display_name": "Sachin S. Sapatnekar",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

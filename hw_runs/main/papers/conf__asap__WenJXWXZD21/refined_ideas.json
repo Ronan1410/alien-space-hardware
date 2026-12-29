@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A workload reduction mechanism for Graph Convolutional Networks (GCNs) that reorganizes the multiplication order to skip redundant graph and spatial convolution computations.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific method (reorganizing multiplication order) to achieve a concrete goal (skipping redundant computations in GCNs), making it a strong, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid pruning strategy for GCNs that combines coarse-grained pruning of temporal filters with fine-grained, sampling-like pruning along the time dimension to reduce model size and complexity.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific, identifiable hybrid strategy combining two distinct pruning granularities (coarse-grained temporal and fine-grained sampling) for a specific application.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An online sparse feature compression format that divides and encodes features into banks, where bank storage is further partitioned into depth-variable mini-banks to minimize storage resource utilization.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific hardware data structure (banked storage with depth-variable mini-banks) for feature compression, which is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An acceleration technique utilizing intra-PE dynamic data scheduling and input-skipping to optimize the execution flow and resource utilization within the processing elements.",
+      "rationale": "This is a technical mechanism (Type A). While it identifies two methods (dynamic scheduling and input-skipping), it is rated medium because it lacks specificity regarding the logic or criteria used for the 'dynamic' scheduling and 'skipping', making it slightly underspecified compared to the other ideas.",
+      "quality": "medium",
+      "revised_idea": "An acceleration technique that improves processing element (PE) resource utilization by combining intra-PE dynamic data scheduling with an input-skipping mechanism to optimize execution flow."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asap__WenJXWXZD21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a dedicated hardware accelerator architecture (RFC-HyPGCN) implemented on an FPGA, focusing on specific memory organizations, dataflow optimizations, and processing element (PE) scheduling.",
+    "title": "RFC-HyPGCN: A Runtime Sparse Feature Compress Accelerator for Skeleton-Based GCNs Action Recognition Model with Hybrid Pruning",
+    "conference": "ASAP",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dong Wen 0004",
+        "display_name": "Dong Wen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jingfei Jiang",
+        "display_name": "Jingfei Jiang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jinwei Xu",
+        "display_name": "Jinwei Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kang Wang",
+        "display_name": "Kang Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tao Xiao",
+        "display_name": "Tao Xiao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yang Zhao 0003",
+        "display_name": "Yang Zhao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yong Dou",
+        "display_name": "Yong Dou",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
