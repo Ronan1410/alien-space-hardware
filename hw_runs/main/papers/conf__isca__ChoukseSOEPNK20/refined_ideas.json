@@ -1,0 +1,61 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory architecture that increases effective capacity by splitting compressed 128B memory entries between high-bandwidth local memory and a larger, slower 'buddy memory' (sourced from host or disaggregated memory). This mechanism stores compressible entries entirely in the local high-bandwidth memory, while incompressible entries are partially sourced from the buddy memory, allowing the system to adapt to changes in data compressibility without requiring expensive page re-allocation or movement.",
+      "rationale": "Technical Mechanism: The idea describes a specific hardware architecture employing a dual-tier memory hierarchy. It clearly identifies the data granularity (128B entries), the mechanism for data placement (splitting based on compressibility), and the specific technical advantage (adapting to compressibility changes without page re-allocation). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ChoukseSOEPNK20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new memory architecture ('Buddy Compression') specifically designed to manage memory hierarchy, capacity, and compression for GPUs, which falls directly under computer and memory architecture.",
+    "title": "Buddy Compression: Enabling Larger Memory for Deep Learning and HPC Workloads on GPUs",
+    "conference": "ISCA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Esha Choukse",
+        "display_name": "Esha Choukse",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael B. Sullivan 0001",
+        "display_name": "Michael B. Sullivan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mike O'Connor",
+        "display_name": "Mike O'Connor",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mattan Erez",
+        "display_name": "Mattan Erez",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jeff Pool",
+        "display_name": "Jeff Pool",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David W. Nellans",
+        "display_name": "David W. Nellans",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Stephen W. Keckler",
+        "display_name": "Stephen W. Keckler",
+        "position": 6
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

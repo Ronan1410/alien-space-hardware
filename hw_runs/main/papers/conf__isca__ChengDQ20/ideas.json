@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a compilation workflow that transforms quantum gates into physical pulses, specifically optimizing for hardware-level physical constraints such as crosstalk and decoherence to improve the performance (latency and volume) of NISQ quantum devices.",
+  "ideas": [
+    "A static/dynamic hybrid compilation workflow for quantum pulse generation that reduces compilation overhead by using static pre-compilation for frequently occurring gate groups and accelerated dynamic compilation for novel groups.",
+    "A heuristic mapping algorithm for quantum programs that accounts for physical crosstalk between qubits during the mapping to a quantum circuit.",
+    "A mechanism to accelerate pulse generation by ordering the sequence of gate groups based on similarity; this is achieved by constructing a similarity graph (a complete graph where edge weights represent similarity between gate groups) and deriving a Minimum Spanning Tree (MST) to determine the processing order."
+  ]
+}

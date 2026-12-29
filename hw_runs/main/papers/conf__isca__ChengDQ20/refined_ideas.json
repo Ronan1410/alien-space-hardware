@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A static/dynamic hybrid compilation workflow for quantum pulse generation that reduces compilation overhead by using static pre-compilation for frequently occurring gate groups and accelerated dynamic compilation for novel groups.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hybrid workflow and explains the distinct roles of the static and dynamic components to achieve the stated goal of reducing overhead.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heuristic mapping algorithm for quantum programs that accounts for physical crosstalk between qubits during the mapping to a quantum circuit.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the objective (accounting for crosstalk), it does not explain the specific method or algorithmic approach used to incorporate that crosstalk into the mapping process.",
+      "quality": "medium",
+      "revised_idea": "A heuristic mapping algorithm for quantum programs that incorporates physical crosstalk metrics into the qubit mapping process to optimize circuit layout."
+    },
+    {
+      "idea": "A mechanism to accelerate pulse generation by ordering the sequence of gate groups based on similarity; this is achieved by constructing a similarity graph (a complete graph where edge weights represent similarity between gate groups) and deriving a Minimum Spanning Tree (MST) to determine the processing order.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a highly specific and identifiable algorithmic approach (MST on a similarity graph) to solve a specific problem (accelerating pulse generation through sequencing).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ChengDQ20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a compilation workflow that transforms quantum gates into physical pulses, specifically optimizing for hardware-level physical constraints such as crosstalk and decoherence to improve the performance (latency and volume) of NISQ quantum devices.",
+    "title": "AccQOC: Accelerating Quantum Optimal Control Based Pulse Generation",
+    "conference": "ISCA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinglei Cheng",
+        "display_name": "Jinglei Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haoqing Deng",
+        "display_name": "Haoqing Deng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
