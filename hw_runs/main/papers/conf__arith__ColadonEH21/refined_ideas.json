@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "An abstraction layer that decouples high-level elliptic curve operations from low-level number arithmetics, enabling the integration of hardware co-processors and the randomization of arithmetic implementations to enhance security and versatility.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural contribution (an abstraction layer) and clearly explains its function (decoupling operations from arithmetic) and its purpose (co-processor integration and security through randomization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of unified arithmetics to protect against simple power analysis (SPA), ensuring that operations appear consistent regardless of the secret data processed, which is critical for security in embedded devices.",
+      "rationale": "This is a weak contribution. It describes a general security objective and a well-known cryptographic design principle (unified/constant-time arithmetic) rather than a specific new mechanism or implementation detail.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An improved Adapted Modular Number System (AMNS) arithmetic implementation designed to achieve competitive execution times for cryptographic calculations.",
+      "rationale": "This is a weak contribution. It is a generic statement of intended improvement ('improved implementation' and 'competitive execution times') without specifying the actual technical changes or the mechanism that led to the improvement.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Optimized number arithmetic utilizing adapted Montgomery representation and windowing techniques to improve the performance of large-number operations.",
+      "rationale": "This is a medium contribution. It identifies specific technical mechanisms (Montgomery representation and windowing), but it is underspecified because it does not explain how these techniques were 'adapted' to create a novel contribution.",
+      "quality": "medium",
+      "revised_idea": "Large-number arithmetic optimization utilizing a combination of adapted Montgomery representation and windowing techniques to improve computational performance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__ColadonEH21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a cryptography library specifically designed for embedded devices, incorporating protections against physical side-channel attacks (Simple Power Analysis) and providing an abstraction layer for the integration of hardware co-processors.",
+    "title": "MPHELL: A fast and robust library with unified and versatile arithmetics for elliptic curves cryptography",
+    "conference": "ARITH",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Titouan Coladon",
+        "display_name": "Titouan Coladon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Philippe Elbaz-Vincent",
+        "display_name": "Philippe Elbaz-Vincent",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cyril Hugounenq",
+        "display_name": "Cyril Hugounenq",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
