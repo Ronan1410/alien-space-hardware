@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "An iterative CNN execution model that decomposes computation into successive stages, where each iteration processes a sub-sample of input features using smaller networks that either classify the input or pass extracted features to the next stage to improve accuracy.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to CNN execution involving decomposition, sub-sampling, and a gated transition (classify or pass) between stages. The mechanism is clearly identifiable and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A confidence-based early termination mechanism for iterative neural networks that stops computation once a prediction reaches an acceptable confidence threshold, reducing total computational cycles.",
+      "rationale": "This is a Technical Mechanism. While early termination based on confidence is a known concept, it is presented here as a concrete control mechanism for the iterative model. It is rated medium because it lacks detail on how the confidence is computed or integrated into the hardware control flow.",
+      "quality": "medium",
+      "revised_idea": "A mechanism for iterative neural networks that monitors prediction confidence and terminates computation once a predefined confidence threshold is reached to reduce total computational cycles."
+    },
+    {
+      "idea": "A context-aware resource allocation mechanism that utilizes the output of early iterations to intelligently optimize the computation and resource distribution for subsequent iterations.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. Terms like 'context-aware' and 'intelligently optimize' are generic goals rather than descriptions of a specific technical approach. It does not explain how the resource allocation is actually performed.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic network architecture policies that adapt the computational effort to meet specific time budgets and hardware resource constraints without requiring network re-training.",
+      "rationale": "This is a research objective or a description of a system capability rather than a specific technical mechanism. It states what the policies achieve (adapting effort to budgets) but not how the policies are implemented or structured.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__NeshatpourHS20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a method to reduce the computational complexity and power consumption of CNNs specifically for embedded vision, explicitly targeting the 'power and performance wall' and providing mechanisms for 'resource allocation' and 'time-budget' management.",
+    "title": "ICNN: The Iterative Convolutional Neural Network",
+    "conference": "TECS",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Katayoun Neshatpour",
+        "display_name": "Katayoun Neshatpour",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Houman Homayoun",
+        "display_name": "Houman Homayoun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Avesta Sasan",
+        "display_name": "Avesta Sasan",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
