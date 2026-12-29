@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A 'partitioned sequence triple' (PST) representation, denoted as (PS, QS, RS), used to unify the spatial and temporal mapping of tasks on an FPGA. In this structure, (PS, QS) is a hybrid nested sequence pair representing spatial/temporal partitions and floorplanning, while RS defines the dynamic configuration order of the tasks.",
+      "rationale": "This is a Technical Mechanism. It introduces a specific data structure (PST) with defined components (PS, QS, RS) to solve a concrete hardware design problem (unifying spatial and temporal mapping). It is sufficiently specific and understandable as a standalone representation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An integrated optimization framework for FPGA task partitioning, scheduling, and floorplanning that utilizes a simulated annealing search engine with a perturbation method. This method optimizes the design space by removing a task module from the PST and reinserting it into one of O(n^3) possible combinations of partition, schedule, and floorplan.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization algorithm and, crucially, defines the mechanism of the perturbation operator (removal and reinsertion into O(n^3) combinations), which distinguishes it from a generic application of simulated annealing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of formal sufficient and necessary conditions used to verify the feasibility of task partitioning and configuration scheduling in partially dynamically reconfigurable systems, including specific derived conditions for valid task insertion points within the PST representation.",
+      "rationale": "This is an Analytical Contribution. While it identifies the creation of formal conditions for feasibility in DPR systems, the specific conditions themselves are not provided in the text. It is a genuine contribution but underspecified.",
+      "quality": "medium",
+      "revised_idea": "A set of formal sufficient and necessary conditions for verifying the feasibility of task partitioning and configuration scheduling in partially dynamically reconfigurable systems, including derived conditions to determine valid task insertion points within a partitioned sequence triple (PST) representation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ChenHXDX20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on physical design (floorplanning) and resource management (scheduling and partitioning) specifically for partially dynamically reconfigurable FPGAs.",
+    "title": "Integrated Optimization of Partitioning, Scheduling, and Floorplanning for Partially Dynamically Reconfigurable Systems",
+    "conference": "TCAD",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Song Chen 0001",
+        "display_name": "Song Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jinglei Huang",
+        "display_name": "Jinglei Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaodong Xu",
+        "display_name": "Xiaodong Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bo Ding 0004",
+        "display_name": "Bo Ding",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Qi Xu 0004",
+        "display_name": "Qi Xu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
