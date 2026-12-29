@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes both software and hardware modifications (including hardware modifications to object pointers) to optimize virtual function performance on GPUs, falling directly under processor and hardware accelerator architecture.",
+  "ideas": [
+    "Coordinated Object Allocation and function Lookup (COAL): A software-only optimization technique for GPUs that allocates objects by type and utilizes the compiler and runtime to locate an object's virtual table (vTable) directly based on its address, avoiding the need to access an embedded virtual table pointer.",
+    "TypePointer: A hardware modification technique for GPUs that encodes an object's type directly into unused bits of the object's memory pointer, enabling efficient type determination and virtual function lookup without accessing embedded pointers or requiring specialized object allocation."
+  ]
+}

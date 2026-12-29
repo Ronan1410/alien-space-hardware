@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-signal anomaly detection framework (AEGIS) that utilizes kernel density estimation (KDE)-based nonparametric density estimation to generate real-time statistical models of sensor data streams and compute likelihood estimates for outlier detection.",
+      "rationale": "This is a high-level system-level description (Category A). While it identifies the core framework, it lacks the specific technical mechanism that makes the implementation novel, serving more as a problem/objective description. It is better represented by the circuit-level implementation that follows.",
+      "quality": "medium",
+      "revised_idea": "A mixed-signal anomaly detection architecture for real-time sensor streams using nonparametric Kernel Density Estimation (KDE) to generate statistical models for outlier likelihood computation."
+    },
+    {
+      "idea": "A CMOS Gilbert Gaussian cell-based circuit design configured to realize Gaussian kernels for kernel density estimation within the mixed-signal anomaly detection architecture.",
+      "rationale": "This is a concrete technical mechanism (Category A). It identifies a specific analog circuit topology (Gilbert cell) used to perform a specific computational task (Gaussian kernel generation) within the proposed framework. It is the primary technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sliding window-based update mechanism combined with programmable decision boundaries (using kernel standard deviation and likelihood thresholds) to adapt the real-time detection model using recent inlier samples.",
+      "rationale": "This is a concrete technical mechanism (Category A). It provides a specific algorithmic control loop for model adaptation. It is distinct from the hardware cell design and essential for the functionality of the KDE-based system.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__ShylendraSMBT20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a mixed-signal framework and CMOS circuit design (using a Gilbert Gaussian cell) for real-time unsupervised anomaly detection, implemented as a low-power VLSI architecture in a 45-nm technology node.",
+    "title": "Low Power Unsupervised Anomaly Detection by Nonparametric Modeling of Sensor Statistics",
+    "conference": "TVLSI",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ahish Shylendra",
+        "display_name": "Ahish Shylendra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Priyesh Shukla",
+        "display_name": "Priyesh Shukla",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Saibal Mukhopadhyay",
+        "display_name": "Saibal Mukhopadhyay",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Swarup Bhunia",
+        "display_name": "Swarup Bhunia",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Amit Ranjan Trivedi",
+        "display_name": "Amit Ranjan Trivedi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Heterogeneous compute engine architecture for GNN acceleration that utilizes dedicated hardware modules optimized for both dense, regular computations (fully-connected layers) and sparse, irregular computations (message passing).",
+      "rationale": "This describes a specific architectural approach (Type A). It provides sufficient detail to understand the structural differentiation between compute paths for dense vs. sparse workloads, which is a reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Feature-blocking dataflow mechanism that reorders computations to convert irregular memory accesses typically required for graph aggregation into more regular, cache-friendly memory access patterns during feature extraction.",
+      "rationale": "This describes a specific dataflow optimization technique (Type A). It identifies the mechanism (feature-blocking) and the technical goal (converting irregular access to regular patterns). It is a distinct and actionable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__Stevens0AKR21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specialized hardware accelerator (GNNerator) with heterogeneous compute engines and a custom dataflow for Graph Neural Networks, falling directly into the category of hardware architecture and hardware acceleration design.",
+    "title": "GNNerator: A Hardware/Software Framework for Accelerating Graph Neural Networks",
+    "conference": "DAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jacob R. Stevens",
+        "display_name": "Jacob R. Stevens",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dipankar Das 0002",
+        "display_name": "Dipankar Das",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sasikanth Avancha",
+        "display_name": "Sasikanth Avancha",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bharat Kaul",
+        "display_name": "Bharat Kaul",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Anand Raghunathan",
+        "display_name": "Anand Raghunathan",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

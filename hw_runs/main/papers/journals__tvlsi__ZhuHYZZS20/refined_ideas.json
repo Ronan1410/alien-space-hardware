@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A sparsewise dataflow for structured sparse CNNs that optimizes inference by skipping execution cycles for multiply-and-accumulate (MAC) operations involving zero-value weights while utilizing zeros-gating to minimize energy consumption by suppressing unnecessary switching activity.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, concrete architectural mechanism combining a dataflow optimization (skipping zero-value weight MAC operations) with a circuit-level technique (zeros-gating to suppress switching activity) tailored for structured sparse CNNs. It is sufficiently specific, understandable on its own, and represents a reusable hardware-algorithm co-design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based Vector Generator Module (VGM) that performs dynamic index matching between sparse weights and input activations, enabling efficient mapping of irregular pruned network structures onto FPGA hardware resources.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete hardware module (Vector Generator Module) with a distinct functional operation (dynamic index matching between sparse weights and activations) targeting FPGA resource mapping for irregular pruned networks. It is a well-defined architectural contribution distinguishable from the first idea, as it focuses on address/index generation and hardware mapping rather than the execution dataflow and zeros-gating.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__ZhuHYZZS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the architecture and design of an FPGA-based hardware accelerator specifically optimized for structured sparse convolutional neural networks, featuring custom dataflow and hardware modules.",
+    "title": "An Efficient Hardware Accelerator for Structured Sparse Convolutional Neural Networks on FPGAs",
+    "conference": "TVLSI",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chaoyang Zhu",
+        "display_name": "Chaoyang Zhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kejie Huang",
+        "display_name": "Kejie Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuyuan Yang 0003",
+        "display_name": "Shuyuan Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ziqi Zhu",
+        "display_name": "Ziqi Zhu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hejia Zhang",
+        "display_name": "Hejia Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haibin Shen",
+        "display_name": "Haibin Shen",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

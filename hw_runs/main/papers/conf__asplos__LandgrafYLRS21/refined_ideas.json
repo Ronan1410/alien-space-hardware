@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler transformation for Verilog programs that enables sub-clock-tick granularity control, allowing FPGA logic states to yield to software.",
+      "rationale": "This describes a specific technical mechanism (compiler-level transformation) to achieve a well-defined hardware-software interface. It is a concrete, actionable research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A software-based FPGA virtualization framework that supports core primitives—suspend, resume, program migration, and spatial/temporal multiplexing—without requiring modifications to the original hardware design.",
+      "rationale": "This describes a technical mechanism (a virtualization framework/runtime layer). It is distinct from the compiler transformation in idea 1 as it addresses the management of the FPGA state rather than the code transformation process.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware abstraction strategy that decouples workload execution from specific FPGA substrates, facilitating cross-platform workload execution across different FPGA families (e.g., Altera SoCs and Xilinx FPGAs).",
+      "rationale": "This idea is rated as weak because it describes a broad research objective (hardware abstraction) rather than a concrete technical mechanism. It lacks the specific 'how' (e.g., whether it is an intermediate representation, a shim layer, or an API) necessary to be a reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LandgrafYLRS21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a compiler and runtime-based virtualization layer for FPGA hardware, specifically enabling functions like suspend, resume, and migration for unmodified hardware workloads.",
+    "title": "Compiler-driven FPGA virtualization with SYNERGY",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Joshua Landgraf",
+        "display_name": "Joshua Landgraf",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tiffany Yang",
+        "display_name": "Tiffany Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Will Lin",
+        "display_name": "Will Lin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Christopher J. Rossbach",
+        "display_name": "Christopher J. Rossbach",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Eric Schkufza",
+        "display_name": "Eric Schkufza",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

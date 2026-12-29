@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A latency-guided training method for neural network compression that integrates a latency predictor directly into the training loop to ensure the resulting model satisfies predefined hardware execution time constraints in a single training iteration.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a concrete training algorithm/methodology that integrates a latency predictor into the optimization loop to enforce hardware constraints in a single training run. It is specific, actionable, and represents a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A latency prediction mechanism designed to map the structural parameters of neural network models to their expected inference latency on target edge computing platforms, serving as an optimization objective for compact model generation.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). While this represents a technical mechanism (a predictive model for mapping structure to latency), it substantially overlaps with the core mechanism in the first idea (which integrates the latency predictor directly into the training loop). Under the redundancy check, since the first idea encompasses the predictor's usage for end-to-end training/optimization, this separate restatement is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__HuaiZLLS21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on neural network compression techniques specifically designed to meet strict latency constraints in embedded edge hardware, directly linking algorithmic model optimization to physical inference delay requirements.",
+    "title": "ZeroBN: Learning Compact Neural Networks For Latency-Critical Edge Systems",
+    "conference": "DAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuo Huai",
+        "display_name": "Shuo Huai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lei Zhang 0072",
+        "display_name": "Lei Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Di Liu 0002",
+        "display_name": "Di Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ravi Subramaniam",
+        "display_name": "Ravi Subramaniam",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

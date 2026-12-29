@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a failure-atomicity software library and compiler pass designed for non-volatile memory (NVM) accessed via a load/store interface, directly addressing persistent storage and memory consistency issues related to hardware characteristics like volatile caches and persistence barriers.",
+  "ideas": [
+    "A failure-atomicity logging strategy ('clobber logging') for non-volatile memory that records only transaction inputs overwritten during execution, rather than traditional undo/redo logs, to ensure data consistency upon power loss.",
+    "A compiler pass designed to identify the minimal set of writes that must be logged for transaction execution, reducing the volume of logged bytes and the dependency on expensive cache-flushing and memory-barrier instructions."
+  ]
+}

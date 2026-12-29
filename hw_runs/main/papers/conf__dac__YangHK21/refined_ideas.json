@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A fixed-point deep reinforcement learning acceleration platform (FIXAR) that employs fixed-point data types and arithmetic units through a hardware-software co-design approach to process deep neural network computations for agent training and inference.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a high-level system concept ('FIXAR platform') and hardware-software co-design approach for fixed-point DRL acceleration. However, it lacks sufficient architectural or algorithmic specificity to be classified as a strong technical mechanism, making it a medium-level system description.",
+      "quality": "medium",
+      "revised_idea": "A fixed-point deep reinforcement learning acceleration platform (FIXAR) that uses hardware-software co-design and fixed-point arithmetic units to execute deep neural network computations for both agent training and inference."
+    },
+    {
+      "idea": "A quantization-aware training algorithm operating in fixed-point precision that reduces data precision by half after a specific training duration without incurring accuracy loss.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / B (Analytical). It describes a specific algorithmic mechanism (fixed-point quantization-aware training that halves data precision at a specific training duration). While specific, it lacks algorithmic detail on how the precision reduction is managed without accuracy loss, placing it at the medium level.",
+      "quality": "medium",
+      "revised_idea": "A fixed-point precision quantization-aware training algorithm that decreases data bit-width by half at a designated point in the training schedule."
+    },
+    {
+      "idea": "An FPGA accelerator architecture utilizing adaptive dataflow and parallelism along with processing elements featuring configurable datapaths to support quantization-aware training and handle both inference and training operations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes an FPGA accelerator architecture with adaptive dataflow, parallelism, and configurable datapaths. However, terms like 'adaptive dataflow' and 'configurable datapaths' are generic and underspecified in this context, lacking the concrete architectural details required for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "An FPGA accelerator architecture featuring configurable processing element datapaths, adaptive dataflow, and parallel execution units designed to support both training and inference operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__YangHK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software co-designed deep reinforcement learning acceleration platform (FIXAR) featuring a specialized FPGA accelerator, fixed-point arithmetic units, adaptive dataflow and parallelism, and configurable processing element datapaths.",
+    "title": "FIXAR: A Fixed-Point Deep Reinforcement Learning Platform with Quantization-Aware Training and Adaptive Parallelism",
+    "conference": "DAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Je Yang",
+        "display_name": "Je Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seongmin Hong",
+        "display_name": "Seongmin Hong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

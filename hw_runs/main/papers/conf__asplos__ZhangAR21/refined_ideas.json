@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Coordinated Object Allocation and function Lookup (COAL): A software-only optimization technique for GPUs that allocates objects by type and utilizes the compiler and runtime to locate an object's virtual table (vTable) directly based on its address, avoiding the need to access an embedded virtual table pointer.",
+      "rationale": "Classification: A (Technical Mechanism). This idea clearly describes a concrete software-only optimization mechanism (COAL) combining allocation by type with compiler and runtime support to compute vTable locations directly from object addresses. It is specific, understandable, and represents a distinct technical approach from the hardware-based alternative.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "TypePointer: A hardware modification technique for GPUs that encodes an object's type directly into unused bits of the object's memory pointer, enabling efficient type determination and virtual function lookup without accessing embedded pointers or requiring specialized object allocation.",
+      "rationale": "Classification: A (Technical Mechanism). This idea presents a specific hardware modification technique (TypePointer) that utilizes pointer encoding (unused bits) to achieve efficient type checks and virtual function lookups. It is distinct from the software-only COAL approach and provides a complete, understandable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ZhangAR21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes both software and hardware modifications (including hardware modifications to object pointers) to optimize virtual function performance on GPUs, falling directly under processor and hardware accelerator architecture.",
+    "title": "Judging a type by its pointer: optimizing GPU virtual functions",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mengchi Zhang",
+        "display_name": "Mengchi Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ahmad Alawneh",
+        "display_name": "Ahmad Alawneh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Timothy G. Rogers",
+        "display_name": "Timothy G. Rogers",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

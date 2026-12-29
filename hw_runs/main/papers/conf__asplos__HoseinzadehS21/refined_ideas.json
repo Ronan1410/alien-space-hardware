@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A static-enforcement framework for persistent memory safety that utilizes the Rust type system to detect and prevent memory access and consistency bugs at compile-time, reducing the reliance on runtime logging checks.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific technical mechanism—a compile-time static enforcement framework leveraging the Rust type system for persistent memory safety and crash consistency. The approach is identifiable, distinct, and provides a clear conceptual architecture without being overly generic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An idiomatic persistent memory programming interface that enables developers to define persistent data structures using language-native constructs while ensuring crash consistency through static analysis of pointer safety and resource management.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete programming interface and static analysis method for defining persistent data structures using language-native constructs. However, it substantially overlaps with the core mechanism in the first idea (compile-time static enforcement for persistent memory safety via type/pointer safety analysis). Due to this redundancy in underlying concepts, it is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HoseinzadehS21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on persistent memory (PM) systems, which is a hardware-oriented memory architecture. It proposes a software-based (Rust) mechanism to enforce memory safety and consistency, which is intrinsically linked to the physical constraints and recovery requirements of persistent main memory hardware.",
+    "title": "Corundum: statically-enforced persistent memory safety",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Morteza Hoseinzadeh",
+        "display_name": "Morteza Hoseinzadeh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steven Swanson",
+        "display_name": "Steven Swanson",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A streaming Coordinate Format (COO) hardware architecture for sparse matrix-vector multiplication designed to optimize throughput and energy efficiency on FPGAs.",
+      "rationale": "This describes a technical mechanism (architecture), but it is currently a high-level research goal rather than a specific contribution. It lacks details on the actual hardware design (e.g., memory access pattern, processing element structure) that would make it a concrete, reusable architecture. It falls into the medium category as a general architecture description.",
+      "quality": "medium",
+      "revised_idea": "A streaming Coordinate Format (COO) hardware architecture for sparse matrix-vector multiplication that utilizes a pipeline-parallel processing element array to achieve high-throughput streaming of coordinate-value triples, optimizing FPGA resource utilization for sparse workloads."
+    },
+    {
+      "idea": "A reduced-precision fixed-point arithmetic implementation for SpMV, enabling a trade-off between numerical fidelity and hardware resource utilization for iterative workloads like Personalized PageRank.",
+      "rationale": "This describes a technical mechanism (arithmetic implementation). While it identifies the intent (trade-off), it lacks the specific methodology or logic used to achieve the precision reduction or how it is integrated into the SpMV pipeline, leaving it as a medium-quality candidate.",
+      "quality": "medium",
+      "revised_idea": "A reduced-precision fixed-point arithmetic hardware implementation for SpMV that provides configurable bit-width scaling, allowing for the balancing of numerical convergence requirements in iterative algorithms like Personalized PageRank against FPGA hardware resource overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__ParraviciniSS21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific FPGA-based hardware architecture for sparse matrix-vector multiplication (SpMV) using reduced-precision arithmetic.",
+    "title": "A reduced-precision streaming SpMV architecture for Personalized PageRank on FPGA",
+    "conference": "ASPDAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alberto Parravicini",
+        "display_name": "Alberto Parravicini",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Francesco Sgherzi",
+        "display_name": "Francesco Sgherzi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Marco D. Santambrogio",
+        "display_name": "Marco D. Santambrogio",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

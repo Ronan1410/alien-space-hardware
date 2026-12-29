@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A constraint refinement technique for model checking persistent memory programs that reduces state exploration complexity from exponential to quadratic in the length of program executions.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. The idea describes a specific technical optimization (constraint refinement) that alters the complexity of state exploration for a well-defined domain (persistent memory programs). It is sufficiently specific, identifiable, and stands alone as a technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A model checking methodology that leverages 'commit stores'—a common pattern in persistent memory programming where specific stores indicate the completion of atomic operations—to prune the search space of crash-consistent execution paths.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes a distinct methodological technique (exploiting 'commit stores' for search space pruning) that is clearly defined and serves as a reusable technical mechanism. However, it substantially overlaps with the first idea in describing the underlying state-space reduction mechanism for persistent memory model checking, and its core novelty is captured more generally by the constraint refinement mechanism. To avoid redundancy, it is rated medium as a distinct structural variant.",
+      "quality": "medium",
+      "revised_idea": "A model checking methodology that leverages commit stores to prune the search space of crash-consistent execution paths by identifying specific stores indicating the completion of atomic operations in persistent memory programs."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GorjiaraXD21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses software-level verification and model checking specifically for persistent memory architectures, where the interplay between CPU caches, explicit flush instructions, and byte-addressable persistent storage creates complex consistency challenges.",
+    "title": "Jaaru: efficiently model checking persistent memory programs",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hamed Gorjiara",
+        "display_name": "Hamed Gorjiara",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Guoqing Harry Xu",
+        "display_name": "Guoqing Harry Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brian Demsky",
+        "display_name": "Brian Demsky",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

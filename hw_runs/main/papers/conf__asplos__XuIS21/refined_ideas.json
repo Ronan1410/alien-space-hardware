@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A failure-atomicity logging strategy ('clobber logging') for non-volatile memory that records only transaction inputs overwritten during execution, rather than traditional undo/redo logs, to ensure data consistency upon power loss.",
+      "rationale": "Category: A (Technical Mechanism). The idea describes a specific, identifiable architectural mechanism ('clobber logging') that changes what data is recorded for failure atomicity in non-volatile memory. It is sufficiently specific to distinguish it from a broad topic and explains the core approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler pass designed to identify the minimal set of writes that must be logged for transaction execution, reducing the volume of logged bytes and the dependency on expensive cache-flushing and memory-barrier instructions.",
+      "rationale": "Category: A (Technical Mechanism). This describes a concrete software/hardware-interface mechanism (a compiler pass) with a clear functional objective (identifying the minimal set of writes) and mechanism-level benefits (reducing logged bytes and cache-flush/barrier dependencies). It is distinct from the first idea, as it targets the compilation and static analysis aspect rather than the runtime logging format itself.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__XuIS21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a failure-atomicity software library and compiler pass designed for non-volatile memory (NVM) accessed via a load/store interface, directly addressing persistent storage and memory consistency issues related to hardware characteristics like volatile caches and persistence barriers.",
+    "title": "Clobber-NVM: log less, re-execute more",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yi Xu 0017",
+        "display_name": "Yi Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joseph Izraelevitz",
+        "display_name": "Joseph Izraelevitz",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Steven Swanson",
+        "display_name": "Steven Swanson",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

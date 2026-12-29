@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Fault-aware SNN training that incorporates simulated bit-error patterns from approximate DRAM (voltage-scaled DRAM) to improve the model's inherent robustness against hardware-level data corruption.",
+      "rationale": "This is a technical mechanism (training procedure) that modifies the weight optimization process based on hardware-specific noise models. It is a concrete, reusable algorithmic contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodological approach to determine the maximum tolerable bit error rate (BER) for SNN model weights, ensuring that accuracy constraints are maintained while allowing for aggressive voltage reduction in DRAM.",
+      "rationale": "This is an analytical contribution (analytical framework) that establishes bounds for system parameters (BER) to facilitate hardware optimization (Vdd scaling). It is a reusable methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Energy-aware data mapping strategy that assigns SNN weights to specific DRAM physical locations based on their error sensitivity, optimizing the trade-off between DRAM supply voltage reduction and inference accuracy.",
+      "rationale": "This is a technical mechanism (mapping algorithm) that leverages sensitivity analysis to perform intelligent resource allocation. It complements the previous ideas by addressing hardware placement rather than training or bounds.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__PutraH021",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on memory architecture optimization (DRAM) and fault tolerance techniques specifically for hardware-level energy efficiency in Spiking Neural Network (SNN) accelerators.",
+    "title": "SparkXD: A Framework for Resilient and Energy-Efficient Spiking Neural Network Inference using Approximate DRAM",
+    "conference": "DAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rachmad Vidya Wicaksana Putra",
+        "display_name": "Rachmad Vidya Wicaksana Putra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Muhammad Abdullah Hanif",
+        "display_name": "Muhammad Abdullah Hanif",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Muhammad Shafique 0001",
+        "display_name": "Muhammad Shafique",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

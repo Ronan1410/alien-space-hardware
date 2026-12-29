@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A quantum circuit compilation structure (Orchestrated Trios) that preserves higher-level three-qubit Toffoli operations during the routing phase, routing their inputs to groups of nearby qubits prior to final decomposition into hardware-supported gates to reduce communication overhead.",
+      "rationale": "This describes a concrete architectural/compilation mechanism (Technical Mechanism) with a clear objective (minimizing communication overhead via group-based routing). It is specific and provides enough detail to be understood as a reusable method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architecture-tuned gate selection mechanism that applies specific hardware-optimized Toffoli decompositions (such as the 8-CNOT Toffoli) based on the physical hardware qubits assigned during the post-routing phase.",
+      "rationale": "This is a Technical Mechanism. It is a distinct contribution from the first idea as it focuses on post-routing gate-level optimization rather than pre-decomposition qubit orchestration. It is sufficiently specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__DuckeringBLC21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a quantum circuit compilation framework (Orchestrated Trios) that targets specific physical hardware constraints, such as qubit connectivity and architecture-tuned gate decompositions, bridging software compilation with quantum processor architecture.",
+    "title": "Orchestrated trios: compiling for efficient communication in Quantum programs with 3-Qubit gates",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Casey Duckering",
+        "display_name": "Casey Duckering",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jonathan M. Baker",
+        "display_name": "Jonathan M. Baker",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrew Litteken",
+        "display_name": "Andrew Litteken",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Fred Chong",
+        "display_name": "Fred Chong",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Input batch size tuning as a hardware control knob for managing GPU accelerator power consumption under external power cap constraints during deep neural network inference.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a conceptual control mechanism (batch size tuning) for power management, but it is stated at a very high, abstract level as an objective or system-level approach rather than a concrete technical mechanism or algorithm. It lacks the architectural or runtime specifics needed for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "Input batch size tuning as a control knob for managing GPU accelerator power consumption under external power cap constraints during deep neural network inference."
+    },
+    {
+      "idea": "A fast and lightweight runtime system ('BatchSizer') that dynamically adjusts input batch sizes to govern GPU power consumption and power-performance trade-offs as an alternative or supplement to conventional Dynamic Voltage Frequency Scaling (DVFS).",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a concrete runtime system ('BatchSizer') with a defined function (dynamic batch size adjustment for power/performance trade-offs) as an alternative to DVFS. It is sufficiently specific to represent a distinct architectural/system-level contribution, though it heavily overlaps with the first idea. By Step 3, the first idea is subsumed/redundant because this second idea captures the mechanism in greater and more actionable detail.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__NabavinejadRE21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates power-performance trade-offs and power cap management for GPU accelerators running deep neural network inference, utilizing runtime control mechanisms rather than direct circuit design.",
+    "title": "BatchSizer: Power-Performance Trade-off for DNN Inference",
+    "conference": "ASPDAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seyed Morteza Nabavinejad",
+        "display_name": "Seyed Morteza Nabavinejad",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sherief Reda",
+        "display_name": "Sherief Reda",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Masoumeh Ebrahimi",
+        "display_name": "Masoumeh Ebrahimi",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

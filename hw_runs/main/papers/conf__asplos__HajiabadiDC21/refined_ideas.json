@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-driven mechanism that automatically annotates true branch dependencies to enable non-speculative out-of-order instruction retirement.",
+      "rationale": "Classified as A (Technical Mechanism). The idea clearly specifies a concrete software-hardware interface technique (compiler annotations of true branch dependencies) to achieve a distinct microarchitectural goal (non-speculative out-of-order instruction retirement). It is specific, understandable, and provides a clear technical method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A redesigned reorder buffer (ROB) architecture that supports non-speculative out-of-order commit and the early reclamation of critical processor resources.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a hardware structural modification (redesigned ROB) with specific functional capabilities (non-speculative out-of-order commit, early resource reclamation). However, it substantially overlaps with the core mechanism of the first idea (enabling non-speculative out-of-order retirement/commit), representing the microarchitectural counterpart to the compiler annotation mechanism. Following the redundancy guidelines, because it describes the same underlying architectural thrust as the first idea, it is marked as redundant/weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HajiabadiDC21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a new processor architecture focused on the reorder buffer (ROB) and instruction commit mechanisms within superscalar processors.",
+    "title": "NOREBA: a compiler-informed non-speculative out-of-order commit processor",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ali Hajiabadi",
+        "display_name": "Ali Hajiabadi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Andreas Diavastos",
+        "display_name": "Andreas Diavastos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Trevor E. Carlson",
+        "display_name": "Trevor E. Carlson",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

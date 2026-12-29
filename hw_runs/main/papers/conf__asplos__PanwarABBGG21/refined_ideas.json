@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "An explicit management framework for two-level page-tables (guest and extended page-tables) in virtualized environments that uses migration and replication of page-table structures to reduce the latency of address translation on NUMA servers.",
+      "rationale": "This describes a concrete technical mechanism (a memory management framework). It is specific, actionable, and provides a clear technical approach (migration and replication) to solve a stated problem in virtualized memory systems. It qualifies as a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A page-table handling strategy that mitigates NUMA-induced performance degradation by identifying and placing kernel data structures (specifically page-tables) in local memory nodes, regardless of whether the underlying NUMA topology is exposed to or hidden from the guest operating system.",
+      "rationale": "This idea describes the same core mechanism as the first idea (NUMA-aware page-table placement/management). Because it overlaps significantly with the first, more specific, and better-defined framework proposal, it is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__PanwarABBGG21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the performance bottleneck of page-table walks in virtualized NUMA systems by proposing a kernel-level management mechanism to optimize memory locality, which directly interacts with the memory hierarchy and virtualization architecture.",
+    "title": "Fast local page-tables for virtualized NUMA servers with vMitosis",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashish Panwar",
+        "display_name": "Ashish Panwar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Reto Achermann",
+        "display_name": "Reto Achermann",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arkaprava Basu",
+        "display_name": "Arkaprava Basu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Abhishek Bhattacharjee",
+        "display_name": "Abhishek Bhattacharjee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:K. Gopinath",
+        "display_name": "K. Gopinath",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jayneel Gandhi",
+        "display_name": "Jayneel Gandhi",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

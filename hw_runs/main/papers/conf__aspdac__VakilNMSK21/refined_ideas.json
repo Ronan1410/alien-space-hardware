@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A recycled IC detection method using delay side-channel testing that eliminates the necessity of a golden chip for comparison by analyzing sample delays extracted from a target chip.",
+      "rationale": "This describes a technical mechanism for hardware authentication. While the 'how' (the specific analytical method) is abstract, it defines a distinct paradigm shift—moving from golden-chip comparison to self-contained delay analysis—which constitutes a high-level technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A timing path classification technique that groups a chip's timing paths based on their vulnerability to aging using information collected during the design flow, enabling recycled IC identification through the deviation in delay between these path sets.",
+      "rationale": "This is a technical mechanism (a classification/analysis algorithm) that provides a concrete method for identifying recycled chips. It is more specific than the first idea, as it identifies the leverage of design-flow data and inter-path delay deviation as the key technical vehicle.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A neural network-based classification model that combines design-flow extracted features with target chip sample delays to authenticate integrated circuits as either new or recycled.",
+      "rationale": "This idea describes an implementation strategy (using a neural network as a classifier) that relies on the feature sets established in the previous two ideas. Because it essentially combines the methodologies mentioned previously into a specific machine learning framework, it is partially redundant and serves more as an application/implementation instance of the prior mechanisms rather than a fundamental architectural innovation.",
+      "quality": "medium",
+      "revised_idea": "A machine learning-based authentication framework that classifies ICs as new or recycled by utilizing a feature vector composed of design-flow extracted timing metrics and empirical path delay measurements."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__VakilNMSK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on integrated circuit (IC) security, specifically detecting recycled hardware through delay side-channel testing, timing path vulnerability analysis, and neural network classification.",
+    "title": "Learning Assisted Side Channel Delay Test for Detection of Recycled ICs",
+    "conference": "ASPDAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashkan Vakil",
+        "display_name": "Ashkan Vakil",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Farzad Niknia",
+        "display_name": "Farzad Niknia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ali Mirzaeian",
+        "display_name": "Ali Mirzaeian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Avesta Sasan",
+        "display_name": "Avesta Sasan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Naghmeh Karimi",
+        "display_name": "Naghmeh Karimi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

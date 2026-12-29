@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A graph decomposition technique for Personalized PageRank (PPR) that uses both stage and linear decomposition to segment large graphs into smaller sub-graphs, reducing the memory footprint required for computation.",
+      "rationale": "This represents a technical mechanism (Type A). It describes a specific algorithmic strategy for memory optimization. It is sufficiently specific and provides the 'how' behind the reduction of the memory footprint.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparsity-aware computation strategy that selectively processes only the sub-graphs with the highest contribution to PPR precision, enabling a configurable trade-off between execution latency and precision.",
+      "rationale": "This is a technical mechanism (Type A). It provides a specific heuristic (highest contribution) for computation pruning, which is a reusable architectural/algorithmic optimization approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid CPU-FPGA hardware architecture that offloads and accelerates sub-graph computations, utilizing the FPGA's parallel processing capabilities to improve performance in memory-constrained edge device environments.",
+      "rationale": "This is a technical mechanism (Type A). However, it is rated medium because it is high-level; while it identifies the partitioning of logic, it lacks sufficient detail on the interface, dataflow, or specific hardware structure to distinguish it as a unique architectural contribution beyond a general 'hybrid offloading' concept.",
+      "quality": "medium",
+      "revised_idea": "A hybrid CPU-FPGA architecture that offloads sub-graph computation to the FPGA to mitigate memory constraints, utilizing FPGA-local parallel processing of graph segments to accelerate PPR execution."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__0003CZLH21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a software/hardware co-design specifically implemented on an FPGA platform to accelerate Personalized PageRank, involving custom graph decomposition and hardware-based computation.",
+    "title": "MELOPPR: Software/Hardware Co-design for Memory-efficient Low-latency Personalized PageRank",
+    "conference": "DAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lixiang Li 0003",
+        "display_name": "Lixiang Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yao Chen 0008",
+        "display_name": "Yao Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zacharie Zirnheld",
+        "display_name": "Zacharie Zirnheld",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pan Li 0005",
+        "display_name": "Pan Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cong Hao",
+        "display_name": "Cong Hao",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

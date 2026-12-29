@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-level representation method that converts complex arithmetic and logic operations into a sequence of fundamental majority (MAJ) and NOT gate logic operations to enable bit-serial in-DRAM processing.",
+      "rationale": "Identified as a Technical Mechanism (Type A). It clearly specifies a concrete software/compilation method (transforming complex operations to fundamental MAJ/NOT gates for bit-serial in-DRAM execution), which is understandable, distinct, and reusable. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A DRAM bank-level management mechanism that dynamically allocates reserved DRAM rows for input/output operands and generates the specific sequence of DRAM commands required to execute the converted logic operations.",
+      "rationale": "Identified as a Technical Mechanism (Type A). It defines a specific architectural management mechanism (bank-level allocation of reserved rows and command sequence generation) to execute in-DRAM logic. Sufficiently specific and distinct from the compiler pass. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory controller-based SIMDRAM control unit that manages the execution lifecycle of in-memory operations by orchestrating the generated DRAM command sequences.",
+      "rationale": "Identified as a Technical Mechanism (Type A). It specifies a hardware control unit component in the memory controller responsible for orchestration and lifecycle management of the generated commands. While closely related to the command generation mechanism, it defines a distinct architectural unit. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified ISA and hardware support interface that allows programmers to execute arbitrary user-defined SIMD operations in DRAM without requiring physical hardware modifications for each new operation.",
+      "rationale": "Identified as a Technical Mechanism (Type A). It describes a high-level system contribution combining ISA and hardware interface support for flexible user-defined operations. However, it overlaps heavily with the systems integration aspects already covered by the compiler and memory controller mechanisms, serving partly as a high-level objective/framing statement. While it describes a technical interface, it borders on system-level framing rather than a distinct standalone mechanism. Rated medium due to slight overlap and high-level abstraction.",
+      "quality": "medium",
+      "revised_idea": "A unified instruction set architecture (ISA) and hardware support interface that exposes primitives for executing arbitrary user-defined SIMD operations via mapped in-DRAM bit-serial execution sequences without physical hardware modifications."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HajinazarOGFMPA21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-level framework (SIMDRAM) for in-memory processing within DRAM, involving custom ISA support, controller modifications, and specific memory command orchestration.",
+    "title": "SIMDRAM: a framework for bit-serial SIMD processing using DRAM",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nastaran Hajinazar",
+        "display_name": "Nastaran Hajinazar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Geraldo F. Oliveira",
+        "display_name": "Geraldo F. Oliveira",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sven Gregorio",
+        "display_name": "Sven Gregorio",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:João Dinis Ferreira",
+        "display_name": "João Dinis Ferreira",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nika Mansouri-Ghiasi",
+        "display_name": "Nika Mansouri-Ghiasi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mohammed Alser",
+        "display_name": "Mohammed Alser",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Saugata Ghose",
+        "display_name": "Saugata Ghose",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 9
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

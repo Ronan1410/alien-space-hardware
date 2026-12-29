@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic analytical aging model for non-volatile memory (NVM) that tracks the cumulative aging of peripheral circuitry for each memory bank based on its runtime utilization.",
+      "rationale": "Contribution Type: B (Analytical Contribution). The idea provides a specific, reusable method for quantifying hardware degradation. It is well-defined, actionable, and distinct from the scheduling or circuit-level implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An aging-aware memory request scheduler that utilizes the bank-level aging model to selectively de-stress peripheral circuitry only when utilization-induced aging surpasses a defined critical threshold.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a functional scheduling policy that leverages the analytical model. It describes a clear logic: threshold-based triggering for a specific objective (de-stressing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based isolation transistor mechanism designed to decouple peripheral logic blocks operating at different voltages, enabling independent, off-path de-stress operations without blocking critical memory read and write access.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete circuit-level structure (isolation transistors) that solves a specific design constraint (voltage domain decoupling). It is a distinct physical implementation method.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__Song0MK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an architectural technique (HEBE) involving memory controller scheduling, analytical aging models, and circuit-level modifications (isolation transistors) to address transistor aging in NVM-based main memory.",
+    "title": "Aging-Aware Request Scheduling for Non-Volatile Main Memory",
+    "conference": "ASPDAC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shihao Song",
+        "display_name": "Shihao Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anup Das 0001",
+        "display_name": "Anup Das",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nagarajan Kandasamy",
+        "display_name": "Nagarajan Kandasamy",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

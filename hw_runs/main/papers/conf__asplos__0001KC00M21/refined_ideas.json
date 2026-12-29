@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Pipelined Read-Retry (PR2): A technique that reduces the latency of read-retry operations in NAND flash memory by performing consecutive read retry steps in a pipelined manner using the CACHE READ command.",
+      "rationale": "This is a technical mechanism (Category A). It describes a clear, actionable architectural optimization using existing hardware command primitives (CACHE READ) to parallelize memory operations, representing a reusable design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive Read-Retry (AR2): A technique that shortens the latency of individual read-retry steps by dynamically reducing chip-level read latency based on operating conditions that govern the available error-correcting code (ECC) capability margin in the final retry step.",
+      "rationale": "This is a technical mechanism (Category A). It describes an adaptive control logic approach that leverages ECC margin to trade off read reliability for latency. It is specific, distinguishes itself from the PR2 mechanism, and is a reusable architectural strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0001KC00M21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses solid-state drive (SSD) memory technologies, specifically optimizing read-retry operations, read latency, and command handling in 3D NAND flash memory chips and hardware controllers.",
+    "title": "Reducing solid-state drive read latency by optimizing read-retry",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jisung Park 0001",
+        "display_name": "Jisung Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Myungsuk Kim",
+        "display_name": "Myungsuk Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Myoungjun Chun",
+        "display_name": "Myoungjun Chun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jihong Kim 0001",
+        "display_name": "Jihong Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

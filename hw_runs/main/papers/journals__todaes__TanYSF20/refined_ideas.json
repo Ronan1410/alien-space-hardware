@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An energy-efficient GPU L2 cache design that leverages instruction-level data locality similarity inherent in the SIMT programming model to predict data re-reference counts at the cache block level.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific architectural optimization (re-reference count prediction) and the specific logic used to drive it (instruction-level data locality similarity in SIMT). It is a standalone, identifiable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic cache line power-management mechanism that utilizes data locality information from a subset of cooperative thread arrays to predict and power off 'dead' L2 cache lines after specific accesses.",
+      "rationale": "This is a technical mechanism (Type A). It describes a sampling-based power-management technique (using a subset of CTAs) to perform dead-line prediction and power-gating in the L2 cache. This is distinct from the instruction-level prediction logic and represents a reusable implementation strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__TanYSF20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an energy-efficient GPU L2 cache architecture (LoSCache) that uses instruction-level data locality similarity to predict cache block re-reference counts and power off dead cache lines.",
+    "title": "Energy-Efficient GPU L2 Cache Design Using Instruction-Level Data Locality Similarity",
+    "conference": "TODAES",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jingweijia Tan",
+        "display_name": "Jingweijia Tan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kaige Yan",
+        "display_name": "Kaige Yan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xin Fu 0001",
+        "display_name": "Xin Fu",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

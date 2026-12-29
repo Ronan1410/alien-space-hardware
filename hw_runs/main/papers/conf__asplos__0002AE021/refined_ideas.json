@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A sparse matrix multiplication accelerator architecture based on Gustavson's algorithm, utilizing specialized processing elements with simple high-radix mergers operating in parallel to execute multiple merges simultaneously.",
+      "rationale": "This is a Technical Mechanism (A). It specifies the algorithmic foundation (Gustavson’s), the hardware structure (specialized processing elements), and the specific architectural optimization (high-radix parallel mergers) used to resolve the bottleneck of sparse multiplication.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid on-chip storage structure combining features of caches and explicitly managed buffers to capture irregular reuse patterns and stream thousands of concurrent sparse fibers with explicitly decoupled data movement.",
+      "rationale": "This is a Technical Mechanism (A). It defines a distinct hardware structure addressing memory hierarchy challenges in sparse workloads. The distinction between cache-like behavior and explicitly managed buffers for fiber streaming is clear and technically sound.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic scheduling algorithm designed to maintain high hardware resource utilization despite the memory access irregularity inherent in Gustavson's sparse matrix multiplication dataflow.",
+      "rationale": "This is a Technical Mechanism (A), but it is currently underspecified. It describes an objective ('maintain high hardware resource utilization') but lacks enough detail on the mechanism (e.g., how the scheduling decisions are made) to be considered 'strong'. It is a medium contribution that could be clarified by stating the basis of the scheduling (e.g., dependency-aware or load-balancing logic).",
+      "quality": "medium",
+      "revised_idea": "A dynamic scheduling algorithm that balances compute-load across processing elements by mapping sparse fiber streams to available resources, mitigating stalls caused by memory access irregularities in Gustavson’s algorithm."
+    },
+    {
+      "idea": "Complementary preprocessing algorithms applied prior to execution to enhance the efficiency and operational versatility of the hardware accelerator.",
+      "rationale": "This is a Weak idea. It is a generic statement about preprocessing without defining what the algorithms are, how they modify the data, or what specific bottleneck they address in the accelerator's architecture. It functions more as an objective than a contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0002AE021",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents GAMMA, a dedicated hardware accelerator architecture for sparse matrix-sparse matrix multiplication (spMspM), featuring specialized processing elements, custom on-chip storage structures, and dynamic scheduling mechanisms.",
+    "title": "Gamma: leveraging Gustavson's algorithm to accelerate sparse matrix multiplication",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guowei Zhang 0002",
+        "display_name": "Guowei Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nithya Attaluri",
+        "display_name": "Nithya Attaluri",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Daniel Sánchez 0003",
+        "display_name": "Daniel Sánchez",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

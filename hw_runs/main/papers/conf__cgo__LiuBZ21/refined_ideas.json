@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Relaxed peephole optimization (RPO): A quantum compiler optimization technique that performs strength reduction on quantum gates by replacing operations with less expensive equivalents using statically determined single-qubit state information, without requiring an identical unitary matrix.",
+      "rationale": "This is a strong contribution. It identifies a clear technical mechanism (an optimization pass) and distinguishes its approach (relaxed equivalence based on state information) from standard, strict peephole optimizations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Quantum Basis-state Optimization (QBO): A compiler optimization method that leverages statically determined qubit states in the X-, Y-, or Z-basis as inputs to quantum gates to create opportunities for gate strength reduction and count minimization.",
+      "rationale": "This is a medium contribution. It defines a specific mechanism (basis-state-aware optimization) but is conceptually redundant with the core logic of RPO (which also uses state information for strength reduction).",
+      "quality": "medium",
+      "revised_idea": "Quantum Basis-state Optimization (QBO): A compiler optimization sub-mechanism that specifically targets gate strength reduction by propagating statically inferred qubit states in X, Y, and Z bases to simplify gate logic."
+    },
+    {
+      "idea": "Quantum Pure-state Optimization (QPO): A compiler optimization extension that reduces quantum gate counts by optimizing operations when specific input qubits are identified as being in known pure states.",
+      "rationale": "This is a weak contribution. It is functionally redundant with the previous two ideas, as pure states are a subset of the state information utilized in RPO and QBO.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__LiuBZ21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on quantum compiler optimization techniques (relaxed peephole optimization, basis-state optimization, and pure-state optimization) designed to adapt quantum programs to physical hardware constraints, primitive gate sets, and noise characteristics.",
+    "title": "Relaxed Peephole Optimization: A Novel Compiler Optimization for Quantum Circuits",
+    "conference": "CGO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ji Liu 0007",
+        "display_name": "Ji Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Luciano Bello",
+        "display_name": "Luciano Bello",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Huiyang Zhou",
+        "display_name": "Huiyang Zhou",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

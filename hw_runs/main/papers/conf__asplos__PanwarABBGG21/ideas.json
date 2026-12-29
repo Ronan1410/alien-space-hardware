@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper addresses the performance bottleneck of page-table walks in virtualized NUMA systems by proposing a kernel-level management mechanism to optimize memory locality, which directly interacts with the memory hierarchy and virtualization architecture.",
+  "ideas": [
+    "An explicit management framework for two-level page-tables (guest and extended page-tables) in virtualized environments that uses migration and replication of page-table structures to reduce the latency of address translation on NUMA servers.",
+    "A page-table handling strategy that mitigates NUMA-induced performance degradation by identifying and placing kernel data structures (specifically page-tables) in local memory nodes, regardless of whether the underlying NUMA topology is exposed to or hidden from the guest operating system."
+  ]
+}

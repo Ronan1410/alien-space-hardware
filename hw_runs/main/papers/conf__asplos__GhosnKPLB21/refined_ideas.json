@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Enclosures: A language-independent abstraction for library isolation that enables developers to define and enforce fine-grained access control policies over resources accessed by specific software libraries, including those with nested inter-library dependencies.",
+      "rationale": "This is a technical mechanism (a design abstraction), but it is underspecified. While it identifies the scope (fine-grained access control and nested dependencies) and the nature of the contribution (language-independent abstraction), it lacks the specific technical details or structural logic that explains how the abstraction achieves language independence.",
+      "quality": "medium",
+      "revised_idea": "A language-independent abstraction for library isolation that enables the definition and enforcement of fine-grained resource access control policies, including support for nested inter-library dependencies."
+    },
+    {
+      "idea": "LitterBox Framework: A runtime enforcement mechanism that mediates library resource access by bridging language-level abstractions with hardware-based isolation primitives, specifically leveraging Intel VT-x and Intel Memory Protection Keys (MPK) to provide robust security boundaries across language boundaries.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete runtime enforcement framework and identifies the specific technical approach (bridging language abstractions to hardware) along with the specific hardware primitives (Intel VT-x and Intel MPK) used to implement it.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GhosnKPLB21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a language-independent isolation framework (LitterBox) that leverages specific hardware-level mechanisms—Intel VT-x (extended page tables) and Intel Memory Protection Keys (MPK)—to enforce resource access policies at runtime for untrusted software libraries.",
+    "title": "Enclosure: language-based restriction of untrusted libraries",
+    "conference": "ASPLOS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Adrien Ghosn",
+        "display_name": "Adrien Ghosn",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marios Kogias",
+        "display_name": "Marios Kogias",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mathias Payer",
+        "display_name": "Mathias Payer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:James R. Larus",
+        "display_name": "James R. Larus",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Edouard Bugnion",
+        "display_name": "Edouard Bugnion",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

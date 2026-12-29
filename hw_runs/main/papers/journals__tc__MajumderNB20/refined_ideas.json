@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A partitioned real-time asymmetric architecture (PaRTAA) designed for mixed-criticality airborne systems that provides hardware-level isolation between tasks of varying criticality-levels.",
+      "rationale": "Contribution type: A. TECHNICAL MECHANISM. However, this is rated weak because it only names the architecture, target domain, and high-level goal (hardware-level isolation) without explaining what is asymmetric or how isolation and partitioning are achieved, and it overlaps at a high level with the partitioning mechanism described in the second idea without adding concrete technical detail.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained processing element partitioning mechanism that allows inter-dependent tasks to share a processing element for sequential execution while maintaining task isolation, and independent tasks to execute simultaneously across different processing elements.",
+      "rationale": "Contribution type: A. TECHNICAL MECHANISM. This describes an identifiable task-to-processing-element partitioning strategy for balancing sequential sharing of inter-dependent tasks against parallel execution of independent tasks. It is rated medium rather than strong because it is underspecified: it does not explain how task isolation is enforced when inter-dependent tasks share a processing element or what hardware support makes the partitioning fine-grained.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained processing element partitioning mechanism that allows inter-dependent tasks to share a processing element for sequential execution while maintaining task isolation, and independent tasks to execute simultaneously across different processing elements."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__MajumderNB20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware multiprocessor architecture (PaRTAA) featuring hardware-level partitioning, robust processing element isolation, and inter-core communication mechanisms tailored for mixed-criticality airborne systems.",
+    "title": "PaRTAA: A Real-Time Multiprocessor for Mixed-Criticality Airborne Systems",
+    "conference": "TC",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shibarchi Majumder",
+        "display_name": "Shibarchi Majumder",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jens Dalsgaard Nielsen",
+        "display_name": "Jens Dalsgaard Nielsen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Thomas Bak",
+        "display_name": "Thomas Bak",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}
