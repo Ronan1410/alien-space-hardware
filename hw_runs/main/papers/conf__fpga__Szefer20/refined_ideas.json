@@ -1,0 +1,49 @@
+{
+  "ratings": [
+    {
+      "idea": "Thermal-based covert communication channels that leverage the shared physical thermal properties of FPGA resources to enable data leakage between users over time.",
+      "rationale": "This is a technical mechanism for an attack. It identifies the physical medium (thermal properties) and the target (FPGA resources), but it is rated medium because it does not specify the modulation or sensing method used to establish the channel.",
+      "quality": "medium",
+      "revised_idea": "A thermal-based covert communication channel for FPGAs that leverages shared physical thermal properties of hardware resources to facilitate data leakage between users."
+    },
+    {
+      "idea": "Thermal mitigation strategies involving system-level temporal isolation and instance masking, alongside hardware-level thermal erasure via active cooling or thermal anomaly detection sensors.",
+      "rationale": "This is a collection of generic mitigation strategies. Temporal isolation and active cooling are standard industry practices, and 'instance masking' is underspecified. It reads more like a list of objectives than a novel technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Voltage-based side-channel attacks achieved by synthesizing custom circuits within the FPGA fabric to measure internal voltage fluctuations for information leakage across or within FPGAs.",
+      "rationale": "This is a technical mechanism. It specifies the implementation method (synthesizing custom circuits in the fabric) to achieve a goal (measuring voltage fluctuations). It is medium because the specific architecture of the sensing circuits is not described.",
+      "quality": "medium",
+      "revised_idea": "A voltage-based side-channel attack mechanism that employs custom-synthesized circuits within the FPGA fabric to measure internal voltage fluctuations for information leakage."
+    },
+    {
+      "idea": "Design-rule-based mitigation for voltage attacks, involving the application of specific synthesis-time checks by Cloud FPGA providers to prevent the deployment of malicious circuit patterns.",
+      "rationale": "This is a technical mechanism (a design-time check). It identifies the specific point of intervention (synthesis-time) and the actor (Cloud FPGA providers). It is medium because the 'malicious circuit patterns' are not explicitly defined.",
+      "quality": "medium",
+      "revised_idea": "A design-rule-based mitigation technique for FPGA voltage attacks that utilizes synthesis-time checks to detect and prevent the deployment of malicious circuit patterns."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__Szefer20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research investigates physical-layer side-channel vulnerabilities (thermal and voltage) specific to FPGA architectures and proposes hardware and system-level security mitigations.",
+    "title": "Thermal and Voltage Side and Covert Channels and Attacks in Cloud FPGAs",
+    "conference": "FPGA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jakub Szefer",
+        "display_name": "Jakub Szefer",
+        "position": 0
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

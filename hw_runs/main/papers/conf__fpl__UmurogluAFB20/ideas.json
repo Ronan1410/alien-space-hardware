@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research describes a method for mapping neural network computations directly to FPGA hardware using truth tables and introduces a hardware-aware cost model to optimize the network topology for physical FPGA constraints.",
+  "ideas": [
+    "Direct conversion of quantized neural networks into FPGA netlists by exploiting the functional equivalence between artificial neurons with quantized inputs/outputs and truth tables.",
+    "A fan-in driven hardware cost model used to guide the design of neural network topologies, ensuring the resulting truth-table-based circuit can be placed and routed on a single FPGA by accounting for the exponential growth of truth table size relative to neuron fan-in.",
+    "A co-design strategy that employs a combination of high sparsity and few-bit activation quantization specifically to limit neuron fan-in, thereby reducing the LUT (Look-Up Table) cost and logic depth of the resulting FPGA implementation."
+  ]
+}

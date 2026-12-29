@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Direct conversion of quantized neural networks into FPGA netlists by exploiting the functional equivalence between artificial neurons with quantized inputs/outputs and truth tables.",
+      "rationale": "This is a strong technical mechanism. It describes a specific method for hardware implementation (converting quantized neurons to truth tables) and identifies the underlying principle (functional equivalence), making it a standalone, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fan-in driven hardware cost model used to guide the design of neural network topologies, ensuring the resulting truth-table-based circuit can be placed and routed on a single FPGA by accounting for the exponential growth of truth table size relative to neuron fan-in.",
+      "rationale": "This is a strong analytical contribution. It provides a specific mathematical/analytical framework (a cost model based on fan-in) to predict hardware resource usage, which is a reusable tool for guiding architecture design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A co-design strategy that employs a combination of high sparsity and few-bit activation quantization specifically to limit neuron fan-in, thereby reducing the LUT (Look-Up Table) cost and logic depth of the resulting FPGA implementation.",
+      "rationale": "This is a medium technical mechanism. While it describes a valid optimization strategy, it is largely a heuristic application of existing techniques (sparsity and quantization) to address the problem identified in the cost model. It is more of a design guideline than a novel standalone mechanism.",
+      "quality": "medium",
+      "revised_idea": "A co-design strategy that constrains neuron fan-in through the combined use of high sparsity and few-bit activation quantization to minimize the LUT cost and logic depth of truth-table-based FPGA implementations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__UmurogluAFB20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a method for mapping neural network computations directly to FPGA hardware using truth tables and introduces a hardware-aware cost model to optimize the network topology for physical FPGA constraints.",
+    "title": "LogicNets: Co-Designed Neural Networks and Circuits for Extreme-Throughput Applications",
+    "conference": "FPL",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yaman Umuroglu",
+        "display_name": "Yaman Umuroglu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yash Akhauri",
+        "display_name": "Yash Akhauri",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nicholas J. Fraser",
+        "display_name": "Nicholas J. Fraser",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michaela Blott",
+        "display_name": "Michaela Blott",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
