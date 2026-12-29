@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A many-core architecture designed to scale shared-L1 clusters by providing all cores with a global view of a large, shared L1 scratchpad memory pool with low-latency access.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific architectural organization (global shared L1 scratchpad), but it is underspecified because it does not explain the underlying mechanism used to achieve the 'global view' or the 'low-latency access'.",
+      "quality": "medium",
+      "revised_idea": "A many-core architecture that utilizes a global shared L1 scratchpad memory pool to provide all cores with a unified memory view and scalable shared-L1 clusters."
+    },
+    {
+      "idea": "A physical-aware interconnection topology optimized for processor-to-L1-memory communication, designed to maintain low average latency and high throughput under heavy request loads in many-core configurations.",
+      "rationale": "This is a Technical Mechanism. The idea introduces a specific design approach (physical-aware topology), but it is underspecified as it does not describe the actual topology or how the 'physical awareness' is integrated into the design.",
+      "quality": "medium",
+      "revised_idea": "A physical-aware interconnection topology for processor-to-L1-memory communication designed to optimize latency and throughput for many-core configurations."
+    },
+    {
+      "idea": "A lightweight addressing scheme that maps a core's private data to a specific local memory bank, enabling single-cycle access and reducing energy consumption relative to remote bank accesses.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete method (mapping private data to local banks), but is rated medium because the specific 'lightweight' implementation of the addressing logic is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A lightweight addressing scheme that maps core-private data to local memory banks to achieve single-cycle access and reduce energy consumption."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__CavalcanteRPB21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on many-core processor architecture, specifically addressing shared L1 scratchpad memory organization, interconnect topology design, and hardware addressing schemes to optimize latency and energy efficiency.",
+    "title": "MemPool: A Shared-L1 Memory Many-Core Cluster with a Low-Latency Interconnect",
+    "conference": "DATE",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Matheus A. Cavalcante",
+        "display_name": "Matheus A. Cavalcante",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Samuel Riedel",
+        "display_name": "Samuel Riedel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio Pullini",
+        "display_name": "Antonio Pullini",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A bare-metal implementation of the XRCE-DDS standard on a Multi-Processor System on Chip (MPSoC) to eliminate host operating system dependencies and enable execution across multiple processing units in resource-constrained embedded systems.",
+      "rationale": "This is primarily a description of an implementation effort or a research objective. Moving a standard to bare-metal on an MPSoC is an engineering task rather than a novel technical mechanism or architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A distributed framework for XRCE-DDS that partitions the communication stack across hardware domains, hosting the XRCE-DDS Client on a hard real-time side and the XRCE-DDS Agent on a soft real-time side.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural partitioning strategy to handle mixed-criticality (hard vs. soft real-time) within a communication stack. It is rated medium because while the approach is clear, the specific mechanisms for inter-domain communication and synchronization are not detailed.",
+      "quality": "medium",
+      "revised_idea": "A distributed framework for XRCE-DDS that optimizes real-time determinism by partitioning the communication stack across hardware domains, isolating the XRCE-DDS Client in a hard real-time domain and the XRCE-DDS Agent in a soft real-time domain."
+    },
+    {
+      "idea": "A Scenario Aware Data Flow (SADF) model designed to capture and represent the dynamic behavior of a system by modeling different execution scenarios.",
+      "rationale": "This is an Analytical Contribution. It proposes a formal model (SADF) for system behavior. It is rated medium because the current description is too broad and does not explain the internal logic or structural properties of the model.",
+      "quality": "medium",
+      "revised_idea": "A Scenario Aware Data Flow (SADF) model that represents dynamic system behavior by defining a set of execution scenarios and the transitions between them within a data-flow representation."
+    },
+    {
+      "idea": "A throughput analysis methodology using a Markov model to calculate the long-term expected value of system throughput by capturing the probabilistic switching between different execution scenarios.",
+      "rationale": "This is a Strong Analytical Contribution. It identifies a specific mathematical tool (Markov model), a concrete metric (long-term expected throughput), and a clear mechanism (probabilistic switching between scenarios) to achieve the result.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__DehnaviGK0G21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves a bare-metal implementation of the XRCE-DDS standard on a Multi-Processor System on Chip (MPSoC), specifically addressing the partitioning of components between hard and soft real-time hardware domains.",
+    "title": "Modeling, implementation, and analysis of XRCE-DDS applications in distributed multi-processor real-time embedded systems",
+    "conference": "DATE",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Saeid Dehnavi",
+        "display_name": "Saeid Dehnavi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dip Goswami",
+        "display_name": "Dip Goswami",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Martijn Koedam",
+        "display_name": "Martijn Koedam",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andrew Nelson 0001",
+        "display_name": "Andrew Nelson",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kees Goossens",
+        "display_name": "Kees Goossens",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

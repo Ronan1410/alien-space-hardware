@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware performance modeling method that approximates the runtime latency of deep neural networks (DNNs) on target hardware to eliminate the need for repeated on-device measurements during the architecture search process.",
+      "rationale": "This is an analytical contribution (a performance model). While it describes a clear purpose and a general approach (approximation), it is rated medium because the specific technical nature of the modeling method (e.g., whether it is a lookup table, a regression model, or a cycle-approximate simulator) is not specified.",
+      "quality": "medium",
+      "revised_idea": "A hardware performance modeling method for approximating the runtime latency of deep neural networks (DNNs) on target hardware to reduce the need for on-device measurements during architecture search."
+    },
+    {
+      "idea": "A dynamic channel scaling technique used to maximize the accuracy of a neural network while adhering to a specified hardware latency constraint.",
+      "rationale": "This is a technical mechanism (an optimization technique). It is rated medium because while it identifies 'dynamic channel scaling' as the approach, it does not explain the mechanism used to perform this scaling (e.g., a specific algorithm or heuristic) to distinguish it from general channel pruning or scaling practices.",
+      "quality": "medium",
+      "revised_idea": "A dynamic channel scaling technique that optimizes neural network accuracy subject to a specified hardware latency constraint."
+    },
+    {
+      "idea": "A progressive search space shrinking mechanism that iteratively refines the architecture search space toward the characteristics of the target hardware to reduce search overhead and improve exploration efficiency.",
+      "rationale": "This is a technical mechanism (a search algorithm/strategy). It is rated medium because it defines the high-level mechanism ('progressive shrinking') and its objective, but it lacks the specific technical details of how the refinement is iteratively performed or how hardware characteristics are integrated into the shrinking process.",
+      "quality": "medium",
+      "revised_idea": "A progressive search space shrinking mechanism that iteratively refines the architecture search space based on target hardware characteristics to reduce search overhead and improve exploration efficiency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__LuoLHL21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on hardware-software co-design by developing a hardware-aware Neural Architecture Search (NAS) framework that optimizes DNNs based on target hardware latency constraints and employs hardware performance modeling.",
+    "title": "HSCoNAS: Hardware-Software Co-Design of Efficient DNNs via Neural Architecture Search",
+    "conference": "DATE",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiangzhong Luo 0002",
+        "display_name": "Xiangzhong Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Di Liu 0002",
+        "display_name": "Di Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuo Huai",
+        "display_name": "Shuo Huai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
