@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A software-based LL/SC (Load-Link/Store-Conditional) emulation mechanism that utilizes a dynamic binary translation system's page translation cache to dynamically switch between fast, unsynchronized memory accesses and slow, fully synchronized memory accesses.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific optimization technique. It identifies the specific component used (page translation cache) and the specific logic applied (dynamically switching between unsynchronized and synchronized access modes) to solve the LL/SC emulation problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-accelerated LL/SC emulation mechanism that leverages the host system's Hardware Transactional Memory (HTM) to correctly map guest synchronization primitives to host hardware during dynamic binary translation.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific hardware-software co-design approach. It identifies the specific hardware feature (host HTM) and the specific method of use (mapping guest synchronization primitives to host hardware) within a dynamic binary translation context.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__KristienSCSSFBT20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the emulation of hardware synchronization primitives (Load-Link/Store-Conditional) in Dynamic Binary Translation (DBT) systems, specifically leveraging host-side hardware features like Hardware Transactional Memory (HTM) and architectural components like the page translation cache to ensure semantic correctness.",
+    "title": "Fast and Correct Load-Link/Store-Conditional Instruction Handling in DBT Systems",
+    "conference": "TCAD",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Martin Kristien",
+        "display_name": "Martin Kristien",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tom Spink",
+        "display_name": "Tom Spink",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brian Campbell 0001",
+        "display_name": "Brian Campbell",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Susmit Sarkar",
+        "display_name": "Susmit Sarkar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ian Stark",
+        "display_name": "Ian Stark",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Björn Franke",
+        "display_name": "Björn Franke",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Igor Böhm",
+        "display_name": "Igor Böhm",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Nigel P. Topham",
+        "display_name": "Nigel P. Topham",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

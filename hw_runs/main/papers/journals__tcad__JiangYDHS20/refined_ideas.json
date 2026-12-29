@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A 'hot start' initialization mechanism for hardware and neural architecture co-search that utilizes a model zoo of pretrained models to bypass the need for searching from scratch, significantly reducing the required GPU search hours.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific technique ('hot start' via a model zoo) applied to a specific problem (hardware/neural architecture co-search) and explains the mechanism's function and benefit clearly enough to be reusable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A co-search framework that integrates and simultaneously optimizes three coupled search spaces: the hardware design space, the neural architecture search space, and a model compression space to reduce latency.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the search spaces being optimized, it does not explain the mechanism of how these spaces are coupled or how the simultaneous optimization is technically achieved (e.g., the optimization algorithm or joint objective function).",
+      "quality": "medium",
+      "revised_idea": "A co-search framework for latency reduction that performs joint optimization across three coupled search spaces: hardware design, neural architecture, and model compression."
+    },
+    {
+      "idea": "A hardware design methodology employing a chain of tools to generate hardware specifically capable of supporting model compression, managed by a global optimizer to handle the functional dependencies between the compression techniques and the hardware architecture.",
+      "rationale": "This is a technical mechanism (design methodology), but terms like 'chain of tools' and 'global optimizer' are generic. It describes the high-level structure of the solution but lacks the specific technical details of the optimizer's logic or the toolchain's composition to be rated strong.",
+      "quality": "medium",
+      "revised_idea": "A hardware design methodology utilizing a toolchain managed by a global optimizer to generate hardware architectures tailored for model compression, specifically accounting for the functional dependencies between compression techniques and hardware specifications."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__JiangYDHS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the co-design of hardware and neural architectures, specifically targeting FPGA implementation and the creation of hardware that supports model compression.",
+    "title": "Standing on the Shoulders of Giants: Hardware and Neural Architecture Co-Search With Hot Start",
+    "conference": "TCAD",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Weiwen Jiang",
+        "display_name": "Weiwen Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lei Yang 0018",
+        "display_name": "Lei Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sakyasingha Dasgupta",
+        "display_name": "Sakyasingha Dasgupta",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jingtong Hu",
+        "display_name": "Jingtong Hu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yiyu Shi 0001",
+        "display_name": "Yiyu Shi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
