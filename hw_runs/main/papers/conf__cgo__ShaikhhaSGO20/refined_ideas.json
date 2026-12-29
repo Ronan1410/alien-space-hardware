@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Integrated Multi-layer Compilation Framework: A DSL-based approach (IFAQ) that treats feature extraction and machine learning training as a unified program, allowing for end-to-end optimization through algebraic transformations, loop transformations, and schema specialization.",
+      "rationale": "This describes a cohesive technical mechanism (Category A: Technical Mechanism). It clearly defines the approach (unified program abstraction) and the specific techniques used for optimization. It is the most comprehensive idea in the list and serves as the umbrella for the other two, which are effectively subsets of this framework.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Targeted Data Layout Optimization: A compilation technique that optimizes the physical arrangement of data in memory to match the specific requirements of the generated low-level code and the underlying workload.",
+      "rationale": "This is a Category A (Technical Mechanism), but it is redundant with the broader Integrated Multi-layer Compilation Framework. In the context of a compiler framework, data layout optimization is typically a standard component of the described transformations. As a standalone contribution, it lacks sufficient detail on the specific method used to perform the optimization.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Workload-Specific Code Generation: A mechanism that compiles domain-specific language programs into specialized low-level C++ code, enabling the implementation to be tuned to the specific structure of the feature extraction queries and learning tasks.",
+      "rationale": "This is a Category A (Technical Mechanism), but it is redundant with the first idea. It describes the backend/code generation phase of the previously defined 'Integrated Multi-layer Compilation Framework'. It does not provide enough specific information on the 'tuning' mechanism to be a distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__ShaikhhaSGO20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper introduces a compiler-based framework that applies multi-layer optimizations, including loop transformations, data layout optimizations, and code generation, to bridge the gap between high-level machine learning model definitions and efficient low-level C++ execution.",
+    "title": "Multi-layer optimizations for end-to-end data analytics",
+    "conference": "CGO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Amir Shaikhha",
+        "display_name": "Amir Shaikhha",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maximilian Schleich",
+        "display_name": "Maximilian Schleich",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexandru Ghita",
+        "display_name": "Alexandru Ghita",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Olteanu",
+        "display_name": "Dan Olteanu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

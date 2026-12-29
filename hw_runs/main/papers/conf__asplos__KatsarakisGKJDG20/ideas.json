@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on a replication protocol specifically designed for RDMA-enabled reliable datastores, explicitly linking distributed system software design to the performance and synchronization capabilities of RDMA network hardware.",
+  "ideas": [
+    "A broadcast-based replication protocol that enables local reads and fully-concurrent writes by integrating logical timestamps with cache-coherence-inspired invalidation mechanisms.",
+    "A distributed write synchronization mechanism that resolves write conflicts locally at each replica to ensure write operations never abort and avoids the need for a centralized ordering point.",
+    "A fault-tolerance mechanism for in-memory datastores utilizing replayable writes in conjunction with RDMA-enabled network communication to maintain linearizability in distributed systems."
+  ]
+}

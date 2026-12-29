@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "Lifetime-based heap organization: A memory management approach that categorizes heap allocations into lifetime classes rather than traditional size classes, organizing memory at a block granularity to improve spatial locality for objects with similar lifespans.",
+      "rationale": "Type A. This is a concrete technical mechanism describing a specific alternative to traditional size-based heap management using lifetime classes and block-level granularity.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Neural language model for memory management: A machine learning-based predictive system that uses symbolized calling contexts to estimate the lifetime of memory allocations, enabling the memory manager to group objects with similar predicted lifetimes into the same huge page segments.",
+      "rationale": "Type A. This describes a specific predictive mechanism (neural language model using symbolized calling contexts) that serves as a functional component of the proposed system.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Context-sensitive memory allocation optimization: A methodology for generalizing allocation site behavior by extrapolating lifetime predictions from observed calling contexts to unobserved ones, allowing the memory manager to maintain performance across different binary versions and execution runs.",
+      "rationale": "Type A. This describes a distinct technical methodology (extrapolation of predictions from observed to unobserved contexts) to ensure the robustness of the predictive mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Huge page fragmentation mitigation for static-move memory managers: A mechanism to reduce fragmentation in systems where objects cannot be moved, achieved by dynamically adjusting memory layout at a block-granularity based on machine-learned lifetime predictions to better accommodate 2MB huge pages.",
+      "rationale": "Weak. This idea is redundant; it describes the application and desired outcome (fragmentation mitigation in static-move systems) using the same technical mechanism (adjusting layout via lifetime predictions) already detailed in the previous ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__MaasAIJMR20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses heap fragmentation issues specifically related to the use of hardware-level huge pages (2MB pages) in high-performance C++ server environments, proposing an OS/memory management mechanism to improve memory utilization at the architectural interface.",
+    "title": "Learning-based Memory Allocation for C++ Server Workloads",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Martin Maas 0001",
+        "display_name": "Martin Maas",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David G. Andersen",
+        "display_name": "David G. Andersen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael Isard",
+        "display_name": "Michael Isard",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mohammad Mahdi Javanmard",
+        "display_name": "Mohammad Mahdi Javanmard",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kathryn S. McKinley",
+        "display_name": "Kathryn S. McKinley",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Colin Raffel",
+        "display_name": "Colin Raffel",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

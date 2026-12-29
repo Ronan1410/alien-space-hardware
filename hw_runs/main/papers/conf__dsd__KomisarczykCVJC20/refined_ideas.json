@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A polyhedral compiler front-end (PET-to-MLIR) that leverages the PET and ISL libraries to extract quasi-affine sets and relations from C source code for representation within the MLIR framework.",
+      "rationale": "This describes a concrete technical mechanism (a compiler transformation pipeline). It identifies specific libraries (PET, ISL) and the target representation (MLIR affine dialect), making it a well-defined, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A declarative optimization mechanism (Loop Tactics) that detects computational motifs in C code to facilitate the elevation of general-purpose source into the MLIR affine dialect, enabling domain-specific optimizations.",
+      "rationale": "This describes a specific technical mechanism (a motif-detection and code-elevation framework). While it shares a target (MLIR) with the first idea, it represents a distinct step in the compilation flow—moving from pattern detection to code dialect promotion—rather than just the front-end extraction mechanism. It is sufficiently specific to stand as an independent technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__KomisarczykCVJC20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a compiler front-end that translates C code into the MLIR affine dialect, which is a critical infrastructure component for enabling domain-specific hardware optimizations and mapping high-level code to underlying hardware accelerator architectures.",
+    "title": "PET-to-MLIR: A polyhedral front-end for MLIR",
+    "conference": "DSD",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Konrad Komisarczyk",
+        "display_name": "Konrad Komisarczyk",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lorenzo Chelini",
+        "display_name": "Lorenzo Chelini",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kanishkan Vadivel",
+        "display_name": "Kanishkan Vadivel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Roel Jordans",
+        "display_name": "Roel Jordans",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Henk Corporaal",
+        "display_name": "Henk Corporaal",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

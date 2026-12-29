@@ -1,0 +1,46 @@
+{
+  "ratings": [
+    {
+      "idea": "An incremental checkpointing mechanism for transiently-powered systems that uses MPU-based hardware interrupts to detect and track modified (dirty) volatile RAM blocks. By initializing volatile RAM as read-only and progressively unlocking memory regions upon protection violations, the system identifies memory updates in real-time, allowing for selective copying of modified data to non-volatile RAM prior to power failure.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a clear, actionable architectural method for checkpointing using hardware-based memory protection units (MPU) to perform change-tracking. The approach is specific, novel in its use of page-fault/protection-violation mechanisms for checkpointing, and provides enough detail to be implemented as a reusable architectural feature.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__BerthouMRS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific mechanism for managing memory persistence in transiently-powered embedded systems by repurposing existing Memory Protection Unit (MPU) hardware for incremental checkpointing.",
+    "title": "MPU-based incremental checkpointing for transiently-powered systems",
+    "conference": "DSD",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gautier Berthou 0001",
+        "display_name": "Gautier Berthou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kevin Marquet",
+        "display_name": "Kevin Marquet",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tanguy Risset",
+        "display_name": "Tanguy Risset",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guillaume Salagnac",
+        "display_name": "Guillaume Salagnac",
+        "position": 3
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

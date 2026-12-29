@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A software-hardware co-optimization framework for memristor crossbars that integrates structured weight pruning and weight quantization using an ADMM (Alternating Direction Method of Multipliers) optimization algorithm to improve compression and hardware implementation efficiency.",
+      "rationale": "Contribution type: Technical Mechanism. The idea identifies a concrete optimization approach (joint structured weight pruning and quantization via ADMM targeted at memristor crossbars), distinguishing it from a generic goal. However, it is rated medium because the specific hardware-aware constraints, ADMM formulation, and crossbar mapping mechanisms needed to understand how software-hardware co-optimization is achieved without the paper are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A software-hardware co-optimization framework for memristor crossbars that integrates structured weight pruning and weight quantization using an ADMM (Alternating Direction Method of Multipliers) optimization algorithm to improve compression and hardware implementation efficiency."
+    },
+    {
+      "idea": "Network Purification and Unused Path Removal algorithms designed to post-process structured pruned DNN models by identifying and removing redundant data paths and non-optimal weight solutions inherent in the ADMM process, thereby optimizing resource utilization on memristor crossbar hardware.",
+      "rationale": "Contribution type: Technical Mechanism. This describes a distinct post-processing stage separate from the ADMM training/compression framework itself, targeting residual suboptimal weights and redundant paths to save memristor crossbar resources. It is rated medium rather than strong because it names the algorithms and their objective without explaining the actual criteria or algorithmic steps used to detect and remove those paths and weights.",
+      "quality": "medium",
+      "revised_idea": "Network Purification and Unused Path Removal algorithms designed to post-process structured pruned DNN models by identifying and removing redundant data paths and non-optimal weight solutions inherent in the ADMM process, thereby optimizing resource utilization on memristor crossbar hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__MaYLDYLWCW20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on a memristor crossbar framework for DNN implementation, explicitly addressing hardware constraints and software-hardware co-optimization for physical acceleration.",
+    "title": "Tiny but Accurate: A Pruned, Quantized and Optimized Memristor Crossbar Framework for Ultra Efficient DNN Implementation",
+    "conference": "ASPDAC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaolong Ma",
+        "display_name": "Xiaolong Ma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Geng Yuan",
+        "display_name": "Geng Yuan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sheng Lin 0001",
+        "display_name": "Sheng Lin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Fuxun Yu",
+        "display_name": "Fuxun Yu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tao Liu 0023",
+        "display_name": "Tao Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wujie Wen",
+        "display_name": "Wujie Wen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xiang Chen 0010",
+        "display_name": "Xiang Chen",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

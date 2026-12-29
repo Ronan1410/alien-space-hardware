@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A theoretical explanation for low-precision resilience in deep neural networks, showing that the loss of relative numerical accuracy accumulated during convolutional operations is recovered by the activation layers due to their well-conditioned properties.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It proposes a specific, testable hypothesis regarding the mathematical behavior of neural network layers. It provides a clear, causal mechanism for numerical resilience rather than just reporting an empirical observation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A semi-automatic precision and error analysis framework for neural network inference that translates models into C++ code and uses Interval and Affine arithmetics to compute rigorous absolute and relative error bounds across network layers.",
+      "rationale": "This is a TECHNICAL MECHANISM/METHODOLOGY. It describes a concrete, reusable tool for formal analysis. It satisfies the criteria by specifying the input (model), the transformation (C++ code generation), and the specific formal verification techniques (Interval and Affine arithmetic) used to derive the result.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__LauterV20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper provides a numerical precision and error analysis methodology to determine the minimum floating-point precision required for neural network inference, which directly informs wordlength optimization and custom floating-point arithmetic hardware design.",
+    "title": "A Framework for Semi-Automatic Precision and Accuracy Analysis for Fast and Rigorous Deep Learning",
+    "conference": "ARITH",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Christoph Quirin Lauter",
+        "display_name": "Christoph Quirin Lauter",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anastasia Volkova 0001",
+        "display_name": "Anastasia Volkova",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

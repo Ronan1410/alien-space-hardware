@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes an architectural shift in distributed systems by disaggregating compute and storage and implementing rack-level resource pooling, which optimizes the utilization of physical hardware resources like storage bandwidth and capacity.",
+  "ideas": [
+    "Disaggregation of compute and storage for LSM-based databases via a distributed filesystem, decoupling storage engines from processing resources to enable storage pooling and task offloading.",
+    "Rack-level storage pooling that allows storage engines to utilize the aggregate capacity and bandwidth of all storage devices within a rack, enabling load balancing without the need for data resharding.",
+    "Remote compaction offloading, a mechanism that transfers Log-Structured Merge (LSM) compaction tasks to remote nodes to reduce the performance interference caused by background tasks on primary storage engines."
+  ]
+}

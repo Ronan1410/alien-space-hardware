@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A broadcast-based replication protocol that enables local reads and fully-concurrent writes by integrating logical timestamps with cache-coherence-inspired invalidation mechanisms.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies a specific architectural approach (broadcast-based protocol) and the core enabling techniques (logical timestamps and cache-coherence invalidation) to achieve defined concurrency goals. It is specific, non-redundant, and describes a concrete design method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A distributed write synchronization mechanism that resolves write conflicts locally at each replica to ensure write operations never abort and avoids the need for a centralized ordering point.",
+      "rationale": "This is a Technical Mechanism (Category A). It outlines a specific synchronization strategy (local conflict resolution) to achieve a performance goal (no aborts/no centralized ordering). It is distinct from the first idea because it focuses on the conflict resolution policy rather than the broadcast/invalidation infrastructure.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault-tolerance mechanism for in-memory datastores utilizing replayable writes in conjunction with RDMA-enabled network communication to maintain linearizability in distributed systems.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a specific combination of techniques (replayable writes and RDMA) to address a problem (fault tolerance/linearizability). It is clear, reusable, and constitutes a standalone mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__KatsarakisGKJDG20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on a replication protocol specifically designed for RDMA-enabled reliable datastores, explicitly linking distributed system software design to the performance and synchronization capabilities of RDMA network hardware.",
+    "title": "Hermes: A Fast, Fault-Tolerant and Linearizable Replication Protocol",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Antonios Katsarakis",
+        "display_name": "Antonios Katsarakis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vasilis Gavrielatos",
+        "display_name": "Vasilis Gavrielatos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:M. R. Siavash Katebzadeh",
+        "display_name": "M. R. Siavash Katebzadeh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arpit Joshi",
+        "display_name": "Arpit Joshi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Aleksandar Dragojevic",
+        "display_name": "Aleksandar Dragojevic",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Boris Grot",
+        "display_name": "Boris Grot",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Vijay Nagarajan",
+        "display_name": "Vijay Nagarajan",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

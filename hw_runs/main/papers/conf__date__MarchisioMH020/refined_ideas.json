@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A systematic resilience analysis methodology for Capsule Networks (CapsNets) that models approximation errors in computational components to evaluate their impact on classification accuracy.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It describes a reusable methodological approach for modeling hardware-level approximation errors within a specific neural network architecture, which is a foundational requirement for error-resilience research.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A simulation framework integrated into TensorFlow that injects approximation noise into specific computational operations (convolutions, activation functions, and dynamic routing) to identify error-tolerant stages of CapsNet inference.",
+      "rationale": "This is an EXPERIMENTAL PROCEDURE. While it supports the research, it is primarily a tool/harness for evaluation rather than a novel architectural mechanism or mathematical model. It is also redundant with the analysis methodology described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-oriented design heuristic that uses differential resilience analysis to selectively map approximate components to specific operations, such as dynamic routing (softmax and coefficient updates), where the network exhibits higher error tolerance.",
+      "rationale": "This is a TECHNICAL MECHANISM. It provides a concrete design strategy (selective mapping based on differential resilience) for hardware optimization. It is highly specific, actionable, and represents a clear design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__MarchisioMH020",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a methodology for resilience analysis in Capsule Networks to guide the design of hardware accelerators using approximate components.",
+    "title": "ReD-CaNe: A Systematic Methodology for Resilience Analysis and Design of Capsule Networks under Approximations",
+    "conference": "DATE",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alberto Marchisio",
+        "display_name": "Alberto Marchisio",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vojtech Mrazek",
+        "display_name": "Vojtech Mrazek",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Muhammad Abdullah Hanif",
+        "display_name": "Muhammad Abdullah Hanif",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Muhammad Shafique 0001",
+        "display_name": "Muhammad Shafique",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

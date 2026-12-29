@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Asynchronous thread-scheduling attack on machine learning training: A method to influence the convergence and output of asynchronous deep neural network training by deliberately manipulating the scheduling order of concurrent training threads.",
+      "rationale": "This describes a technical mechanism (a scheduling manipulation attack). It is specific enough to identify the methodology—leveraging the non-deterministic scheduling nature of asynchronous training to induce bias—and is distinct from the TEE-specific exploit in the second idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bypassing hardware-based TEE integrity protections: A technique that exploits the vulnerability of trusted execution environments (like Intel SGX) to non-deterministic scheduling behaviors, demonstrating that thread-level scheduling remains outside the security domain of enclave-based protections.",
+      "rationale": "This identifies a specific security-relevant mechanism (a side-channel or integrity exploit via scheduling). While it shares a root cause with the first idea (scheduling manipulation), it is a distinct technical mechanism targeting a specific security domain (TEE/enclave architecture).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__VicarteSPF20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates the intersection of software-level thread scheduling and hardware-level security guarantees (Intel SGX), demonstrating that scheduling-based side-channel or manipulation attacks can bypass architectural isolation boundaries.",
+    "title": "Game of Threads: Enabling Asynchronous Poisoning Attacks",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jose Rodrigo Sanchez Vicarte",
+        "display_name": "Jose Rodrigo Sanchez Vicarte",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Benjamin Schreiber 0001",
+        "display_name": "Benjamin Schreiber",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Riccardo Paccagnella",
+        "display_name": "Riccardo Paccagnella",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Christopher W. Fletcher",
+        "display_name": "Christopher W. Fletcher",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

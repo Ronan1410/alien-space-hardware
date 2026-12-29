@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A convolutional processing architecture that reformats computations into 3x3 batches to be processed by a hierarchical tree of Hamming Weight Compressors.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific, actionable architectural strategy for mapping convolution operations to a compressor-based hardware structure. It is distinct from the accumulation methods in the other points.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A deferred-carry accumulation mechanism that splits intermediate multi-channel convolution results into an approximate partial sum and a residual value. The residual is integrated into the compressor hierarchy of the subsequent channel processing cycle using available hardware capacity, rather than being added immediately through a carry-propagating adder.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It defines a clear hardware optimization technique to handle carry-propagation latency. It is specific, reusable, and provides enough detail to be implemented as a circuit-level contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An error-compensation strategy for approximate hardware accumulation where residual bits accumulated across multiple computation rounds are only added to the final sum at the last stage of the pipeline to ensure a mathematically accurate result while minimizing intermediate timing constraints.",
+      "rationale": "This idea is WEAK due to redundancy. It describes the same logical function as the 'deferred-carry' mechanism in the second idea. While it frames the objective (error compensation), it relies on the architecture already defined in the second idea to function and does not introduce a distinct technical method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__MirzaeianHS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a specialized hardware accelerator (neural processing engine) using circuit-level components like Hamming Weight Compressors to optimize convolution operations and reduce critical path delays.",
+    "title": "NESTA: Hamming Weight Compression-Based Neural Proc. EngineAli Mirzaeian",
+    "conference": "ASPDAC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ali Mirzaeian",
+        "display_name": "Ali Mirzaeian",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Houman Homayoun",
+        "display_name": "Houman Homayoun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Avesta Sasan",
+        "display_name": "Avesta Sasan",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

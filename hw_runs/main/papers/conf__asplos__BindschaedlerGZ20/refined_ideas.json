@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Disaggregation of compute and storage for LSM-based databases via a distributed filesystem, decoupling storage engines from processing resources to enable storage pooling and task offloading.",
+      "rationale": "Category: A (Technical Mechanism). This describes a high-level system architectural pattern. While the goal is clear, the specific mechanism for achieving this decoupling—and how it maintains the consistency and performance requirements of an LSM-tree—is missing, making it a design objective rather than a concrete, reusable technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A disaggregated system architecture for LSM-based databases that decouples the storage engine from processing resources using a distributed filesystem, providing an interface for storage pooling and remote task offloading."
+    },
+    {
+      "idea": "Rack-level storage pooling that allows storage engines to utilize the aggregate capacity and bandwidth of all storage devices within a rack, enabling load balancing without the need for data resharding.",
+      "rationale": "Category: A (Technical Mechanism). This describes an architectural strategy. Similar to the first idea, it lacks the technical details of the communication protocol, data mapping, or cache coherency mechanisms required to realize this pooling, rendering it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A rack-level storage pooling mechanism that aggregates capacity and bandwidth of distributed storage devices for LSM engines, utilizing a shared storage abstraction to enable load balancing without data resharding."
+    },
+    {
+      "idea": "Remote compaction offloading, a mechanism that transfers Log-Structured Merge (LSM) compaction tasks to remote nodes to reduce the performance interference caused by background tasks on primary storage engines.",
+      "rationale": "Category: A (Technical Mechanism). This is the strongest idea as it identifies a specific functional offloading mechanism within a defined domain (LSM-based storage). It clearly defines the action (offloading compaction) and the technical motivation (reducing background task interference), which is a reusable architectural design principle.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__BindschaedlerGZ20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an architectural shift in distributed systems by disaggregating compute and storage and implementing rack-level resource pooling, which optimizes the utilization of physical hardware resources like storage bandwidth and capacity.",
+    "title": "Hailstorm: Disaggregated Compute and Storage for Distributed LSM-based Databases",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Laurent Bindschaedler",
+        "display_name": "Laurent Bindschaedler",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ashvin Goel",
+        "display_name": "Ashvin Goel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Willy Zwaenepoel",
+        "display_name": "Willy Zwaenepoel",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

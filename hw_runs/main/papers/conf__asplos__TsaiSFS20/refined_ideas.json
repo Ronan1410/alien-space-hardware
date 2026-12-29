@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Pack+Probe: A side-channel attack technique that exploits cache compression by measuring the compressibility of victim cache lines to reveal information about their contents.",
+      "rationale": "This describes a concrete technical mechanism for a cache side-channel attack. It identifies a clear exploit vector (compressibility measurement) and a target (compressed cache lines), meeting the criteria for a technical mechanism (Type A).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Safecracker: A data-leaking mechanism that extracts secret information by strategically modifying the values of data adjacent to target lines, thereby triggering observable changes in compression states.",
+      "rationale": "This describes a technique that overlaps with the core mechanism of 'Pack+Probe'. Both describe exploiting observable changes in cache compression states to leak data. Since 'Pack+Probe' captures the broader mechanism of measuring compressibility for leakage, 'Safecracker' is redundant and thus categorized as weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__TsaiSFS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a security analysis and vulnerability assessment of cache compression, which is a specific memory architecture technique used in modern processor design.",
+    "title": "Safecracker: Leaking Secrets through Compressed Caches",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Po-An Tsai",
+        "display_name": "Po-An Tsai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Andrés Sánchez",
+        "display_name": "Andrés Sánchez",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christopher W. Fletcher",
+        "display_name": "Christopher W. Fletcher",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Daniel Sánchez 0003",
+        "display_name": "Daniel Sánchez",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

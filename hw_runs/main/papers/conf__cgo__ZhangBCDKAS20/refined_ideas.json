@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Priority-based domain-specific language extension: A mechanism for GraphIt that enables the specification of dynamic vertex processing orders while abstracting low-level parallel execution and synchronization details from the programmer.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific programming abstraction for a DSL that directly addresses the challenge of managing dynamic execution orders, which is a reusable technical contribution in the context of compiler design for graph algorithms.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Compiler-integrated automated code generation: A set of new program analyses and transformation passes that ingest ordered graph algorithm specifications to produce optimized parallel implementations tailored to specific execution constraints.",
+      "rationale": "Category A (Technical Mechanism). This describes the backend compiler infrastructure required to realize the DSL abstractions. It is distinct from the DSL itself, as it focuses on the transformation passes and analytical mapping to hardware constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bucket fusion optimization: A performance technique that fuses multiple rounds of ordered graph algorithm execution to reduce synchronization overhead and data movement costs, specifically addressing performance bottlenecks in road network processing.",
+      "rationale": "Category A (Technical Mechanism). This is a concrete optimization strategy (loop/kernel fusion) applied to a specific class of algorithms. It provides a reusable approach to reducing synchronization costs in parallel graph processing.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__ZhangBCDKAS20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-driven code generation, program analysis, and synchronization optimizations for parallel graph algorithms, directly addressing the mapping of high-level algorithmic requirements to high-performance parallel execution on hardware architectures.",
+    "title": "Optimizing ordered graph algorithms with GraphIt",
+    "conference": "CGO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yunming Zhang",
+        "display_name": "Yunming Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ajay Brahmakshatriya",
+        "display_name": "Ajay Brahmakshatriya",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinyi Chen",
+        "display_name": "Xinyi Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Laxman Dhulipala",
+        "display_name": "Laxman Dhulipala",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shoaib Kamil 0001",
+        "display_name": "Shoaib Kamil",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Saman P. Amarasinghe",
+        "display_name": "Saman P. Amarasinghe",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Julian Shun",
+        "display_name": "Julian Shun",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

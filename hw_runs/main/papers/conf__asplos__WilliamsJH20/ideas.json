@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a memory management technique for intermittent computing systems that leverages the physical properties of SRAM data remanence to mitigate the limitations of Flash memory writes.",
+  "ideas": [
+    "Exploitation of SRAM data remanence as a quasi-non-volatile memory (NVM) buffer to maintain program state across intermittent power-off periods that are shorter than the device's physical decay time (e.g., 10s of minutes).",
+    "A library-level, in-situ checkpointing mechanism that uses SRAM to store state by default, while dynamically falling back to conventional NVM (Flash) checkpoints only when power-off durations exceed the remanence threshold of the SRAM.",
+    "A hybrid memory management strategy for energy-harvesting systems that identifies the runtime window where SRAM data remanence is sufficient, thereby avoiding the energy and latency overheads associated with frequent Flash write cycles."
+  ]
+}

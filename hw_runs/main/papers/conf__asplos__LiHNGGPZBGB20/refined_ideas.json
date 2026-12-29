@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "Heterogeneous storage offloading framework: An architecture that utilizes ARM-based co-processors to perform complex cloud storage service tasks, reducing the compute overhead (storage tax) on x86 host processors.",
+      "rationale": "This describes a technical mechanism (A). It identifies a specific architectural approach (offloading to ARM co-processors) to solve a concrete problem (storage tax). It is sufficiently specific and serves as the foundational architecture for the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Uniform memory addressing for heterogeneous SoC environments: A mechanism that establishes a unified address space across disparate x86 and ARM instruction set architectures to facilitate seamless communication and offloading.",
+      "rationale": "This is a technical mechanism (A). It is a distinct, enabling sub-component of the broader offloading framework. It is specific enough to be understood as an architectural contribution (unified address space) separate from the general offloading strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Virtual NVMe device exposure mechanism: A software-defined method that presents virtual NVMe storage to unmodified guest virtual machines, enabling the use of ARM-based co-processors for storage acceleration while maintaining backward compatibility with existing guest OS drivers.",
+      "rationale": "This is a technical mechanism (A). It describes a specific software-defined interface (virtual NVMe exposure) to facilitate the offloading mechanism. It is distinct from the memory addressing scheme and the general offloading framework.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LiHNGGPZBGB20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on an OS/software-level storage stack architecture that utilizes ARM-based co-processors to offload storage services from x86 host cores, directly addressing the architectural challenge of hardware-software integration for NVMe storage.",
+    "title": "LeapIO: Efficient and Portable Virtual NVMe Storage on ARM SoCs",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Huaicheng Li",
+        "display_name": "Huaicheng Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mingzhe Hao",
+        "display_name": "Mingzhe Hao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Stanko Novakovic",
+        "display_name": "Stanko Novakovic",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Vaibhav Gogte",
+        "display_name": "Vaibhav Gogte",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sriram Govindan",
+        "display_name": "Sriram Govindan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Dan R. K. Ports",
+        "display_name": "Dan R. K. Ports",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Irene Zhang",
+        "display_name": "Irene Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ricardo Bianchini",
+        "display_name": "Ricardo Bianchini",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Haryadi S. Gunawi",
+        "display_name": "Haryadi S. Gunawi",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Anirudh Badam",
+        "display_name": "Anirudh Badam",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

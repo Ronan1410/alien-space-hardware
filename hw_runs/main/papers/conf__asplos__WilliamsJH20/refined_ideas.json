@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Exploitation of SRAM data remanence as a quasi-non-volatile memory (NVM) buffer to maintain program state across intermittent power-off periods that are shorter than the device's physical decay time (e.g., 10s of minutes).",
+      "rationale": "This idea represents a TECHNICAL MECHANISM (Category A). It identifies the core method—using volatile SRAM remanence as a quasi-NVM storage—and defines the boundary condition (decay time). It is specific enough to serve as a reusable architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A library-level, in-situ checkpointing mechanism that uses SRAM to store state by default, while dynamically falling back to conventional NVM (Flash) checkpoints only when power-off durations exceed the remanence threshold of the SRAM.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a system-level policy for state persistence. While it builds upon the concept in the first idea, the introduction of a dynamic fallback mechanism based on a threshold makes this a distinct and significant architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid memory management strategy for energy-harvesting systems that identifies the runtime window where SRAM data remanence is sufficient, thereby avoiding the energy and latency overheads associated with frequent Flash write cycles.",
+      "rationale": "This is redundant with the previous two ideas. The first idea establishes the physical basis, and the second defines the implementation mechanism (the checkpointing policy). This third idea describes the same hybrid strategy as a management objective, making it a weaker, overlapping restatement of the combined contributions of ideas 1 and 2.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__WilliamsJH20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a memory management technique for intermittent computing systems that leverages the physical properties of SRAM data remanence to mitigate the limitations of Flash memory writes.",
+    "title": "Forget Failure: Exploiting SRAM Data Remanence for Low-overhead Intermittent Computation",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Harrison Williams",
+        "display_name": "Harrison Williams",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xun Jian 0002",
+        "display_name": "Xun Jian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Matthew Hicks",
+        "display_name": "Matthew Hicks",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

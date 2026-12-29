@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A formal fault modeling framework for Single Event Upset (SEU) induced parameter perturbation (SIPP) in deep neural network hardware, used to define sensitivity metrics for evaluating network robustness.",
+      "rationale": "Category: B (Analytical Contribution). This is a strong contribution as it proposes a specific, reusable formal framework for modeling fault propagation in hardware, which goes beyond mere experimentation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-aware sensitivity analysis methodology that characterizes the robustness of deep neural networks by evaluating the impact of bit-flips across different floating-point bit significance levels, layer depth, and network architecture.",
+      "rationale": "Category: D (Experimental Procedure). This describes an evaluation method rather than a novel analytical framework or mechanism. It overlaps significantly with the fault modeling framework provided in the first idea, making it redundant and primarily procedural.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware protection mechanism for DNN parameters stored in SRAM that mitigates accuracy degradation from bit-level perturbations with a defined area overhead (0.24-bit SRAM overhead per parameter).",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific hardware protection mechanism. While the specific mechanism (e.g., error correction codes, redundancy, or hardening) is not detailed, it identifies a concrete hardware solution for a defined problem.",
+      "quality": "medium",
+      "revised_idea": "A hardware protection mechanism for DNN parameters stored in SRAM that mitigates accuracy degradation from bit-level perturbations with a quantifiable area overhead of 0.24-bit per parameter."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__YanSLHZZ20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses hardware-level fault tolerance in deep neural networks, specifically focusing on Single Event Upset (SEU) impacts on SRAM-based parameter storage and proposing hardware-level protection mechanisms.",
+    "title": "When Single Event Upset Meets Deep Neural Networks: Observations, Explorations, and Remedies",
+    "conference": "ASPDAC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zheyu Yan",
+        "display_name": "Zheyu Yan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yiyu Shi 0001",
+        "display_name": "Yiyu Shi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wang Liao 0001",
+        "display_name": "Wang Liao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Masanori Hashimoto",
+        "display_name": "Masanori Hashimoto",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xichuan Zhou",
+        "display_name": "Xichuan Zhou",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Cheng Zhuo",
+        "display_name": "Cheng Zhuo",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An input-dependent attention-based pruning mechanism that identifies and removes channel and column feature map redundancies dynamically during the testing phase, based on the specific activation patterns of external inputs.",
+      "rationale": "This represents a TECHNICAL MECHANISM (Category A). It describes a specific, identifiable method for hardware-aware model optimization that can be implemented or adapted independently of the specific experiment.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A training-phase optimization technique utilizing targeted dropout that works in conjunction with dynamic testing-phase pruning to minimize feature map redundancy and preserve model accuracy under high compression ratios.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A) that works in tandem with the first idea. While the first idea focuses on the inference-time execution, this specifies the necessary co-design training step to enable that mechanism. It is distinct enough to be considered a separate contribution (a training methodology), though it relies on the first mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__YuLWW020",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on algorithmic optimizations (pruning and dropout) specifically aimed at reducing computational load (FLOPs) and enhancing runtime efficiency for neural networks, which directly impacts the performance requirements of hardware accelerators.",
+    "title": "AntiDote: Attention-based Dynamic Optimization for Neural Network Runtime Efficiency",
+    "conference": "DATE",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Fuxun Yu",
+        "display_name": "Fuxun Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chenchen Liu",
+        "display_name": "Chenchen Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Di Wang 0003",
+        "display_name": "Di Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiang Chen 0010",
+        "display_name": "Xiang Chen",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

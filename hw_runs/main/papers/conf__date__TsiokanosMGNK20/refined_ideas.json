@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A stochastic search-based framework (DEFCON) that generates failure-prone instruction sequences (ISQs) by considering pipeline depth, data-dependent path sensitization, and instruction execution history to identify timing vulnerabilities in digital circuits.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific, actionable, and reusable methodology for identifying hardware vulnerabilities through a stochastic generation process constrained by micro-architectural parameters. It is sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated methodology integrating genetic algorithms with post-layout dynamic timing analysis to identify micro-architecture aware instruction sequences that maximize output quality loss due to voltage-induced timing failures.",
+      "rationale": "This is highly redundant with the first idea. It describes essentially the same mechanism (generating ISQs to find timing failures) but uses a 'genetic algorithm' instead of a 'stochastic search.' As the first idea establishes a broader, more robust framework, this is categorized as weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A failure prediction and mitigation strategy that uses generated instruction sequences to guide clock stretching mechanisms, allowing for energy conservation by adaptively managing frequency in response to identified hardware vulnerability.",
+      "rationale": "This is a technical mechanism (Type A). It describes an application of the previously identified vulnerabilities (via the generated ISQs) to a dynamic frequency management (clock stretching) loop. It represents a distinct control-loop contribution that uses the failure-generation method as an input.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__TsiokanosMGNK20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on digital circuit reliability, specifically mitigating timing failures in pipelined cores through architectural analysis, failure-prone instruction sequence generation, and voltage/frequency scaling techniques.",
+    "title": "DEFCON: Generating and Detecting Failure-prone Instruction Sequences via Stochastic Search",
+    "conference": "DATE",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ioannis Tsiokanos",
+        "display_name": "Ioannis Tsiokanos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lev Mukhanov",
+        "display_name": "Lev Mukhanov",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Giorgis Georgakoudis",
+        "display_name": "Giorgis Georgakoudis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dimitrios S. Nikolopoulos",
+        "display_name": "Dimitrios S. Nikolopoulos",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Georgios Karakonstantis",
+        "display_name": "Georgios Karakonstantis",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Orbital Edge Computing (OEC) architecture: A framework for Earth-observing satellites that decentralizes data processing by performing edge computation on-orbit at the sensing source, specifically designed to mitigate communication bottlenecks inherent in traditional 'bent-pipe' architectures.",
+      "rationale": "This is a high-level research vision or conceptual framework rather than a concrete technical mechanism. It defines an objective (mitigating bottlenecks) but does not specify the architectural implementation details (e.g., dataflow, memory hierarchy, or scheduling) that would constitute a reusable hardware contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Computational pipeline for satellite constellations: A method to parallelize data collection and processing across multiple satellites based on geographic position, allowing for coordinated data management without requiring inter-satellite cross-link communication.",
+      "rationale": "This describes a genuine technical mechanism—a parallelization strategy based on spatial partitioning to avoid cross-link overhead. It is sufficiently specific to be categorized as a Technical Mechanism (Category A) and represents an identifiable architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Physical environment modeling for task scheduling: A runtime service that integrates orbital parameters, physical system models, and ground station position data to proactively trigger data collection, predict energy availability, and prepare communication windows for edge-processed data.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a specific, reusable approach to task scheduling by synthesizing cross-domain data (orbital parameters, power models) into a control loop. It is distinct from the pipeline mechanism in the second idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__DenbyL20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a system-level architecture (Orbital Edge Computing) that optimizes data processing and communication for nanosatellite hardware by explicitly modeling physical constraints (orbit, energy, ground stations) to manage system-wide latency and infrastructure reliance.",
+    "title": "Orbital Edge Computing: Nanosatellite Constellations as a New Class of Computer System",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bradley Denby",
+        "display_name": "Bradley Denby",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Brandon Lucia",
+        "display_name": "Brandon Lucia",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

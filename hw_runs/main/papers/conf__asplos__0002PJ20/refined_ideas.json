@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Privatization of NFA memory reads using GPU on-chip memory hierarchy to mitigate excessive data movement between global memory and compute units.",
+      "rationale": "This is a TECHNICAL MECHANISM (A). It proposes a specific optimization strategy (privatization/caching) to address a well-defined bottleneck (global memory traffic in NFA execution). It is sufficiently specific to be a reusable architecture-level optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Elimination of indirect table lookups in NFA state transitions by remapping memory-based state transitions into executable computation logic.",
+      "rationale": "This is a TECHNICAL MECHANISM (A). It describes a clear logic-transformation technique (replacing memory-bound lookups with compute-bound logic). It is a distinct, actionable architectural optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic workload scheduling scheme for NFA execution on GPUs that balances compute core utilization with memory usage, addressing the idle-core inefficiencies caused by static task assignment.",
+      "rationale": "This is a TECHNICAL MECHANISM (A). It proposes a dynamic scheduling algorithm. While the goal is stated, the core idea is a specific runtime management technique to mitigate resource imbalance.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0002PJ20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing the execution of non-deterministic finite automata (NFA) on GPU architectures by addressing memory hierarchy utilization and compute scheduling, which are central concerns in hardware-software co-design.",
+    "title": "Why GPUs are Slow at Executing NFAs and How to Make them Faster",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hongyuan Liu 0002",
+        "display_name": "Hongyuan Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sreepathi Pai",
+        "display_name": "Sreepathi Pai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Adwait Jog",
+        "display_name": "Adwait Jog",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

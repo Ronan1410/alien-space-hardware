@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a specific mechanism for managing memory persistence in transiently-powered embedded systems by repurposing existing Memory Protection Unit (MPU) hardware for incremental checkpointing.",
+  "ideas": [
+    "An incremental checkpointing mechanism for transiently-powered systems that uses MPU-based hardware interrupts to detect and track modified (dirty) volatile RAM blocks. By initializing volatile RAM as read-only and progressively unlocking memory regions upon protection violations, the system identifies memory updates in real-time, allowing for selective copying of modified data to non-volatile RAM prior to power failure."
+  ]
+}

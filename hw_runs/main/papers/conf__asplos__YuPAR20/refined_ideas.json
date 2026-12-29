@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Hypervisor Interposed Remote Acceleration (HIRA): A technique that enables the hypervisor to enforce resource sharing policies for hardware accelerators by intercepting and mediating accelerator API calls.",
+      "rationale": "This describes a concrete technical mechanism (interception and mediation at the hypervisor level). It is the core architectural innovation of the described system.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Automated Virtual Accelerator Stack Generation: A development framework comprising a domain-specific language (DSL) to describe accelerator APIs and sharing policies, coupled with a compiler that generates device-specific runtime components, guest libraries, and API servers to provide virtualization support.",
+      "rationale": "This describes a design method/development framework. It is a technical mechanism for implementing the HIRA concept, distinct from the runtime execution mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Device-Agnostic Runtime Architecture: A modular system design that decouples the virtualization control logic from specific accelerator hardware, allowing for the virtualization of diverse hardware types (such as GPUs, TPUs, and FPGAs) via a unified hypervisor-managed stack.",
+      "rationale": "This is redundant with the previous two ideas. The 'device-agnostic' nature is a consequence of the HIRA mechanism and the automated stack generation. It describes the design goal/attribute rather than an independent technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__YuPAR20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "",
+    "title": "AvA: Accelerated Virtualization of Accelerators",
+    "conference": "ASPLOS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hangchen Yu",
+        "display_name": "Hangchen Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Arthur Michener Peters",
+        "display_name": "Arthur Michener Peters",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amogh Akshintala",
+        "display_name": "Amogh Akshintala",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Christopher J. Rossbach",
+        "display_name": "Christopher J. Rossbach",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
