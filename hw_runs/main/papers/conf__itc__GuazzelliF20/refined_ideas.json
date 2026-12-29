@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "An at-speed Design for Testability (DfT) architecture for bundled-data asynchronous circuits targeting the micropipeline template, which tests both control and data paths simultaneously to ensure that sized delay lines in control paths respect local timing assumptions of data paths across operating conditions.",
+      "rationale": "This is a strong technical mechanism. It proposes a specific architectural approach to a known problem (timing assumptions in asynchronous bundled-data circuits) and clearly describes the functional requirement of the proposed DfT (simultaneous path testing). It is a reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A test mechanism leveraging scan-chain structures combined with added extra controllability points in asynchronous controllers to generate and stall tokens, enabling circuit verification and timing constraint testing through conventional scan chains.",
+      "rationale": "This is a medium technical mechanism. It describes a specific implementation technique (adding controllability points for token manipulation) to integrate asynchronous testing with synchronous scan infrastructure. While it is a genuine contribution, it is conceptually part of the broader DfT architecture described in the first idea; however, since it specifies the 'how' (token generation/stalling via controllability points), it is rated medium to acknowledge the specific technical bridge between asynchronous logic and standard scan.",
+      "quality": "medium",
+      "revised_idea": "A test mechanism that integrates asynchronous controllers into standard scan-chain structures by inserting controllability points capable of token generation and stalling, facilitating the verification of timing constraints through conventional scan-based workflows."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__itc__GuazzelliF20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on circuit design, specifically proposing an at-speed Design for Testability (DfT) architecture for asynchronous bundled-data micropipeline circuits to verify timing assumptions under PVT variations and voltage scaling.",
+    "title": "At-speed DfT Architecture for Bundled-data Design",
+    "conference": "ITC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ricardo A. Guazzelli",
+        "display_name": "Ricardo A. Guazzelli",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Laurent Fesquet",
+        "display_name": "Laurent Fesquet",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

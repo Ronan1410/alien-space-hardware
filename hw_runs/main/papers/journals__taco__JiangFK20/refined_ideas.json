@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A differential timing attack methodology that exploits GPU shared memory bank conflicts to compromise table-based cryptographic algorithms.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific hardware vulnerability (shared memory bank conflicts) and a specific target (table-based cryptographic algorithms) to create a reusable attack methodology. The central technical approach is clearly identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-key implementation countermeasure designed to mitigate shared memory bank conflict-based side-channel timing leakages in GPU cryptographic workloads.",
+      "rationale": "This is a Technical Mechanism. While it identifies the countermeasure (multi-key implementation) and the problem it solves, it is underspecified because it does not explain the actual mechanism of how the multi-key approach eliminates or masks the bank conflicts.",
+      "quality": "medium",
+      "revised_idea": "A countermeasure for GPU cryptographic workloads that utilizes multi-key implementation to mitigate side-channel timing leakages caused by shared memory bank conflicts."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JiangFK20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper investigates a finer-grained microarchitectural timing channel in GPUs related to the banking structure of shared memory and bank conflicts, evaluating it across multiple commercial GPU architectures and proposing countermeasure implementations.",
+    "title": "Exploiting Bank Conflict-based Side-channel Timing Leakage of GPUs",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhen Hang Jiang",
+        "display_name": "Zhen Hang Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yunsi Fei",
+        "display_name": "Yunsi Fei",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David R. Kaeli",
+        "display_name": "David R. Kaeli",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

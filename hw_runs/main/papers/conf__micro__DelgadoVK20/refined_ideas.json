@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Application of a firmware-based hypervisor (SMI Transfer Monitor) within Intel CPU System Management Mode context to enforce the principle of least privilege on System Management Interrupt (SMI) handlers, constraining their default access to host system memory and CPU register states.",
+      "rationale": "This describes a technical mechanism (a software-based monitor implemented within SMM) that provides a specific security primitive (enforcing least privilege on SMI handlers). It is concrete, reproducible, and distinct from the application context.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integration of the SMI Transfer Monitor into platform firmware ecosystems (such as UEFI and coreboot) to construct a firmware-level Trusted Execution Environment (TEE) capable of mitigating runtime SMM-based hardware and system software attacks.",
+      "rationale": "This is redundant with the first idea. While the first idea focuses on the mechanism of the monitor itself, this idea describes the deployment context (firmware integration) and the high-level objective (TEE construction). As it does not introduce a distinct technical mechanism beyond what is established in the first idea, it is downgraded.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__DelgadoVK20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on System Management Mode (SMM), a fundamental x86 processor execution context, and evaluates the Intel SMI Transfer Monitor (STM) to enforce least-privilege security controls over low-level System Management Interrupt (SMI) handlers. This directly involves processor architecture execution contexts and hardware-level security.",
+    "title": "Applying the Principle of Least Privilege to System Management Interrupt Handlers with the Intel SMI Transfer Monitor",
+    "conference": "MICRO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Brian Delgado",
+        "display_name": "Brian Delgado",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tejaswini Vibhute",
+        "display_name": "Tejaswini Vibhute",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Karen L. Karavanic",
+        "display_name": "Karen L. Karavanic",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

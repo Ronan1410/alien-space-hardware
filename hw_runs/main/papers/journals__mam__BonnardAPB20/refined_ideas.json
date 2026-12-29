@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed workload partitioning scheme for multi-view convolutional neural networks where the first layer of the network (specifically AlexNet) is mapped directly onto camera heads, while remaining layers are executed on a central processing node.",
+      "rationale": "Type: TECHNICAL MECHANISM. The idea describes a specific partitioning and mapping strategy for multi-view CNNs (first layer on camera heads, remaining layers on a central node). However, it is somewhat high-level regarding the interface and scheduling details, making it MEDIUM rather than strong.",
+      "quality": "medium",
+      "revised_idea": "A distributed workload partitioning scheme for multi-view convolutional neural networks that maps the initial feature extraction layer of AlexNet directly onto peripheral camera heads while offloading subsequent layers to a central processing node."
+    },
+    {
+      "idea": "Direct Hardware Mapping (DHM) using a dataflow model of computation to process early CNN feature maps locally on low-end Field-Programmable Gate Arrays (FPGAs) positioned near the image sensors.",
+      "rationale": "Type: TECHNICAL MECHANISM. This is a clear, specific architectural approach (Direct Hardware Mapping using dataflow for early CNN layers on low-end FPGAs near sensors). It clearly identifies the mechanism and target domain, satisfying the criteria for a STRONG rating.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-software optimization methodology combining model quantization and parameter pruning with multi-view sensing to compensate for accuracy drops in resource-constrained embedded FPGA implementations.",
+      "rationale": "Type: TECHNICAL MECHANISM. The idea outlines a specific combination of techniques (model quantization, parameter pruning, and multi-view sensing) targeted at recovering accuracy in resource-constrained embedded FPGAs. It is sufficiently specific and constitutes a reusable design methodology, meriting a STRONG rating.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__mam__BonnardAPB20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on designing a distributed multi-view smart vision system by mapping the first layer of a Convolutional Neural Network directly onto low-end FPGA-based camera heads using a dataflow model of computation.",
+    "title": "On building a CNN-based multi-view smart camera for real-time object detection",
+    "conference": "MAM",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jonathan Bonnard",
+        "display_name": "Jonathan Bonnard",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kamel Abdelouahab",
+        "display_name": "Kamel Abdelouahab",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Maxime Pelcat",
+        "display_name": "Maxime Pelcat",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:François Berry",
+        "display_name": "François Berry",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

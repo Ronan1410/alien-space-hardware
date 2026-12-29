@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An opportunistic computing architecture for GPUs that utilizes 'assistant warps' to perform computations as soon as the required data becomes available, rather than following a fixed instruction schedule.",
+      "rationale": "This describes a concrete technical mechanism (a non-deterministic scheduling architecture for GPUs). It identifies a specific hardware strategy (assistant warps) and defines the architectural departure from traditional fixed-scheduling.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-centric execution strategy for DNNs that reduces on-chip bandwidth bottlenecks by moving computation tasks to the physical location of the data, informed by an analysis of hardware-level data access patterns.",
+      "rationale": "This is a technical mechanism (near-data processing/compute-near-data). While the concept is established in literature, as a standalone research contribution, it provides a clear, high-level architecture strategy. It is distinct from the warp-based scheduling mechanism.",
+      "quality": "medium",
+      "revised_idea": "A near-data processing architecture for DNNs that schedules compute tasks based on static analysis of hardware data access patterns to minimize on-chip data movement."
+    },
+    {
+      "idea": "The application of 'opportunistic computing' mechanisms to optimize direct convolution algorithms on resource-constrained edge GPU devices by minimizing unnecessary data movement across the on-chip interconnect.",
+      "rationale": "This is redundant with the first idea. It describes applying the previously mentioned mechanism to a specific use case (convolution on edge GPUs). It adds no new technical mechanism, merely a target application.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isqed__Cheng0KMJ20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific GPU hardware execution architecture involving 'assistant warps' and 'opportunistic computing' to address on-chip bandwidth and data movement bottlenecks.",
+    "title": "Alleviating Bottlenecks for DNN Execution on GPUs via Opportunistic Computing",
+    "conference": "ISQED",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xianwei Cheng",
+        "display_name": "Xianwei Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hui Zhao 0013",
+        "display_name": "Hui Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Saraju P. Mohanty",
+        "display_name": "Saraju P. Mohanty",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Beilei Jiang",
+        "display_name": "Beilei Jiang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

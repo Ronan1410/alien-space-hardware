@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for automating the configuration of CPU simulator parameters by constructing a differentiable surrogate model that approximates the original non-differentiable simulator.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a specific, identifiable technique (a differentiable surrogate model to approximate a non-differentiable CPU simulator for automated configuration). It is a concrete algorithmic and modeling mechanism rather than a generic goal or measurement setup, making it strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of gradient-based optimization on a differentiable surrogate to minimize the discrepancy between simulator-predicted performance and ground-truth end-to-end hardware measurements.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / B (Analytical Contribution). While it uses the differentiable surrogate established in the first idea, it specifies the distinct operational mechanism of applying gradient-based optimization for calibration against ground-truth hardware measurements. However, because it heavily overlaps with the surrogate construction methodology and describes an application flow of that same mechanism, it is somewhat redundant with the first idea's core premise, though it highlights the calibration objective. To maintain strict evaluation against redundancy and ensure standalone rigor without overlapping the modeling phase, it is best rated as medium because the optimization objective relies heavily on the surrogate mechanism already credited.",
+      "quality": "medium",
+      "revised_idea": "The application of gradient-based optimization on a differentiable CPU simulator surrogate to minimize the discrepancy between predicted performance and ground-truth hardware measurements."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__RendaCMC20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on improving the accuracy of microarchitectural performance modeling for CPU simulators (specifically llvm-mca) through an automated optimization framework.",
+    "title": "DiffTune: Optimizing CPU Simulator Parameters with Learned Differentiable Surrogates",
+    "conference": "MICRO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alex Renda",
+        "display_name": "Alex Renda",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yishen Chen",
+        "display_name": "Yishen Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Charith Mendis",
+        "display_name": "Charith Mendis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael Carbin",
+        "display_name": "Michael Carbin",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

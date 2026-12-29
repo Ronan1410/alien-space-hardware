@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Data reuse aware co-optimization (DRACO): An algorithm-level optimization methodology that addresses processing element (PE) underutilization in systolic hardware accelerators for memory-bound DNNs by optimizing data reuse patterns.",
+      "rationale": "Contribution type: Technical mechanism (methodology). However, this idea is underspecified—it states the problem and high-level goal without explaining what is being co-optimized or how data reuse patterns are optimized—and it substantially overlaps with the second idea describing the same co-optimization framework. Following the redundancy rule, the less informative overlapping candidate is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Utilization-aware DNN design methodology: A framework for co-optimizing DNN model structure and computational mapping to achieve a trade-off between hardware PE utilization, inference latency, and predictive performance without requiring micro-architectural modifications.",
+      "rationale": "Contribution type: Technical mechanism (design methodology). It identifies a genuine co-optimization approach—jointly optimizing DNN model structure and computational mapping without hardware changes—to balance PE utilization, latency, and accuracy. However, it lacks the specific algorithmic or modeling mechanism used to perform the co-optimization, making it too underspecified for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "Utilization-aware DNN design methodology: A framework for co-optimizing DNN model structure and computational mapping to achieve a trade-off between hardware PE utilization, inference latency, and predictive performance without requiring micro-architectural modifications."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isvlsi__JhaRMKMC20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes an algorithmic approach ('DRACO') specifically designed to improve hardware utilization and energy efficiency for DNNs on systolic array accelerators without modifying the underlying hardware architecture.",
+    "title": "DRACO: Co-Optimizing Hardware Utilization, and Performance of DNNs on Systolic Accelerator",
+    "conference": "ISVLSI",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nandan Kumar Jha",
+        "display_name": "Nandan Kumar Jha",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shreyas Ravishankar",
+        "display_name": "Shreyas Ravishankar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sparsh Mittal",
+        "display_name": "Sparsh Mittal",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arvind Kaushik",
+        "display_name": "Arvind Kaushik",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dipan Mandal",
+        "display_name": "Dipan Mandal",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mahesh Chandra",
+        "display_name": "Mahesh Chandra",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

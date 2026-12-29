@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A matrix partitioning method for Transformer networks that enables hardware resource sharing between the multi-head attention residual block and the position-wise feed-forward network residual block.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete method (matrix partitioning) applied to a specific target (Transformer networks) with a clear, identifiable technical objective (resource sharing between MHA and FFN blocks). It is sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A designed computation flow mapped to a systolic array to maintain high hardware resource utilization during intensive matrix computations.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. While it identifies the hardware (systolic array) and the goal (high utilization), it does not describe the actual nature of the 'computation flow' (e.g., scheduling, data movement, or tiling strategy), making it too generic to be rated strong.",
+      "quality": "medium",
+      "revised_idea": "A computation flow for systolic arrays designed to maximize hardware resource utilization during intensive matrix operations."
+    },
+    {
+      "idea": "An optimization technique for complex nonlinear functions within the accelerator architecture to reduce both hardware complexity and system latency.",
+      "rationale": "This is a Weak idea because it is a generic statement of intended improvement. It describes a research objective (reducing complexity and latency for nonlinear functions) rather than identifying a specific technical mechanism or method used to achieve those results.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__socc__LuWLLW20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper designs and implements a hardware accelerator for Transformer model components (multi-head attention and position-wise feed-forward networks) using HDLs and evaluates it on an FPGA.",
+    "title": "Hardware Accelerator for Multi-Head Attention and Position-Wise Feed-Forward in the Transformer",
+    "conference": "SOCC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Siyuan Lu 0002",
+        "display_name": "Siyuan Lu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Meiqi Wang",
+        "display_name": "Meiqi Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuang Liang 0006",
+        "display_name": "Shuang Liang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jun Lin 0001",
+        "display_name": "Jun Lin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhongfeng Wang 0001",
+        "display_name": "Zhongfeng Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

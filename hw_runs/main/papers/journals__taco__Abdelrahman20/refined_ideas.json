@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipelined hardware accelerator design for K-means clustering implemented on a tightly coupled CPU-FPGA platform (Intel Xeon+FPGA), specifically optimized for the assignment and update steps of the algorithm.",
+      "rationale": "Category A (Technical Mechanism). The idea describes a specific hardware accelerator architecture (pipelined design) targeting a concrete platform (tightly coupled CPU-FPGA) and specific algorithm steps (assignment and update). While it could benefit from more specific microarchitectural details, it clearly identifies a concrete technical mechanism and its application, making it a strong standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cooperative software-hardware execution strategy that combines CPU threads and the FPGA accelerator concurrently to process K-means workloads, outperforming standalone CPU or FPGA configurations.",
+      "rationale": "Category A/C hybrid. The core of the idea describes a cooperative software-hardware execution strategy (concurrent CPU threads and FPGA accelerator), which is a technical mechanism, but it relies heavily on the outcome ('outperforming standalone...') to justify itself. It borders on an experimental finding. However, the co-execution strategy itself is identifiable. Because it describes a concurrent scheduling/execution method, it represents a valid technical mechanism, but given its overlap with the overall system implementation of the first idea, it is somewhat redundant regarding the general co-processing theme. Still, it defines a distinct execution strategy. Let's rate it as medium due to the slight underspecification of the co-execution scheduling details, or strong if viewed as a system-level strategy. Given the strict criteria, it lacks specific scheduling details to be fully strong, but it is a genuine mechanism.",
+      "quality": "medium",
+      "revised_idea": "A cooperative software-hardware execution strategy that concurrently coordinates CPU threads and an FPGA accelerator to process K-means workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__Abdelrahman20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on hardware acceleration using a tightly coupled CPU-FPGA system (Intel Xeon+FPGA platform), designing a pipelined accelerator for K-means clustering and evaluating cooperative software-hardware execution.",
+    "title": "Cooperative Software-hardware Acceleration of K-means on a Tightly Coupled CPU-FPGA System",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Tarek S. Abdelrahman",
+        "display_name": "Tarek S. Abdelrahman",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

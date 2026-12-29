@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A host-coordinated memory pool architecture that functions as a local cache to streamline data flow and reduce latency in the orchestration of host and remote memory.",
+      "rationale": "Technical Mechanism. The idea outlines an architectural tiering structure where host memory acts as a cache for remote memory pools, but it is underspecified regarding the coordination mechanism, cache indexing, and data movement policies.",
+      "quality": "medium",
+      "revised_idea": "A host-coordinated memory tiering architecture that organizes host-side memory as a local cache for remote memory pools, orchestrating data transfers to reduce remote access latency."
+    },
+    {
+      "idea": "A container-level memory management mechanism that enables dynamic allocation expansion and shrinkage by utilizing unused local memory across distributed containers.",
+      "rationale": "Technical Mechanism. The concept describes elastic memory sharing across containers, but lacks concrete details on the tracking, reclamation, and redistribution protocols.",
+      "quality": "medium",
+      "revised_idea": "A distributed container memory management mechanism that dynamically resizes container allocations by harvesting and redistributing unutilized local memory across co-located or distributed containers."
+    },
+    {
+      "idea": "An activity-based remote memory reclaiming scheme that utilizes a victim selection policy to identify the least-active data blocks for eviction or migration.",
+      "rationale": "Technical Mechanism. The idea is overly generic, as identifying least-active data blocks for eviction or migration is the standard principle of conventional replacement policies (e.g., LRU/LFU) and does not specify any concrete activity tracking or selection algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A migration protocol for remote memory nodes that moves least-active data blocks to remote peers with lower memory pressure to balance utilization and reduce performance impacts.",
+      "rationale": "Technical Mechanism. It describes a concrete peer-to-peer load-balancing approach based on memory pressure, but leaves the signaling, migration trigger thresholds, and transfer mechanisms underspecified.",
+      "quality": "medium",
+      "revised_idea": "A peer-to-peer remote memory migration protocol that identifies remote memory nodes with low memory pressure and migrates inactive data blocks to them to balance cluster-wide memory utilization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__BaeSIWL20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on memory orchestration and paging techniques that directly interface with host and remote memory subsystems, impacting data flow and memory management architecture for memory-intensive workloads.",
+    "title": "Efficient Orchestration of Host and Remote Shared Memory for Memory Intensive Workloads",
+    "conference": "MEMSYS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Juhyun Bae",
+        "display_name": "Juhyun Bae",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gong Su",
+        "display_name": "Gong Su",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arun Iyengar",
+        "display_name": "Arun Iyengar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yanzhao Wu 0001",
+        "display_name": "Yanzhao Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ling Liu 0001",
+        "display_name": "Ling Liu",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

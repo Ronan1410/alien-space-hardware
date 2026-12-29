@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic Distribution Smoothing: A hardware-based mechanism that monitors sparse graph data patterns during GCN inference to dynamically adjust workload distribution across a large array of processing elements (PEs), mitigating imbalances inherent in real-world graph data.",
+      "rationale": "Classified as A (Technical Mechanism). It outlines a specific hardware-based monitoring and adjustment mechanism to tackle workload imbalances during GCN inference. It is sufficiently specific, understandable, and represents a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Remote Switching and Row Remapping: Specialized hardware-level workload balancing techniques that reorganize data and task allocation among processing elements to optimize throughput when encountering unbalanced sparse graph structures.",
+      "rationale": "Classified as A (Technical Mechanism). However, it substantially overlaps with the first idea ('Dynamic Distribution Smoothing') by describing the same overarching category of hardware-level workload balancing for sparse graph structures, making it largely redundant in the context of the paper's core mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Autotuning Configuration Reuse: A design methodology that monitors graph processing workloads to derive an optimal hardware configuration for a given graph pattern and subsequently persists that configuration for reuse, reducing the overhead of repeated autotuning.",
+      "rationale": "Classified as A (Technical Mechanism / Design Methodology). It details a clear, reusable methodology (monitoring, deriving, persisting, and reusing configurations) to mitigate autotuning overhead. It is distinct from the runtime workload balancing mechanisms of the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GengLSWWLHTCRH20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a custom FPGA-based hardware accelerator (AWB-GCN) specifically designed for graph convolutional networks, featuring novel hardware-based autotuning and workload management mechanisms.",
+    "title": "AWB-GCN: A Graph Convolutional Network Accelerator with Runtime Workload Rebalancing",
+    "conference": "MICRO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tong Geng",
+        "display_name": "Tong Geng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ang Li 0006",
+        "display_name": "Ang Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Runbin Shi",
+        "display_name": "Runbin Shi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chunshu Wu",
+        "display_name": "Chunshu Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tianqi Wang",
+        "display_name": "Tianqi Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yanfei Li",
+        "display_name": "Yanfei Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Pouya Haghi",
+        "display_name": "Pouya Haghi",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Antonino Tumeo",
+        "display_name": "Antonino Tumeo",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Shuai Che",
+        "display_name": "Shuai Che",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Steven K. Reinhardt",
+        "display_name": "Steven K. Reinhardt",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Martin C. Herbordt",
+        "display_name": "Martin C. Herbordt",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

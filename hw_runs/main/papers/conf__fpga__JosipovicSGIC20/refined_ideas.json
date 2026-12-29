@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for optimizing the timing and throughput of dataflow circuits by strategically placing and sizing buffers (registers), leveraging the property that buffer placement in dataflow architectures does not alter the circuit's functional semantics.",
+      "rationale": "Contribution type: Technical Mechanism. While it describes a buffer placement and sizing approach, it is underspecified regarding how buffers are actually placed and sized ('strategically') and relies on a standard property of dataflow circuits. Furthermore, it substantially overlaps with the second idea, which provides the actual technical mechanism; per redundancy rules, this less informative candidate is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique to determine optimal buffer placement and sizing by extracting choice-free critical loops from arbitrary dataflow circuits and applying the theory of marked graphs.",
+      "rationale": "Contribution type: Technical Mechanism. This is a specific, reusable optimization method with an identifiable central approach: reducing arbitrary dataflow circuits (which may contain choice) to choice-free critical loops so that marked graph theory can be applied to compute optimal buffer placement and sizing. It is clearly distinct from a broad topic and is the more informative version of the overlapping first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__JosipovicSGIC20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the physical design and timing optimization of dataflow circuits for FPGA implementation, specifically addressing the placement and sizing of registers (buffers) to maximize throughput.",
+    "title": "Buffer Placement and Sizing for High-Performance Dataflow Circuits",
+    "conference": "FPGA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lana Josipovic",
+        "display_name": "Lana Josipovic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shabnam Sheikhha",
+        "display_name": "Shabnam Sheikhha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrea Guerrieri",
+        "display_name": "Andrea Guerrieri",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Paolo Ienne",
+        "display_name": "Paolo Ienne",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jordi Cortadella",
+        "display_name": "Jordi Cortadella",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

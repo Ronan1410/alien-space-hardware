@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-level encryption mechanism for branch predictors to mitigate speculative-execution side-channel attacks, combining set-index randomization via PC encryption using a per-context secret key with the encryption of data within each branch predictor entry.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a concrete, specific architecture combining set-index randomization using PC encryption with a per-context secret key and intra-entry data encryption to mitigate speculative-execution side-channel attacks. It is clear, distinct, and understandable as a standalone hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A practical set update mechanism designed to accommodate multi-banked branch predictor parallelism and alleviate performance degradation caused by periodic encryption key updates.",
+      "rationale": "Classified as A (Technical Mechanism). While it describes a mechanism to handle parallelism and key updates, it lacks sufficient architectural or algorithmic detail regarding *how* the set update mechanism actually achieves this while maintaining multi-banked predictor throughput. It is a genuine technical concept but underspecified.",
+      "quality": "medium",
+      "revised_idea": "A practical set update mechanism designed to accommodate multi-banked branch predictor parallelism and alleviate performance degradation caused by periodic encryption key updates by managing state transitions across banked structures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LeeIS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses micro-architectural processor security, specifically proposing hardware-level modifications (two-level encryption and set update mechanisms) to secure branch predictors against side-channel and Spectre attacks.",
+    "title": "Securing Branch Predictors with Two-Level Encryption",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jaekyu Lee",
+        "display_name": "Jaekyu Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yasuo Ishii",
+        "display_name": "Yasuo Ishii",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dam Sunwoo",
+        "display_name": "Dam Sunwoo",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A low-latency, parallel lossy memory compression architecture (MemSZ) positioned between the processor memory controller and the cache hierarchy to compress data for applications that tolerate approximations.",
+      "rationale": "Classified as A (Technical Mechanism). This is a well-defined architectural proposal specifying a hardware component (MemSZ), its placement (between memory controller and cache hierarchy), and its functional purpose (parallel lossy compression for approximation-tolerant apps). It is specific, actionable, and independent.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-core system variant featuring a modified shared last-level cache (LLC) on the processor die designed to store both compressed and uncompressed data blocks.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a specific architectural modification to a shared LLC to handle mixed compressed and uncompressed data. However, it lacks sufficient detail on how the management, tagging, or routing is performed, making it underspecified as a standalone mechanism.",
+      "quality": "medium",
+      "revised_idea": "A multi-core system variant featuring a modified shared last-level cache (LLC) on the processor die designed to store both compressed and uncompressed data blocks."
+    },
+    {
+      "idea": "A multi-core system variant utilizing a 3D-stacked DRAM cache with larger cache lines matching the granularity of compressed memory blocks to store exclusively uncompressed data.",
+      "rationale": "Classified as A (Technical Mechanism). This proposes a specific system configuration utilizing 3D-stacked DRAM with matched cache line granularities for uncompressed data blocks. Like the previous idea, it describes a system variant rather than a fully detailed microarchitectural mechanism, but it contains a distinct structural trade-off.",
+      "quality": "medium",
+      "revised_idea": "A multi-core system variant utilizing a 3D-stacked DRAM cache with larger cache lines matching the granularity of compressed memory blocks to store exclusively uncompressed data."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__Eldstal-AhrensS20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents MemSZ, a hardware-level lossy memory compression architecture placed between the memory controller and the cache hierarchy of a processor, involving modifications to last-level caches and 3D-stacked DRAM caches.",
+    "title": "MemSZ: Squeezing Memory Traffic with Lossy Compression",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Albin Eldstål-Ahrens",
+        "display_name": "Albin Eldstål-Ahrens",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ioannis Sourdis",
+        "display_name": "Ioannis Sourdis",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

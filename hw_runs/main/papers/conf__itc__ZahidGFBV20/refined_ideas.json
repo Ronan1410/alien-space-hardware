@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Fault-Aware Training (FAT): A methodology that integrates device-specific hardware error models directly into the neural network training process to improve the resilience of Quantized Neural Networks (QNNs) against physical hardware faults.",
+      "rationale": "Classification: A. TECHNICAL MECHANISM. This idea proposes a concrete algorithmic and training-time methodology (integrating hardware error models into training for QNN resilience) that is identifiable, specific, and constitutes a reusable technical mechanism without being an experimental setup or redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Layer-specific fault injection during training: A technique that simulates hardware errors specifically within convolutional layers during the model optimization phase, forcing the network to learn weights that maintain high accuracy even in the presence of inference-time hardware failures.",
+      "rationale": "Classification: A. TECHNICAL MECHANISM. This is largely redundant with the broader Fault-Aware Training (FAT) methodology described in the first idea, as layer-specific fault injection is a subset/implementation detail of the integrated error model training process. Per redundancy guidelines, the broader and more informative idea (FAT) is retained as strong, making this redundant candidate weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hybrid reliability architecture combining FAT and hardware redundancy: A system-level design approach that uses fault-tolerant trained models within redundant hardware structures to meet functional safety standards (e.g., automotive or medical) at a lower hardware and power cost than traditional full-system redundancy.",
+      "rationale": "Classification: A. TECHNICAL MECHANISM. This proposes a distinct system-level architectural combination (combining algorithmic fault tolerance from FAT with hardware redundancy structures). It provides an identifiable technical design approach that is distinct from the training-only focus of the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__itc__ZahidGFBV20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on mitigating hardware faults in quantized neural networks (QNNs) deployed on embedded and safety-critical hardware. It involves hardware error modeling, fault injection, and optimizing for functional safety requirements.",
+    "title": "FAT: Training Neural Networks for Reliable Inference Under Hardware Faults",
+    "conference": "ITC",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ussama Zahid",
+        "display_name": "Ussama Zahid",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Giulio Gambardella",
+        "display_name": "Giulio Gambardella",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nicholas J. Fraser",
+        "display_name": "Nicholas J. Fraser",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michaela Blott",
+        "display_name": "Michaela Blott",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kees A. Vissers",
+        "display_name": "Kees A. Vissers",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A purely compiler-based redundancy framework that optimizes instruction duplication on GPUs to provide adaptable fault coverage against soft errors.",
+      "rationale": "This idea represents a technical mechanism (Type A), specifically a compiler-based framework for optimizing instruction duplication on GPUs. It outlines a clear, identifiable approach (compiler-driven instruction duplication) and a specific objective (adaptable fault coverage against soft errors). However, it lacks low-level details on how the compiler identifies instructions, manages register pressure, or enforces atomicity/control flow, placing it just under the strict threshold for a fully realized 'strong' contribution without being underspecified enough to be weak.",
+      "quality": "medium",
+      "revised_idea": "A purely compiler-based redundancy framework that analyzes GPU execution flows to selectively optimize instruction duplication, providing adaptable fault coverage against soft errors while managing register pressure."
+    },
+    {
+      "idea": "An intelligent scheme-selection mechanism capable of choosing a redundancy scheme to balance fault coverage and execution efficiency for specific applications.",
+      "rationale": "This idea is rated weak (Type A/C boundary) because it describes a high-level capability ('intelligent scheme-selection mechanism') without specifying the underlying algorithm, metric, or architectural hooks used to make the trade-off decision between fault coverage and execution efficiency. It reads more like a system objective or a generic manager function than a concrete, reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__KalraPRK20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a compiler-based software solution (ArmorAll) specifically designed to target GPU hardware resilience against soft errors, connecting compiler optimizations directly to hardware reliability constraints.",
+    "title": "ArmorAll: Compiler-based Resilience Targeting GPU Applications",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Charu Kalra",
+        "display_name": "Charu Kalra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fritz Previlon",
+        "display_name": "Fritz Previlon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Norman Rubin",
+        "display_name": "Norman Rubin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David R. Kaeli",
+        "display_name": "David R. Kaeli",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

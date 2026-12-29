@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An on-chip switched-capacitor DC-DC converter interface that decouples the operating voltage of a 3D MPSoC power delivery network from electrochemical flow cell array (FCA) electrodes, maintaining the electrodes at their maximal power generation voltage while delivering supplemental power to logic gates.",
+      "rationale": "This describes a specific technical mechanism (A) for power management. It defines the component (switched-capacitor converter), its function (voltage decoupling), and the specific objective (maintaining FCA peak power point while supplementing logic power). It is a complete and reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A shared-converter power distribution architecture that connects multiple electrochemical flow cells to a single optimized on-chip switched-capacitor converter, minimizing the silicon area overhead of power conversion while constraining power delivery network IR-drop.",
+      "rationale": "This describes a technical mechanism (A) but is redundant with the first idea. While the first idea focuses on the decoupling/interface aspect, this shifts the focus to resource sharing (area optimization). However, it relies on the same core mechanism and objective as the first. As a standalone contribution, it is weaker because it describes a configuration strategy for the same system components already introduced.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Activity-aware dynamic switching of flow cell array connectivity to the power delivery network, which gates electrochemical power extraction during processor idle cycles to extend electrolyte operational lifetime.",
+      "rationale": "This is a technical mechanism (A)—specifically a power-gating control algorithm for the energy harvesting source. It is distinct from the power conversion architecture described in the first idea, as it introduces a control policy based on processor state to manage the longevity of the electrochemical source.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isvlsi__NajibiHLZVA20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an on-chip switched-capacitor DC-DC converter and dynamic power delivery architecture for flow cell arrays integrated within 3D MPSoC hardware.",
+    "title": "Enabling Optimal Power Generation of Flow Cell Arrays in 3D MPSoCs with On-Chip Switched Capacitor Converters",
+    "conference": "ISVLSI",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Halima Najibi",
+        "display_name": "Halima Najibi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jorge Hunter",
+        "display_name": "Jorge Hunter",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexandre Levisse",
+        "display_name": "Alexandre Levisse",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Marina Zapater",
+        "display_name": "Marina Zapater",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Miroslav Vasic",
+        "display_name": "Miroslav Vasic",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David Atienza 0001",
+        "display_name": "David Atienza",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

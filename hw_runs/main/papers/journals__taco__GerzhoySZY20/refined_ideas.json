@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A nested MIMD-SIMD parallelization technique for integrated CPU-GPU heterogeneous microprocessors that schedules irregular outer loops across multiple CPU cores while scheduling multiple dynamic instances of inner regular data-parallel loops onto GPU cores.",
+      "rationale": "This idea represents a genuine technical mechanism (Contribution Type A) describing a specific hardware-software co-processing scheduling method for CPU-GPU heterogeneous architectures. It is sufficiently specific, clearly identifies the core approach (nested MIMD-SIMD scheduling matching irregular loops to CPUs and regular loops to GPUs), and is understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A loop scheduling methodology leveraging OpenMP programs to expose and exploit finer granularity parallelism in integrated CPU-GPU architectures, utilizing CPU cores for outer control-divergent loops and GPU cores for inner regular parallel loops.",
+      "rationale": "This idea describes the same underlying scheduling mechanism and mapping strategy as the first idea (using CPU for outer control-divergent/irregular loops and GPU for inner regular loops), framed through the lens of OpenMP programs. Per Step 3 redundancy guidelines, since it substantially overlaps with a more informative candidate, it must be marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__GerzhoySZY20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler and runtime parallelization techniques (nested MIMD-SIMD parallelization and loop scheduling) tailored for heterogeneous CPU-GPU microprocessor architectures.",
+    "title": "Nested MIMD-SIMD Parallelization for Heterogeneous Microprocessors",
+    "conference": "TACO",
+    "venue_year": 2020,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Daniel Gerzhoy",
+        "display_name": "Daniel Gerzhoy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaowu Sun",
+        "display_name": "Xiaowu Sun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael Zuzak",
+        "display_name": "Michael Zuzak",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Donald Yeung",
+        "display_name": "Donald Yeung",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

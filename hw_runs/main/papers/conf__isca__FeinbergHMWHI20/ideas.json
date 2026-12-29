@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a hardware-software technique (CDR) to optimize data movement energy in mobile GPUs by modifying weight fetch patterns at the architecture/memory interface level.",
+  "ideas": [
+    "Commutative Data Reordering (CDR): A hardware-software mechanism that exploits the commutative property of linear algebra in neural network inference to reorder the fetching of weight matrix coefficients, specifically targeting the reduction of data movement energy by minimizing the number of '1' bits transmitted over the bus.",
+    "Optimization via Combinatorial Problem Reduction: A methodology for data movement optimization that models weight matrix ordering as a Traveling Salesman Problem (TSP) or a Capacitated Vehicle Routing Problem (CVRP), enabling the use of existing approximation algorithms to determine low-energy transmission sequences.",
+    "Metadata-Free Sparse Data Ordering: A technique that leverages the indirection inherent in sparse matrix formats to communicate reordered data without requiring additional metadata overhead, allowing the hardware to interpret the non-sequential fetches correctly."
+  ]
+}

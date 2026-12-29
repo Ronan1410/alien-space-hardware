@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Quadruple Approximate Modular Redundancy (QAMR): A fault-tolerant hardware structure utilizing four approximate modules instead of three precise modules to reduce area overhead while preserving the standard majority voter and matching the reliability level of conventional Triple Modular Redundancy (TMR).",
+      "rationale": "This is a technical mechanism (Category A) that proposes a distinct hardware architecture. It identifies the core structural change (4 approximate vs. 3 precise modules) and the intended design goal (area overhead reduction with TMR-equivalent reliability). It is a coherent, standalone architectural proposal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A redundancy design constraint requiring that for any given output of a precise module, at least three out of the four approximate modules must feed the majority voter with the identical output.",
+      "rationale": "This is a technical mechanism (Category A) representing the underlying operational requirement for the QAMR system. It defines the mathematical and logical constraint necessary to achieve the fault-tolerance objective mentioned in the first idea. It is distinct because it specifies the operational logic rule that enables the architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A random design process for constructing approximate modules by removing specific output states and their corresponding fan-in logic such that the required voter input constraints for fault tolerance are satisfied.",
+      "rationale": "This is a technical mechanism (Category A), specifically a design methodology. It provides the implementation procedure for generating the approximate modules required by the QAMR architecture. It is reusable and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ets__DeveautourTVG20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware fault-tolerance technique (Quadruple Approximate Modular Redundancy) to reduce area overhead in safety-critical digital circuits while maintaining reliability comparable to Triple Modular Redundancy.",
+    "title": "QAMR: an Approximation-Based Fully Reliable TMR Alternative for Area Overhead Reduction",
+    "conference": "ETS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bastien Deveautour",
+        "display_name": "Bastien Deveautour",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marcello Traiola",
+        "display_name": "Marcello Traiola",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arnaud Virazel",
+        "display_name": "Arnaud Virazel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Patrick Girard 0001",
+        "display_name": "Patrick Girard",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

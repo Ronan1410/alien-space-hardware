@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A 3-bit model quantization technique for BERT models that eliminates the need for fine-tuning or retraining by compressing parameters while maintaining accuracy.",
+      "rationale": "This is a technical mechanism (quantization algorithm). It is rated medium because while it specifies the target (BERT), the precision (3-bit), and the constraint (no fine-tuning), it does not explain the actual method or mechanism used to achieve this compression without retraining.",
+      "quality": "medium",
+      "revised_idea": "A 3-bit model quantization technique for BERT models that compresses parameters to maintain accuracy without requiring fine-tuning or retraining."
+    },
+    {
+      "idea": "A memory compression mechanism that reduces off-chip memory traffic by enabling the storage and transmission of 3-bit quantized parameters, compatible as a plug-in for various hardware architectures including TPUs and Tensor Core-based units.",
+      "rationale": "This is a technical mechanism. It is rated medium because the description is underspecified; simply using 3-bit parameters is a result of quantization, and the 'mechanism' for storage/transmission is not detailed beyond its compatibility with existing units.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "A co-designed hardware architecture that performs computation using 3-bit weights to improve area efficiency in processing elements and amplify effective on-chip memory capacity.",
+      "rationale": "This is a weak contribution. It is a generic statement of intended improvement (area and memory efficiency) based on a research objective (using 3-bit weights) rather than a description of a specific architectural innovation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compute optimization strategy for attention-based models that replaces most multiply-accumulate operations with additions by maintaining weights in low-precision 3-bit format throughout the computation process.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific, identifiable technical approach (replacing MACs with additions) and explains the enabling condition (3-bit weight format), distinguishing it from general low-precision computation.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZadehEAM20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware architecture co-designed with a quantization technique, targeting processing element (PE) efficiency, memory hierarchy, and arithmetic operations (replacing multiply-accumulations with additions) on hardware platforms like TPUs and Eyeriss.",
+    "title": "GOBO: Quantizing Attention-Based NLP Models for Low Latency and Energy Efficient Inference",
+    "conference": "MICRO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ali Hadi Zadeh",
+        "display_name": "Ali Hadi Zadeh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Isak Edo Vivancos",
+        "display_name": "Isak Edo Vivancos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Omar Mohamed Awad",
+        "display_name": "Omar Mohamed Awad",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andreas Moshovos",
+        "display_name": "Andreas Moshovos",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Commutative Data Reordering (CDR): A hardware-software mechanism that exploits the commutative property of linear algebra in neural network inference to reorder the fetching of weight matrix coefficients, specifically targeting the reduction of data movement energy by minimizing the number of '1' bits transmitted over the bus.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific property (commutativity), a clear application (NN inference), a concrete implementation method (hardware-software mechanism for reordering fetches), and a specific physical optimization goal (minimizing bit transitions/energy on the bus).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Optimization via Combinatorial Problem Reduction: A methodology for data movement optimization that models weight matrix ordering as a Traveling Salesman Problem (TSP) or a Capacitated Vehicle Routing Problem (CVRP), enabling the use of existing approximation algorithms to determine low-energy transmission sequences.",
+      "rationale": "This is a strong analytical contribution. It provides a reusable mathematical framework by mapping a specific hardware optimization problem (data movement sequencing) to well-understood combinatorial optimization problems (TSP/CVRP), allowing for the application of established approximation algorithms.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Metadata-Free Sparse Data Ordering: A technique that leverages the indirection inherent in sparse matrix formats to communicate reordered data without requiring additional metadata overhead, allowing the hardware to interpret the non-sequential fetches correctly.",
+      "rationale": "This is a strong technical mechanism. It solves a specific problem common in reordering schemes (metadata overhead) by utilizing a specific architectural feature (indirection in sparse formats). It is distinct from the general reordering mechanism and offers a reusable design pattern for sparse data accelerators.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__FeinbergHMWHI20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software technique (CDR) to optimize data movement energy in mobile GPUs by modifying weight fetch patterns at the architecture/memory interface level.",
+    "title": "Commutative Data Reordering: A New Technique to Reduce Data Movement Energy on Sparse Inference Workloads",
+    "conference": "ISCA",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ben Feinberg",
+        "display_name": "Ben Feinberg",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Benjamin C. Heyman",
+        "display_name": "Benjamin C. Heyman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Darya Mikhailenko",
+        "display_name": "Darya Mikhailenko",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ryan Wong 0001",
+        "display_name": "Ryan Wong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:An C. Ho",
+        "display_name": "An C. Ho",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Engin Ipek",
+        "display_name": "Engin Ipek",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "ratings": [
+    {
+      "idea": "A DRAM substrate architecture (FIGARO) that utilizes existing shared global buffers among subarrays within a DRAM bank to enable in-DRAM data relocation across subarrays at the granularity of a single cache block with distance-independent latency.",
+      "rationale": "This describes a concrete technical mechanism (A). It identifies a specific architectural leverage point (shared global buffers) to enable a defined functionality (fine-grained data relocation) with a clear performance objective (distance-independent latency). It is specific, actionable, and non-redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained in-DRAM caching mechanism (FIGCache) that caches only small, frequently accessed portions of different DRAM rows in a designated region of DRAM rather than migrating entire multi-kilobyte rows, thereby increasing data packing density and row hits.",
+      "rationale": "This is a technical mechanism (A). It specifies the method (caching sub-row fragments) and the architectural approach (designated DRAM region) to achieve a clear efficiency goal. It is distinct from the relocation mechanism in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Wang0P0GPKGSMM20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on computer memory hardware architectures, specifically proposing a DRAM substrate modification (FIGARO) and a fine-grained in-DRAM caching mechanism (FIGCache) to improve access latency and energy efficiency.",
+    "title": "FIGARO: Improving System Performance via Fine-Grained In-DRAM Data Relocation and Caching",
+    "conference": "MICRO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yaohua Wang",
+        "display_name": "Yaohua Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiangjun Peng",
+        "display_name": "Xiangjun Peng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Guo 0003",
+        "display_name": "Yang Guo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Saugata Ghose",
+        "display_name": "Saugata Ghose",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Nika Mansouri-Ghiasi",
+        "display_name": "Nika Mansouri-Ghiasi",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 10
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

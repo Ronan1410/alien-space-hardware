@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Non-blocking simultaneous multithreading (NB-SMT) architecture for DNN accelerators: A resource-sharing mechanism that replaces traditional instruction stalling in the event of structural hazards by dynamically reducing computation precision to allow multiple execution flows to share hardware resources simultaneously.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a clear, concrete architectural mechanism (NB-SMT) that replaces instruction stalling with dynamic precision reduction to handle structural hazards in resource sharing. It is specific, understandable, and represents a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "SySMT (NB-SMT-enabled output-stationary systolic array): An architectural implementation of NB-SMT that maps multiple execution threads onto a single systolic array by leveraging the algorithmic resiliency of DNNs to handle precision reduction as a strategy for resolving structural hazards.",
+      "rationale": "Classified as A (Technical Mechanism). However, this idea describes a specific instance/mapping of the core mechanism introduced in the first idea (NB-SMT applied to an output-stationary systolic array). Per the redundancy check guidelines, when two ideas substantially overlap, the more informative/general one should be retained and the redundant candidate marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ShomronW20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification (Non-Blocking Simultaneous Multithreading) for hardware accelerators (systolic arrays) to improve resource utilization in DNN inference, which falls under processor architecture and hardware acceleration.",
+    "title": "Non-Blocking Simultaneous Multithreading: Embracing the Resiliency of Deep Neural Networks",
+    "conference": "MICRO",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gil Shomron",
+        "display_name": "Gil Shomron",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Uri C. Weiser",
+        "display_name": "Uri C. Weiser",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
