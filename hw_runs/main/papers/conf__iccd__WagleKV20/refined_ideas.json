@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A SIMD-organized architecture consisting of processing elements (PEs) that incorporate a network of binary neurons and dedicated local memory per neuron for BNN operation execution.",
+      "rationale": "This is a Technical Mechanism. While it describes a concrete architectural structure (SIMD, PEs, and neuron-level local memory), it is rated medium because the 'network of binary neurons' within the PE is underspecified—it does not explain the connectivity or organization of this internal network.",
+      "quality": "medium",
+      "revised_idea": "A SIMD-organized BNN architecture utilizing processing elements (PEs) that integrate a network of binary neurons, where each neuron is equipped with dedicated local memory to support operation execution."
+    },
+    {
+      "idea": "A reconfigurable, mixed-signal CMOS standard cell that functions as a binary neuron by natively performing both inner-product and thresholding operations through the modification of a single parameter.",
+      "rationale": "This is a Strong Technical Mechanism. It describes a specific circuit-level contribution (mixed-signal CMOS cell) with a clear, identifiable mechanism (single-parameter modification) to perform two distinct operations (inner-product and thresholding).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Algorithmic mapping techniques designed to allocate arbitrary nodes of a binary neural network onto a specific collection of processing elements.",
+      "rationale": "This is Weak. It describes a general research objective or a generic task (mapping nodes to PEs) rather than a specific technical mechanism. It does not explain the 'how'—the actual algorithm or heuristic used to achieve the mapping.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__WagleKV20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of an ASIC architecture for BNN acceleration, focusing on mixed-signal CMOS standard cell design, SIMD processing element organization, and hardware-specific mapping algorithms.",
+    "title": "A Configurable BNN ASIC using a Network of Programmable Threshold Logic Standard Cells",
+    "conference": "ICCD",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ankit Wagle",
+        "display_name": "Ankit Wagle",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sunil P. Khatri",
+        "display_name": "Sunil P. Khatri",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sarma B. K. Vrudhula",
+        "display_name": "Sarma B. K. Vrudhula",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

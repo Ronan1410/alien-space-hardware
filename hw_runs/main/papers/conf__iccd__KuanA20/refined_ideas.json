@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An analytical metric termed 'expired unused prefetches' that quantifies the number of unused prefetches that expire due to reduced STTRAM retention times, used to optimize the balance between retention time, energy consumption, access latency, and prefetch distance.",
+      "rationale": "This is an Analytical Contribution (Category B). It defines a specific, identifiable metric to quantify a technical trade-off in non-volatile memory caching. It is sufficiently detailed to be understood independently and provides a reusable framework for optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Prefetch-Aware Retention time Tuning (PART), a mechanism for adaptively tuning the retention time of STTRAM-based caches based on prefetching patterns to optimize energy and latency.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies the control variable (retention time) and the trigger (prefetching patterns). However, it is rated medium because the specific method of 'adaptive tuning' (e.g., the algorithm or logic used to map patterns to retention times) is underspecified.",
+      "quality": "medium",
+      "revised_idea": "Prefetch-Aware Retention time Tuning (PART), a mechanism that adaptively adjusts STTRAM-based cache retention times based on observed prefetching patterns to optimize the trade-off between energy consumption and access latency."
+    },
+    {
+      "idea": "Retention time-based Prefetch Control (RPC), a mechanism that modulates prefetching behavior in response to the specific retention time settings of an STTRAM cache.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a distinct control loop from PART (tuning the prefetcher instead of the memory). It is rated medium because 'modulates prefetching behavior' is a generic description that lacks the specific technical implementation of how the modulation occurs.",
+      "quality": "medium",
+      "revised_idea": "Retention time-based Prefetch Control (RPC), a mechanism that modulates prefetching parameters or behavior based on the active retention time settings of an STTRAM cache to maintain prefetch efficiency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__KuanA20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory technology (STTRAM), cache architectures (L1 caches), and architectural optimization techniques (prefetching), all of which are core hardware design areas.",
+    "title": "A Study of Runtime Adaptive Prefetching for STTRAM L1 Caches",
+    "conference": "ICCD",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kyle Kuan",
+        "display_name": "Kyle Kuan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tosiron Adegbija",
+        "display_name": "Tosiron Adegbija",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

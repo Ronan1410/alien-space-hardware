@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware prefetching mechanism that explicitly issues data prefetches beyond synchronization points (e.g., locks or barriers), overcoming the limitation where stalled cores in multi-threaded applications fail to generate the memory references typically needed to trigger standard prefetchers.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural problem (lack of memory references during synchronization stalls) and proposes a concrete method (explicitly issuing prefetches beyond synchronization points) to solve it.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A coherence-aware prefetching filter that distinguishes between data likely and unlikely to incur cache coherence overhead, preventing inefficient 'ping-pong' movements of shared data between cores that often occur when prefetching beyond synchronization points.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware structure (a coherence-aware filter) and its functional approach (distinguishing data based on coherence overhead) to mitigate a known side effect of aggressive prefetching.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__AlBarakatGJ20",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware-based prefetching mechanism (SB-Fetch) for chip multiprocessors, specifically addressing cache coherence and synchronization point stalls in processor architecture.",
+    "title": "SB-Fetch: synchronization aware hardware prefetching for chip multiprocessors",
+    "conference": "ICS",
+    "venue_year": 2020,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Laith M. AlBarakat",
+        "display_name": "Laith M. AlBarakat",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Paul Gratz",
+        "display_name": "Paul Gratz",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniel A. Jiménez",
+        "display_name": "Daniel A. Jiménez",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
