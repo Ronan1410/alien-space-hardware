@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic pruning mechanism for attention mechanisms that identifies and removes unimportant tokens and attention heads on the fly based on importance scores, rather than relying on static weight pruning.",
+      "rationale": "Technical mechanism (A). While it describes a high-level strategy, it is underspecified because it lacks the specific technical details of how the importance scores are calculated or the logic used for the pruning decision.",
+      "quality": "medium",
+      "revised_idea": "A dynamic pruning mechanism for attention mechanisms that identifies and removes unimportant tokens and attention heads on the fly based on importance scores, rather than relying on static weight pruning."
+    },
+    {
+      "idea": "A high-throughput hardware top-k engine designed to rank importance scores for tokens and attention heads to efficiently support dynamic pruning in hardware.",
+      "rationale": "Technical mechanism (A). This describes a specific hardware structure (a top-k engine) with a clearly defined functional role in the context of the pruning process.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A progressive quantization scheme that fetches and computes using only the most significant bits (MSBs) of data first, fetching and recomputing with least significant bits (LSBs) only when confidence is low, to trade increased computation for reduced memory bandwidth usage.",
+      "rationale": "Technical mechanism (A). It describes a specific, identifiable dataflow and control mechanism (conditional bit-width computation based on confidence) to achieve a specific hardware optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__0002Z021",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware accelerator architecture (SpAtten) and an algorithm-architecture co-design involving a specialized top-k engine and memory-reduction techniques to optimize attention mechanism inference.",
+    "title": "SpAtten: Efficient Sparse Attention Architecture with Cascade Token and Head Pruning",
+    "conference": "HPCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hanrui Wang 0002",
+        "display_name": "Hanrui Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhekai Zhang",
+        "display_name": "Zhekai Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Song Han 0003",
+        "display_name": "Song Han",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

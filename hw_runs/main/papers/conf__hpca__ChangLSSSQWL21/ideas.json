@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a novel FPGA architecture with heterogeneous GEMM cores and a hardware-aware quantization framework specifically designed to optimize the utilization of FPGA LUT and DSP resources.",
+  "ideas": [
+    "A sum-of-power-of-2 (SP2) weight quantization scheme designed for Gaussian-like weight distributions, which replaces traditional multiplication operations with logic shifters and adders to enable computation using FPGA Look-Up Table (LUT) resources.",
+    "A mixed-scheme quantization (MSQ) method that applies different quantization schemes (such as SP2 and fixed-point) to different rows of a weight matrix based on the specific weight distribution of each row.",
+    "A parameterized FPGA architecture utilizing heterogeneous Generalized Matrix Multiplication (GEMM) cores, featuring specialized hardware paths: one using LUTs for computations with SP2 quantized weights and another utilizing Digital Signal Processors (DSPs) for fixed-point quantized weights.",
+    "A hardware-centric quantization training algorithm that derives an optimally quantized model by determining the partition ratio between different quantization schemes based on the physical resource characterization (the ratio of available LUTs to DSPs) of the target FPGA device."
+  ]
+}
