@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified data abstraction that represents losslessly compressed data (such as run-length encoding or Lempel-Ziv) as a generalized form of sparse tensors, where compressed repetitions are modeled as non-scalar, dynamic fill values.",
+      "rationale": "This is a strong technical mechanism (data abstraction). It identifies a specific way to map compressed data to a sparse tensor format and describes the unique implementation detail (modeling repetitions as non-scalar, dynamic fill values) that makes the abstraction functional.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compilation technique that uses compressed-data abstractions to generate efficient code that operates directly on losslessly compressed data, eliminating the overhead of decompressing data prior to computation.",
+      "rationale": "This is a technical mechanism (compilation technique), but it is underspecified. While it identifies the approach (using compressed-data abstractions) and the goal (direct operation on compressed data), it does not provide details on the actual compilation mechanism, such as the specific loop transformations, instruction lowering, or IR modifications used to handle the non-scalar fill values.",
+      "quality": "medium",
+      "revised_idea": "A compilation technique that uses compressed-data abstractions to generate efficient code that operates directly on losslessly compressed data, eliminating the overhead of decompressing data prior to computation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__DonenfeldCA22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research presents compiler techniques and data abstractions designed to optimize computational efficiency by performing operations directly on compressed data, which impacts how data is moved and processed by hardware.",
+    "title": "Unified Compilation for Lossless Compression and Sparse Computing",
+    "conference": "CGO",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daniel Donenfeld",
+        "display_name": "Daniel Donenfeld",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stephen Chou",
+        "display_name": "Stephen Chou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Saman P. Amarasinghe",
+        "display_name": "Saman P. Amarasinghe",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

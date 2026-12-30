@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Post-measurement normalization: A technique to mitigate feature distribution shifts between noise-free simulations and noisy hardware by compensating for the linear scaling and shift factors that quantum noise applies to measurement outcomes.",
+      "rationale": "This is a Technical Mechanism. It provides a specific, identifiable approach (compensating for linear scaling and shift factors) to solve a clearly defined problem (feature distribution shifts in quantum hardware). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Noise injection training: A method to enhance the robustness of Parameterized Quantum Circuits (PQC) by inserting realistic quantum error gates into the circuits during the training process to simulate hardware noise.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete design method for training PQCs, specifying both the action (inserting error gates) and the timing (during the training process). It is a reusable technique for improving hardware robustness.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Post-measurement quantization: A denoising mechanism that quantizes continuous quantum measurement outcomes into discrete values to reduce the impact of noise on the results.",
+      "rationale": "This is a Technical Mechanism. While it describes a concrete operation, it is underspecified; it does not explain the quantization scheme or the logic used to determine the discrete values, making it a generic application of quantization rather than a detailed technical contribution.",
+      "quality": "medium",
+      "revised_idea": "Post-measurement quantization: A denoising mechanism that reduces the impact of hardware noise by quantizing continuous quantum measurement outcomes into a set of discrete values."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__0002G0LCP022",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses physical hardware constraints (quantum noise) by proposing algorithmic methods—noise injection, normalization, and quantization—to improve the performance of quantum neural networks on real quantum devices.",
+    "title": "QuantumNAT: quantum noise-aware training with noise injection, quantization and normalization",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hanrui Wang 0002",
+        "display_name": "Hanrui Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaqi Gu 0002",
+        "display_name": "Jiaqi Gu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yongshan Ding 0001",
+        "display_name": "Yongshan Ding",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zirui Li",
+        "display_name": "Zirui Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Fred Chong",
+        "display_name": "Fred Chong",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David Z. Pan",
+        "display_name": "David Z. Pan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Song Han 0003",
+        "display_name": "Song Han",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
