@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A thermal management mechanism that exploits Temperature Effect Inversion (TEI) in FinFET devices—where circuit delay decreases as temperature increases—by using online performance statistics to scale supply voltage. This technique aims to maintain stable core frequencies while mitigating the negative impacts of the Self-Heating Effect (SHE), such as increased leakage power and accelerated circuit aging.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific physical phenomenon (TEI in FinFETs), a concrete method for implementation (online performance statistics for voltage scaling), and a clear objective (frequency stability and SHE mitigation). It is self-contained and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache-aware supply voltage scaling technique that adjusts the voltage of individual L1 cache-banks to maintain stable access times while ensuring thermal safety.",
+      "rationale": "This is a Technical Mechanism. While it describes a specific target (L1 cache-banks) and goal (stable access times/thermal safety), the term 'cache-aware' is underspecified and does not explain the actual logic or trigger used to determine the voltage adjustments.",
+      "quality": "medium",
+      "revised_idea": "A supply voltage scaling mechanism that independently adjusts the voltage of individual L1 cache-banks to maintain stable access times while ensuring thermal safety."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__0001SS22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses semiconductor-level device characteristics (FinFET temperature effect inversion and self-heating) and proposes architectural power management strategies (DVFS) for multi-core processors and cache hierarchies.",
+    "title": "STIFF: thermally safe temperature effect inversion aware FinFET based multi-core",
+    "conference": "CF",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shounak Chakraborty 0001",
+        "display_name": "Shounak Chakraborty",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vassos Soteriou",
+        "display_name": "Vassos Soteriou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Magnus Själander",
+        "display_name": "Magnus Själander",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
