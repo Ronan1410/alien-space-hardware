@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes architectural and policy-based modifications to address page table walk latency, specifically mentioning changes to both hardware design (cache replacement/page walker) and kernel implementation.",
+  "ideas": [
+    "Page table flattening, a technique that reduces the depth of the page table and the number of indirections required during a page walk by merging two levels of traditional 4 KB page table nodes into a single 2 MB node.",
+    "A cache replacement policy bias that prioritizes the retention of page table entries in the cache during periods of high TLB miss rates, leveraging the correlation between high TLB miss rates and high data miss rates to ensure translation entries are available when most needed."
+  ]
+}

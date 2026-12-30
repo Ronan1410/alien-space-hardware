@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Enabling a Position-Independent Code (PIC) model for the Linux kernel and its modules to allow placement throughout the full 64-bit virtual address space, circumventing the entropy limitations imposed by x86-64's 32-bit immediate operand constraints.",
+      "rationale": "Technical Mechanism. This idea identifies a specific technical approach (implementing a PIC model for the kernel) to solve a well-defined architectural problem (the entropy limitations caused by x86-64's 32-bit immediate operand constraints).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A security mechanism for kernel modules that implements stack re-randomization and address encryption to mitigate the risks of leaked kernel pointers.",
+      "rationale": "Technical Mechanism. While the idea identifies specific techniques (stack re-randomization and address encryption), it is underspecified because it does not explain the implementation details of how these mechanisms are applied to kernel modules.",
+      "quality": "medium",
+      "revised_idea": "A security mechanism for kernel modules that implements stack re-randomization and address encryption to mitigate the risks of leaked kernel pointers."
+    },
+    {
+      "idea": "A continuous KASLR mechanism for kernel modules that leverages the PIC model to permit frequent address re-randomization, thereby preventing the successful exploitation of Return-Oriented Programming (ROP) gadgets.",
+      "rationale": "Weak. This idea is redundant with the first idea; it describes the functional security outcome (continuous KASLR) that is directly enabled by the PIC model mechanism already described, rather than introducing a separate, distinct technical method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0001NSR22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses security vulnerabilities in the Linux kernel that are directly caused by hardware architectural constraints, specifically the limitation of 32-bit immediate operands in x86-64 instructions, which restricts KASLR entropy.",
+    "title": "Adelie: continuous address space layout re-randomization for Linux drivers",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ruslan Nikolaev 0001",
+        "display_name": "Ruslan Nikolaev",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hassan Nadeem",
+        "display_name": "Hassan Nadeem",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cathlyn Stone",
+        "display_name": "Cathlyn Stone",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Binoy Ravindran",
+        "display_name": "Binoy Ravindran",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

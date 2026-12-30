@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A low-latency hardware decoding architecture that translates error syndromes into indices for a Look-Up Table (LUT) to provide real-time error correction information.",
+      "rationale": "This idea is classified as weak because it describes the standard functional operation of a LUT-based decoder (mapping syndromes to indices) rather than a specific, novel technical mechanism or an identifiable architectural innovation. It essentially describes a functional requirement/objective.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid decoding workflow that utilizes an offline software decoder to pre-compute error assignments for all possible error events, which are then programmed into hardware LUTs for high-speed online execution.",
+      "rationale": "This is a strong technical contribution (Type A: Technical Mechanism/Design Method). It describes a specific hybrid software-hardware methodology for populating hardware structures, which is a reusable design approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Compressed Look-Up Tables (CLUTs) that reduce hardware memory requirements by storing only the most probable error events, exploiting the non-uniform distribution of error likelihoods to minimize storage without degrading accuracy.",
+      "rationale": "This is a strong technical contribution (Type A: Technical Mechanism/Optimization). It identifies a specific optimization technique (probabilistic pruning of LUT entries) and explains the underlying mechanism (exploiting non-uniform error distributions).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0005LJ22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware decoder architecture specifically implemented on FPGAs, focusing on low-latency execution, FPGA logic utilization, and memory optimization techniques for real-time quantum error correction.",
+    "title": "LILLIPUT: a lightweight low-latency lookup-table decoder for near-term Quantum error correction",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Poulami Das 0005",
+        "display_name": "Poulami Das",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aditya Locharla",
+        "display_name": "Aditya Locharla",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cody Jones",
+        "display_name": "Cody Jones",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

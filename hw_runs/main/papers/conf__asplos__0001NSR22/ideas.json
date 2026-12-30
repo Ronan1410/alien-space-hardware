@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research addresses security vulnerabilities in the Linux kernel that are directly caused by hardware architectural constraints, specifically the limitation of 32-bit immediate operands in x86-64 instructions, which restricts KASLR entropy.",
+  "ideas": [
+    "Enabling a Position-Independent Code (PIC) model for the Linux kernel and its modules to allow placement throughout the full 64-bit virtual address space, circumventing the entropy limitations imposed by x86-64's 32-bit immediate operand constraints.",
+    "A security mechanism for kernel modules that implements stack re-randomization and address encryption to mitigate the risks of leaked kernel pointers.",
+    "A continuous KASLR mechanism for kernel modules that leverages the PIC model to permit frequent address re-randomization, thereby preventing the successful exploitation of Return-Oriented Programming (ROP) gadgets."
+  ]
+}

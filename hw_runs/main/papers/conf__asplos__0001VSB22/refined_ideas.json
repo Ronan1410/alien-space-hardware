@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Page table flattening, a technique that reduces the depth of the page table and the number of indirections required during a page walk by merging two levels of traditional 4 KB page table nodes into a single 2 MB node.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architectural optimization. It identifies the method (merging two 4 KB levels into a single 2 MB node) and its direct technical effect (reducing page walk depth and indirections).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache replacement policy bias that prioritizes the retention of page table entries in the cache during periods of high TLB miss rates, leveraging the correlation between high TLB miss rates and high data miss rates to ensure translation entries are available when most needed.",
+      "rationale": "This is a technical mechanism (Type A) regarding a cache replacement policy. However, the term 'bias' is underspecified regarding the actual implementation (e.g., whether it modifies LRU bits, uses a partition, or weights entries). It is rated medium to provide a more precise description of the mechanism.",
+      "quality": "medium",
+      "revised_idea": "A cache replacement policy that prioritizes the retention of page table entries during periods of high TLB miss rates, leveraging the correlation between high TLB miss rates and high data miss rates to adjust replacement priority."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0001VSB22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural and policy-based modifications to address page table walk latency, specifically mentioning changes to both hardware design (cache replacement/page walker) and kernel implementation.",
+    "title": "Every walk's a hit: making page walks single-access cache hits",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chang Hyun Park 0001",
+        "display_name": "Chang Hyun Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ilias Vougioukas",
+        "display_name": "Ilias Vougioukas",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andreas Sandberg",
+        "display_name": "Andreas Sandberg",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David Black-Schaffer",
+        "display_name": "David Black-Schaffer",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

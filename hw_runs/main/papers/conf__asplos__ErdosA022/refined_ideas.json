@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory management mechanism that mitigates use-after-free vulnerabilities by retaining freed allocations in a quarantine, preventing their reallocation until it is verified that no dangling pointers to those memory locations remain in the program.",
+      "rationale": "This is a technical mechanism. It describes a specific architectural approach (a quarantine system) to solve a known security problem (use-after-free) with a clear functional logic (delaying reallocation until pointer verification).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for identifying reclaimable quarantined memory via efficient linear sweeps of program memory to detect the absence of dangling pointers, intended as a more efficient alternative to transitive marking procedures.",
+      "rationale": "This is a technical mechanism (an algorithm/technique). It provides a specific implementation detail for the reclamation process described in the first idea, explicitly identifying the method (linear sweeps) and its advantage over existing methods (transitive marking).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ErdosA022",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on memory management and its impact on system-level performance (CPU execution time and threaded usage), which is a critical area of intersection between software systems and computer architecture.",
+    "title": "MineSweeper: a \"clean sweep\" for drop-in use-after-free prevention",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Márton Erdos",
+        "display_name": "Márton Erdos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sam Ainsworth 0001",
+        "display_name": "Sam Ainsworth",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Timothy M. Jones 0001",
+        "display_name": "Timothy M. Jones",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
