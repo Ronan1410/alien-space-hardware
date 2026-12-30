@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid fault-tolerance strategy for linear algebra routines that adapts the error-correction mechanism to the routine's computational intensity, utilizing instruction duplication for memory-bound (Level-1 and Level-2) routines and Algorithm-Based Fault Tolerance (ABFT) for compute-bound (Level-3) routines.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (performance overhead of fault tolerance in linear algebra) and proposes a concrete, identifiable strategy (mapping specific FT mechanisms to specific BLAS levels based on computational intensity) that is understandable without the source paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A kernel-fusion approach for fault-tolerant computing kernels designed to minimize the performance overhead introduced by online error detection and correction mechanisms.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies 'kernel fusion' as the technique, it does not explain how the fusion is specifically implemented or how it interacts with the error detection/correction mechanisms to reduce overhead. It reads more like a design objective than a detailed mechanism.",
+      "quality": "medium",
+      "revised_idea": "A kernel-fusion mechanism for fault-tolerant computing kernels that integrates online error detection and correction logic into fused kernel operations to reduce performance overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ZhaiGFZLC21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a software implementation (BLAS library) that uses algorithmic mechanisms (Algorithm-Based Fault Tolerance and instruction duplication) and optimization techniques (kernel fusion) to mitigate hardware-level soft errors and optimize performance for specific processor architectures.",
+    "title": "FT-BLAS: a high performance BLAS implementation with online fault tolerance",
+    "conference": "ICS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yujia Zhai",
+        "display_name": "Yujia Zhai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Elisabeth Giem",
+        "display_name": "Elisabeth Giem",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Quan Fan",
+        "display_name": "Quan Fan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kai Zhao 0008",
+        "display_name": "Kai Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jinyang Liu 0003",
+        "display_name": "Jinyang Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zizhong Chen",
+        "display_name": "Zizhong Chen",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
