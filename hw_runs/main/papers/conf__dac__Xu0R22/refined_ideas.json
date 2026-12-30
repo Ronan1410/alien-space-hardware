@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A near-storage processing architecture that offloads data preprocessing for mass spectrum clustering from the host CPU and memory to the storage subsystem to minimize data movement overhead.",
+      "rationale": "This idea describes a research objective and the high-level purpose of the system (the 'what' and 'why') rather than providing a concrete, identifiable technical mechanism or implementation method (the 'how').",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical acceleration strategy that implements processing logic at two distinct storage tiers—the SSD level and the channel level—to leverage the available internal bandwidth at each level.",
+      "rationale": "This is a strong technical mechanism that defines a specific hierarchical hardware architecture by identifying the distinct tiers (SSD and channel levels) where the logic is implemented.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data rate matching optimization for storage-level accelerators, where the accelerator's performance is tuned to match the specific data rate of the storage level (SSD or channel) to minimize operational overhead.",
+      "rationale": "This is a strong technical mechanism describing an optimization technique that synchronizes accelerator performance with the specific data rates of the storage hierarchy tiers.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__Xu0R22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a near-storage framework (MSAS) featuring hardware accelerators implemented at the SSD and channel levels to reduce data movement and optimize throughput, which falls directly under hardware accelerators and memory/storage architecture.",
+    "title": "A near-storage framework for boosted data preprocessing of mass spectrum clustering",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Weihong Xu",
+        "display_name": "Weihong Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaeyoung Kang 0001",
+        "display_name": "Jaeyoung Kang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

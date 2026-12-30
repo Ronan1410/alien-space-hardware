@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A comprehensive HLS performance benchmark suite consisting of 40k C programs (synthetic and real-world) mapped to ground-truth post-place-and-route FPGA performance metrics, enabling standardized evaluation of hardware performance predictors.",
+      "rationale": "This is an experimental procedure (benchmark suite). According to the criteria, benchmarks and experimental setups are classified as weak contributions regardless of their size or comprehensiveness.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodological framework for HLS performance prediction that represents C/C++ source programs as graphs, allowing Graph Neural Networks (GNNs) to learn representations of the program structure to predict resulting hardware resource usage and timing.",
+      "rationale": "This is a technical mechanism. It describes a specific approach (source-to-graph mapping for GNN-based prediction) in the domain of HLS. However, it is rated medium because it is underspecified; it does not define the nature of the graph representation (e.g., AST, CFG, or PDG), which is central to the technical implementation.",
+      "quality": "medium",
+      "revised_idea": "A methodological framework for HLS performance prediction that maps C/C++ source programs to graph-based representations, enabling Graph Neural Networks (GNNs) to extract structural program features for the prediction of FPGA resource usage and timing metrics."
+    },
+    {
+      "idea": "A hierarchical Graph Neural Network (GNN) architecture for hardware performance prediction that improves the accuracy of resource and timing estimations from source-level graphs without increasing prediction latency.",
+      "rationale": "This is a technical mechanism. It proposes a specific architectural modification (hierarchical GNN) to solve a concrete problem (accuracy vs. latency trade-off in hardware performance prediction) and is sufficiently distinct from the general framework mentioned in Idea 2.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WuYXLH22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on predicting FPGA performance metrics (resource usage and timing) for High-Level Synthesis (HLS), which is a core part of digital circuit design and physical design verification.",
+    "title": "High-level synthesis performance prediction using GNNs: benchmarking, modeling, and advancing",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nan Wu 0009",
+        "display_name": "Nan Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hang Yang",
+        "display_name": "Hang Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pan Li 0005",
+        "display_name": "Pan Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cong Hao",
+        "display_name": "Cong Hao",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
