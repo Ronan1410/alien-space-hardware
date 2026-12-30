@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU execution replay mechanism that records GPU command sequences from a full GPU stack ahead of time and replays them at runtime with new inputs, eliminating the need to deploy the full, complex GPU driver stack on the target device.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific approach (recording/replaying command sequences) to solve a specific problem (bypassing a full driver stack). It is sufficiently detailed to be understood independently.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A minimalist, portable GPU execution replayer designed as a drop-in replacement for the standard GPU stack, enabling the execution of GPU-accelerated workloads in highly constrained environments such as Trusted Execution Environments (TEEs) and baremetal systems.",
+      "rationale": "This idea is a redundant restatement of the first idea. While it describes the motivation and application environments (TEEs, baremetal), it does not provide a distinct technical mechanism from the first candidate.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ParkL22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a lightweight replacement for the GPU driver stack to enable GPU acceleration on embedded devices and within Trusted Execution Environments (TEEs), directly addressing the hardware-software interface and deployment constraints of GPU hardware.",
+    "title": "GPUReplay: a 50-KB GPU stack for client ML",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Heejin Park",
+        "display_name": "Heejin Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Felix Xiaozhu Lin",
+        "display_name": "Felix Xiaozhu Lin",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

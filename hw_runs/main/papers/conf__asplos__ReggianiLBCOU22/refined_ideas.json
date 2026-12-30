@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "SIMD acceleration implemented on existing scalar functional units (FUs) within a RISC-V architecture to enable parallel narrow-integer linear algebra computations on resource-constrained edge processors.",
+      "rationale": "This is a technical mechanism (Type A). It specifies a concrete architectural approach—repurposing existing scalar functional units for SIMD capabilities—within a specific architecture (RISC-V) to achieve a distinct computational goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of a binary segmentation technique for narrow-width integer linear algebra kernels to reduce both the memory footprint and the arithmetic intensity of the workload.",
+      "rationale": "This is a technical mechanism (Type A) in the form of an optimization technique. However, it is rated medium because the 'binary segmentation technique' is underspecified; the actual logic or implementation of how the segmentation is performed is not described, making it difficult to understand the mechanism without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A binary segmentation technique for narrow-width integer linear algebra kernels designed to reduce memory footprint and arithmetic intensity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ReggianiLBCOU22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a novel RISC-V based processor architecture (BiSon-e) involving modifications to scalar functional units to implement SIMD operations and a full SoC integration.",
+    "title": "BiSon-e: a lightweight and high-performance accelerator for narrow integer linear algebra computing on the edge",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Enrico Reggiani",
+        "display_name": "Enrico Reggiani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cristóbal Ramírez",
+        "display_name": "Cristóbal Ramírez",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Roger Figueras",
+        "display_name": "Roger Figueras",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Adrián Cristal",
+        "display_name": "Adrián Cristal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mauro Olivieri",
+        "display_name": "Mauro Olivieri",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Osman S. Unsal",
+        "display_name": "Osman S. Unsal",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

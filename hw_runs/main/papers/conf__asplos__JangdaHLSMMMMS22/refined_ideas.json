@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A domain-specific language (DSL) that represents both computation and communication operations as first-class constructs, enabling the joint expression and optimization of distributed machine learning programs.",
+      "rationale": "This is a Technical Mechanism (a DSL). While it identifies a specific design approach (treating communication as a first-class construct), it is rated medium because it is underspecified regarding how these constructs are represented or what the formal semantics are.",
+      "quality": "medium",
+      "revised_idea": "A domain-specific language (DSL) that represents computation and communication operations as first-class constructs to enable the joint expression and optimization of distributed machine learning programs."
+    },
+    {
+      "idea": "A framework of semantics-preserving transformations used to optimize the interaction between computation and communication operations in a distributed machine learning program.",
+      "rationale": "This idea is redundant with Idea 3. While it describes a technical mechanism (transformations), Idea 3 provides a more specific and informative description of the actual optimization techniques (fusion and overlapping) used to achieve the same goal.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler that generates jointly optimized GPU kernels for communication and computation, enabling hardware-level optimizations such as the fusion and overlapping of these operations to reduce the overhead of the traditional abstraction barrier between them.",
+      "rationale": "This is a strong Technical Mechanism. It identifies a specific artifact (a compiler), a specific target (GPU kernels), and clearly defines the optimization methods (fusion and overlapping) and the problem they solve (the abstraction barrier).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__JangdaHLSMMMMS22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a compiler and DSL designed to optimize GPU kernel generation by fusing and overlapping communication and computation operations, which directly addresses hardware performance bottlenecks in distributed ML workloads.",
+    "title": "Breaking the computation and communication abstraction barrier in distributed machine learning workloads",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Abhinav Jangda",
+        "display_name": "Abhinav Jangda",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jun Huang",
+        "display_name": "Jun Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guodong Liu",
+        "display_name": "Guodong Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Amir Hossein Nodehi Sabet",
+        "display_name": "Amir Hossein Nodehi Sabet",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Saeed Maleki",
+        "display_name": "Saeed Maleki",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Youshan Miao",
+        "display_name": "Youshan Miao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Madan Musuvathi",
+        "display_name": "Madan Musuvathi",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Todd Mytkowicz",
+        "display_name": "Todd Mytkowicz",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Olli Saarikivi",
+        "display_name": "Olli Saarikivi",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

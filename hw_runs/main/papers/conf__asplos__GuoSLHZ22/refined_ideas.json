@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory disaggregation architecture that utilizes memory nodes with a balanced level of processing power, situated between raw memory devices (no processing) and server-based nodes (full processing), to optimize the trade-off between cost, tail latency, and management capability.",
+      "rationale": "Technical Mechanism. It proposes a specific architectural hierarchy (a three-tier processing model for memory nodes). However, it is rated medium because 'balanced level of processing power' is underspecified and lacks a concrete description of the hardware mechanism used to achieve this balance.",
+      "quality": "medium",
+      "revised_idea": "A memory disaggregation architecture that introduces intermediate memory nodes with limited processing capabilities—positioned between passive memory devices and full-scale server nodes—to optimize the trade-off between cost, tail latency, and management overhead."
+    },
+    {
+      "idea": "A hardware-implemented virtual memory system residing on disaggregated memory nodes to handle the virtualization, protection, and management of remote memory resources.",
+      "rationale": "Technical Mechanism. The idea identifies a specific hardware component (VM system) and its placement (on disaggregated nodes) to solve a specific problem (remote resource management). It is medium because it does not explain the mechanism of the virtual memory implementation (e.g., page table structure or synchronization with the host).",
+      "quality": "medium",
+      "revised_idea": "A hardware-based virtual memory management system implemented within disaggregated memory nodes to provide localized virtualization and protection for remote memory resources."
+    },
+    {
+      "idea": "A customized network system co-designed for memory disaggregation to reduce end-to-end latency and improve scalability compared to standard RDMA-based solutions.",
+      "rationale": "Technical Mechanism. This is a weak contribution because it is a generic statement of intent. 'Customized network system' is a broad research objective rather than a specific technical mechanism; it does not describe what was actually changed in the network architecture or protocol.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware framework integrated into memory nodes to support computation offloading, allowing processing to occur closer to the disaggregated memory.",
+      "rationale": "Technical Mechanism. This is weak because it is a broad description of a research topic (computation offloading/near-memory processing) and is redundant with the processing capabilities described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GuoSLHZ22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-based memory disaggregation system involving a new hardware architecture for memory nodes, including a custom virtual memory system, a customized network system, and an FPGA-based prototype.",
+    "title": "Clio: a hardware-software co-designed disaggregated memory system",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhiyuan Guo",
+        "display_name": "Zhiyuan Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yizhou Shan",
+        "display_name": "Yizhou Shan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xuhao Luo",
+        "display_name": "Xuhao Luo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yutong Huang",
+        "display_name": "Yutong Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yiying Zhang 0005",
+        "display_name": "Yiying Zhang",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

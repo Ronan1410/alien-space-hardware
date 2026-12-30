@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified abstraction model called 'Restricted Zip Machine (RZM)' designed to consolidate various merge-style operations (MSOs)—such as set operations, database joins, and sparse matrix/vector additions—into a single framework.",
+      "rationale": "This is an analytical contribution (Type B). It introduces a specific, named mathematical/logical framework (RZM) that defines how diverse operations can be unified, providing a reusable abstraction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of composable and parallel primitives for the RZM model that provides the hardware flexibility to support variable key/value data sizes and diverse value calculation logic at runtime.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it describes the functional capabilities (flexibility and support for variable sizes) without specifying the underlying technical approach or mechanism used to achieve that composability and runtime flexibility.",
+      "quality": "medium",
+      "revised_idea": "A set of composable and parallel primitives for the RZM model that provides the hardware flexibility to support variable key/value data sizes and diverse value calculation logic at runtime."
+    },
+    {
+      "idea": "A hardware architecture for implementing RZM primitives that achieves a resource complexity of O(V log(V)) relative to the degree of parallelism (V), providing a more efficient alternative to traditional O(V^2) merge unit designs.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific hardware architecture and provides a clear, quantifiable technical contribution regarding its resource complexity scaling compared to existing designs.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__WangDSDLWX22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on hardware accelerator design, specifically proposing a new hardware implementation for parallel merge-style operations that reduces resource complexity and suggests integration into SIMD ISAs or as drop-in replacements for existing merge units.",
+    "title": "A one-for-all and o(v log(v ))-cost solution for parallel merge style operations on sorted key-value arrays",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bangyan Wang",
+        "display_name": "Bangyan Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lei Deng 0003",
+        "display_name": "Lei Deng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fei Sun 0002",
+        "display_name": "Fei Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Liu Liu 0017",
+        "display_name": "Liu Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yu Wang 0002",
+        "display_name": "Yu Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
