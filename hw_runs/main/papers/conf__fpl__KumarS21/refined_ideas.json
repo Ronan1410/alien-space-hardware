@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory management strategy combining local caching and pre-fetching to minimize DRAM access frequency when processing sparse experimental and theoretical spectrum vectors.",
+      "rationale": "This is a technical mechanism (Category A). While it identifies a specific application (sparse spectrum vectors) and a goal, the mechanism ('combining local caching and pre-fetching') is relatively generic and lacks the specific implementation details (e.g., pre-fetching logic or cache replacement policy) required for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A memory management strategy that integrates local caching and pre-fetching to minimize DRAM access frequency during the processing of sparse experimental and theoretical spectrum vectors."
+    },
+    {
+      "idea": "A custom hardware broadcast bus architecture designed to distribute input data (peptides) to multiple processing elements, enabling input reuse and reducing redundant memory fetches.",
+      "rationale": "This is a strong technical mechanism (Category A). It specifies a concrete hardware structure (broadcast bus), the specific data it handles (peptides), and the exact technical benefit (input reuse to reduce memory fetches), making it a standalone and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized bus arbitration scheme implemented to reduce synchronization overhead and maximize the parallel execution of processing elements within a communication-avoiding architecture.",
+      "rationale": "This is a technical mechanism (Category A). However, the term 'specialized bus arbitration scheme' is underspecified; it describes the intent and the context (communication-avoiding architecture) but does not explain the actual logic or method of the arbitration that makes it 'specialized'.",
+      "quality": "medium",
+      "revised_idea": "A bus arbitration scheme for communication-avoiding architectures designed to reduce synchronization overhead and maximize the parallel execution of processing elements."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__KumarS21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a custom micro-architecture for a hardware accelerator, specifically detailing memory hierarchy optimizations (local cache, pre-fetching) and interconnect structures (broadcast bus, arbitration scheme).",
+    "title": "Communication-avoiding micro-architecture to compute Xcorr scores for peptide identification",
+    "conference": "FPL",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sumesh Kumar",
+        "display_name": "Sumesh Kumar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fahad Saeed",
+        "display_name": "Fahad Saeed",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

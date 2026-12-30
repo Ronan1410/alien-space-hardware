@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-precision activation scheme that utilizes up to two bits via an additional sparse binary convolution, allowing binary neural networks (BNNs) to improve accuracy while maintaining the efficiency of pure binary MAC operations (BMACs).",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific approach (additional sparse binary convolution) to achieve a specific technical goal (dual-precision activation for BNNs) and explains how it maintains efficiency.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for binarizing the input layer of a BNN using thermometer encoding to mitigate the accuracy loss and computational bottlenecks typically caused by keeping the input layer at full precision.",
+      "rationale": "This is a strong technical mechanism (A). It specifies a concrete method (thermometer encoding) applied to a specific component (the input layer) to solve a known problem in BNNs.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An FPGA-based accelerator architecture designed to support the execution of fractional-bit activations within a binary neural network framework.",
+      "rationale": "This is a technical mechanism (A) but is underspecified. While it identifies an architecture as the contribution, it describes the functional purpose (supporting fractional-bit activations) without explaining the specific technical mechanism, dataflow, or structural innovation used to achieve that support.",
+      "quality": "medium",
+      "revised_idea": "An FPGA-based accelerator architecture designed to support the execution of fractional-bit activations within a binary neural network framework."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__ZhangPLCCZ21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design of an FPGA-based accelerator and introduces specific low-bitwidth encoding and activation mechanisms (thermometer encoding and dual-precision activations) to optimize neural network computation on hardware.",
+    "title": "FracBNN: Accurate and FPGA-Efficient Binary Neural Networks with Fractional Activations",
+    "conference": "FPGA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yichi Zhang 0006",
+        "display_name": "Yichi Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Junhao Pan",
+        "display_name": "Junhao Pan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinheng Liu",
+        "display_name": "Xinheng Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hongzheng Chen",
+        "display_name": "Hongzheng Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Deming Chen",
+        "display_name": "Deming Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhiru Zhang",
+        "display_name": "Zhiru Zhang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

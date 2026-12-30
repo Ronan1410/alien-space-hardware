@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified hardware overlay for FPGA-based CNN acceleration that supports the dynamic mapping of multiple convolution algorithm families and enables flexible dataflow switching to maximize hardware utilization across different network layers.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware architecture (a unified overlay) and the specific mechanisms it employs (dynamic mapping of algorithm families and flexible dataflow switching) to achieve a technical goal. It is sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A software Design Space Exploration (DSE) flow designed to customize a hardware overlay and select optimal strategy mappings to minimize end-to-end inference latency.",
+      "rationale": "This is a Technical Mechanism (Design Method). While it describes a usable flow, it is underspecified; it states the goal (minimizing latency) and the target (hardware overlay) but does not explain the underlying mechanism or method used to perform the exploration (e.g., the search algorithm or cost model).",
+      "quality": "medium",
+      "revised_idea": "A software Design Space Exploration (DSE) flow for the customization of hardware overlays and the selection of optimal strategy mappings to minimize end-to-end inference latency."
+    },
+    {
+      "idea": "A polynomial-time algorithm for solving the optimal algorithm mapping problem in CNNs by exploiting the series-parallel structural properties of the neural network models.",
+      "rationale": "This is an Analytical Contribution/Technical Mechanism. It specifies a concrete algorithm, its computational complexity (polynomial-time), and the specific technical insight used to achieve it (series-parallel structural properties). It is a distinct and well-defined contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__MengKKP21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a unified hardware overlay for FPGA acceleration, involving hardware-software co-optimization and specific architectural mechanisms for dataflow switching and algorithm mapping.",
+    "title": "DYNAMAP: Dynamic Algorithm Mapping Framework for Low Latency CNN Inference",
+    "conference": "FPGA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuan Meng 0001",
+        "display_name": "Yuan Meng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sanmukh R. Kuppannagari",
+        "display_name": "Sanmukh R. Kuppannagari",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rajgopal Kannan",
+        "display_name": "Rajgopal Kannan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Viktor Prasanna 0001",
+        "display_name": "Viktor Prasanna",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
