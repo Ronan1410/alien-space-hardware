@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A modified low-precision Logarithmic Number System (LNS) format for neural network quantization that increases dynamic range and reduces bit-width by eliminating the classical LNS zero bit and repurposing the sign bit for activations.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific, identifiable modification to a data format (eliminating the zero bit and repurposing the sign bit) to achieve a concrete goal. It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An LNS-based neuron architecture that replaces hardware-intensive multiplications with additions and utilizes small lookup tables to perform efficient conversions between the logarithmic and linear domains.",
+      "rationale": "This is a Technical Mechanism (A). While it describes a concrete structure, the replacement of multiplications with additions is a fundamental property of LNS rather than a novel contribution of the architecture itself. The use of LUTs for conversion is a common implementation detail. It is a genuine contribution but underspecified regarding what makes this specific architecture novel compared to standard LNS implementations.",
+      "quality": "medium",
+      "revised_idea": "A neuron architecture implemented using a Logarithmic Number System (LNS) that leverages logarithmic addition to replace multiplications and employs small lookup tables (LUTs) to facilitate efficient conversions between the logarithmic and linear domains."
+    },
+    {
+      "idea": "A hardware optimization for neural network inference that merges the conversion of output activations from the linear domain back to the logarithmic domain with the execution of the activation function.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific hardware optimization (operator fusion/merging) that is identifiable and reusable. It explains the exact point of fusion (conversion and activation function), making it a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asap__ChristDP22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific LNS-based neuron architecture and discusses its implementation on FPGA, focusing on hardware-level arithmetic optimizations for neural network accelerators.",
+    "title": "Low-precision logarithmic arithmetic for neural network accelerators",
+    "conference": "ASAP",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Maxime Christ",
+        "display_name": "Maxime Christ",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Florent de Dinechin",
+        "display_name": "Florent de Dinechin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Frédéric Pétrot",
+        "display_name": "Frédéric Pétrot",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

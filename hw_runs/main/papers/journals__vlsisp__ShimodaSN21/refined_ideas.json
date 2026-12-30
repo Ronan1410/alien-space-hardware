@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Filter-wise weight-balanced pruning using knowledge distillation to ensure each filter contains an identical number of non-zero weights, enabling simplified hardware architectures for inter-filter parallelism.",
+      "rationale": "This is a strong technical mechanism. It specifies the method (filter-wise weight-balanced pruning via knowledge distillation), the specific constraint (identical number of non-zero weights per filter), and the hardware motivation (simplified inter-filter parallelism).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A BRAM-based zero-weight skipping accelerator designed to exploit sparsity in convolutional neural networks on FPGA platforms.",
+      "rationale": "This is a technical mechanism, but it is underspecified. 'Zero-weight skipping' is a broad concept; the idea does not explain the specific logic or dataflow by which BRAM is used to achieve this skipping, making it closer to a research objective than a detailed contribution.",
+      "quality": "medium",
+      "revised_idea": "A hardware accelerator for FPGA platforms that implements zero-weight skipping using BRAM-based indexing or control logic to exploit sparsity in convolutional neural networks."
+    },
+    {
+      "idea": "An overlapped tiling algorithm for high-resolution image processing that extracts tiles with overlapping boundaries to prevent accuracy degradation and minimize the on-chip BRAM memory footprint.",
+      "rationale": "This is a strong technical mechanism. It defines a specific algorithm (overlapped tiling), the implementation detail (overlapping boundaries), and the specific hardware/performance trade-offs it addresses (BRAM footprint vs. accuracy).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__ShimodaSN21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on designing an FPGA-based accelerator, specifically addressing hardware-level constraints such as BRAM utilization, multiplexer complexity, and inter-filter parallelism.",
+    "title": "FPGA-Based Inter-layer Pipelined Accelerators for Filter-Wise Weight-Balanced Sparse Fully Convolutional Networks with Overlapped Tiling",
+    "conference": "VLSISP",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Masayuki Shimoda",
+        "display_name": "Masayuki Shimoda",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Youki Sada",
+        "display_name": "Youki Sada",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hiroki Nakahara",
+        "display_name": "Hiroki Nakahara",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
