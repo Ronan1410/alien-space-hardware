@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler thresholding optimization for dynamic GPU parallelism that conditionally launches child grids only when the thread count exceeds a specified threshold, falling back to serial execution within the parent thread otherwise to mitigate launch latency and hardware underutilization.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, actionable compiler transformation that addresses a clear bottleneck (launch latency) via a conditional execution policy. It is self-contained and technically specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler coarsening optimization for dynamic GPU parallelism that groups the work of multiple thread blocks into a single coarsened block to amortize common computational overhead across them.",
+      "rationale": "Category A (Technical Mechanism). This provides a clear, high-level description of an optimization technique. While brief, the technical mechanism (grouping blocks for overhead amortization) is distinct and actionable.",
+      "quality": "medium",
+      "revised_idea": "A compiler coarsening optimization for dynamic GPU parallelism that merges multiple thread blocks into a single block to amortize thread block setup and management overhead."
+    },
+    {
+      "idea": "A multi-block granularity aggregation technique for compiler optimization that combines multiple dynamically launched child grids into a single aggregated grid to reduce launch congestion on GPUs.",
+      "rationale": "Category A (Technical Mechanism). This is redundant with the coarsening optimization idea. While it describes grid-level aggregation rather than block-level, the fundamental mechanism of grouping kernels to reduce launch-time overhead is functionally overlapping with the prior idea, which is more specific.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__OlabiGMHH22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on a compiler framework designed to optimize dynamic parallelism and execution overhead on GPU hardware architectures.",
+    "title": "A Compiler Framework for Optimizing Dynamic Parallelism on GPUs",
+    "conference": "CGO",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mhd Ghaith Olabi",
+        "display_name": "Mhd Ghaith Olabi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wen-Mei W. Hwu",
+        "display_name": "Wen-Mei W. Hwu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Izzat El Hajj",
+        "display_name": "Izzat El Hajj",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

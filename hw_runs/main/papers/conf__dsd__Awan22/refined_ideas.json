@@ -1,0 +1,43 @@
+{
+  "ratings": [
+    {
+      "idea": "A modular FPGA shell design that divides application acceleration requirements into multiple small computation modules to be mapped onto reconfigurable partial reconfiguration regions.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes an architectural approach for dividing application acceleration into modular computation modules mapped to partial reconfiguration regions. However, it remains somewhat high-level, lacking specific details on the shell's internal interface, control logic, or integration mechanism to be fully strong, making it a solid medium technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A modular FPGA shell architecture that partitions application requirements into smaller computation modules mapped onto dynamically managed partial reconfiguration regions."
+    },
+    {
+      "idea": "A crossbar interconnect architecture utilizing a Wishbone bus interface with reconfiguration capabilities to dynamically adjust the number of allocated modules and their communication bandwidth while preventing invalid communication requests.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific hardware structure and mechanism (a Wishbone-based reconfigurable crossbar interconnect with bandwidth adjustment and request validation). It provides enough technical specificity regarding its interface and function to qualify as a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource management mechanism for multi-tenant FPGAs that scales the number of allocated partial reconfiguration regions up or down based on application acceleration requirements and region availability.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a system-level resource management mechanism for scaling partial reconfiguration regions dynamically. While it outlines the operational logic (scaling based on requirements and availability), it lacks the algorithmic or architectural specificity of how this policy is enforced, placing it in the medium category.",
+      "quality": "medium",
+      "revised_idea": "A resource management mechanism for multi-tenant FPGAs that dynamically scales the allocation of partial reconfiguration regions based on application acceleration demands and current region availability."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__Awan22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses FPGA hardware architectures, specifically partial reconfiguration, interconnect design (crossbar with Wishbone bus interface), and hardware resource elasticity for multi-tenant cloud FPGAs.",
+    "title": "Towards Hardware Support for FPGA Resource Elasticity",
+    "conference": "DSD",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ahsan Javed Awan",
+        "display_name": "Ahsan Javed Awan",
+        "position": 0
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

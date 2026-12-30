@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "The ASAP (Architecture for Secure Asynchronous Processing) framework, which enables low-end microcontrollers to support asynchronous hardware interrupts during the generation of Proofs of Execution (PoX) without compromising cryptographic security.",
+      "rationale": "Type A (Technical Mechanism). This idea presents a specific architectural framework (ASAP) addressing a concrete hardware-security challenge in low-end microcontrollers. However, it functions primarily as a high-level system overview and objective statement rather than detailing the precise internal mechanism, making it incomplete. Rated medium.",
+      "quality": "medium",
+      "revised_idea": "The ASAP (Architecture for Secure Asynchronous Processing) framework for low-end microcontrollers that integrates asynchronous hardware interrupts during the generation of Proofs of Execution (PoX) while preserving cryptographic security."
+    },
+    {
+      "idea": "A hardware-based security mechanism that maintains the unforgeability of software execution proofs in the presence of real-time events, even under conditions where the system software is fully compromised.",
+      "rationale": "Type A (Technical Mechanism). This describes a hardware security property and mechanism against software compromise during real-time event handling. However, it is largely redundant with the ASAP framework mechanism described in the first idea and lacks distinct implementation details, making it a broader restatement of the same core contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for reconciling the atomicity requirements of cryptographic Proofs of Execution with the non-deterministic timing of asynchronous interrupts in simple embedded systems.",
+      "rationale": "Type A (Technical Mechanism) / Type B (Analytical). This frames the core technical challenge and approach as a methodology for reconciling atomicity and non-deterministic timing. It overlaps heavily with the ASAP framework's primary purpose (Idea 1) and remains at a high, abstract level of intent rather than specifying a concrete design.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__CaulfieldRN22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes ASAP, a hardware architecture for microcontrollers (MCUs) designed to handle security mechanisms (Proofs of Execution) and hardware interrupts concurrently. It specifically addresses hardware overhead and real-time capabilities in low-end MCU designs.",
+    "title": "ASAP: reconciling asynchronous real-time operations and proofs of execution in simple embedded systems",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Adam Caulfield",
+        "display_name": "Adam Caulfield",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Norrathep Rattanavipanon",
+        "display_name": "Norrathep Rattanavipanon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ivan Oliveira Nunes",
+        "display_name": "Ivan Oliveira Nunes",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

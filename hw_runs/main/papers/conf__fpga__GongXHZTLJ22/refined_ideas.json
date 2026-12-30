@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneous FPGA-based GEMM (General Matrix-Multiplication) computing architecture that utilizes both DSP-based and LUT-based processing cores operating under a unified Instruction Set Architecture (ISA) and sharing unified buffers.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a concrete hardware architecture and specifies the unique structural elements (heterogeneous cores, unified ISA, and shared buffers) that constitute the contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation mapping strategy for neural network inference where convolution and fully-connected layer operations are split into two portions and processed asynchronously by DSP-based and LUT-based GEMM cores.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific algorithmic strategy for workload scheduling (asynchronous splitting of layer types) to exploit the heterogeneous hardware, making it a distinct contribution from the architecture itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design optimization framework utilizing reinforcement learning to end-to-end determine target hardware specifications, specifically optimizing workload split strategies, mixed-precision quantization schemes, and the resource allocation between DSP and LUT cores.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a clear methodology (reinforcement learning) and a set of specific design parameters being optimized, making it a standalone and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A systematic mathematical modeling approach to predict the latency and resource utilization of a heterogeneous FPGA accelerator across varying system design configurations.",
+      "rationale": "This is an analytical contribution (Type B), but it is underspecified. While it identifies the goal (predicting latency and resource use), it does not mention the specific mathematical technique, model type, or formulation used, which prevents it from being a strong contribution.",
+      "quality": "medium",
+      "revised_idea": "A systematic mathematical modeling approach to predict the latency and resource utilization of a heterogeneous FPGA accelerator across varying system design configurations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__GongXHZTLJ22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific FPGA-based hardware architecture for neural network acceleration, featuring heterogeneous computing cores and a design optimization framework for hardware resource allocation.",
+    "title": "N3H-Core: Neuron-designed Neural Network Accelerator via FPGA-based Heterogeneous Computing Cores",
+    "conference": "FPGA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu Gong",
+        "display_name": "Yu Gong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhihan Xu",
+        "display_name": "Zhihan Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhezhi He",
+        "display_name": "Zhezhi He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Weifeng Zhang 0003",
+        "display_name": "Weifeng Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaobing Tu",
+        "display_name": "Xiaobing Tu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaoyao Liang",
+        "display_name": "Xiaoyao Liang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Li Jiang 0002",
+        "display_name": "Li Jiang",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

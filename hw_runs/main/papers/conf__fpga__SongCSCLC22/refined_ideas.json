@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An FPGA-based hardware accelerator architecture (Sextans) utilizing high-bandwidth memory (HBM) to support general-purpose sparse-matrix dense-matrix multiplication (SpMM) across varying problem sizes.",
+      "rationale": "Classification: A (Technical Mechanism). This describes a specific hardware accelerator architecture (Sextans) for SpMM using HBM. However, it functions primarily as a high-level system overview and architectural description rather than detailing a specific, reusable microarchitectural mechanism or design method. It borders between medium and strong, but lacks sufficient internal detail regarding the specific mechanism to be fully strong on its own.",
+      "quality": "medium",
+      "revised_idea": "An FPGA-based hardware accelerator architecture (Sextans) utilizing high-bandwidth memory (HBM) and specialized streaming/random access mechanisms to support general-purpose sparse-matrix dense-matrix multiplication (SpMM) across varying problem sizes."
+    },
+    {
+      "idea": "A streaming access mechanism for off-chip large matrices paired with fast random access using on-chip memory to handle irregular memory access patterns in sparse matrix computations.",
+      "rationale": "Classification: A (Technical Mechanism). This clearly identifies a specific technical mechanism (a dual access strategy combining streaming for off-chip large matrices and fast random access via on-chip memory) designed to solve a well-defined hardware problem (irregular memory access patterns in sparse matrix computations). It is sufficiently specific and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A processing-element-aware non-zero scheduling technique designed to achieve a balanced workload with an initiation interval (II=1) pipeline for hardware execution.",
+      "rationale": "Classification: A (Technical Mechanism). This describes a specific scheduling technique (processing-element-aware non-zero scheduling) targeting a concrete hardware execution metric (achieving an initiation interval II=1 pipeline with a balanced workload). It is a distinct, well-defined algorithmic/microarchitectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__SongCSCLC22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents Sextans, an FPGA hardware accelerator and streaming architecture utilizing high-bandwidth memory (HBM) for sparse-matrix dense-matrix multiplication (SpMM).",
+    "title": "Sextans: A Streaming Accelerator for General-Purpose Sparse-Matrix Dense-Matrix Multiplication",
+    "conference": "FPGA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Linghao Song",
+        "display_name": "Linghao Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuze Chi",
+        "display_name": "Yuze Chi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Atefeh Sohrabizadeh",
+        "display_name": "Atefeh Sohrabizadeh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Young-kyu Choi",
+        "display_name": "Young-kyu Choi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jason Lau",
+        "display_name": "Jason Lau",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jason Cong",
+        "display_name": "Jason Cong",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

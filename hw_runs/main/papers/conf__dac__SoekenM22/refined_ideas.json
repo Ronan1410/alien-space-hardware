@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated compilation mechanism using LLVM passes to transform classical Q# functions, represented in QIR, into quantum-executable QIR code. This facilitates the automatic generation of quantum oracles from high-level classical logic, removing the need for manual definition of logic networks or truth tables.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, identifiable technical mechanism—using LLVM passes within a compiler framework to automatically translate classical high-level logic (represented via Q# and QIR) into executable quantum oracles. It is sufficiently detailed to stand as a reusable software/compilation technique for quantum computing hardware-software co-design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A quantum oracle generation and logic optimization technique based on XOR-AND graphs. This methodology allows for the derivation of optimized quantum circuits from classical components and can be tailored to meet specific technology-dependent or application-specific constraints.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a concrete optimization technique utilizing XOR-AND graphs to derive optimized quantum circuits from classical logic. While concise, it outlines a distinct and well-known class of logic representation and optimization methods applicable to quantum circuit synthesis. However, because it heavily overlaps with the automated compilation/oracle generation pipeline described in the first idea—representing the backend optimization step of the same overarching framework—it is somewhat redundant. Retaining the first idea as the primary system mechanism, this specific optimization technique is rated medium due to its generality.",
+      "quality": "medium",
+      "revised_idea": "A quantum oracle generation and logic optimization technique utilizing XOR-AND graphs to derive optimized quantum circuits from classical logic components under specific technology or application constraints."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__SoekenM22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a compiler-based approach (using LLVM passes and QIR) to automate the translation of classical logic into quantum circuits. While software-centric, it explicitly mentions the ability to perform technology-dependent and application-specific oracle generation, which directly impacts how quantum algorithms are implemented on physical quantum hardware.",
+    "title": "Automatic oracle generation in microsoft's quantum development kit using QIR and LLVM passes",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mathias Soeken",
+        "display_name": "Mathias Soeken",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mariia Mykhailova",
+        "display_name": "Mariia Mykhailova",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

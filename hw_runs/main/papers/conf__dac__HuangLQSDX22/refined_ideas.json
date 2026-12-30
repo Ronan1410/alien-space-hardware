@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Shuffled Blockwise (Shfl-BW) Sparsity: A neural network weight pruning scheme that applies row- and column-wise permutations to weight matrices, enabling irregular sparse weights to be grouped into dense blocks compatible with matrix-shaped Tensor Core instructions while maintaining model accuracy.",
+      "rationale": "This idea represents a clear technical mechanism (Category A) - a specific sparsity and permutation scheme designed to map irregular sparse weights onto hardware-friendly dense blocks. It is sufficiently specific, understandable on its own, and provides a distinct algorithmic contribution for hardware acceleration.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Tensor-Core-Aware Permuted Sparse Kernels: Specialized GPU execution kernels for linear and convolutional layers that compute over row- and column-permuted block-sparse weights with minimal permutation overhead on Tensor Cores.",
+      "rationale": "This idea describes a technical mechanism (Category A) in the form of specialized execution kernels designed to support the Shfl-BW sparsity scheme. However, it is closely tied to the software implementation of the first idea. While it represents a distinct software/kernel component, it substantially overlaps in purpose with the core algorithmic scheme. Retaining it as a secondary technical mechanism is appropriate, but given the close dependency, it leans toward supporting the primary algorithmic contribution. Nonetheless, it contains enough distinct execution-level detail to stand as a medium-to-strong technical mechanism. Let's evaluate it as a strong technical mechanism representing the software execution counterpart to the pruning scheme.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__HuangLQSDX22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on algorithm-hardware co-design by introducing a pruning pattern and specialized GPU kernels explicitly tailored to the architectural constraints (matrix instruction granularity and data reuse requirements) of GPU Tensor Cores.",
+    "title": "Shfl-BW: accelerating deep neural network inference with tensor-core aware weight pruning",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guyue Huang",
+        "display_name": "Guyue Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haoran Li",
+        "display_name": "Haoran Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minghai Qin",
+        "display_name": "Minghai Qin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Fei Sun 0002",
+        "display_name": "Fei Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yufei Ding 0001",
+        "display_name": "Yufei Ding",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

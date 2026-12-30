@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A scaled counting-based stochastic computing multiplication approach (Scaled-CBSC) that introduces scaling bits to increase the bit '1' density of small inputs, converting them to larger inputs to reduce bit-stream multiplication error.",
+      "rationale": "This is a strong technical mechanism. It defines a specific method (introducing scaling bits to increase '1' density) to address a known problem in stochastic computing (multiplication error for small inputs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A binary-format scaling mechanism for stochastic computing that starts computations with binary numbers rather than stochastic streams, eliminating the requirement for stochastic addition during the scaling phase.",
+      "rationale": "This is a strong technical mechanism. It proposes a specific architectural change (binary-format starting point) to remove a specific hardware overhead (stochastic addition) during the scaling process.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A threshold-simplified scaling constraint requiring input numbers to be strictly greater than 0.5, which simplifies the scaling term to integer-only numbers for hardware implementation.",
+      "rationale": "This is a technical contribution (a hardware optimization/constraint), but it is more of a supporting design choice than a primary mechanism. It is rated medium because it describes a specific trade-off (constraining input range for integer arithmetic) that is useful but narrow.",
+      "quality": "medium",
+      "revised_idea": "A hardware optimization for stochastic scaling that constrains input numbers to be strictly greater than 0.5, enabling the scaling terms to be implemented as integer-only values."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__YuT22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on stochastic computing multiplication circuits, introducing a scaling-based arithmetic approach that improves hardware area, delay, and energy efficiency.",
+    "title": "Scaled-CBSC: scaled counting-based stochastic computing multiplication for improved accuracy",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuyuan Yu",
+        "display_name": "Shuyuan Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sheldon X.-D. Tan",
+        "display_name": "Sheldon X.-D. Tan",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

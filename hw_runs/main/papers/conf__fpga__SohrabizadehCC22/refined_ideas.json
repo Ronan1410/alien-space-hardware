@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "SPA-GCN: A flexible hardware accelerator architecture designed for Graph Convolutional Networks (GCNs) that explicitly addresses irregular memory access patterns and dynamic parallelism inherent to graph-based computations.",
+      "rationale": "Classified as A (Technical Mechanism). The idea describes a hardware accelerator architecture targeting a specific technical challenge (irregular memory access and dynamic parallelism in GCNs). However, it remains high-level and lacks specific architectural details regarding *how* these challenges are addressed (e.g., specific dataflow, specialized memory structures, or scheduling units). It is a genuine technical contribution category, but underspecified, making it MEDIUM.",
+      "quality": "medium",
+      "revised_idea": "SPA-GCN: A flexible hardware accelerator architecture for Graph Convolutional Networks (GCNs) featuring specific architectural mechanisms to handle irregular memory access patterns and manage dynamic parallelism in graph-based computations."
+    },
+    {
+      "idea": "A hardware accelerator design specialized for processing workloads composed of many small graphs, leveraging graph sparsity exploitation to map graph neural network workloads efficiently.",
+      "rationale": "Classified as A (Technical Mechanism). This idea overlaps significantly with the first idea (\"SPA-GCN\"), describing a graph neural network accelerator focused on small graphs and sparsity. Under the redundancy check, since the first idea introduces the overarching accelerator framework (SPA-GCN) while this describes a specific workload/sparsity focus that could be an aspect of the same architecture, it represents a redundant or insufficiently distinct standalone contribution from the same core mechanism. Rated WEAK due to redundancy and overlap.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__SohrabizadehCC22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a flexible hardware accelerator architecture (SPA-GCN) implemented on an FPGA for Graph Convolutional Networks, directly addressing hardware challenges such as irregular memory access and sparsity exploitation.",
+    "title": "SPA-GCN: Efficient and Flexible GCN Accelerator with Application for Graph Similarity Computation",
+    "conference": "FPGA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Atefeh Sohrabizadeh",
+        "display_name": "Atefeh Sohrabizadeh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuze Chi",
+        "display_name": "Yuze Chi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jason Cong",
+        "display_name": "Jason Cong",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

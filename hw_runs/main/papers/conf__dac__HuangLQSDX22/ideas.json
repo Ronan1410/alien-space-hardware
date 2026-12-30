@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on algorithm-hardware co-design by introducing a pruning pattern and specialized GPU kernels explicitly tailored to the architectural constraints (matrix instruction granularity and data reuse requirements) of GPU Tensor Cores.",
+  "ideas": [
+    "Shuffled Blockwise (Shfl-BW) Sparsity: A neural network weight pruning scheme that applies row- and column-wise permutations to weight matrices, enabling irregular sparse weights to be grouped into dense blocks compatible with matrix-shaped Tensor Core instructions while maintaining model accuracy.",
+    "Tensor-Core-Aware Permuted Sparse Kernels: Specialized GPU execution kernels for linear and convolutional layers that compute over row- and column-permuted block-sparse weights with minimal permutation overhead on Tensor Cores."
+  ]
+}

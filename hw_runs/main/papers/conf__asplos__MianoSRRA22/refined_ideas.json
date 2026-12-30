@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Runtime-driven code specialization for software packet processing: A system that continuously optimizes data plane code by monitoring control plane configurations and packet-level traffic dynamics, transitioning away from purely static compilation strategies.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a system for runtime code specialization based on control plane configurations and traffic dynamics. However, it remains high-level, outlining a system concept and objective rather than detailing the specific algorithmic or architectural mechanism used to achieve the specialization. Therefore, it is incomplete and underspecified, warranting a medium rating.",
+      "quality": "medium",
+      "revised_idea": "A runtime-driven code specialization system for software packet processing that continuously optimizes data plane code by monitoring control plane configurations and packet-level traffic dynamics to transition away from static compilation."
+    },
+    {
+      "idea": "Adaptive code instrumentation for data plane optimization: A mechanism that dynamically instruments networking code to gather runtime data, enabling the application of targeted optimizations to software data plane frameworks like eBPF and DPDK.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea heavily overlaps with the first one as it describes the instrumentation feedback loop that feeds the runtime specialization system, making it largely redundant. Furthermore, it describes the mechanism at a high level (dynamically instrumenting code to gather runtime data) without specifying how the instrumentation or targeting is performed. Treated as redundant with the first idea and underspecified.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__MianoSRRA22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing software data planes (eBPF/DPDK) by leveraging runtime information to specialize code, which directly addresses performance bottlenecks in hardware-software interaction for high-speed networking.",
+    "title": "Domain specific run time optimization for software data planes",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sebastiano Miano",
+        "display_name": "Sebastiano Miano",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alireza Sanaee",
+        "display_name": "Alireza Sanaee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fulvio Risso",
+        "display_name": "Fulvio Risso",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gábor Rétvári",
+        "display_name": "Gábor Rétvári",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Gianni Antichi",
+        "display_name": "Gianni Antichi",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

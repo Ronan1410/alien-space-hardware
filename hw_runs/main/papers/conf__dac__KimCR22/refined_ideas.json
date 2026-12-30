@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A partitioning algorithm (PARIS) that divides reconfigurable GPUs into multiple heterogeneous hardware partitions to allow a single physical GPU to simultaneously support diverse workloads, such as small-batch inference and large-batch training.",
+      "rationale": "Classified as Type A (Technical Mechanism). The idea describes a concrete algorithmic mechanism (PARIS) for reconfigurable GPU partitioning to support simultaneous multi-workload execution. It is specific, identifiable, and understandable as a standalone technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An elastic scheduling algorithm (ELSA) specifically designed for heterogeneously partitioned multi-GPU environments that dynamically maps inference tasks to hardware sub-partitions to balance resource utilization with strict low-latency requirements.",
+      "rationale": "Classified as Type A (Technical Mechanism). ELSA is presented as a distinct algorithmic component that works in conjunction with the partitioning mechanism to dynamically map tasks under latency constraints. It represents a separate, identifiable scheduling technique rather than redundant duplication.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KimCR22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on partitioning and scheduling algorithms specifically designed to leverage the hardware reconfiguration capabilities of the NVIDIA Ampere GPU architecture to optimize ML inference performance.",
+    "title": "PARIS and ELSA: an elastic scheduling algorithm for reconfigurable multi-GPU inference servers",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yunseong Kim",
+        "display_name": "Yunseong Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yujeong Choi",
+        "display_name": "Yujeong Choi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minsoo Rhu",
+        "display_name": "Minsoo Rhu",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

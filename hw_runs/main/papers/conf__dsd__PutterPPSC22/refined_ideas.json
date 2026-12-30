@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid cloud-local framework (CELR) for computational image reconstruction, where local edge devices execute CNN inference for live reconstruction while recurring model training and label generation via a classical algorithm (GOAL) are offloaded to the cloud.",
+      "rationale": "Classified as Type A (Technical Mechanism). It outlines a specific systems-level workload partitioning approach between edge devices and the cloud for image reconstruction. However, it functions primarily as a high-level system architecture description and framework overview rather than providing detailed algorithmic or hardware-specific implementation mechanisms. It sits on the border of a solid technical proposal and a broad system concept, making medium appropriate.",
+      "quality": "medium",
+      "revised_idea": "A hybrid cloud-local computational image reconstruction framework (CELR) that partitions responsibilities by executing live CNN inference on local edge devices while offloading recurring model training and label generation via a classical algorithm (GOAL) to the cloud."
+    },
+    {
+      "idea": "A throughput optimization technique utilizing hardware-specific acceleration (Nvidia TensorRT) to process convolutional neural network inference for sparse, low-dose scanning electron microscopy image reconstruction on a single GPU.",
+      "rationale": "Classified as Type A (Technical Mechanism) / Type C (Experimental Finding). This idea describes the application of an existing commercial framework (Nvidia TensorRT) to a specific domain (low-dose scanning electron microscopy). It lacks a novel underlying hardware architecture, circuit technique, or algorithmic contribution, serving instead as an application-specific systems implementation and performance report using off-the-shelf acceleration tools. Therefore, it is weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__PutterPPSC22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on GPU acceleration and optimization of neural network inference workloads using TensorRT to achieve live reconstruction for scanning electron microscopy, bridging computational workloads and hardware throughput constraints.",
+    "title": "CELR: Cloud Enhanced Local Reconstruction from low-dose sparse Scanning Electron Microscopy images",
+    "conference": "DSD",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Floran de Putter",
+        "display_name": "Floran de Putter",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maurice Peemen",
+        "display_name": "Maurice Peemen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pavel Potocek",
+        "display_name": "Pavel Potocek",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Remco Schoenmakers",
+        "display_name": "Remco Schoenmakers",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Henk Corporaal",
+        "display_name": "Henk Corporaal",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "FPGA-based primitives for approximate raw filtering of JSON data components, specifically designed to match strings, numbers, and numerical ranges before the full parsing stage.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a concrete technical approach (FPGA-based raw filtering primitives for strings, numbers, and ranges prior to full parsing). It is specific enough to be understandable and represents a reusable hardware mechanism. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A structural-aware hardware primitive that respects the basic organization of JSON data to improve the accuracy of approximate raw filters.",
+      "rationale": "Type A (Technical Mechanism). While it identifies a specific design strategy (structural awareness of JSON organization), it is slightly underspecified regarding *how* the structure is incorporated into the primitive compared to the first idea. However, it represents a distinct and meaningful architectural modification. Rated medium.",
+      "quality": "medium",
+      "revised_idea": "A structure-aware hardware primitive that incorporates the basic organization of JSON data into approximate raw filtering logic to reduce false positives."
+    },
+    {
+      "idea": "A compositional architecture for hardware-based raw filters that allows individual filtering primitives to be combined according to a query expression to reduce false-positive rates.",
+      "rationale": "Type A (Technical Mechanism). This describes a compositional architectural framework for chaining or combining individual filter primitives based on query expressions. It is a distinct, high-level technical mechanism that complements the individual primitives. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__HahnBWT22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and implementation of specific FPGA-based primitives and hardware-based composition mechanisms to accelerate data stream processing.",
+    "title": "Raw Filtering of JSON Data on FPGAs",
+    "conference": "DATE",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tobias Hahn",
+        "display_name": "Tobias Hahn",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Andreas Becher",
+        "display_name": "Andreas Becher",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Stefan Wildermann",
+        "display_name": "Stefan Wildermann",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jürgen Teich",
+        "display_name": "Jürgen Teich",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

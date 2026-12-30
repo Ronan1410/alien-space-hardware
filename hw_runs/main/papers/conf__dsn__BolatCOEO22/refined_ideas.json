@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based software obfuscation framework that protects executables against static analysis by storing them in an encrypted format and against dynamic analysis by binding execution to a single authenticated target device using physical unclonable functions (PUFs) as secret keys.",
+      "rationale": "Category A (Technical Mechanism). This describes a high-level system concept combining encrypted storage and PUF-based device binding for software protection. However, it functions primarily as a broad system-level objective and architectural overview rather than a concrete, detailed technical mechanism, overlapping heavily with the specific hardware and compiler components described in the subsequent ideas.",
+      "quality": "medium",
+      "revised_idea": "A hardware-based software obfuscation framework that stores executables in an encrypted format to prevent static analysis and binds runtime execution to a single authenticated target device using physical unclonable functions (PUFs) as device-unique secret keys."
+    },
+    {
+      "idea": "A hardware decryption engine (HDE) integrated into a processor architecture (such as RISC-V) to efficiently decrypt encrypted software executables at runtime using a unique device identifier.",
+      "rationale": "Category A (Technical Mechanism). This proposes a specific architectural component (a hardware decryption engine integrated into a processor like RISC-V) with a clear technical function (runtime decryption using a device identifier). It represents a distinct and identifiable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-integrated software encryption method (built into an LLVM-based compiler) that operates using a unique device identifier to enable partial or full encryption of program executables for execution via a target hardware decryption engine.",
+      "rationale": "Category A (Technical Mechanism). This describes a concrete software-side mechanism (an LLVM-based compiler integration for partial or full executable encryption tied to a hardware decryption engine). It provides a specific, distinct technical workflow complementing the hardware engine.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsn__BolatCOEO22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents ERIC, a software obfuscation framework comprising an ISA-independent hardware decryption engine (HDE) implemented as an extension to a RISC-V processor on an FPGA, utilizing physical unclonable functions (PUFs) for hardware-bound software security.",
+    "title": "ERIC: An Efficient and Practical Software Obfuscation Framework",
+    "conference": "DSN",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alperen Bolat",
+        "display_name": "Alperen Bolat",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seyyid Hikmet Çelik",
+        "display_name": "Seyyid Hikmet Çelik",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Oguz Ergin",
+        "display_name": "Oguz Ergin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Marco Ottavi",
+        "display_name": "Marco Ottavi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

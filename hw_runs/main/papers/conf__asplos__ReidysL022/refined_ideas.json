@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A ransomware-aware flash management redesign in solid-state drives that implements hardware-assisted logging to conservatively retain older versions of user data and time-ordered storage operations.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific architectural modification to the flash translation layer (FTL) or management logic within an SSD, using hardware-assisted logging to achieve a specific security goal (version retention for ransomware recovery).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-isolated NVMe over Ethernet mechanism that transparently offloads local storage logs to remote cloud servers to expand storage capacity securely.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific implementation approach (hardware-isolated NVMeoE) and a concrete function (transparent log offloading for capacity expansion). It describes a reusable architectural component for storage systems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-supported evidence chain mechanism within storage operations designed to enable post-attack analysis and investigate ransomware behavior.",
+      "rationale": "This is a technical mechanism (Type A) but is underspecified. While it identifies 'hardware-supported evidence chain' as a concept, it does not explain the underlying hardware structure or the logic used to create the 'chain' (e.g., hash chaining, monotonic counters, or specialized metadata tagging).",
+      "quality": "medium",
+      "revised_idea": "A hardware-supported mechanism within the storage controller that maintains a verifiable evidence chain of storage operations by logging sequential metadata to enable post-attack analysis of ransomware behavior."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ReidysL022",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly involves solid-state drive (SSD) flash management redesign, hardware-assisted logging, hardware-isolated NVMe over Ethernet integration, and prototyping on a real-world SSD FPGA board.",
+    "title": "RSSD: defend against ransomware with hardware-isolated network-storage codesign and post-attack analysis",
+    "conference": "ASPLOS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Benjamin Reidys",
+        "display_name": "Benjamin Reidys",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Peng Liu 0005",
+        "display_name": "Peng Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jian Huang 0006",
+        "display_name": "Jian Huang",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}
