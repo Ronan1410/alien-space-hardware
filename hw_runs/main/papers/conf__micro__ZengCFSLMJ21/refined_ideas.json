@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A crash consistency mechanism for energy-harvesting systems that enables the use of volatile caches by re-executing unpersisted stores during the recovery phase to restore a consistent non-volatile memory state.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This is a clear, specific, and self-contained technical mechanism for maintaining crash consistency in energy-harvesting systems using volatile caches and store re-execution during recovery. It outlines a distinct architecture/algorithm concept without redundancy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A program partitioning technique that organizes execution into regions designed to keep store operand registers intact within each region, facilitating the reliable replay of stores during recovery after a power failure.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: Describes a specific program partitioning approach to preserve store operand registers for reliable store replay during recovery. It represents a concrete compiler/microarchitectural mechanism that complements the first idea without being strictly redundant, as it targets the region-based structuring aspect.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A region-level asynchronous persistence mechanism that allows stores within a specific program region to be persisted at the conclusion of the region, enabling the exploitation of instruction-level parallelism (ILP).",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: Outlines an asynchronous persistence mechanism tied to program region boundaries to optimize ILP. It is a distinct architectural/microarchitectural technique that stands well on its own as a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZengCFSLMJ21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses memory hierarchy management (volatile vs. non-volatile memory) and fault tolerance (crash consistency) in the context of energy-harvesting hardware architectures.",
+    "title": "ReplayCache: Enabling Volatile Cachesfor Energy Harvesting Systems",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jianping Zeng 0001",
+        "display_name": "Jianping Zeng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jongouk Choi",
+        "display_name": "Jongouk Choi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinwei Fu",
+        "display_name": "Xinwei Fu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ajay Paddayuru Shreepathi",
+        "display_name": "Ajay Paddayuru Shreepathi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dongyoon Lee",
+        "display_name": "Dongyoon Lee",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Changwoo Min",
+        "display_name": "Changwoo Min",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

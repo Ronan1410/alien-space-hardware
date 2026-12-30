@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper focuses on the internal hardware mechanisms of modern processors—specifically current management, voltage regulation, and instruction throttling—and how these hardware behaviors can be exploited for covert communication.",
+  "ideas": [
+    "Instruction-triggered hardware throttling as a signaling medium: Modern processors introduce execution delays when processing power-hungry instructions (PHIs) to allow voltage and frequency regulators to adjust to current spikes. These hardware-enforced timing delays can be intentionally modulated by a sender to encode and transmit data covertly.",
+    "Cross-domain propagation of current management side-effects: Hardware-level current management logic creates side-effects that are observable across various architectural boundaries, including within the same hardware thread, across co-located Simultaneous Multi-Threading (SMT) threads, and across distinct physical cores, enabling communication between isolated execution contexts.",
+    "High-capacity covert communication via current management side-effects: By targeting specific multilevel throttling side-effects associated with current management rather than general power management states, covert channel capacity can be increased significantly compared to traditional power-state-based channels."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "An analytical modeling and measurement framework to quantify the contention for compute and memory bandwidth between deep learning computation and collective communication tasks at the accelerator endpoint.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It describes a methodology for quantifying a specific hardware bottleneck. While evaluation methodologies are often weak, the focus on modeling contention dynamics makes this a reusable analytical framework for architecture design exploration.",
+      "quality": "medium",
+      "revised_idea": "An analytical modeling framework that quantifies the interaction and contention between compute-heavy deep learning workloads and network-intensive collective communication tasks for determining bandwidth allocation at the accelerator endpoint."
+    },
+    {
+      "idea": "The Accelerator Collectives Engine (ACE), a dedicated hardware unit integrated alongside compute and networking engines at the accelerator endpoint designed to offload collective communication logic. By decoupling communication from the primary compute engine, ACE enables compute-communication overlap and reduces the memory bandwidth required to saturate high-speed interconnects.",
+      "rationale": "This is a TECHNICAL MECHANISM. It describes a specific hardware architecture (ACE) with a well-defined function (offloading collective communication) and a clear architectural rationale (decoupling communication from compute to optimize bandwidth and overlap). It is a distinct, concrete design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__RashidiD0SSNK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware component (Accelerator Collectives Engine) and analyzes memory and network bandwidth utilization within deep learning accelerator architectures.",
+    "title": "Enabling Compute-Communication Overlap in Distributed Deep Learning Training Platforms",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Saeed Rashidi",
+        "display_name": "Saeed Rashidi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Matthew Denton",
+        "display_name": "Matthew Denton",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Srinivas Sridharan 0002",
+        "display_name": "Srinivas Sridharan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sudarshan Srinivasan",
+        "display_name": "Sudarshan Srinivasan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Amoghavarsha Suresh",
+        "display_name": "Amoghavarsha Suresh",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jade Nie",
+        "display_name": "Jade Nie",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tushar Krishna",
+        "display_name": "Tushar Krishna",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

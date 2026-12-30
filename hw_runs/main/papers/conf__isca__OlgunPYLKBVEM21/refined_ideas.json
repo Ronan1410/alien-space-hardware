@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "Quadruple Row Activation (QUAC) mechanism for DRAM: A carefully engineered sequence of DRAM commands that rapidly activates four consecutive rows storing conflicting data, causing bitline sense amplifiers to non-deterministically converge to random values due to insufficient net deviation in bitline voltage for reliable sensing margins.",
+      "rationale": "This represents a clear technical mechanism (Category A). It explains the concrete operational approach (rapidly activating four DRAM rows containing conflicting data to degrade sensing margins) and the underlying physical phenomenon it induces (non-deterministic bitline voltage convergence). It is self-contained, specific, and fully understandable without referencing the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "QUAC-TRNG: A high-throughput true random number generator fully implemented in commodity DRAM chips by exploiting the non-deterministic voltage convergence behavior of bitline sense amplifiers during quadruple row activation.",
+      "rationale": "This idea restates the core QUAC mechanism as an application (TRNG) without introducing any distinct hardware structures, algorithms, or novel implementation details beyond the QUAC phenomenon itself. Because it substantially overlaps with the detailed mechanism in Idea 1, it is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__OlgunPYLKBVEM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly involves computer hardware memory architecture, specifically implementing a true random number generator (TRNG) inside commodity DRAM chips via command sequences and bitline sense amplifier behavior.",
+    "title": "QUAC-TRNG: High-Throughput True Random Number Generation Using Quadruple Row Activation in Commodity DRAM Chips",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Nandita Vijaykumar",
+        "display_name": "Nandita Vijaykumar",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Oguz Ergin",
+        "display_name": "Oguz Ergin",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

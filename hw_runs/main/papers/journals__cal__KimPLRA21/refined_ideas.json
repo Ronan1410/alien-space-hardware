@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained near-data processing (NDP) architecture that integrates reduction units directly into the hierarchical DRAM datapath (at the bank, bank-group, and rank levels) to perform embedding vector reductions.",
+      "rationale": "This is a Category A (Technical Mechanism). It proposes a specific architectural modification to the DRAM hierarchy to accelerate a well-defined operation (embedding vector reduction). The mechanism is sufficiently described to be actionable as a research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hot embedding-vector replication technique designed to balance the computational workload across multiple distributed in-DRAM reduction units.",
+      "rationale": "This is a Category A (Technical Mechanism). It identifies a load-balancing technique specifically tailored to the aforementioned hardware structure. It describes both the trigger ('hot' vectors) and the method ('replication') to address a specific architectural bottleneck. It is distinct from the hardware integration itself.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__KimPLRA21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware architecture modification for DRAM—specifically the integration of in-memory reduction units within the hierarchical DRAM datapath—to address memory bottlenecks in recommendation systems.",
+    "title": "TRiM: Tensor Reduction in Memory",
+    "conference": "CAL",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Byeongho Kim",
+        "display_name": "Byeongho Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaehyun Park 0006",
+        "display_name": "Jaehyun Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eojin Lee 0001",
+        "display_name": "Eojin Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Minsoo Rhu",
+        "display_name": "Minsoo Rhu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

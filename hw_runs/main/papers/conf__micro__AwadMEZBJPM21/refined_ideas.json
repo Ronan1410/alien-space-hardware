@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An on-the-fly significand conversion mechanism that represents floating-point operands as a series of signed powers of two, allowing the hardware to skip operations by discarding terms that fall outside the range of the accumulator.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined architectural optimization technique. It specifies the representation (signed powers of two) and the hardware-level logic (on-the-fly conversion and conditional term discarding) that enables a specific performance gain.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A processing element architecture that performs concurrent multiply-accumulation operations and directs results into a higher precision accumulator to leverage the specific value distributions generated during neural network training.",
+      "rationale": "Category A (Technical Mechanism). This describes a hardware-level dataflow and architectural choice. It is actionable and specific enough to be considered a reusable design pattern for neural network accelerators.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A spatial delta-encoding scheme applied off-chip to exploit correlation in values across neural network channels, thereby reducing memory footprint and bandwidth requirements for training accelerators.",
+      "rationale": "Category A (Technical Mechanism). This is a distinct hardware-level data compression mechanism. It specifies the technique (spatial delta-encoding) and the target context (off-chip memory interface), making it a concrete contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__AwadMEZBJPM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific hardware processing element (FPRaker) designed for accelerating neural network training through architectural innovations in floating-point operations, data encoding, and memory management.",
+    "title": "FPRaker: A Processing Element For Accelerating Neural Network Training",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Omar Mohamed Awad",
+        "display_name": "Omar Mohamed Awad",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mostafa Mahmoud",
+        "display_name": "Mostafa Mahmoud",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Isak Edo Vivancos",
+        "display_name": "Isak Edo Vivancos",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ali Hadi Zadeh",
+        "display_name": "Ali Hadi Zadeh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ciaran Bannon",
+        "display_name": "Ciaran Bannon",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Anand Jayarajan",
+        "display_name": "Anand Jayarajan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Gennady Pekhimenko",
+        "display_name": "Gennady Pekhimenko",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Andreas Moshovos",
+        "display_name": "Andreas Moshovos",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

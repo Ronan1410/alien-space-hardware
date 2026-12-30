@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Elimination of off-chip data movement for Gaussian Random Variables (GRVs) by utilizing the reversed shifting of Linear Feedback Shift Registers (LFSRs) during the training of Bayesian Neural Networks.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific, identifiable architectural method for generating/handling stochastic variables locally within a processor to avoid memory bottlenecks. It is sufficiently specific and non-trivial.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level computation mapping scheme designed to accommodate the reversed LFSR strategy within existing DNN accelerator architectures, optimizing the physical dataflow for probabilistic model training.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). However, it is largely dependent on the mechanism described in the first idea. While it describes a 'mapping scheme,' the lack of specific details on the mapping logic makes it a secondary implementation detail. Under the redundancy rules, this describes the integration of the primary mechanism; it is downgraded because it does not propose a distinct, novel architectural method independent of the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__WanXZWSF21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design and prototyping of a specialized hardware accelerator (Shift-BNN) and describes specific architectural modifications to optimize data movement and computation mapping for Bayesian Neural Network training.",
+    "title": "Shift-BNN: Highly-Efficient Probabilistic Bayesian Neural Network Training via Memory-Friendly Pattern Retrieving",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qiyu Wan",
+        "display_name": "Qiyu Wan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haojun Xia",
+        "display_name": "Haojun Xia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xingyao Zhang 0002",
+        "display_name": "Xingyao Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lening Wang",
+        "display_name": "Lening Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xin Fu 0001",
+        "display_name": "Xin Fu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

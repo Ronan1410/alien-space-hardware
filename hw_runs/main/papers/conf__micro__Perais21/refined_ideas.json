@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "A simplified Value Prediction infrastructure that targets the irregular distribution of frequently produced values ('usual suspects') to capture a significant portion of full-infrastructure performance uplift while reducing predictor footprint and pipeline complexity.",
+      "rationale": "This describes a technical mechanism (Type A). It is sufficiently specific to characterize a design philosophy—targeting high-frequency values to simplify hardware. However, it lacks detail on the actual implementation of the 'simplified' structure, making it a medium-quality candidate.",
+      "quality": "medium",
+      "revised_idea": "A Value Prediction infrastructure that targets high-frequency 'usual suspect' values to optimize predictor footprint and pipeline complexity by filtering out infrequent value updates."
+    },
+    {
+      "idea": "Speculative Strength Reduction (SpSR): a processor rename-time optimization enabled by targeted value prediction, allowing specific instructions to be eliminated at the register rename stage when particular operand values are present.",
+      "rationale": "This is a strong technical mechanism (Type A). It defines a clear, identifiable optimization technique (SpSR) that interacts with a specific pipeline stage (rename) and provides a concrete condition for the optimization (value presence). It is distinct from the general prediction infrastructure described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Perais21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on microarchitectural techniques, specifically Value Prediction, superscalar pipeline interactions, processor footprints, and a rename-time optimization (Speculative Strength Reduction) in general-purpose processors.",
+    "title": "Leveraging Targeted Value Prediction to Unlock New Hardware Strength Reduction Potential",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Arthur Perais",
+        "display_name": "Arthur Perais",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

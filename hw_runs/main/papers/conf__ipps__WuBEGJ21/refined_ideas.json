@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-supported multi-producer multi-consumer (M:N) lock-free message queue architecture that eliminates coherent shared-state bottlenecks by routing queue data directly along the on-chip interconnect fast path.",
+      "rationale": "Classification: A (Technical Mechanism). This idea represents a concrete hardware architecture and design method for M:N lock-free message queues. It clearly identifies the core technical approach (routing queue data directly along the on-chip interconnect fast path) to solve a specific computer architecture problem (coherent shared-state bottlenecks). It is sufficiently specific, understandable on its own, and not redundant with the other idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A coherence-bus directed cache-injection (stashing) mechanism for cross-core messaging that proactively transfers queue payload data directly into the destination processing element's local cache.",
+      "rationale": "Classification: A (Technical Mechanism). This idea presents a specific hardware mechanism (coherence-bus directed cache-injection/stashing) for cross-core messaging. It identifies the operational mechanism (proactive transfer of payload data into the destination cache) and is sufficiently detailed to be distinguished as a unique technical contribution separate from the general queue routing architecture in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WuBEGJ21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents Virtual-Link, a hardware-supported message queue architecture integrated within the on-chip interconnect that uses directed cache stashing over the coherence bus to optimize cross-core communication.",
+    "title": "Virtual-Link: A Scalable Multi-Producer Multi-Consumer Message Queue Architecture for Cross-Core Communication",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qinzhe Wu",
+        "display_name": "Qinzhe Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jonathan Beard",
+        "display_name": "Jonathan Beard",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ashen Ekanayake",
+        "display_name": "Ashen Ekanayake",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andreas Gerstlauer",
+        "display_name": "Andreas Gerstlauer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lizy Kurian John",
+        "display_name": "Lizy Kurian John",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

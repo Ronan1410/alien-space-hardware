@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of distributed batch normalization for massive-scale training. This technique synchronizes batch statistics across 1024+ TPU cores to maintain model stability and accuracy when local batch sizes are insufficient to provide representative statistics.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific problem (insufficient local batch statistics at scale) and a concrete technical solution (synchronizing batch statistics across distributed cores) that is understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Distributed evaluation methodology for high-throughput training clusters. This approach parallelizes the evaluation phase across a distributed system to prevent validation from becoming a performance bottleneck during high-speed training on supercomputer-scale hardware.",
+      "rationale": "This is a technical mechanism (Type A) regarding system-level optimization. However, it is rated medium because the specific mechanism of how the evaluation phase is parallelized (e.g., data parallelism, model parallelism, or a specific scheduling logic) is not described, leaving the contribution underspecified.",
+      "quality": "medium",
+      "revised_idea": "Distributed evaluation methodology for high-throughput training clusters. This approach parallelizes the evaluation phase across a distributed system to prevent validation from being a performance bottleneck during high-speed training on supercomputer-scale hardware.",
+      "idea_as_returned": "Distributed evaluation methodology for high-throughput training clusters. This approach parallelizes the evaluation phase across a distributed system to prevent validation from being a performance bottleneck during high-speed training on supercomputer-scale hardware."
+    },
+    {
+      "idea": "Large-batch optimization strategies tailored for EfficientNet scaling. This involves specific combinations of optimizers and learning rate schedules to enable stable convergence at an extremely large batch size (65,536) across a massive distributed compute fabric.",
+      "rationale": "This is an experimental finding (Type C) restated as a technical mechanism. While it specifies the target (EfficientNet at a batch size of 65,536), it does not actually state what the 'specific combinations of optimizers and learning rate schedules' are. Without the actual parameters or method, it is not a reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WongpanichPDTLY21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the execution of deep learning models on specific large-scale parallel hardware architectures (TPU-v3 Pods), specifically addressing bottlenecks in distributed communication, batch normalization across cores, and scaling computations to 2048 cores.",
+    "title": "Training EfficientNets at Supercomputer Scale: 83% ImageNet Top-1 Accuracy in One Hour",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Arissa Wongpanich",
+        "display_name": "Arissa Wongpanich",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hieu Pham 0001",
+        "display_name": "Hieu Pham",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:James Demmel",
+        "display_name": "James Demmel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mingxing Tan",
+        "display_name": "Mingxing Tan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Quoc V. Le",
+        "display_name": "Quoc V. Le",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yang You 0001",
+        "display_name": "Yang You",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Sameer Kumar",
+        "display_name": "Sameer Kumar",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

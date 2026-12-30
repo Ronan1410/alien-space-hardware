@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Hierarchical in-DRAM tensor reduction architecture: Augments the DRAM datapath with reduction units at the rank, bank-group, and bank levels to leverage the hierarchical tree structure of the DRAM datapath for parallel computation.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific architectural modification to the DRAM hierarchy to enable parallel processing. It is self-contained, technically specific, and serves as the core innovation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Modified DRAM memory interface: Enables the host-side to issue specialized commands to concurrently control and coordinate multiple in-DRAM reduction units across different levels of the memory hierarchy.",
+      "rationale": "Category A (Technical Mechanism). This represents a necessary control mechanism to support the previously described hardware. While slightly abstract regarding command syntax, it clearly defines the interface requirement for the system-level integration of the processing units.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Host-side hot embedding-vector replication: A load-balancing mechanism that replicates frequently accessed embedding vectors to mitigate processing imbalances across disparate reduction units in the DRAM architecture.",
+      "rationale": "Category A (Technical Mechanism). This provides an algorithmic/architectural strategy for data management to support the processing units. It is a distinct, reusable optimization technique for handling workload skews in near-memory architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ParkKYLRA21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to DRAM hardware, including the integration of logic units within the DRAM hierarchy and modifications to the memory interface commands to facilitate near-data processing.",
+    "title": "TRiM: Enhancing Processor-Memory Interfaces with Scalable Tensor Reduction in Memory",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jaehyun Park 0006",
+        "display_name": "Jaehyun Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Byeongho Kim",
+        "display_name": "Byeongho Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sungmin Yun 0001",
+        "display_name": "Sungmin Yun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Eojin Lee 0001",
+        "display_name": "Eojin Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Minsoo Rhu",
+        "display_name": "Minsoo Rhu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

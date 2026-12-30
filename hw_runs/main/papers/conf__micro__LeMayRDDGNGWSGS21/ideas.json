@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes Cryptographic Capability Computing (C3), a hardware and processor architecture mechanism for memory safety that involves stateless design, pointer encryption, cache-level data encryption, address translation prediction, and integration with the L1 cache using lightweight cryptography ciphers.",
+  "ideas": [
+    "A stateless capability-based memory safety mechanism (Cryptographic Capability Computing) that uses cryptographic pointer encryption to unforgeably reference objects while maintaining 64-bit pointer sizes and legacy binary compatibility.",
+    "A spatial and temporal object-granular protection technique that encrypts data within caches and entangles it with encrypted pointers acting as unique allocation keys.",
+    "A prediction mechanism for address translation designed to mitigate performance overheads introduced by partial address encryption.",
+    "Integration of a low-latency, low-area cipher from the NIST Lightweight Cryptography project to ready a data keystream by the time data is returned from the L1 cache, avoiding load delays."
+  ]
+}

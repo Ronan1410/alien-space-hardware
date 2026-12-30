@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Formal control-based power obfuscation: A method to thwart power side-channel attacks by using a formal control mechanism to continuously force a computer's total power consumption to track a target function that is independent of the actual application workload.",
+      "rationale": "This is a strong technical mechanism and analytical contribution. It identifies a specific methodology (formal control theory) and a clear operational goal (tracking a target function to decouple power from workload). It provides enough detail to understand the core approach without referencing the paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Application-transparent power shaping: A technique for decoupling application-specific power signatures from physical power dissipation, allowing the system to maintain a desired power profile without requiring modifications to the applications themselves.",
+      "rationale": "This is a weak idea because it describes a research objective or a system property (transparency and decoupling) rather than a specific technical mechanism. It is also largely redundant with Idea 1, which provides the actual 'how' (formal control) for achieving this power shaping.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Multi-layer implementation of power control: A control architecture for side-channel defense that is modular and flexible, enabling deployment across different system levels including privileged software, firmware, or direct hardware implementation.",
+      "rationale": "This is a medium idea. It describes a genuine architectural contribution (multi-layer implementation across software/hardware), but relies on generic descriptors like 'modular and flexible'. It is a valid technical configuration but needs more specificity regarding the interaction or coordination between these layers to be considered strong.",
+      "quality": "medium",
+      "revised_idea": "A modular, multi-layer control architecture for power side-channel defense that enables the deployment and coordination of power-shaping mechanisms across privileged software, firmware, and hardware layers."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__PothukuchiPVST21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a power-shaping defense mechanism for side-channel security that is implemented in hardware, firmware, or privileged software, directly addressing physical power consumption characteristics of computer systems.",
+    "title": "Maya: Using Formal Control to Obfuscate Power Side Channels",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Raghavendra Pradyumna Pothukuchi",
+        "display_name": "Raghavendra Pradyumna Pothukuchi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sweta Yamini Pothukuchi",
+        "display_name": "Sweta Yamini Pothukuchi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Petros G. Voulgaris",
+        "display_name": "Petros G. Voulgaris",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alexander G. Schwing",
+        "display_name": "Alexander G. Schwing",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

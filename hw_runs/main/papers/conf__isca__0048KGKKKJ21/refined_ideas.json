@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-automated Memory-over-Storage (MoS) controller hub architecture that aggregates NVDIMM persistent memory and ultra-low latency flash into a unified, OS-transparent address space using a hardware cache to map storage blocks into memory space and serve host MMU requests.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware architecture (MoS controller hub) and a concrete mechanism (a hardware cache for block-to-memory mapping) to achieve a specific goal (OS-transparent unified address space). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A direct-connect memory controller datapath that bypasses storage-bus data transfers between persistent memory and ultra-low latency flash by directly interfacing the flash media datapath to NVDIMM over a conventional DDR4 memory interface.",
+      "rationale": "This is a Technical Mechanism. It defines a specific hardware optimization (a direct-connect datapath) and identifies the physical interface used (DDR4) to bypass standard storage-bus overhead. It is a distinct contribution from the first idea, focusing on the data plane rather than the control/addressing plane.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__0048KGKKKJ21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes memory controller hub hardware architectures (HAMS and Advanced HAMS) that integrate NVDIMM and ultra-low latency flash into a unified address space, optimizing hardware datapaths and interfaces over DDR/DDR4.",
+    "title": "Revamping Storage Class Memory With Hardware Automated Memory-Over-Storage Solution",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jie Zhang 0048",
+        "display_name": "Jie Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miryeong Kwon",
+        "display_name": "Miryeong Kwon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Donghyun Gouk",
+        "display_name": "Donghyun Gouk",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sungjoon Koh",
+        "display_name": "Sungjoon Koh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Myoungsoo Jung",
+        "display_name": "Myoungsoo Jung",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

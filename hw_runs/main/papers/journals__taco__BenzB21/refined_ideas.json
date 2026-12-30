@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Scenario-aware program specialization: A methodology that uses system parameters (such as operating modes or resolution settings) to resolve unknown program flow facts at design-time, enabling more accurate static timing analysis for embedded software.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific approach—using design-time system parameters to prune flow-fact uncertainty for static timing analysis—which is a reusable methodology. It is distinct and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Binary/source-level flow fact integration: A technique for incorporating system-specific parameter constraints into the program transformation process to replace user-annotated flow facts, thereby reducing the reliance on manual annotation for timing predictability.",
+      "rationale": "This is a technical mechanism (Category A). While closely related to the first idea, it focuses on the integration workflow (replacing manual annotations with automated constraints) rather than just the specialization aspect. However, it is fundamentally part of the same methodology. To avoid redundancy, it is rated medium as it provides the 'how' for the implementation of the scenario-aware specialization.",
+      "quality": "medium",
+      "revised_idea": "An automated program transformation technique that injects system-specific parameter constraints into binary or source code to replace manual flow-fact annotations, facilitating automated static timing analysis."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BenzB21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on compiler-driven program specialization to improve Worst-Case Execution Time (WCET) analysis, which is a critical constraint for embedded hardware performance and timing predictability.",
+    "title": "Scenario-Aware Program Specialization for Timing Predictability",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Joscha Benz",
+        "display_name": "Joscha Benz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oliver Bringmann 0001",
+        "display_name": "Oliver Bringmann",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

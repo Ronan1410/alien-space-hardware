@@ -1,0 +1,12 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents the design of a custom hardware accelerator (RPAccel) specifically optimized for recommendation model inference, including specialized units like top-k filtering, embedding caches, and reconfigurable systolic arrays.",
+  "ideas": [
+    "Model decomposition for recommendation pipelines, which splits models into multi-stage structures to reduce compute complexity while exposing parallelism opportunities for heterogeneous platforms.",
+    "Hardware-aware inference scheduling that maps multi-stage recommendation pipelines onto diverse execution resources (CPUs and GPUs) to optimize ranking efficiency.",
+    "A custom accelerator architecture (RPAccel) that processes queries in sub-batches to enable pipelining of recommendation stages, improving system throughput and tail latency.",
+    "A dual embedding cache mechanism consisting of both static and dynamic components to optimize memory access patterns for recommendation system workloads.",
+    "An accelerator-integrated hardware unit dedicated to top-k filtering, designed to accelerate the selection and ranking of recommendation results.",
+    "A reconfigurable systolic array architecture specifically designed to support the distinct compute patterns and design space requirements of recommendation models."
+  ]
+}

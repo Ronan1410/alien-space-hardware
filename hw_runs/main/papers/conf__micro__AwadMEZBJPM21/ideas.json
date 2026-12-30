@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a specific hardware processing element (FPRaker) designed for accelerating neural network training through architectural innovations in floating-point operations, data encoding, and memory management.",
+  "ideas": [
+    "An on-the-fly significand conversion mechanism that represents floating-point operands as a series of signed powers of two, allowing the hardware to skip operations by discarding terms that fall outside the range of the accumulator.",
+    "A processing element architecture that performs concurrent multiply-accumulation operations and directs results into a higher precision accumulator to leverage the specific value distributions generated during neural network training.",
+    "A spatial delta-encoding scheme applied off-chip to exploit correlation in values across neural network channels, thereby reducing memory footprint and bandwidth requirements for training accelerators."
+  ]
+}

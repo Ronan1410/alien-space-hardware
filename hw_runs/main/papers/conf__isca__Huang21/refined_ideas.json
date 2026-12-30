@@ -1,0 +1,49 @@
+{
+  "ratings": [
+    {
+      "idea": "Algebraic Sparsity via Ring Algebra: A modeling framework that defines CNN operations—multiplication, addition, and non-linearity—for n-tuples within a ring algebra, which inherently reduces the required number of real-valued weights by a factor of n.",
+      "rationale": "This is an analytical contribution (Category B) that establishes a reusable mathematical framework for hardware-efficient computation. It is sufficiently specific and provides a clear mechanism for weight reduction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Component-Wise Ring Product: A specific ring algebra variant that utilizes component-wise multiplication for n-tuple tensors to minimize hardware complexity in convolutional operations compared to standard real-valued or more complex algebraic multiplications.",
+      "rationale": "This is a technical mechanism (Category A). While closely related to the first idea, it provides a specific, distinct implementation strategy for the multiplication operator that is granular enough to be a standalone technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Directional ReLU Activation: A non-linear activation mechanism designed for ring-based tensors that applies directional constraints to preserve fine textures and image quality in computational imaging tasks.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific modification to a standard operator (ReLU) adapted for the proposed data structure, making it a valuable technical contribution for the target architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "eRingCNN Accelerator Architecture: A hardware architecture featuring regular ring-convolution arrays and dedicated fixed-point functional units for on-the-fly directional ReLU computation, optimized to exploit the regular data structures of ring tensors.",
+      "rationale": "This is a technical mechanism (Category A). It describes a concrete system-level implementation (accelerator) that integrates the previously identified mechanisms (ring-convolution, functional units for ReLU), representing a comprehensive system-level contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__Huang21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware accelerator (eRingCNN) for RingCNN models, featuring specialized convolution arrays and fixed-point activation blocks, evaluated using 40nm CMOS layout results.",
+    "title": "RingCNN: Exploiting Algebraically-Sparse Ring Tensors for Energy-Efficient CNN-Based Computational Imaging",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chao-Tsung Huang",
+        "display_name": "Chao-Tsung Huang",
+        "position": 0
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

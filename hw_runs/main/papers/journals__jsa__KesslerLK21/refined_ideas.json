@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Crown-scheduling: A static scheduling strategy for sets of parallelizable tasks with a common deadline that minimizes energy consumption on parallel processors by leveraging discrete dynamic voltage and frequency scaling.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific static scheduling strategy targeting parallel tasks with a common deadline using discrete DVFS to minimize energy. It is sufficiently specific, describes a clear technical mechanism, and is understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Robustness-preserving task scheduling: A scheduling mechanism where the execution order is organized to ensure that the runtime prolongation of a single task does not cause a proportional deadline transgression.",
+      "rationale": "Classified as A (Technical Mechanism). It outlines a concrete scheduling mechanism addressing robustness against task runtime extensions. However, the exact algorithmic approach or criteria for ordering execution is underspecified, making it a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "Robustness-preserving task scheduling: A scheduling mechanism that structures task execution order to bound the impact of a single task's runtime prolongation on overall deadline transgression."
+    },
+    {
+      "idea": "Energy-elastic online re-scaling heuristic: A method to meet task deadlines in the event of runtime delays by dynamically increasing the frequency of subsequent tasks, allowing a tunable tradeoff between additional energy consumption and the magnitude of deadline transgression.",
+      "rationale": "Classified as A (Technical Mechanism). It defines an online heuristic for dynamic frequency adjustment under runtime delays, detailing the tunable trade-off mechanism between energy and deadlines. It is a clear, reusable technical concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cross-platform robustness modeling for heterogeneous processors: An analytical approach to assessing the impact of task scheduling on robustness in heterogeneous hardware architectures, such as ARM big.LITTLE, where processor cores possess differing performance and energy characteristics.",
+      "rationale": "Classified as B (Analytical Contribution). It proposes an analytical modeling framework to evaluate robustness across heterogeneous cores with varying performance/energy profiles. It provides a reusable analytical approach without being overly vague.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__KesslerLK21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on scheduling algorithms for parallelizable tasks on many-core processors, specifically addressing the intersection of energy consumption, dynamic voltage and frequency scaling (DVFS), and architectural constraints like those found in heterogeneous platforms (e.g., big.LITTLE).",
+    "title": "Crown-scheduling of sets of parallelizable tasks for robustness and energy-elasticity on many-core systems with discrete dynamic voltage and frequency scaling",
+    "conference": "JSA",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Christoph W. Kessler",
+        "display_name": "Christoph W. Kessler",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sebastian Litzinger",
+        "display_name": "Sebastian Litzinger",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jörg Keller 0001",
+        "display_name": "Jörg Keller",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

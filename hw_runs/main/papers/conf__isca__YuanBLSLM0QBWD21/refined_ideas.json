@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained polarized ReRAM-based accelerator architecture that divides crossbars into logical sub-arrays to enforce consistent weight signs within each sub-array column, avoiding the area cost of dual crossbars or extra offset circuitry.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It identifies a clear architectural technique for solving the weight-sign representation problem in ReRAM crossbars without redundant hardware. It is specific, actionable, and conceptually complete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An algorithm-hardware co-design framework utilizing alternating direction method of multipliers (ADMM) regularized optimization during neural network training to generate polarized weight patterns aligned with hardware column constraints.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It describes a specific co-design methodology (using ADMM) to bridge the gap between network training and the hardware-imposed constraints of the architecture defined in the first idea. It is a distinct, reusable method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained sub-array hardware organization that enables input zero-skipping within crossbar columns to eliminate unnecessary computations and reduce execution time.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It proposes a specific hardware-level logic to improve compute efficiency via zero-skipping. However, it relies on the sub-array organization already established in the first idea, creating high overlap. While the functional contribution is distinct, it is a refinement of the first, thus rated medium due to context-dependency and potential redundancy.",
+      "quality": "medium",
+      "revised_idea": "An input-driven gating logic integrated into fine-grained ReRAM sub-arrays that enables zero-skipping at the column level to eliminate redundant computations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__YuanBLSLM0QBWD21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses resistive random access memory (ReRAM) crossbar hardware architectures and mixed-signal DNN accelerator design, proposing an algorithm/hardware co-design approach to handle signed weights in analog in-situ matrix-vector multiplication.",
+    "title": "FORMS: Fine-grained Polarized ReRAM-based In-situ Computation for Mixed-signal DNN Accelerator",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Geng Yuan",
+        "display_name": "Geng Yuan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Payman Behnam",
+        "display_name": "Payman Behnam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhengang Li 0001",
+        "display_name": "Zhengang Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ali Shafiee",
+        "display_name": "Ali Shafiee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sheng Lin 0001",
+        "display_name": "Sheng Lin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaolong Ma",
+        "display_name": "Xiaolong Ma",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hang Liu 0001",
+        "display_name": "Hang Liu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xuehai Qian",
+        "display_name": "Xuehai Qian",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Mahdi Nazm Bojnordi",
+        "display_name": "Mahdi Nazm Bojnordi",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

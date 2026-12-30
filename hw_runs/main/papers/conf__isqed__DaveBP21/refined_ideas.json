@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A secure boot architecture that integrates an onboard recovery mechanism to automatically restore compromised or modified software to a known benign state, extending beyond traditional detection-only integrity verification.",
+      "rationale": "This describes a high-level security objective or system-level architectural feature rather than a specific, reproducible technical mechanism. It is classified as a functional goal (Type: A-lite/Objective).",
+      "quality": "medium",
+      "revised_idea": "A secure boot architecture incorporating an onboard recovery mechanism that triggers automatic restoration of software to a verified benign state upon detecting integrity violations."
+    },
+    {
+      "idea": "The use of a hybrid 'Code Authentication and Resilience Engine' (CARE) to manage the verification of software authenticity and facilitate the restoration of system state within an SoC environment.",
+      "rationale": "This identifies a specific hardware module/engine (CARE) for a defined task, which is a concrete technical mechanism. It provides more architectural specificity than the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A security framework that leverages RISC-V Physical Memory Protection (PMP) hardware features to provide resilience against malicious code modification attacks by enforcing hardware-level memory boundaries during the boot process.",
+      "rationale": "This is redundant with the overall concept of secure boot and recovery described in the previous ideas. It describes an implementation strategy rather than a unique, novel technical mechanism, as using PMP for memory isolation is an application of existing hardware features.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isqed__DaveBP21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a secure boot architecture specifically for RISC-V Systems-on-Chip (SoC) and utilizes hardware features such as Physical Memory Protection (PMP) and a dedicated hardware-based authentication engine.",
+    "title": "CARE: Lightweight Attack Resilient Secure Boot Architecture with Onboard Recovery for RISC-V based SOC",
+    "conference": "ISQED",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Avani Dave",
+        "display_name": "Avani Dave",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nilanjan Banerjee",
+        "display_name": "Nilanjan Banerjee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chintan Patel",
+        "display_name": "Chintan Patel",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

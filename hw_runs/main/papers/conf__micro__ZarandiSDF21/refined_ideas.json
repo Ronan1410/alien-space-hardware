@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of a dedicated RPC processor as a NIC-attached hardware accelerator that executes the full RPC layer (specifically Apache Thrift) to decouple RPC processing from the host CPU.",
+      "rationale": "This idea represents a concrete technical mechanism (Contribution Type A): a dedicated, NIC-attached hardware accelerator architecture for full protocol-layer execution (Apache Thrift). It clearly identifies the architectural component, its placement, and its specific function in decoupling the host CPU from RPC processing. It is specific, understandable on its own, and not redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Architecting the RPC layer accelerator as an intermediary stage between the NIC and the CPU to eliminate the overhead of co-processor-style offloading where the CPU remains involved in RPC-related coordination.",
+      "rationale": "This idea is substantially redundant with the first idea, as it describes the exact same underlying architectural mechanism (a NIC-attached RPC accelerator designed to decouple the CPU) framed from a slightly different system-integration perspective. Per the redundancy check guidelines, the more informative and primary description has been retained as strong, making this overlapping candidate weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZarandiSDF21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a dedicated hardware processor (Cerebros) for the Network Interface Card (NIC) to offload RPC layer execution, falling under hardware architecture and hardware accelerators.",
+    "title": "Cerebros: Evading the RPC Tax in Datacenters",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Arash Pourhabibi Zarandi",
+        "display_name": "Arash Pourhabibi Zarandi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mark Sutherland",
+        "display_name": "Mark Sutherland",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexandros Daglis",
+        "display_name": "Alexandros Daglis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

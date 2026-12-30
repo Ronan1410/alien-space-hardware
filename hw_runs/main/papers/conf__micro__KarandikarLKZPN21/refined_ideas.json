@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "Development of a hardware accelerator for Protocol Buffer serialization/deserialization, implemented in RTL and integrated into a RISC-V SoC to reduce computational overhead in scale-out systems.",
+      "rationale": "Type A (Technical Mechanism). This idea presents a concrete architecture and implementation mechanism (an RTL-based hardware accelerator integrated into a RISC-V SoC for Protocol Buffers). It is specific enough to be distinct from a broad research topic, though it lacks deep microarchitectural detail, making it a solid baseline technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Creation of 'HyperProtoBench,' an open-source benchmark suite derived from datacenter-scale profiling of serialization framework usage, designed to represent real-world service traffic for architecture evaluation.",
+      "rationale": "Type D (Experimental Procedure) / Evaluation methodology. While benchmark suites can sometimes represent reusable evaluation frameworks, this describes the creation of a benchmark suite rather than a technical mechanism or analytical contribution. It serves as an experimental setup/procedure for evaluation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware/software co-design approach involving a modified open-source protobuf library that maintains wire-compatibility with standard Protocol Buffers while enabling applications to offload serialization tasks to the custom accelerator.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific software interface and co-design mechanism (a modified protobuf library maintaining wire-compatibility to offload tasks to the hardware accelerator). It provides enough functional detail to understand the method without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation and evaluation of a complete system-on-chip design using FireSim to boot Linux, incorporating a hardware-based serialization engine and providing area and frequency metrics via 22nm FinFET synthesis.",
+      "rationale": "Type C (Experimental Finding) / Experimental Procedure. This describes an evaluation setup, simulation flow, and reporting of measured synthesis and emulation results (area, frequency, booting Linux via FireSim) rather than a novel technical mechanism or analytical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KarandikarLKZPN21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design and RTL implementation of a custom hardware accelerator for Protocol Buffers, integrated into a RISC-V SoC and evaluated using physical design metrics (22nm FinFET process).",
+    "title": "A Hardware Accelerator for Protocol Buffers",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sagar Karandikar",
+        "display_name": "Sagar Karandikar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chris Leary",
+        "display_name": "Chris Leary",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chris Kennelly",
+        "display_name": "Chris Kennelly",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jerry Zhao",
+        "display_name": "Jerry Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dinesh Parimi",
+        "display_name": "Dinesh Parimi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Borivoje Nikolic",
+        "display_name": "Borivoje Nikolic",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Krste Asanovic",
+        "display_name": "Krste Asanovic",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Parthasarathy Ranganathan",
+        "display_name": "Parthasarathy Ranganathan",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

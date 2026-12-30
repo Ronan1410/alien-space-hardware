@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly addresses resistive random access memory (ReRAM) crossbar hardware architectures and mixed-signal DNN accelerator design, proposing an algorithm/hardware co-design approach to handle signed weights in analog in-situ matrix-vector multiplication.",
+  "ideas": [
+    "A fine-grained polarized ReRAM-based accelerator architecture that divides crossbars into logical sub-arrays to enforce consistent weight signs within each sub-array column, avoiding the area cost of dual crossbars or extra offset circuitry.",
+    "An algorithm-hardware co-design framework utilizing alternating direction method of multipliers (ADMM) regularized optimization during neural network training to generate polarized weight patterns aligned with hardware column constraints.",
+    "A fine-grained sub-array hardware organization that enables input zero-skipping within crossbar columns to eliminate unnecessary computations and reduce execution time."
+  ]
+}

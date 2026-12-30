@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific architectural modification to the video display pipeline (bypassing system DRAM and integrating a double remote frame buffer) and evaluates it via a power model applied to physical hardware components.",
+  "ideas": [
+    "DRAM-bypass video display architecture: A system-level design that routes decoded video frames directly from the video decoder or GPU to the display panel, eliminating the need to store and retrieve frames from the host DRAM.",
+    "Double Remote Frame Buffer (DRFB) mechanism: A modification to the display panel hardware that replaces the traditional DRAM-based double frame buffer, enabling asynchronous frame updates where a new frame is written to the display panel's local memory while the display panel simultaneously reads the current frame for output.",
+    "Decoupled burst frame transfer: A communication technique that transmits an entire decoded video frame to the display panel in a single burst at the maximum interface bandwidth, independent of the display panel's pixel-update throughput, to enable temporal power gating of system components."
+  ]
+}

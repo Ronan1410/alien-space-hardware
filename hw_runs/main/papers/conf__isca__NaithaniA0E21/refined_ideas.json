@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A runahead execution mechanism that stalls on cache misses to generate and fetch entire dependent load chains rather than skipping ahead past the initial cache miss.",
+      "rationale": "This describes a specific architectural modification to a runahead engine. It is a technical mechanism (Category A) that is well-defined and distinct from traditional runahead implementations. It satisfies the criteria for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A speculative vectorization technique for runahead instruction streams that reorders scalar operations from multiple loop iterations into vector format to issue many independent loads simultaneously and increase effective fetch/decode bandwidth.",
+      "rationale": "This is a technical mechanism (Category A) describing a specific transformation of instruction streams. While sophisticated, it is presented as a standalone optimization technique that enhances the runahead mechanism described in the first idea. It is clearly defined and provides a reusable approach to improving memory-level parallelism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__NaithaniA0E21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a microarchitectural technique ('Vector Runahead') designed for out-of-order superscalar processors to improve memory-level parallelism and handle dependent, indirect memory accesses.",
+    "title": "Vector Runahead",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ajeya Naithani",
+        "display_name": "Ajeya Naithani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sam Ainsworth 0001",
+        "display_name": "Sam Ainsworth",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Timothy M. Jones 0001",
+        "display_name": "Timothy M. Jones",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of a dedicated hardware logic structure on an FPGA to accelerate Euler-method-based ODE solver components within deep neural networks.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. While it identifies the target component (Euler-method ODE solvers) and the platform (FPGA), it fails to describe the specific architectural approach, dataflow, or optimization technique used to achieve the acceleration, making it difficult to understand the contribution without the paper.",
+      "quality": "medium",
+      "revised_idea": "Implementation of a dedicated hardware logic structure on an FPGA to accelerate Euler-method-based ODE solver components within deep neural networks."
+    },
+    {
+      "idea": "Development of 'reduced ODENets' (rODENets), a architectural modification strategy for neural networks that selectively reduces or eliminates specific solver layers to optimize resource utilization and execution time for low-cost, resource-constrained FPGA devices.",
+      "rationale": "This is a strong technical mechanism (A). It provides a specific, named architectural strategy (rODENets) and clearly identifies the mechanism (selective reduction or elimination of specific solver layers) used to achieve the stated optimization goals.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WatanabeM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a hardware accelerator for ODE-based neural networks specifically on a PYNQ-Z2 FPGA, involving the creation of dedicated logic circuits.",
+    "title": "Accelerating ODE-Based Neural Networks on Low-Cost FPGAs",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hirohisa Watanabe",
+        "display_name": "Hirohisa Watanabe",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hiroki Matsutani",
+        "display_name": "Hiroki Matsutani",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

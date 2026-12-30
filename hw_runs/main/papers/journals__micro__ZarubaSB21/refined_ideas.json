@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Stream Semantic Registers (SSR) ISA extension: A mechanism that replaces explicit load and store instructions by mapping data streams directly to register reads and writes, thereby reducing instruction fetch bandwidth requirements in single-issue cores.",
+      "rationale": "Type A (Technical Mechanism). This is a well-defined architectural mechanism (Stream Semantic Registers) with a clear operating principle (replacing explicit load/store instructions via direct data stream-to-register mapping) and a specified benefit. It is specific, actionable, and stands alone as a strong research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Decoupled floating-point repetition ISA extension: An architectural mechanism that separates the integer core execution from the floating-point unit (FPU), allowing the FPU to issue instructions independently to achieve high hardware utilization.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific microarchitectural and ISA-level decoupling technique (decoupled integer/FPU execution with independent instruction issuing). It provides enough structural detail to be understandable and reusable as a hardware concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Heterogeneous core-to-FPU coupling architecture: A design where a single small integer controller core manages a large floating-point unit, dedicating over 40% of the core area to the FPU to optimize area and energy efficiency for floating-point intensive workloads.",
+      "rationale": "Type A (Technical Mechanism). This outlines a specific heterogeneous coupling topology (small integer controller managing a large FPU with a quantified area allocation). It represents a concrete hardware design approach for area and energy optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Chiplet-based data-parallel architecture: A modular, scalable design approach that aggregates multiple computational cores into a unified chiplet architecture to support high-throughput floating-point computing.",
+      "rationale": "Type A (Technical Mechanism) / Weak due to high-level generality. While it touches on a modular chiplet architecture, the description is too generic ('aggregates multiple computational cores into a unified chiplet architecture') and lacks a specific, identifiable architectural innovation that distinguishes it from standard chiplet design practices.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__ZarubaSB21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a custom chiplet-based processor architecture, RISC-V ISA extensions, and FPU-to-integer core coupling mechanisms, all of which constitute direct hardware architectural research.",
+    "title": "Manticore: A 4096-Core RISC-V Chiplet Architecture for Ultraefficient Floating-Point Computing",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Florian Zaruba",
+        "display_name": "Florian Zaruba",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fabian Schuiki",
+        "display_name": "Fabian Schuiki",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "ratings": [
+    {
+      "idea": "A DRAM hardware substrate (CODIC) that provides fine-grained, programmable control over four previously fixed internal DRAM timings, allowing the memory controller to customize the orchestration of internal components like access transistors and sense amplifiers.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a strong, concrete architectural mechanism (CODIC) that introduces programmable control over internal DRAM timings to orchestrate components like access transistors and sense amplifiers. It is specific, identifiable, and stands as a reusable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for implementing DRAM-based Physical Unclonable Functions (PUFs) by leveraging programmable internal timings to generate robust, high-throughput cryptographic primitives from standard memory hardware.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes a specific technical mechanism (a DRAM-based PUF) that leverages the programmable timings from the core hardware substrate to generate cryptographic primitives. It is distinct and actionable as a hardware-security mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cold boot attack prevention mechanism implemented through custom in-DRAM functionalities that eliminates the runtime performance and energy overheads typically associated with existing software or controller-based memory encryption/wiping solutions.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. While it describes a functional application (cold boot attack prevention) built on top of the in-DRAM capabilities, it specifies an in-DRAM implementation approach aimed at eliminating overheads. However, it heavily overlaps conceptually with the primary application of the programmable DRAM substrate and relies on the core mechanism described in the first idea. It is rated medium because it leans towards an application/goal description rather than detailing the distinct mechanism itself, but remains a valid technical contribution concept.",
+      "quality": "medium",
+      "revised_idea": "A cold boot attack prevention mechanism implemented via custom in-DRAM functionality using programmable timing controls to rapidly clear or scramble sensitive data, avoiding controller-based wiping overheads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__0001WSKPPLRGHMG21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new hardware substrate (CODIC) for DRAM that involves modifying internal DRAM timing control logic and the DDRx interface to enable programmable control of semiconductor-level components like access transistors and sense amplifiers.",
+    "title": "CODIC: A Low-Cost Substrate for Enabling Custom In-DRAM Functionalities and Optimizations",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yaohua Wang",
+        "display_name": "Yaohua Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ivan Puddu",
+        "display_name": "Ivan Puddu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kaveh Razavi",
+        "display_name": "Kaveh Razavi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Nika Mansouri-Ghiasi",
+        "display_name": "Nika Mansouri-Ghiasi",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Saugata Ghose",
+        "display_name": "Saugata Ghose",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 12
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

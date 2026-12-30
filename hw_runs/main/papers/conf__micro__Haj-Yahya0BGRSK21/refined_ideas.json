@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "DRAM-bypass video display architecture: A system-level design that routes decoded video frames directly from the video decoder or GPU to the display panel, eliminating the need to store and retrieve frames from the host DRAM.",
+      "rationale": "This is a technical mechanism (Category A) that describes a specific architectural shift in the data path. It is clear, distinct, and outlines a specific structural optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Double Remote Frame Buffer (DRFB) mechanism: A modification to the display panel hardware that replaces the traditional DRAM-based double frame buffer, enabling asynchronous frame updates where a new frame is written to the display panel's local memory while the display panel simultaneously reads the current frame for output.",
+      "rationale": "This is a technical mechanism (Category A). It specifies a concrete hardware modification and explains the operational logic (asynchronous read/write). It is sufficiently specific and non-redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Decoupled burst frame transfer: A communication technique that transmits an entire decoded video frame to the display panel in a single burst at the maximum interface bandwidth, independent of the display panel's pixel-update throughput, to enable temporal power gating of system components.",
+      "rationale": "This is a technical mechanism (Category A). It defines a specific communication protocol/technique and explains the underlying motivation (temporal power gating) and the method (bursting at max bandwidth).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Haj-Yahya0BGRSK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to the video display pipeline (bypassing system DRAM and integrating a double remote frame buffer) and evaluates it via a power model applied to physical hardware components.",
+    "title": "BurstLink: Techniques for Energy-Efficient Video Display for Conventional and Virtual Reality Systems",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jawad Haj-Yahya",
+        "display_name": "Jawad Haj-Yahya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jisung Park 0001",
+        "display_name": "Jisung Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Efraim Rotem",
+        "display_name": "Efraim Rotem",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Taha Shahroodi",
+        "display_name": "Taha Shahroodi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A lightweight trusted execution environment (IceClave) for in-storage computing that uses TrustZone extensions to provide security isolation between offloaded in-storage programs and core flash management functions such as address translation, data access control, and garbage collection.",
+      "rationale": "This describes a concrete architectural mechanism (A) for security isolation. It clearly identifies the utilization of TrustZone extensions to separate user-space in-storage tasks from sensitive storage controller firmware functions. It is a well-defined technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory integrity verification mechanism for in-storage DRAM to enforce security isolation between separate offloaded in-storage programs with low overhead.",
+      "rationale": "This describes an architectural mechanism (A) for inter-task isolation. While it lacks specific implementation details (e.g., Merkle trees or signature schemes), it identifies a distinct security component necessary for the system, moving beyond the scope of the primary TEE mechanism.",
+      "quality": "medium",
+      "revised_idea": "A memory integrity verification mechanism for in-storage DRAM utilizing hardware-based verification to enforce security isolation between multiple concurrent offloaded in-storage programs."
+    },
+    {
+      "idea": "A lightweight data encryption and decryption mechanism implemented within flash controllers to protect data loaded directly from flash chips for in-storage computing tasks.",
+      "rationale": "This identifies a specific hardware-level mechanism (A) for data protection. It is a distinct technical component from the TEE and DRAM integrity modules, focusing on the path between NAND flash and the compute engine.",
+      "quality": "medium",
+      "revised_idea": "A hardware-based encryption and decryption unit integrated into the flash controller data path to protect data-at-rest and in-transit during flash-to-compute transfer operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KangXJWKYKLJ021",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on computer hardware architecture by introducing a trusted execution environment (IceClave) for solid-state drive (SSD) controllers, utilizing TrustZone extensions, memory integrity verification for in-storage DRAM, and hardware-based data encryption/decryption mechanisms.",
+    "title": "IceClave: A Trusted Execution Environment for In-Storage Computing",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Luyi Kang",
+        "display_name": "Luyi Kang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuqi Xue",
+        "display_name": "Yuqi Xue",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Weiwei Jia 0001",
+        "display_name": "Weiwei Jia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaohao Wang",
+        "display_name": "Xiaohao Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jongryool Kim",
+        "display_name": "Jongryool Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Changhwan Youn",
+        "display_name": "Changhwan Youn",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Myeong Joon Kang",
+        "display_name": "Myeong Joon Kang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hyung Jin Lim",
+        "display_name": "Hyung Jin Lim",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Bruce L. Jacob",
+        "display_name": "Bruce L. Jacob",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jian Huang 0006",
+        "display_name": "Jian Huang",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

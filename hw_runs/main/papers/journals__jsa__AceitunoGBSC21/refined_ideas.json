@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A task model for hard real-time systems that explicitly incorporates memory interference as a parameter, accounting for the contention overhead tasks impose on other cores due to shared hardware resources.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It proposes a formal framework for modeling memory contention in real-time systems, which is a reusable abstraction for researchers in this field.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scheduling algorithm that calculates the exact interference caused by concurrent task execution in multi-core systems with shared memory resources.",
+      "rationale": "This is a TECHNICAL MECHANISM. While related to the task model, providing a concrete algorithm to calculate interference is a distinct contribution. It is rated as medium because the actual logic (e.g., set-based, recurrence-based) is omitted.",
+      "quality": "medium",
+      "revised_idea": "A scheduling algorithm that computes interference bounds for concurrent tasks by modeling shared memory access contention in multi-core systems."
+    },
+    {
+      "idea": "Three distinct task-to-core allocation strategies designed to maximize task schedulability while simultaneously minimizing total system-level memory interference.",
+      "rationale": "This is a TECHNICAL MECHANISM. It describes the application of heuristic or deterministic strategies to achieve specific multi-objective optimization goals. It is rated medium because it references 'three strategies' without specifying the principles behind those strategies (e.g., load-balancing, memory-aware affinity).",
+      "quality": "medium",
+      "revised_idea": "Task-to-core allocation strategies that utilize memory interference parameters to map tasks to cores with the objective of maximizing schedulability while reducing aggregate memory contention."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__AceitunoGBSC21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on task scheduling and allocation algorithms for multi-core processors specifically to mitigate the performance impact of shared hardware resource contention (buses, caches, memory), establishing a direct link between software scheduling strategies and hardware architectural constraints.",
+    "title": "Hardware resources contention-aware scheduling of hard real-time multiprocessor systems",
+    "conference": "JSA",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:José María Aceituno",
+        "display_name": "José María Aceituno",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ana Guasque",
+        "display_name": "Ana Guasque",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Patricia Balbastre Betoret",
+        "display_name": "Patricia Balbastre Betoret",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:José-Enrique Simó-Ten",
+        "display_name": "José-Enrique Simó-Ten",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Alfons Crespo",
+        "display_name": "Alfons Crespo",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated partitioning mechanism for hybrid parallelism that divides large-scale neural network models into subcomponents sized to fit within individual accelerator device memories while balancing computation times to optimize pipeline parallelism throughput.",
+      "rationale": "This idea describes the high-level objective and functionality of a partitioning mechanism (Category A), but it is phrased as a problem statement/goal rather than a specific algorithmic approach or architectural mechanism. It lacks the 'how' necessary to be a strong contribution.",
+      "quality": "medium",
+      "revised_idea": "An automated partitioning mechanism for hybrid parallelism that optimizes pipeline throughput by partitioning neural network models into subcomponents constrained by individual device memory capacity and computation-time balancing."
+    },
+    {
+      "idea": "A three-phase graph partitioning strategy that identifies atomic subcomponents via heuristic rules, groups them into computation-balanced coarse-grained blocks, and utilizes a dynamic programming-based algorithm to search for the optimal combination of blocks for final partitions.",
+      "rationale": "This describes a specific technical mechanism (Category A). It identifies the steps (atomic identification, coarse-grained grouping, and dynamic programming optimization), which provides enough procedural detail to distinguish it as a reusable algorithmic contribution. This is the more detailed version of the first idea, rendering the first idea's functional scope redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__TanakaTHT21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the physical memory constraints of accelerator devices by proposing a middleware for automatic model partitioning and optimizes the utilization of parallel hardware through hybrid parallelism (model, data, and pipeline parallelism).",
+    "title": "Automatic Graph Partitioning for Very Large-scale Deep Learning",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Masahiro Tanaka",
+        "display_name": "Masahiro Tanaka",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kenjiro Taura",
+        "display_name": "Kenjiro Taura",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Toshihiro Hanawa",
+        "display_name": "Toshihiro Hanawa",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kentaro Torisawa",
+        "display_name": "Kentaro Torisawa",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

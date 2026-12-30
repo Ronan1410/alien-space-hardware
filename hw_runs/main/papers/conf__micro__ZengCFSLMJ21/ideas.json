@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research addresses memory hierarchy management (volatile vs. non-volatile memory) and fault tolerance (crash consistency) in the context of energy-harvesting hardware architectures.",
+  "ideas": [
+    "A crash consistency mechanism for energy-harvesting systems that enables the use of volatile caches by re-executing unpersisted stores during the recovery phase to restore a consistent non-volatile memory state.",
+    "A program partitioning technique that organizes execution into regions designed to keep store operand registers intact within each region, facilitating the reliable replay of stores during recovery after a power failure.",
+    "A region-level asynchronous persistence mechanism that allows stores within a specific program region to be persisted at the conclusion of the region, enabling the exploitation of instruction-level parallelism (ILP)."
+  ]
+}

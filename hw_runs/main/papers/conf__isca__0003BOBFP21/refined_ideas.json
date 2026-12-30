@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Midgard intermediate address space: An intermediate address layer between virtual and physical address spaces that utilizes operating system virtual memory areas (VMAs) to uniquely map processes, serving as the namespace for data in the cache hierarchy and coherence domain.",
+      "rationale": "This is a technical mechanism (Type A) defining a new architectural abstraction. It is specific, actionable, and describes a clear departure from standard virtual-to-physical address mapping. It provides enough detail to be understood as a distinct contribution to memory subsystem design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Granular address translation decoupling for cache hierarchies: A translation mechanism where virtual-to-Midgard translation uses smaller hardware structures due to the lower count of VMAs compared to pages, restricting costlier Midgard-to-physical translations to last-level cache (LLC) misses.",
+      "rationale": "This is a technical mechanism (Type A) that leverages the previously defined Midgard space to optimize translation latency. While it is intrinsically linked to the first idea, it describes a distinct hardware optimization technique (the decoupling of translation stages) and adds sufficient detail regarding its operation and benefit to be considered a strong, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__0003BOBFP21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware and operating system mechanism (Midgard) involving intermediate address spaces, address translation hardware structures, cache hierarchies, and last-level cache (LLC) interactions to mitigate address translation overheads.",
+    "title": "Rebooting Virtual Memory with Midgard",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Siddharth Gupta 0003",
+        "display_name": "Siddharth Gupta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Atri Bhattacharyya",
+        "display_name": "Atri Bhattacharyya",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunho Oh",
+        "display_name": "Yunho Oh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Abhishek Bhattacharjee",
+        "display_name": "Abhishek Bhattacharjee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mathias Payer",
+        "display_name": "Mathias Payer",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipeline prefetching and data reuse technique that integrates address tags directly into the processor register file, enabling data forwarding without additional data storage, movement, or validation overhead.",
+      "rationale": "Identified as a technical mechanism (Type A). It clearly specifies an architectural approach (integrating address tags into the register file for prefetching and data forwarding) that is distinct, concrete, and understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism that extends the lifetime of data within the register file beyond an instruction's normal lifetime to increase temporal reuse, while utilizing register file tags to coalesce prefetch requests for spatial reuse.",
+      "rationale": "Identified as a technical mechanism (Type A). It outlines a specific architectural policy (lifetime extension of register data combined with tag-based prefetch coalescing) that contributes a clear technical method for temporal and spatial reuse.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A validation method that leverages existing processor memory order violation detection hardware to validate prefetches and data forwards without introducing dedicated validation structures.",
+      "rationale": "Identified as a technical mechanism (Type A). It defines a concrete hardware reuse technique (using existing memory order violation detection for prefetch/forward validation) that avoids extra dedicated structures.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AlvesKB21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a processor microarchitecture technique involving register file modifications, address tags, pipeline prefetching, and the reuse of existing memory order violation detection hardware.",
+    "title": "Early Address Prediction: Efficient Pipeline Prefetch and Reuse",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ricardo Alves 0001",
+        "display_name": "Ricardo Alves",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stefanos Kaxiras",
+        "display_name": "Stefanos Kaxiras",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David Black-Schaffer",
+        "display_name": "David Black-Schaffer",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

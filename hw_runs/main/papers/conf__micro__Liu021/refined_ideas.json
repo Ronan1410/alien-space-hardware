@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Native multi-dimensional memory abstraction: A storage system design that allows applications to define and address data using coordinates in an application-defined N-dimensional space, effectively replacing traditional linear-space memory abstractions to eliminate software-level data transformation overhead.",
+      "rationale": "This describes a concrete architectural mechanism (Category A). It identifies a clear technical departure from linear-space addressing to N-dimensional coordinate-based addressing, providing a specific functional improvement that is distinguishable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Intelligent physical data layout mapping: An architectural mechanism that monitors application memory access patterns to dynamically determine the physical layout of data within memory devices, aimed at maximizing access bandwidth and reducing the overhead associated with presenting multi-dimensional objects to hardware accelerators.",
+      "rationale": "This describes an architectural mechanism (Category A). While it is technically sound, it is highly dependent on the 'Native multi-dimensional memory abstraction' proposed in the first idea, as the benefit is defined by the needs of that abstraction. It remains a distinct mechanism (a controller/mapping engine) but is closely coupled. It is rated medium because it describes an 'Intelligent mechanism' without defining the policy or logic that makes the mapping intelligent.",
+      "quality": "medium",
+      "revised_idea": "Dynamic memory layout remapping mechanism: An architectural unit that monitors application memory access patterns to reconfigure physical data placement within memory devices, designed to minimize access latency and bandwidth bottlenecks for multi-dimensional data objects."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Liu021",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a novel memory/storage system architecture (NDS) designed to interface directly with hardware accelerators, focusing on physical data layout optimization and multi-dimensional memory addressing at the architecture level.",
+    "title": "NDS: N-Dimensional Storage",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu-Chia Liu",
+        "display_name": "Yu-Chia Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hung-Wei Tseng 0001",
+        "display_name": "Hung-Wei Tseng",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

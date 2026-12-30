@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "Instruction-triggered hardware throttling as a signaling medium: Modern processors introduce execution delays when processing power-hungry instructions (PHIs) to allow voltage and frequency regulators to adjust to current spikes. These hardware-enforced timing delays can be intentionally modulated by a sender to encode and transmit data covertly.",
+      "rationale": "This describes a technical mechanism (a covert communication channel) based on modulating processor execution delays. It is specific, actionable, and represents a distinct architectural exploitation method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cross-domain propagation of current management side-effects: Hardware-level current management logic creates side-effects that are observable across various architectural boundaries, including within the same hardware thread, across co-located Simultaneous Multi-Threading (SMT) threads, and across distinct physical cores, enabling communication between isolated execution contexts.",
+      "rationale": "This is an experimental finding/observation that identifies the scope and reach of the mechanism described in the first idea. It provides the necessary context for the viability of the covert channel but is fundamentally an empirical observation of system behavior rather than a novel mechanism itself.",
+      "quality": "medium",
+      "revised_idea": "Identification of architectural boundaries (SMT threads, physical cores) susceptible to cross-domain current management side-effects, establishing the feasibility of inter-core covert communication."
+    },
+    {
+      "idea": "High-capacity covert communication via current management side-effects: By targeting specific multilevel throttling side-effects associated with current management rather than general power management states, covert channel capacity can be increased significantly compared to traditional power-state-based channels.",
+      "rationale": "This is redundant with the first idea. It describes the same mechanism and merely claims an improvement in performance (capacity) based on a optimization strategy (multilevel throttling). The core mechanism is already captured.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__Haj-Yahya0KGYAP21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the internal hardware mechanisms of modern processors—specifically current management, voltage regulation, and instruction throttling—and how these hardware behaviors can be exploited for covert communication.",
+    "title": "IChannels: Exploiting Current Management Mechanisms to Create Covert Channels in Modern Processors",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jawad Haj-Yahya",
+        "display_name": "Jawad Haj-Yahya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mohammed Alser",
+        "display_name": "Mohammed Alser",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ivan Puddu",
+        "display_name": "Ivan Puddu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

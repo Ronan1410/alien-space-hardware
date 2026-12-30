@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for characterizing RowHammer vulnerability by quantifying the correlation between bit-flip frequency and three physical variables: DRAM chip temperature, aggressor row active time (tRAS), and the physical spatial location of the victim cell.",
+      "rationale": "Contribution Type: D (Experimental Procedure) / C (Experimental Finding). This idea describes a measurement flow and empirical correlation analysis rather than a reusable technical mechanism, architecture, or analytical model. It sets up an experimental characterization procedure.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The identification of non-uniform spatial distribution of RowHammer vulnerability, specifically that subsets of memory rows (e.g., 5% of rows) demonstrate significantly higher susceptibility (e.g., 2x more vulnerable) compared to the rest of the DRAM array.",
+      "rationale": "Contribution Type: C (Experimental Finding). This represents a measured observation and empirical finding regarding spatial distribution in DRAM arrays. While interesting for security, it is a measured result rather than an actionable technical mechanism or analytical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The observation that RowHammer-induced bit flips are constrained to specific, bounded physical ranges relative to the aggressor row, allowing for the mapping of cell-specific vulnerability profiles.",
+      "rationale": "Contribution Type: C (Experimental Finding). This describes an empirical observation about the spatial boundedness of bit flips relative to aggressor rows. It is a measured characteristic of the hardware failure mode rather than a designed mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A quantitative relationship between memory access patterns and vulnerability, where increasing the aggressor row's active time (specifically per column access) serves as a measurable trigger that increases the probability of RowHammer bit flips.",
+      "rationale": "Contribution Type: C (Experimental Finding). This is another empirical finding describing the relationship between a workload parameter (aggressor row active time) and failure probability. It reports a measured correlation rather than an autonomous circuit/algorithmic contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__0001YLO0HPKM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on RowHammer, a circuit-level vulnerability in DRAM memory architecture, and provides an experimental characterization of physical DRAM behavior.",
+    "title": "A Deeper Look into RowHammer's Sensitivities: Experimental Analysis of Real DRAM Chipsand Implications on Future Attacks and Defenses",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jisung Park 0001",
+        "display_name": "Jisung Park",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

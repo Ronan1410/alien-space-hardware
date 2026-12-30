@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "DRAM refresh granularity control using master wordlines: A mechanism that assigns distinct refresh intervals to different wordlines based on the minimum required retention time of the cells attached to them, rather than relying on a single, worst-case refresh interval for the entire device.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear, concrete architectural mechanism for DRAM refresh management using master wordlines for variable retention-time-based refresh intervals. It is specific, understandable on its own, and represents a genuine technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level refresh interval management: A circuit implementation within the DRAM die that enables variable refresh scheduling per wordline without requiring the external memory controller to maintain specific refresh address tracking or state-keeping for individual cells.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a complementary circuit-level implementation on the DRAM die to support variable refresh scheduling locally. While closely related to the first idea, it highlights a distinct implementation domain (in-die circuit vs. master wordline assignment granularity) and is sufficiently specific to stand as a strong technical mechanism without redundancy issues.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__VogelsangHLPT21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific circuit-level architectural modification to DRAM to improve refresh efficiency by implementing variable retention time management at the wordline level.",
+    "title": "DRAM Refresh with Master Wordline Granularity Control of Refresh Intervals: Position Paper",
+    "conference": "MEMSYS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thomas Vogelsang",
+        "display_name": "Thomas Vogelsang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Brent Haukness",
+        "display_name": "Brent Haukness",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eric Linstadt",
+        "display_name": "Eric Linstadt",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Torsten Partsch",
+        "display_name": "Torsten Partsch",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:James Tringali",
+        "display_name": "James Tringali",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

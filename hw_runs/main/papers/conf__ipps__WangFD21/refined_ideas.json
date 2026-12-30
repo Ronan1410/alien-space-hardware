@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Factorized Sliding-Channel Convolution (SCC): A depthwise separable convolution technique using input-channel overlapping and adjustable kernel parameters to expand the design space, enabling trade-offs between model accuracy and compute/memory overhead.",
+      "rationale": "This is a technical mechanism (Category A) defining a novel convolution variant. It is specific enough to be understood as a reusable design primitive for neural network acceleration, focusing on how memory and compute are structured via channel overlapping and kernel parameterization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "GPU optimizations for sliding-channel convolution patterns: A hardware-tailored GPU execution strategy for non-standard sliding-channel convolutions that leverages an input-centric backward design and channel-cyclic optimization to enable efficient execution.",
+      "rationale": "This is a technical mechanism (Category A) focusing on GPU execution strategies. While closely related to the first idea, it provides a distinct mapping strategy (input-centric backward design and channel-cyclic scheduling) specifically targeting GPU memory hierarchies and thread-block execution, which is a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__WangFD21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents algorithm-level convolution innovations alongside hardware-level GPU execution optimizations (including input-centric backward design and channel-cyclic optimization) to accelerate depthwise separable convolutions on compute- and memory-constrained execution environments.",
+    "title": "DSXplore: Optimizing Convolutional Neural Networks via Sliding-Channel Convolutions",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuke Wang",
+        "display_name": "Yuke Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Boyuan Feng",
+        "display_name": "Boyuan Feng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yufei Ding 0001",
+        "display_name": "Yufei Ding",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

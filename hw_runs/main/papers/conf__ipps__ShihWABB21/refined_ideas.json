@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Cache-aware point reordering for nonuniform FFTs, which reorganizes input coordinates to improve GPU cache hit rates and data locality when accessing arbitrary or non-uniform spatial point distributions.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific algorithmic optimization for memory access patterns. It is a reusable technique that addresses a clear architectural bottleneck (cache locality in irregular workloads) and is sufficiently defined to be actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Load-balanced blocked spreading in GPU shared memory, which partitions irregular spreading operations into blocks mapped to on-chip shared memory to avoid thread divergence and mitigate workload imbalance across clustered point distributions.",
+      "rationale": "Category A (Technical Mechanism). This describes a concrete workload partitioning strategy for GPU shared memory. It provides a clear approach to solving thread divergence and load imbalance, representing a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ShihWABB21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents GPU-accelerated algorithms for nonuniform fast Fourier transforms, specifically designing mechanisms that target GPU memory architecture (shared memory utilization and cache locality) and execution dynamics (load balancing).",
+    "title": "cuFINUFFT: a load-balanced GPU library for general-purpose nonuniform FFTs",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu-Hsuan Shih",
+        "display_name": "Yu-Hsuan Shih",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Garrett Wright",
+        "display_name": "Garrett Wright",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joakim Andén",
+        "display_name": "Joakim Andén",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Johannes P. Blaschke",
+        "display_name": "Johannes P. Blaschke",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Alex H. Barnett",
+        "display_name": "Alex H. Barnett",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

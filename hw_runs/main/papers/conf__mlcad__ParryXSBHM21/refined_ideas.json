@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic model scaling framework (Dynamic-HAT) that utilizes a pre-trained SuperTransformer backbone to sample task-specific SubTransformers at runtime, allowing the model to adapt its architecture to fluctuating hardware resource availability.",
+      "rationale": "Classified as A (Technical Mechanism). It outlines a concrete framework (Dynamic-HAT) with an identifiable technical approach: using a pre-trained SuperTransformer backbone to sample task-specific SubTransformers at runtime for hardware adaptation. It is sufficiently specific and serves as a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design space reduction technique for hardware-aware model optimization, which restricts the configuration space of the SuperTransformer to a specific family of target hardware to mitigate performance losses associated with inheriting weights from a shared backbone.",
+      "rationale": "Classified as A (Technical Mechanism). It describes a specific design space reduction technique targeting hardware-aware model optimization by restricting the SuperTransformer configuration space. It is distinct from the first idea (which focuses on runtime dynamic sampling, whereas this addresses design-space restriction for weight inheritance/performance loss mitigation), clear, and complete enough to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__mlcad__ParryXSBHM21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the implementation of machine learning models on embedded hardware (Jetson Nano), focusing on runtime adaptation of model architecture to meet specific hardware latency constraints.",
+    "title": "Dynamic Transformer for Efficient Machine Translation on Embedded Devices",
+    "conference": "MLCAD",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hishan Parry",
+        "display_name": "Hishan Parry",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lei Xun",
+        "display_name": "Lei Xun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amin Sabet",
+        "display_name": "Amin Sabet",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jia Bi",
+        "display_name": "Jia Bi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jonathon S. Hare",
+        "display_name": "Jonathon S. Hare",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Geoff V. Merrett",
+        "display_name": "Geoff V. Merrett",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "A mapping strategy for reverse-mode algorithmic differentiation that decomposes the gradient computation of multivariate polynomials into a massively parallel execution of convolutions and additions of truncated power series.",
+      "rationale": "Classified as a technical mechanism. The approach specifies a concrete mathematical and algorithmic formulation—decomposing multivariate polynomial reverse-mode AD into parallel convolutions (polynomial multiplications) and additions of truncated power series—that is self-contained, technically distinct, and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelization approach for multiple double precision arithmetic designed to mitigate the computational overhead of extended-precision power series operations by leveraging GPU data-parallel architectures.",
+      "rationale": "Classified as a technical mechanism, but it is underspecified. Merely stating that multiple double precision arithmetic is parallelized on a GPU architecture describes a high-level goal and standard porting task rather than detailing the concrete parallelization strategy, thread/warp mapping, or limb-level arithmetic handling.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__Verschelde21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the design of data-parallel algorithms specifically optimized for GPGPU architectures to accelerate high-precision polynomial arithmetic and automatic differentiation, addressing the hardware-specific overhead of multiple double precision operations.",
+    "title": "Accelerated Polynomial Evaluation and Differentiation at Power Series in Multiple Double Precision",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jan Verschelde",
+        "display_name": "Jan Verschelde",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

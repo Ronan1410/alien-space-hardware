@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware and operating system mechanism (Midgard) involving intermediate address spaces, address translation hardware structures, cache hierarchies, and last-level cache (LLC) interactions to mitigate address translation overheads.",
+  "ideas": [
+    "Midgard intermediate address space: An intermediate address layer between virtual and physical address spaces that utilizes operating system virtual memory areas (VMAs) to uniquely map processes, serving as the namespace for data in the cache hierarchy and coherence domain.",
+    "Granular address translation decoupling for cache hierarchies: A translation mechanism where virtual-to-Midgard translation uses smaller hardware structures due to the lower count of VMAs compared to pages, restricting costlier Midgard-to-physical translations to last-level cache (LLC) misses."
+  ]
+}

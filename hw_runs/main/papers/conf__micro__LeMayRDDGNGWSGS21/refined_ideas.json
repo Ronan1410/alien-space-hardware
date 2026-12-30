@@ -1,0 +1,99 @@
+{
+  "ratings": [
+    {
+      "idea": "A stateless capability-based memory safety mechanism (Cryptographic Capability Computing) that uses cryptographic pointer encryption to unforgeably reference objects while maintaining 64-bit pointer sizes and legacy binary compatibility.",
+      "rationale": "This describes a complete technical mechanism (Type A). It defines the objective (memory safety), the core method (cryptographic pointer encryption), and the constraint-satisfaction goals (64-bit size, legacy compatibility). It is specific and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A spatial and temporal object-granular protection technique that encrypts data within caches and entangles it with encrypted pointers acting as unique allocation keys.",
+      "rationale": "This is a technical mechanism (Type A). It provides a specific, identifiable approach to data protection (entangling cache data with pointer keys). It is distinct from the primary pointer-encryption mechanism in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A prediction mechanism for address translation designed to mitigate performance overheads introduced by partial address encryption.",
+      "rationale": "This identifies a technical mechanism (Type A) but is underspecified. It describes the intent (mitigating overhead) and the context (address translation), but lacks sufficient detail on the actual predictive technique or architecture to be considered 'strong'.",
+      "quality": "medium",
+      "revised_idea": "A hardware-based address translation prediction mechanism that speculatively resolves translation results to hide latency overheads introduced by partial address encryption."
+    },
+    {
+      "idea": "Integration of a low-latency, low-area cipher from the NIST Lightweight Cryptography project to ready a data keystream by the time data is returned from the L1 cache, avoiding load delays.",
+      "rationale": "This describes a design implementation technique (Type A). While it specifies the integration of NIST-standard ciphers, it is an application of existing cryptographic primitives rather than a novel architectural mechanism. It is closely related to the general data protection schemes mentioned in earlier points, bordering on redundant, but stands as a concrete implementation choice for latency hiding.",
+      "quality": "medium",
+      "revised_idea": "A hardware integration technique that utilizes low-latency, lightweight block ciphers for inline cache data decryption, overlapping cipher preparation with L1 cache access to eliminate additional load latency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__LeMayRDDGNGWSGS21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes Cryptographic Capability Computing (C3), a hardware and processor architecture mechanism for memory safety that involves stateless design, pointer encryption, cache-level data encryption, address translation prediction, and integration with the L1 cache using lightweight cryptography ciphers.",
+    "title": "Cryptographic Capability Computing",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael LeMay",
+        "display_name": "Michael LeMay",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joydeep Rakshit",
+        "display_name": "Joydeep Rakshit",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sergej Deutsch",
+        "display_name": "Sergej Deutsch",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David Durham",
+        "display_name": "David Durham",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Santosh Ghosh",
+        "display_name": "Santosh Ghosh",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Anant Nori",
+        "display_name": "Anant Nori",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jayesh Gaur",
+        "display_name": "Jayesh Gaur",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Andrew Weiler",
+        "display_name": "Andrew Weiler",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Salmin Sultana",
+        "display_name": "Salmin Sultana",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Karanvir Grewal",
+        "display_name": "Karanvir Grewal",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Sreenivas Subramoney",
+        "display_name": "Sreenivas Subramoney",
+        "position": 10
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

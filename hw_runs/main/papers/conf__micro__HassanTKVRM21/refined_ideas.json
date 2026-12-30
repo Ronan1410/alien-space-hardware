@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An experimental methodology (U-TRR) that leverages DRAM data retention failures as a side channel to analyze undocumented, on-die Target Row Refresh (TRR) mitigation mechanisms and their internal refresh behavior for potential victim rows.",
+      "rationale": "This is an EXPERIMENTAL PROCEDURE. While the methodology is sophisticated, it describes a measurement flow rather than a reusable architecture or algorithm. It provides the framework for reverse engineering but lacks the mechanism for direct application in circuit/architecture design.",
+      "quality": "medium",
+      "revised_idea": "A methodology (U-TRR) that characterizes undocumented on-die Target Row Refresh (TRR) mechanisms by using DRAM data retention failures as a side channel to map victim row refresh patterns and trigger intervals."
+    },
+    {
+      "idea": "A mapping technique that utilizes data retention side channels to uncover the physical layout mapping of logical DRAM rows in silicon.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It describes a logical-to-physical mapping technique derived from physical characteristics (data retention). It is a reusable analytical approach for memory security analysis.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A custom RowHammer access pattern generation approach derived from physical row layout understanding and TRR side-channel analysis, capable of circumventing on-die TRR protections across multiple commercial DRAM modules.",
+      "rationale": "This is a TECHNICAL MECHANISM (an algorithm). It proposes a specific approach for generating memory access patterns that exploit weaknesses in existing mitigations. It is highly specific and provides a clear technical objective.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__HassanTKVRM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper investigates the RowHammer security vulnerability, physical row layouts, and undocumented on-die Target Row Refresh (TRR) mitigation mechanisms in modern DRAM hardware memory chips.",
+    "title": "Uncovering In-DRAM RowHammer Protection Mechanisms: A New Methodology, Custom RowHammer Patterns, and Implications",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yahya Can Tugrul",
+        "display_name": "Yahya Can Tugrul",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Victor van der Veen",
+        "display_name": "Victor van der Veen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kaveh Razavi",
+        "display_name": "Kaveh Razavi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

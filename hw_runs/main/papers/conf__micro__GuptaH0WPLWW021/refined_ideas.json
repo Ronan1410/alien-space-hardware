@@ -1,0 +1,101 @@
+{
+  "ratings": [
+    {
+      "idea": "Model decomposition for recommendation pipelines, which splits models into multi-stage structures to reduce compute complexity while exposing parallelism opportunities for heterogeneous platforms.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a high-level conceptual strategy for model structuring rather than a concrete, distinct hardware mechanism or algorithm, making it too broad and underspecified as a standalone technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A model decomposition technique that splits recommendation pipelines into multi-stage structures to reduce compute complexity and expose parallelism for heterogeneous platforms."
+    },
+    {
+      "idea": "Hardware-aware inference scheduling that maps multi-stage recommendation pipelines onto diverse execution resources (CPUs and GPUs) to optimize ranking efficiency.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a scheduling policy/method for heterogeneous resources, but lacks specific details on the scheduling algorithm or criteria, rendering it a general objective rather than a fully specified mechanism.",
+      "quality": "medium",
+      "revised_idea": "A hardware-aware inference scheduling method that maps multi-stage recommendation pipelines onto CPUs and GPUs to optimize ranking efficiency."
+    },
+    {
+      "idea": "A custom accelerator architecture (RPAccel) that processes queries in sub-batches to enable pipelining of recommendation stages, improving system throughput and tail latency.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It specifies a concrete architectural component (RPAccel) and a clear, identifiable mechanism (sub-batch processing for stage pipelining) that directly targets throughput and latency improvements.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual embedding cache mechanism consisting of both static and dynamic components to optimize memory access patterns for recommendation system workloads.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It defines a specific hardware/software caching structure (static and dynamic components) tailored to a well-defined problem (embedding memory access patterns in recommendation systems).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An accelerator-integrated hardware unit dedicated to top-k filtering, designed to accelerate the selection and ranking of recommendation results.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This introduces a specific hardware block dedicated to a well-defined function (top-k filtering), which is sufficiently specific as a distinct microarchitectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reconfigurable systolic array architecture specifically designed to support the distinct compute patterns and design space requirements of recommendation models.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it points to an architectural concept (reconfigurable systolic array), it is somewhat generic regarding how it accommodates recommendation compute patterns compared to the specific accelerator units and caching mechanisms in the paper.",
+      "quality": "medium",
+      "revised_idea": "A reconfigurable systolic array architecture tailored to support the compute patterns of recommendation models."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GuptaH0WPLWW021",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design of a custom hardware accelerator (RPAccel) specifically optimized for recommendation model inference, including specialized units like top-k filtering, embedding caches, and reconfigurable systolic arrays.",
+    "title": "RecPipe: Co-designing Models and Hardware to Jointly Optimize Recommendation Quality and Performance",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Udit Gupta 0001",
+        "display_name": "Udit Gupta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Samuel Hsia",
+        "display_name": "Samuel Hsia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jeff Zhang 0001",
+        "display_name": "Jeff Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mark Wilkening",
+        "display_name": "Mark Wilkening",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Javin Pombra",
+        "display_name": "Javin Pombra",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hsien-Hsin S. Lee",
+        "display_name": "Hsien-Hsin S. Lee",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Gu-Yeon Wei",
+        "display_name": "Gu-Yeon Wei",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Carole-Jean Wu",
+        "display_name": "Carole-Jean Wu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:David Brooks 0001",
+        "display_name": "David Brooks",
+        "position": 8
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel Huffman codebook construction algorithm designed for GPUs that scales efficiently with the cardinality of the input symbol alphabet.",
+      "rationale": "Classified as a technical mechanism / research objective. While it identifies a concrete target task (GPU-based Huffman codebook construction), it provides no identifiable algorithmic approach or mechanism explaining how parallel construction or scaling is achieved, functioning primarily as a generic statement of intended capability.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reduction-based parallel encoding scheme that merges variable-length codewords across threads on GPU architectures to maximize memory bandwidth utilization.",
+      "rationale": "Classified as a technical mechanism. The central algorithmic approach—using parallel reduction across GPU threads to pack and merge variable-length codewords before memory writeout—is identifiable, self-contained, and sufficiently concrete to serve as a reusable contribution for memory bandwidth optimization in entropy coding.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An implementation methodology utilizing fine-grained GPU thread synchronization primitives, such as Cooperative Groups, to coordinate thread execution and optimize throughput in parallel entropy coding.",
+      "rationale": "Classified as a technical mechanism / implementation detail. Utilizing vendor-provided synchronization primitives like CUDA Cooperative Groups is standard GPU programming practice and does not constitute a distinct, reusable research contribution without a specific, novel synchronization protocol or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__TianRDCLTC21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper designs parallel data compression algorithms specifically optimized for modern GPU architectural features, focusing on memory bandwidth utilization and thread synchronization mechanisms (such as CUDA Cooperative Groups).",
+    "title": "Revisiting Huffman Coding: Toward Extreme Performance on Modern GPU Architectures",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiannan Tian",
+        "display_name": "Jiannan Tian",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cody Rivera",
+        "display_name": "Cody Rivera",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sheng Di",
+        "display_name": "Sheng Di",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jieyang Chen",
+        "display_name": "Jieyang Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xin Liang 0001",
+        "display_name": "Xin Liang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Dingwen Tao",
+        "display_name": "Dingwen Tao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Franck Cappello",
+        "display_name": "Franck Cappello",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A transformation-based communication model (ECTM) that converts NoC message-passing operations into task-scheduling entities, allowing for the integration of network communication delays into real-time scheduling analysis.",
+      "rationale": "Classified as B (Analytical Contribution). It outlines a specific modeling technique (ECTM) that maps message-passing to task-scheduling entities for real-time analysis, providing a clear, reusable analytical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified scheduling analysis approach that supports both Store-And-Forward and Wormhole routing protocols by mapping network-specific delays to periodic task dependencies for feasibility assessment.",
+      "rationale": "Classified as B (Analytical Contribution). It details a specific methodological approach—mapping routing protocol delays to task dependencies—to unify scheduling analysis across different routing protocols.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A list-scheduling-based simulation method for verifying the schedulability of dependent periodic tasks exchanging data over NoC infrastructures, accounting for communication overhead within the feasibility interval.",
+      "rationale": "Classified as A/B (Technical Mechanism / Analytical Method). While it serves a verification/simulation role, it introduces a specific list-scheduling-based method tailored for NoC communication overhead within a feasibility interval. However, it heavily overlaps conceptually with the modeling and scheduling framework established in the first two ideas. Evaluated independently, it borders on medium due to reliance on the core ECTM framework, but as a verification mechanism it is moderately distinct. Let's classify it as medium because it describes an application/simulation step of the overarching framework rather than a fundamentally new standalone analytical model.",
+      "quality": "medium",
+      "revised_idea": "A list-scheduling-based simulation method for verifying the schedulability of dependent periodic tasks exchanging data over NoC infrastructures by accounting for communication overhead within the feasibility interval."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__DridiSRD21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a communication model for Network-on-Chip (NoC) architectures to facilitate real-time schedulability analysis, directly impacting interconnect design and validation.",
+    "title": "ECTM: A network-on-chip communication model to combine task and message schedulability analysis",
+    "conference": "JSA",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mourad Dridi",
+        "display_name": "Mourad Dridi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Frank Singhoff",
+        "display_name": "Frank Singhoff",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Stéphane Rubini",
+        "display_name": "Stéphane Rubini",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jean-Philippe Diguet",
+        "display_name": "Jean-Philippe Diguet",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

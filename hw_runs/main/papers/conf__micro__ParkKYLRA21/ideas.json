@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific architectural modification to DRAM hardware, including the integration of logic units within the DRAM hierarchy and modifications to the memory interface commands to facilitate near-data processing.",
+  "ideas": [
+    "Hierarchical in-DRAM tensor reduction architecture: Augments the DRAM datapath with reduction units at the rank, bank-group, and bank levels to leverage the hierarchical tree structure of the DRAM datapath for parallel computation.",
+    "Modified DRAM memory interface: Enables the host-side to issue specialized commands to concurrently control and coordinate multiple in-DRAM reduction units across different levels of the memory hierarchy.",
+    "Host-side hot embedding-vector replication: A load-balancing mechanism that replicates frequently accessed embedding vectors to mitigate processing imbalances across disparate reduction units in the DRAM architecture."
+  ]
+}

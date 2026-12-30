@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A speculative SIMD architecture that allows vectorization of code regions with potential memory alias or data dependence conflicts by detecting violations at runtime.",
+      "rationale": "This represents a broad research objective rather than a specific technical mechanism. It defines the 'what' (speculative SIMD) but lacks the 'how'. It is categorized as a weak research goal.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A selective-replay hardware mechanism for SIMD architectures that, upon detecting a memory-dependence violation, re-executes only the specific lanes that used erroneous data while preserving the results of all other unaffected lanes (both older and younger).",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific architectural control logic—lane-level selective re-execution—which is a concrete and reusable contribution. It is not redundant, as it provides the granular implementation detail missing from the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-hardware co-design approach where the compiler identifies and marks loops with potential cross-iteration dependencies for speculative execution on specialized hardware (Selective-Replay Vectorisation), bypassing the limitations of static memory alias analysis.",
+      "rationale": "This is a technical mechanism (Category A) describing the necessary compiler-hardware interface. While it relates to the selective-replay mechanism, it describes the software-side instrumentation and the co-design philosophy, which is a distinct and necessary component of the overall system. It provides enough detail to be a clear contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__SunGJ21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new SIMD (Single Instruction, Multiple Data) processor architecture and a hardware-level recovery mechanism (selective replay) to handle speculative execution violations.",
+    "title": "Speculative Vectorisation with Selective Replay",
+    "conference": "ISCA",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Peng Sun",
+        "display_name": "Peng Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Giacomo Gabrielli",
+        "display_name": "Giacomo Gabrielli",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Timothy M. Jones 0001",
+        "display_name": "Timothy M. Jones",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

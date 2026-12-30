@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A custom hardware accelerator architecture that interleaves training workloads during idle cycles of online deep neural network inference services to improve resource utilization.",
+      "rationale": "This describes a high-level architectural objective or operational strategy rather than a specific technical mechanism. It lacks the implementation details (e.g., control logic, data path modifications, or context-switching methods) necessary to constitute a concrete design contribution. Classification: Technical Mechanism (Weak/Broad).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A priority hardware scheduler with adaptive batching designed to manage workload interleaving while maintaining service-level tail latency constraints for inference.",
+      "rationale": "This identifies a specific hardware component (priority scheduler) and a technique (adaptive batching) to address a clear problem (latency-constrained interleaving). It provides enough detail to be a meaningful contribution. Classification: Technical Mechanism (Strong).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A uniform arithmetic encoding scheme implemented in custom accelerator hardware to natively accommodate both fixed-point inference and training workloads.",
+      "rationale": "This describes a specific hardware arithmetic approach. While the mechanism is identified, it is slightly underspecified regarding how the uniformity is achieved to handle both precision requirements. It represents a valid, reusable technical contribution. Classification: Technical Mechanism (Medium).",
+      "quality": "medium",
+      "revised_idea": "A uniform arithmetic encoding hardware scheme that supports dual-mode operation for fixed-point inference and training workloads within a single accelerator data path."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__DrumondCZYFJ21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents Equinox, a custom inference hardware accelerator designed to piggyback training during idle cycles, involving specific architectural components such as arithmetic encodings, priority hardware schedulers, and ALU arrays.",
+    "title": "Equinox: Training (for Free) on a Custom Inference Accelerator",
+    "conference": "MICRO",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mario Drumond",
+        "display_name": "Mario Drumond",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Louis Coulon",
+        "display_name": "Louis Coulon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arash Pourhabibi Zarandi",
+        "display_name": "Arash Pourhabibi Zarandi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ahmet Caner Yuzuguler",
+        "display_name": "Ahmet Caner Yuzuguler",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Martin Jaggi",
+        "display_name": "Martin Jaggi",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
