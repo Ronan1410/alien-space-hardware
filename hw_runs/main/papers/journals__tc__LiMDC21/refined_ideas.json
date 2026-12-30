@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A digit-skipping mechanism for iterative hardware arithmetic that leverages redundant number representation to infer and bypass the generation of stable most-significant digits across computation iterations.",
+      "rationale": "This is a strong contribution. It identifies a clear technical mechanism (a digit-skipping hardware circuit) and describes the underlying principle (using redundant number representation to identify and bypass stable digits). It is specific, actionable, and represents a concrete architectural innovation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A formal analytical method using interval and forward error analysis to determine the stability of high-significance digits during stationary iterative methods for solving linear systems.",
+      "rationale": "This is a strong contribution. It describes an analytical method (analytical framework) that provides a reusable theoretical foundation for analyzing hardware-level numerical stability. It is distinct from the architectural mechanism in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A convergence optimization technique that models the relationship between matrix conditioning and the rate of most-significant digit stabilization to dynamically accelerate the iterative solution process in hardware.",
+      "rationale": "This is rated as medium. While it describes a 'technique', it relies on the mechanisms defined in the first two ideas (digit stabilization). It borders on being redundant or a system-level policy; however, it adds value by defining a dynamic optimization logic based on matrix conditioning, which is a reusable conceptual control strategy.",
+      "quality": "medium",
+      "revised_idea": "A control logic technique for iterative solvers that adjusts hardware parameters based on the measured relationship between matrix conditioning and the rate of most-significant digit stabilization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LiMDC21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-oriented arithmetic technique that optimizes iterative computation in hardware by using redundant number representations to infer and skip stable digits, supported by a hardware realization.",
+    "title": "Digit Stability Inference for Iterative Methods Using Redundant Number Representation",
+    "conference": "TC",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:He Li 0008",
+        "display_name": "He Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ian McInerney",
+        "display_name": "Ian McInerney",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:James J. Davis 0001",
+        "display_name": "James J. Davis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

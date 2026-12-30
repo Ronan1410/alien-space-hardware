@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A performance modeling framework for multi-FPGA platforms that decomposes pipeline execution into five distinct temporal phases: host-to-DDR data transfer, DDR-to-on-chip memory transfer, kernel computation, on-chip-to-DDR transfer, and DDR-to-host transfer.",
+      "rationale": "This is an analytical contribution (Category B). It provides a specific, reusable methodological framework for performance modeling by defining a granular temporal decomposition. It is sufficiently specific and serves as an analytical basis for design exploration.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Mixed-Integer Nonlinear Programming (MINLP) formulation for optimizing the mapping of pipelined multi-kernel applications onto multi-FPGA platforms by determining the optimal number of parallel instances per kernel and their specific FPGA allocation.",
+      "rationale": "This is a technical/analytical mechanism (Category A/B). It defines a formal optimization approach for a well-defined hardware mapping problem. The approach is clear and provides a mathematical foundation for resource allocation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heuristic optimization method for multi-FPGA resource allocation designed to provide computationally efficient, near-optimal solutions for mapping large-scale pipelined applications (e.g., deep CNNs) where exact MINLP solvers become computationally intractable.",
+      "rationale": "This is a technical mechanism (Category A). While it addresses the same problem space as the second idea, it provides a distinct technical contribution (a heuristic for intractable problem scales). It is correctly identified as a separate, complementary methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ShanLCLC21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on resource allocation, optimization, and mapping of computational kernels onto multi-FPGA hardware platforms (Amazon AWS F1), which falls under FPGA architecture and hardware acceleration management.",
+    "title": "CNN-on-AWS: Efficient Allocation of Multikernel Applications on Multi-FPGA Platforms",
+    "conference": "TCAD",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Junnan Shan",
+        "display_name": "Junnan Shan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mihai T. Lazarescu",
+        "display_name": "Mihai T. Lazarescu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jordi Cortadella",
+        "display_name": "Jordi Cortadella",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luciano Lavagno",
+        "display_name": "Luciano Lavagno",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mario R. Casu",
+        "display_name": "Mario R. Casu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

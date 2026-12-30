@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A control-loop mechanism for sequential online percentile estimation that transforms streaming univariate data into histograms using fixed-size memory and limited CPU cycles, avoiding the need for storing or sorting the full dataset.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural approach (control-loop mechanism) applied to a specific problem (online percentile estimation) with clearly defined constraints and outputs. It is sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A continuous stationarity testing mechanism integrated into the estimation process that dynamically reacts to non-stationary data events to maintain the validity of the histogram output.",
+      "rationale": "This is a Technical Mechanism. It describes a specific monitoring and reaction system (stationarity testing) integrated into a larger process to solve a concrete problem (data non-stationarity) to ensure output validity.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An 'applicability' feasibility metric that provides a runtime assessment of whether the underlying statistical assumptions of the algorithm are met for a given input data stream, enabling automated resource management in constrained edge environments.",
+      "rationale": "This is a Technical Mechanism/Analytical Contribution. While it identifies a specific contribution (a feasibility metric) and its purpose (resource management via assumption checking), it is underspecified because it does not describe how the metric is actually computed or what specific statistical assumptions are being measured.",
+      "quality": "medium",
+      "revised_idea": "A runtime 'applicability' feasibility metric that assesses whether the underlying statistical assumptions of an online estimation algorithm are met for a given input data stream to enable automated resource management in constrained edge environments."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__KilpiKR21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a resource-constrained algorithm (fixed-size memory, limited CPU power) specifically targeted at IoT and edge/fog computing hardware architectures where computational and memory overhead must be minimized.",
+    "title": "Online Percentile Estimation (OPE)",
+    "conference": "VLSISP",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jorma Kilpi",
+        "display_name": "Jorma Kilpi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Timo Kyntäjä",
+        "display_name": "Timo Kyntäjä",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tomi Räty",
+        "display_name": "Tomi Räty",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

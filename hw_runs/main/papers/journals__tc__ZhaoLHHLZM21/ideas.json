@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes modifications to processor microarchitecture, specifically the Issue Queue and pipeline execution logic, to mitigate speculative execution vulnerabilities (Spectre).",
+  "ideas": [
+    "Security Dependence Marking: A mechanism that flags speculative memory instructions in the Issue Queue based on potential security risks to distinguish them from standard out-of-order instructions.",
+    "Conditional Speculation Hazard Filtering: A dual-filter mechanism (Cache-hit-based and Trusted Page Buffer-based) that identifies and eliminates false security hazards during speculative execution to improve performance.",
+    "Speculative Access Isolation: A method for handling true security hazards that either blocks unsafe memory accesses or redirects speculative data fetches to a temporary speculative buffer, preventing unauthorized updates to the cache state until the execution path is confirmed."
+  ]
+}

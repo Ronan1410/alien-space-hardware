@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A multilevel macro placement algorithm (HiDaP) that uses RTL hierarchy trees to decompose netlists into blocks, preserving conceptual design abstractions during physical synthesis.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined algorithmic approach to macro placement that provides a clear, actionable technique for maintaining design hierarchy during physical implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dataflow affinity inference mechanism for macro placement that quantifies interactions between logical components based on register latency and flow width within multicycle connection pipelines.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific heuristic/metric for quantifying component affinity. It provides a distinct, reusable method for informing placement decisions beyond traditional wirelength minimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A top-down layout generation approach using slicing structures capable of simultaneously handling both hard and soft design components.",
+      "rationale": "Category A (Technical Mechanism). While technically identifiable, the description is somewhat generic. It describes a methodology for mixed-mode layout, but lacks the specific mechanism for how the slicing structure integrates soft/hard components.",
+      "quality": "medium",
+      "revised_idea": "A top-down slicing-based layout generation framework designed to integrate hard macro placement with soft-component area-based optimization constraints."
+    },
+    {
+      "idea": "An adaptive multiobjective cost function for floorplanning that integrates wirelength, timing, overlap, and placement guidance derived from analytical methods (spectral and force-directed algorithms).",
+      "rationale": "Category A (Technical Mechanism). This describes a hybrid cost function construction. It is a reusable technical mechanism, though it relies on existing techniques (spectral/force-directed) as inputs to the integration framework.",
+      "quality": "medium",
+      "revised_idea": "An adaptive multiobjective floorplanning cost function that dynamically weights wirelength, timing, and overlap penalties using guidance derived from integrated spectral and force-directed analytical solvers."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__Vidal-ObiolsCPO21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on physical design, specifically macro placement and floorplanning algorithms for ASIC/VLSI design.",
+    "title": "Multilevel Dataflow-Driven Macro Placement Guided by RTL Structure and Analytical Methods",
+    "conference": "TCAD",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Alex Vidal-Obiols",
+        "display_name": "Alex Vidal-Obiols",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jordi Cortadella",
+        "display_name": "Jordi Cortadella",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jordi Petit",
+        "display_name": "Jordi Petit",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Marc Galceran Oms",
+        "display_name": "Marc Galceran Oms",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ferran Martorell",
+        "display_name": "Ferran Martorell",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

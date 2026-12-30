@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A reliability-aware garbage collection mechanism that performs object placement at a fine-grained object level to optimize the distribution of data between HBM and DRAM based on access frequency (hotness) and soft error susceptibility (risk).",
+      "rationale": "Identified as a Technical Mechanism (A). This idea clearly describes a specific, reusable system mechanism—integrating hotness and soft-error risk metrics into a fine-grained object placement policy during garbage collection for hybrid HBM-DRAM systems. It is specific enough to be understood without the original paper and is not redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An allocation site-based prediction heuristic that classifies memory objects into HBM or DRAM tiers during garbage collection by using offline profiling to correlate object allocation locations with runtime hotness and soft error risk.",
+      "rationale": "Identified as a Technical Mechanism (A). This describes a specific heuristic method (allocation-site profiling to guide tiering). However, it substantially overlaps with the core mechanism of the first idea (object-level placement based on hotness and risk in hybrid memory systems) while focusing on a specific implementation detail (allocation site profiling). Per redundancy instructions, the broader/more comprehensive mechanism is retained as strong, making this one redundant and thus weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained memory management approach for hybrid HBM-DRAM systems that eliminates page-level migration overheads by integrating hardware-aware data placement directly into the memory allocation and garbage collection process.",
+      "rationale": "Identified as a Technical Mechanism (A). This is heavily redundant with the first idea, describing the exact same underlying mechanism (integrating data placement into memory allocation and GC to manage hybrid HBM-DRAM at a fine-grained level). The first idea is more informative regarding the specific metrics used (access frequency and soft error susceptibility), making this candidate redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiuASE21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a memory management technique (garbage collection) specifically optimized for the architectural constraints and reliability characteristics of hybrid HBM-DRAM memory systems.",
+    "title": "Reliability-aware Garbage Collection for Hybrid HBM-DRAM Memories",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wenjie Liu 0015",
+        "display_name": "Wenjie Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shoaib Akram 0001",
+        "display_name": "Shoaib Akram",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jennifer B. Sartor",
+        "display_name": "Jennifer B. Sartor",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

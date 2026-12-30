@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Lazy word-filling of Data Filter Cache (DFC) lines: A mechanism that populates words within a DFC line from the L1 cache only when individually referenced, rather than loading the entire line, to increase energy efficiency and reduce wasted data loads.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific, identifiable cache fill policy (on-demand word-level population) and clearly states its architectural purpose and the problem it solves.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Data word packing in DFC: A strategy that utilizes lazily filled cache lines to pack and share data words from multiple L1 cache lines into a single DFC, thereby increasing effective capacity and reducing the DFC miss rate.",
+      "rationale": "This is a technical mechanism (Type A). While it builds upon the context of the first idea, it describes a distinct architectural strategy (spatial data organization and mapping) for increasing effective capacity through word-level packing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Speculative DFC tag checking: A method to eliminate performance penalties by performing tag comparisons early in the pipeline and gating DFC data access to occur only when a cache hit is guaranteed, allowing for zero-cycle-penalty operation.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific pipeline optimization involving speculative tag comparison and data access gating to achieve a zero-cycle latency.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__StokesWO21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific architectural modifications to the memory hierarchy, specifically focused on the design and logic of a Data Filter Cache (DFC) and its interaction with the L1 data cache.",
+    "title": "Decreasing the Miss Rate and Eliminating the Performance Penalty of a Data Filter Cache",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Stokes",
+        "display_name": "Michael Stokes",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David B. Whalley",
+        "display_name": "David B. Whalley",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Soner Önder",
+        "display_name": "Soner Önder",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

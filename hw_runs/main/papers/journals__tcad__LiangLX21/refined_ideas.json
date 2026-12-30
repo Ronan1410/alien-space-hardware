@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Co-optimization of CNN model compression and hardware acceleration through hardware-amenable on-chip memory partition patterns (block, cyclic, or hybrid). This mechanism uses the same partition patterns for both weight kernel division in hardware and as a structured constraint for model compression to align software sparsity with hardware processing element access.",
+      "rationale": "This describes a concrete technical mechanism (co-design methodology) for aligning software-level sparsity with hardware-level memory mapping. It is a reusable architectural approach to memory management and compression.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-parallelized execution mechanism designed to coordinate with sparse weight patterns, enabling multiple processing elements to simultaneously access partitioned weight groups while balancing sparsity and performance.",
+      "rationale": "This is redundant with the first idea. The mechanism for parallel access to partitioned weights is the operational implementation of the 'co-optimization' technique described in the first entry. It lacks independent technical novelty.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Performance modeling technique for identifying design-specific pattern factors that satisfy predefined area constraints in hardware accelerators.",
+      "rationale": "This describes an analytical contribution (an optimization/modeling framework). It is potentially useful, but currently lacks the specific mathematical or procedural definition required to be 'strong'. It qualifies as medium due to the clear intent to provide a reusable design-space exploration tool.",
+      "quality": "medium",
+      "revised_idea": "An analytical modeling framework for hardware accelerators that correlates design-specific pattern factors with hardware area constraints to enable automated design-space exploration."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__LiangLX21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents OMNI, a hardware-software co-optimization framework for CNN accelerators involving specific memory partition patterns, hardware-based parallelization, and implementation on ASIC and FPGA platforms.",
+    "title": "OMNI: A Framework for Integrating Hardware and Software Optimizations for Sparse CNNs",
+    "conference": "TCAD",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yun Liang 0001",
+        "display_name": "Yun Liang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Liqiang Lu",
+        "display_name": "Liqiang Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiaming Xie",
+        "display_name": "Jiaming Xie",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

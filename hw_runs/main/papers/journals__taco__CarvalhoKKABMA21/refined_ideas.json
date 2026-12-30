@@ -1,0 +1,61 @@
+{
+  "ratings": [
+    {
+      "idea": "An LLVM-integrated idiom recognition and replacement mechanism that detects specific computational patterns in source code—such as general matrix-matrix multiplication (GEMM) and symmetric rank-2k updates (SYR2K)—and substitutes them with calls to high-performance, architecture-optimized libraries to enhance execution efficiency.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a specific software-level compilation mechanism (an LLVM pass for idiom recognition and library substitution) with a clear technical approach. While compiler-based pattern matching and library replacement are well-established techniques, the description clearly identifies the mechanism, target patterns (GEMM, SYR2K), and objective. However, because pattern-based replacement in compilers is a standard feature of many optimization frameworks (such as BLAS replacement passes), it lacks the level of architectural novelty typically required to be classified as 'strong' in hardware/VLSI research. It represents a solid technical mechanism, making 'medium' appropriate.",
+      "quality": "medium",
+      "revised_idea": "An LLVM-integrated compiler pass that performs idiom recognition for computational patterns like general matrix-matrix multiplication (GEMM) and symmetric rank-2k updates (SYR2K) in source code and replaces them with calls to architecture-optimized libraries."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__CarvalhoKKABMA21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a compiler-driven transformation technique designed to optimize software performance by replacing general code patterns with highly optimized, architecture-specific library calls (e.g., Intel MKL for x86 or ESSL for PowerPC), directly impacting how software leverages specific hardware capabilities.",
+    "title": "KernelFaRer: Replacing Native-Code Idioms with High-Performance Library Calls",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:João P. L. de Carvalho",
+        "display_name": "João P. L. de Carvalho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Braedy Kuzma",
+        "display_name": "Braedy Kuzma",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ivan Korostelev",
+        "display_name": "Ivan Korostelev",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:José Nelson Amaral",
+        "display_name": "José Nelson Amaral",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Christopher Barton",
+        "display_name": "Christopher Barton",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:José E. Moreira",
+        "display_name": "José E. Moreira",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Guido Araujo",
+        "display_name": "Guido Araujo",
+        "position": 6
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A runtime adaptation framework for CUDA programs that dynamically assigns different groups of threads to varying precision levels at runtime to trade off output error for performance.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific method (dynamic assignment of thread groups to varying precision levels) within a clear context (CUDA runtime) and defines the optimization objective (error vs. performance trade-off).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optional half-precision approximate math library designed to widen the range of applications capable of benefiting from mixed-precision execution on GPUs.",
+      "rationale": "This is a technical mechanism (A) in the form of a software library, but it is rated medium because the description focuses heavily on the motivation and intended impact ('designed to widen the range of applications') rather than the specific technical approach or implementation details of the approximate math routines.",
+      "quality": "medium",
+      "revised_idea": "An optional half-precision approximate math library for GPUs."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HoSW21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a runtime framework and math library for CUDA programs to dynamically mix precisions on GPU hardware, establishing a direct connection between software execution behavior and underlying hardware performance/accuracy tradeoffs.",
+    "title": "GRAM: A Framework for Dynamically Mixing Precisions in GPU Applications",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nhut-Minh Ho",
+        "display_name": "Nhut-Minh Ho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Himeshi De Silva",
+        "display_name": "Himeshi De Silva",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Weng-Fai Wong",
+        "display_name": "Weng-Fai Wong",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A synchronization mechanism for heterogeneous SoCs that enforces memory isolation between CPU and GPU, ensuring that only one processing subsystem accesses the shared main memory (DRAM) at any given time.",
+      "rationale": "This describes a technical mechanism (Category A) for bus/memory arbitration. It is specific, clearly defined, and represents a distinct architectural approach to solving resource contention in SoCs.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-based transformation framework that converts standard GPU kernels into PREM-compliant code by partitioning execution into distinct, non-overlapping memory and compute phases to mitigate memory interference.",
+      "rationale": "This describes a technical mechanism (Category A) for compiler-driven scheduling. It is a well-defined, reusable algorithmic approach to a specific hardware-software co-design problem. While it interacts with the synchronization mechanism, it is a distinct layer (software transformation vs. hardware arbitration) and is not redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ForsbergBM21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on compiler-based software techniques and synchronization mechanisms designed specifically to address memory contention and timing variability in hardware-specific heterogeneous SoC architectures.",
+    "title": "HePREM: A Predictable Execution Model for GPU-based Heterogeneous SoCs",
+    "conference": "TC",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Björn Forsberg",
+        "display_name": "Björn Forsberg",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrea Marongiu",
+        "display_name": "Andrea Marongiu",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

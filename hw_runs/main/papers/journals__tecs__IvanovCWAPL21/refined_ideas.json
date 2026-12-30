@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Transformation of neural networks with sigmoid or tanh activation functions into equivalent hybrid systems by leveraging the property that these functions are solutions to specific quadratic differential equations, enabling the application of existing hybrid system verification tools.",
+      "rationale": "This is a strong Analytical Contribution (Type B). It proposes a formal, reusable mapping method that bridges the gap between neural network verification and established hybrid system control theory. The mechanism is identifiable and mathematically sound.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Scalability improvement for neural network verification through the approximation of sigmoid activation functions using Taylor series expansion, while maintaining worst-case error bounds to ensure safety properties are preserved.",
+      "rationale": "This is a Medium Analytical Contribution (Type B). While the technique (Taylor approximation with interval error bounds) is a recognized method in formal verification, the idea is slightly generic. It describes the 'what' and 'how' but lacks the specific binding of the error bound to the verification algorithm to make it a fully novel contribution in this context. It is not redundant with the first idea, as it offers a different technical approach (approximation vs. exact mapping).",
+      "quality": "medium",
+      "revised_idea": "A neural network verification method that improves scalability by approximating sigmoid activation functions using Taylor series expansion while analytically deriving worst-case error bounds to preserve safety properties during reachability analysis."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__IvanovCWAPL21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on the safety verification of neural network controllers in autonomous systems. Given that these controllers are typically deployed on embedded hardware, methods for verifying their safety and performance constraints are critical to the reliable implementation of autonomous hardware systems.",
+    "title": "Verifying the Safety of Autonomous Systems with Neural Network Controllers",
+    "conference": "TECS",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Radoslav Ivanov",
+        "display_name": "Radoslav Ivanov",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Taylor J. Carpenter",
+        "display_name": "Taylor J. Carpenter",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:James Weimer",
+        "display_name": "James Weimer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rajeev Alur",
+        "display_name": "Rajeev Alur",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:George J. Pappas",
+        "display_name": "George J. Pappas",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Insup Lee 0001",
+        "display_name": "Insup Lee",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An in-memory matrix-vector multiply-accumulate (MAC) engine that interleaves SRAM-based weight storage with switched-capacitor circuits. The architecture converts n-bit SRAM weights into proportional voltages via a multi-stage pipeline D/A converter, performs multiplication with digital activations using switched capacitors, and accumulates results through charge-sharing, allowing area, time, and power to scale linearly with the bit resolution of both weights and inputs.",
+      "rationale": "This describes a concrete technical mechanism (Category A). It identifies the core hardware structure (SRAM/switched-capacitor interleaving) and the specific operational flow (pipeline DAC conversion and charge-sharing accumulation). It is a complete, standalone, and reusable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Analytical modeling for determining energy consumption in switched-capacitor in-memory computing architectures, specifically through the derivation of formulas for energy usage in both capacitors and switches.",
+      "rationale": "This is an analytical contribution (Category B). It provides a reusable framework for energy estimation. While concise, it defines the scope and the specific components (capacitors and switches) modeled, making it a viable theoretical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for evaluating the impact of fabrication mismatch on the computational accuracy of analog-domain operations within in-memory computing systems.",
+      "rationale": "This is categorized as an experimental procedure (Category D). It describes a measurement objective rather than a reusable technical mechanism for design or optimization. It lacks detail on the 'how'—i.e., whether this is a novel statistical model, a sensitivity analysis technique, or a specific test bench. As phrased, it is a research objective rather than a contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__Khaddam-Aljameh21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific VLSI architecture for in-memory computing, involving SRAM-based weight storage, switched-capacitor circuits, pipeline D/A converters, and charge-sharing accumulation, and discusses physical implementation details like fabrication mismatch and power scaling.",
+    "title": "An SRAM-Based Multibit In-Memory Matrix-Vector Multiplier With a Precision That Scales Linearly in Area, Time, and Power",
+    "conference": "TVLSI",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Riduan Khaddam-Aljameh",
+        "display_name": "Riduan Khaddam-Aljameh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pier Andrea Francese",
+        "display_name": "Pier Andrea Francese",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Evangelos Eleftheriou",
+        "display_name": "Evangelos Eleftheriou",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

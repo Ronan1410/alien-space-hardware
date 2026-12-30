@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based tampering attack (TAAL) for logic-locked circuits that utilizes the insertion of custom hardware Trojans into a design's netlist to exfiltrate secret keys.",
+      "rationale": "This describes a specific technical mechanism (a Trojan-based attack on logic locking). It identifies the core method (netlist-level Trojan insertion) for a specific goal (key exfiltration). It is a clear technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Trojan-based exfiltration framework capable of operating on both combinational and sequential circuit structures by leveraging design-stage layout/mask information accessible to untrusted foundries.",
+      "rationale": "This is redundant with the first idea. While it adds the detail of leveraging mask-level info and handling sequential circuits, it describes the same fundamental mechanism as the first idea (TAAL). As the first idea identifies the mechanism and this is a elaboration on the same concept, this is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A stealthy Trojan activation mechanism designed to evade standard manufacturing test procedures, allowing for the secret extraction of keys from protected logic-locked architectures.",
+      "rationale": "This is a technical mechanism (a specific activation trigger/logic) intended to bypass testing. It is distinct from the Trojan insertion method itself. It is a reusable technical contribution in the context of hardware security.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__JainZG21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on hardware security, specifically addressing logic locking and the implementation of hardware Trojans at the netlist level within integrated circuits.",
+    "title": "TAAL: Tampering Attack on Any Key-based Logic Locked Circuits",
+    "conference": "TODAES",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ayush Jain 0002",
+        "display_name": "Ayush Jain",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ziqi Zhou",
+        "display_name": "Ziqi Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ujjwal Guin",
+        "display_name": "Ujjwal Guin",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

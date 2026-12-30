@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Symbolic loop compilation: A mixed static/dynamic compilation approach that decomposes the mapping of loops onto parallel processor arrays into a static 'symbolic mapping' phase and a runtime 'instantiation' phase.",
+      "rationale": "This describes a high-level conceptual framework (A. TECHNICAL MECHANISM). While it identifies a useful separation of concerns, it is essentially the umbrella concept for the specific mechanisms described in the subsequent two ideas. It is kept as a medium contribution as it defines the overall architectural approach.",
+      "quality": "medium",
+      "revised_idea": "Symbolic loop compilation: A compilation framework for parallel processor arrays that decouples loop mapping into a static phase, which handles loop-bound-independent optimizations, and a runtime instantiation phase, which applies concrete loop parameters."
+    },
+    {
+      "idea": "Symbolic configuration: An intermediate representation for loop mapping that is parameterized by loop bounds and processor element (PE) counts, allowing NP-complete problems (modulo scheduling, register allocation, and routing) to be solved once at compile time.",
+      "rationale": "This represents a concrete technical mechanism (A. TECHNICAL MECHANISM). It identifies a specific data structure/IR that enables the decoupling of scheduling/allocation from variable loop parameters, effectively shifting the computational complexity of NP-complete mapping problems out of the runtime loop.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Polytime runtime instantiation: A mechanism that generates concrete processor configurations from symbolic configurations at runtime, characterized by program instantiation logic that scales independently of the total number of processing elements in the array.",
+      "rationale": "This describes a concrete algorithmic mechanism (A. TECHNICAL MECHANISM) that complements the symbolic configuration. It provides the necessary runtime component to realize the approach and identifies a specific performance property (scalability independent of PE count).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__WitteraufWHT21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on a compiler-based methodology (symbolic loop compilation) to address runtime configuration and resource mapping challenges for a specific hardware architecture class (Tightly Coupled Processor Arrays).",
+    "title": "Symbolic Loop Compilation for Tightly Coupled Processor Arrays",
+    "conference": "TECS",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Witterauf",
+        "display_name": "Michael Witterauf",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dominik Walter",
+        "display_name": "Dominik Walter",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Frank Hannig",
+        "display_name": "Frank Hannig",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jürgen Teich",
+        "display_name": "Jürgen Teich",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

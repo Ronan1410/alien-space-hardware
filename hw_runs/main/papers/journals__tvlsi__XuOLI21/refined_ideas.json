@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "idea": "All-standard-cell-based SAR ADC architecture designed for automated placement and routing (P&R) using standard digital implementation tools.",
+      "rationale": "This is a high-level design goal or methodology rather than a specific technical mechanism. It lacks the architectural details required to differentiate it from a broad research objective.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Differential SAR ADC architecture utilizing an inverter-based resistive digital-to-analog converter (RDAC) and a four-input comparator to enable synthesis-based analog design.",
+      "rationale": "Identifies a specific technical mechanism (inverter-based RDAC + 4-input comparator) for a target application (synthesizable SAR ADC). This is a strong, reusable architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Sampling capacitor design utilizing MOSFET gate-to-bulk capacitance with floating diffusion to mitigate input-voltage-dependent capacitance variation and leakage.",
+      "rationale": "Proposes a concrete circuit-level mechanism (using specific MOSFET capacitances and floating diffusion) to solve a fundamental analog design problem. High specificity and clear technical value.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Lookup table (LUT)-based nonlinearity compensation for inverter-based RDACs, where the LUT is generated via an automated simulation routine during the design phase.",
+      "rationale": "Describes a technical method for error correction. While it mentions an 'automated simulation routine', the core contribution is the LUT-based compensation technique itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Transistor-configurable inverter-based RDAC architecture that allows for tunable nonlinearity compensation.",
+      "rationale": "This is highly redundant with the previous idea (LUT-based compensation). If the LUT compensates for non-linearity, a 'transistor-configurable' approach is an alternative implementation detail for achieving the same objective.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "OAI (OR-AND-Inverter)-based comparator design optimized for synthesizable SAR ADC implementations.",
+      "rationale": "Identifies a specific logic-gate-level realization (OAI) for a comparator component within a synthesizable workflow. It is a clear, reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__XuOLI21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design, implementation, and physical layout of a Successive-Approximation-Register (SAR) Analog-to-Digital Converter (ADC) using standard CMOS cells.",
+    "title": "An All-Standard-Cell-Based Synthesizable SAR ADC With Nonlinearity-Compensated RDAC",
+    "conference": "TVLSI",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zule Xu",
+        "display_name": "Zule Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Naoki Ojima",
+        "display_name": "Naoki Ojima",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuowei Li",
+        "display_name": "Shuowei Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tetsuya Iizuka",
+        "display_name": "Tetsuya Iizuka",
+        "position": 3
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

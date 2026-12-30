@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneity-aware scheduling framework that uses pre-profiled execution characteristics of machine learning models to route inference requests to the most appropriate heterogeneous processors (e.g., GPU or DSP) in edge platforms.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a functional routing and scheduling framework leveraging pre-profiled execution traits for heterogeneous edge hardware. However, it lacks sufficient algorithmic or architectural specificity regarding how the routing decisions are optimized in real-time, making it underspecified as a standalone technical mechanism. Rated medium.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneity-aware scheduling framework that utilizes pre-profiled execution characteristics of machine learning models to route inference requests to appropriate heterogeneous processors (e.g., GPU or DSP) in edge platforms."
+    },
+    {
+      "idea": "A task decomposition mechanism that breaks down large deep neural network (DNN) inference tasks into sub-tasks based on model layers to circumvent the inflexible preemption limitations inherent in GPU and DSP architectures, thereby enabling fine-grained control to meet response latency and service-level objectives (SLO).",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear, specific technical approach—layer-based task decomposition of DNN inference to bypass hardware preemption limits and enforce fine-grained latency/SLO control on GPUs/DSPs. It is distinct, identifiable, and provides enough detail about the mechanism and its objective to be a strong standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SeoCKHP21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a scheduling methodology for mapping deep neural network (DNN) workloads across heterogeneous hardware accelerators (GPU, DSP) in edge computing environments, specifically addressing hardware-level constraints like task preemption limitations.",
+    "title": "SLO-Aware Inference Scheduler for Heterogeneous Processors in Edge Platforms",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wonik Seo",
+        "display_name": "Wonik Seo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sanghoon Cha",
+        "display_name": "Sanghoon Cha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yeonjae Kim",
+        "display_name": "Yeonjae Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jaehyuk Huh 0001",
+        "display_name": "Jaehyuk Huh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jongse Park",
+        "display_name": "Jongse Park",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

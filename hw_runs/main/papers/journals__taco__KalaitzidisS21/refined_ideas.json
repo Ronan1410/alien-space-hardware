@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Equality Prediction (EP) mechanism: A binary value prediction scheme that uses control-flow history at fetch time to predict whether the result of a currently fetched instruction will be equal to its last committed result, allowing the reuse of the last committed value upon high-confidence equality predictions.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It clearly defines the input (control-flow history), the prediction task (equality to last committed result), and the operational consequence (value reuse). It is specific, actionable, and conceptually complete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hybrid Value Prediction architecture: A technique to improve standard context-based Value Prediction (VP) by augmenting it with Equality Prediction to capture execution intervals where simple context-based confidence resets typically limit prediction coverage.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A) describing an architectural synthesis of two methods. While the integration logic is sound, it relies heavily on the definition of the Equality Prediction component described in the first idea. Because the integration is the primary contribution here, it remains a distinct, high-quality architectural concept.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__KalaitzidisS21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural enhancement to processor value prediction mechanisms, which is a core component of modern computer architecture and speculative execution hardware.",
+    "title": "Leveraging Value Equality Prediction for Value Speculation",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kleovoulos Kalaitzidis",
+        "display_name": "Kleovoulos Kalaitzidis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:André Seznec",
+        "display_name": "André Seznec",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

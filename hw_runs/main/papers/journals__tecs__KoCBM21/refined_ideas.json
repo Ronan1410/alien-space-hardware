@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Bit-wise statistical lane partitioning: A technique that profiles machine learning data ahead of runtime to partition values into distinct 'lanes' based on their specific statistical properties, allowing for targeted compression.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific, actionable, and reusable methodology for data preprocessing to facilitate hardware-level optimization. It is sufficiently specific to be distinct from a general objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Lane-specific adaptive compression: A hardware compression scheme that applies different low-cost compression algorithms to individual data lanes based on the statistical profile identified during the pre-runtime analysis.",
+      "rationale": "This is a technical mechanism (Category A). It builds upon the partitioning logic by defining an adaptive hardware execution strategy. While related to the first idea, it describes the runtime compression logic, which is a distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-configurable compression architecture: A design approach where the hardware is configured based on pre-runtime profiling of specific models and datasets to enable robust, low-compute, and low-memory overhead compression for both on-chip and off-chip traffic.",
+      "rationale": "This is weak because it is redundant with the combination of the previous two ideas. It restates the system-level goal and general approach without introducing a new distinct mechanism, effectively summarizing the previous two points as a high-level objective rather than a novel, separate contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__KoCBM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-oriented lossless compression technique specifically designed for machine learning data traffic on embedded systems, including descriptions of hardware implementation for on-chip and off-chip data movement.",
+    "title": "Lane Compression: A Lightweight Lossless Compression Method for Machine Learning on Embedded Systems",
+    "conference": "TECS",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yousun Ko 0001",
+        "display_name": "Yousun Ko",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alexandra W. Chadwick",
+        "display_name": "Alexandra W. Chadwick",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniel Bates",
+        "display_name": "Daniel Bates",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Robert Mullins 0001",
+        "display_name": "Robert Mullins",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

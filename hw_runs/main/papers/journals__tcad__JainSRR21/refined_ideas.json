@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical crossbar simulation framework (FCM) that models vector-matrix multiplication by separating the core array's nonideal conductance matrix from the nonlinear behavioral models of input/output peripheral circuits, such as digital-to-analog and analog-to-digital converters.",
+      "rationale": "Category: B (Analytical Contribution). This proposes a specific structural decomposition of a simulation model (core array vs. peripherals). It is a reusable analytical framework for hardware modeling that is sufficiently specific to be considered a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A systematic methodology for mapping DNN layer computations onto nonideal resistive crossbar arrays that accounts for physical hardware constraints like driver resistance, sensing resistance, interconnect parasitics, and stochastic write errors to quantify their impact on classification accuracy.",
+      "rationale": "Category: D (Experimental Procedure). While it mentions specific constraints, it describes a methodology for 'mapping' and 'quantifying impact,' which reads as an evaluation flow rather than a novel hardware mechanism or architectural design. It lacks the technical 'how-to' for the mapping strategy itself.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A model-in-the-loop retraining strategy that utilizes a fast simulation model of crossbar hardware nonidealities to perform gradient-based adjustment of DNN weights, allowing for partial mitigation of accuracy degradation caused by underlying physical hardware limitations.",
+      "rationale": "Category: A (Technical Mechanism). This describes a concrete algorithmic approach to hardware-aware training. It provides a clear strategy (model-in-the-loop, gradient-based adjustment) to address a specific problem (nonideality-induced accuracy loss).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__JainSRR21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a simulation framework specifically designed to evaluate the impact of physical hardware nonidealities (such as parasitics, sneak paths, and circuit-level noise) in resistive crossbar arrays used for deep neural network hardware acceleration.",
+    "title": "RxNN: A Framework for Evaluating Deep Neural Networks on Resistive Crossbars",
+    "conference": "TCAD",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shubham Jain 0004",
+        "display_name": "Shubham Jain",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abhronil Sengupta",
+        "display_name": "Abhronil Sengupta",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaushik Roy 0001",
+        "display_name": "Kaushik Roy",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Anand Raghunathan",
+        "display_name": "Anand Raghunathan",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

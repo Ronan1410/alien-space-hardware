@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A centralized input buffer design for hierarchical high-radix routers (CIB-HIER) that integrates multiple input ports onto a single tile and organizes unused input buffers within that tile into a shared centralized buffer pool restricted to ports on the same tile.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a concrete, identifiable hardware architecture (CIB-HIER) with a clear mechanism: integrating multiple input ports onto a single tile and forming a shared centralized buffer pool among ports on the same tile. It is specific, understandable on its own, and represents a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A packet-stashing mechanism using centralized tile-local buffers to mitigate head-of-line blocking caused by shallow intermediate buffers when handling long packets in hierarchical routers.",
+      "rationale": "Classified as A (Technical Mechanism). This idea describes a specific microarchitectural mechanism (packet-stashing using centralized tile-local buffers) aimed at solving a well-defined hardware problem (head-of-line blocking from shallow intermediate buffers for long packets). It is technically specific and distinct from the structural buffer allocation in the first idea, though complementary. It is not redundant, as it targets the behavioral control/buffering policy (stashing) rather than the static pool organization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiDYLSL21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on router microarchitecture design, specifically input buffer organization, buffer sharing strategies, and datapath handling in high-radix routers.",
+    "title": "CIB-HIER: Centralized Input Buffer Design in Hierarchical High-radix Routers",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Cunlu Li",
+        "display_name": "Cunlu Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dezun Dong",
+        "display_name": "Dezun Dong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shazhou Yang",
+        "display_name": "Shazhou Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiangke Liao",
+        "display_name": "Xiangke Liao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Guangyu Sun 0003",
+        "display_name": "Guangyu Sun",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yongheng Liu",
+        "display_name": "Yongheng Liu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

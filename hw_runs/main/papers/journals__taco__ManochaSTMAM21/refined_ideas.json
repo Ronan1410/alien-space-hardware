@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Compiler-driven program slicing for data decoupling: A technique that analyzes code to identify long-latency loads and partitions the execution into 'Producer' and 'Consumer' threads to map onto separate, paired cores.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong, concrete technical mechanism describing a compiler-based program slicing and thread partitioning technique for decoupled core architectures. It clearly defines the input analysis, the partitioning logic (Producer/Consumer threads), and the mapping target without being overly broad or underspecified.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Asynchronous memory request offloading using inter-core communication queues: A hardware-software mechanism where a Producer thread proactively issues long-latency memory loads and buffers the resulting data in a shared queue, allowing the Consumer thread to retrieve data asynchronously to increase memory-level parallelism (MLP).",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong, distinct technical mechanism detailing the hardware-software interaction (shared queues, proactive loading, asynchronous retrieval) that complements the compiler slicing idea by providing the execution and communication substrate. It is specific, actionable, and represents a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ManochaSTMAM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-software co-design approach (GraphAttack) involving compiler-directed thread slicing and architectural support for communication queues to optimize memory-level parallelism on multicore processors.",
+    "title": "GraphAttack: Optimizing Data Supply for Graph Applications on In-Order Multicore Architectures",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aninda Manocha",
+        "display_name": "Aninda Manocha",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tyler Sorensen 0001",
+        "display_name": "Tyler Sorensen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Esin Tureci",
+        "display_name": "Esin Tureci",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Opeoluwa Matthews",
+        "display_name": "Opeoluwa Matthews",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Juan L. Aragón",
+        "display_name": "Juan L. Aragón",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Margaret Martonosi",
+        "display_name": "Margaret Martonosi",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

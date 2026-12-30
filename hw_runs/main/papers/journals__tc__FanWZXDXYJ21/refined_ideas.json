@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "Adaptive Time-slice Control (ATC) mechanism for VM scheduling that dynamically adjusts virtual CPU time-slice durations based on the identified phase of parallel applications. The mechanism shortens time-slices during communication-heavy phases to mitigate synchronization overhead and prolongs time-slices during computation-heavy phases to minimize cache misses.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It clearly identifies a scheduling algorithm/mechanism and the underlying control logic (phase-based adaptation) to achieve a specific architectural goal (mitigating sync overhead vs. cache optimization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Phase detection methodology for virtualized parallel applications that utilizes lock latency and cache miss metrics to distinguish between communication and computation phases for real-time scheduling adjustments.",
+      "rationale": "This is a Category A/B contribution (Technical Mechanism/Methodology). It describes a reusable detection logic that complements the ATC mechanism. It is distinct enough from the scheduling mechanism itself (the 'what' vs. the 'how') to be considered a separate, valuable contribution to system-level telemetry.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__FanWZXDXYJ21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses virtual machine scheduling mechanisms at the hypervisor level to manage physical CPU resource contention and cache performance, which directly impacts the hardware execution efficiency of parallel applications.",
+    "title": "Accelerating Parallel Applications in Cloud Platforms via Adaptive Time-Slice Control",
+    "conference": "TC",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hao Fan 0006",
+        "display_name": "Hao Fan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Song Wu 0001",
+        "display_name": "Song Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinyu Zhao",
+        "display_name": "Xinyu Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhenjiang Xie",
+        "display_name": "Zhenjiang Xie",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sheng Di",
+        "display_name": "Sheng Di",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiang Xiao 0001",
+        "display_name": "Jiang Xiao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chen Yu 0003",
+        "display_name": "Chen Yu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-based optimization approach (PICO) that utilizes Presburger formulas to precisely capture spatial memory safety of program accesses, enabling static verification or the substitution of existing memory safety checks.",
+      "rationale": "This represents a Technical Mechanism (Category A). It identifies a specific, actionable method (using Presburger arithmetic for static analysis of memory bounds) and explains its purpose and technical implementation at a level sufficient to define the contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A check placement and consolidation mechanism that generates aggregated checks—each covering multiple memory accesses—and positions them at infrequently executed locations to reduce execution-time and code-size overheads.",
+      "rationale": "This represents a Technical Mechanism (Category A). It defines a distinct algorithmic optimization for code generation. While it complements the first idea, it describes a separate functional step in the compilation pipeline (check optimization versus verification/safety check substitution) and is therefore not redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JungRH21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-based optimizations (LLVM, code instrumentation, static analysis) to reduce execution-time and code-size overheads of memory safety checks in C programs, directly interacting with software execution performance on hardware.",
+    "title": "PICO: A Presburger In-bounds Check Optimization for Compiler-based Memory Safety Instrumentations",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Tina Jung",
+        "display_name": "Tina Jung",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fabian Ritter 0002",
+        "display_name": "Fabian Ritter",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sebastian Hack",
+        "display_name": "Sebastian Hack",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Ring-edge-reduce (RER) dataflow: A specialized data movement pattern designed to mitigate poor memory locality inherent in sparse, randomly connected graph vertex operations by enabling simultaneous processing of GNN propagation stages.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It clearly identifies a novel architectural dataflow pattern designed to solve a specific bottleneck (memory locality in GNNs). It is specific enough to serve as a research foundation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "RER Processing Element (PE) array: A hardware architecture specifically structured to execute the RER dataflow, optimizing the compute-to-memory ratio for graph neural network workloads.",
+      "rationale": "This is a Category A contribution; however, it is heavily redundant with the RER dataflow mechanism itself. A PE array is the implementation vehicle for the dataflow described in the first idea. Because the dataflow defines the mechanism, the PE array description adds little standalone conceptual value.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Graph tiling and adaptive scheduling: A memory management strategy that partitions large-scale graphs to fit within hierarchical on-chip buffers, utilizing adaptive computation reordering to improve data reuse and throughput.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It describes a distinct memory management strategy independent of the RER dataflow. While 'adaptive' is a common term, the combination of hierarchical buffer tiling and computation reordering constitutes a reusable architectural technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LiangWLHLXL21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specialized hardware accelerator architecture (EnGN) designed for GNN workloads, including specific dataflow and tiling strategies for silicon implementation.",
+    "title": "EnGN: A High-Throughput and Energy-Efficient Accelerator for Large Graph Neural Networks",
+    "conference": "TC",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shengwen Liang",
+        "display_name": "Shengwen Liang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ying Wang 0001",
+        "display_name": "Ying Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cheng Liu 0008",
+        "display_name": "Cheng Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lei He 0016",
+        "display_name": "Lei He",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Huawei Li 0001",
+        "display_name": "Huawei Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Dawen Xu 0002",
+        "display_name": "Dawen Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiaowei Li 0001",
+        "display_name": "Xiaowei Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

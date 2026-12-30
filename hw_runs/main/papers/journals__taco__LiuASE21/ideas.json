@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper describes a memory management technique (garbage collection) specifically optimized for the architectural constraints and reliability characteristics of hybrid HBM-DRAM memory systems.",
+  "ideas": [
+    "A reliability-aware garbage collection mechanism that performs object placement at a fine-grained object level to optimize the distribution of data between HBM and DRAM based on access frequency (hotness) and soft error susceptibility (risk).",
+    "An allocation site-based prediction heuristic that classifies memory objects into HBM or DRAM tiers during garbage collection by using offline profiling to correlate object allocation locations with runtime hotness and soft error risk.",
+    "A fine-grained memory management approach for hybrid HBM-DRAM systems that eliminates page-level migration overheads by integrating hardware-aware data placement directly into the memory allocation and garbage collection process."
+  ]
+}

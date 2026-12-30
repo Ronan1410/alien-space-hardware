@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A class of byte-select cache-block compression algorithms designed to minimize memory hierarchy accesses and data transfers, offering an upper bound on the compression ratio that is 2X that of existing algorithms.",
+      "rationale": "Classified as a TECHNICAL MECHANISM (Category A) and ANALYTICAL CONTRIBUTION (Category B). It defines a specific algorithmic class and a theoretical performance metric (upper bound). It is sufficiently specific to be a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated methodology for generating and searching the design space of byte-select compression algorithms using training data traces to find efficient hardware applications for both CPU and GPU workloads.",
+      "rationale": "Classified as a TECHNICAL MECHANISM (Category A). This is a design automation methodology. While closely related to the first idea, it provides a distinct procedural framework for generating the compression algorithms, thus representing a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated hardware generator for the derived byte-select compression algorithms capable of achieving a decompression latency of one cycle and a compression latency of two cycles.",
+      "rationale": "Classified as a TECHNICAL MECHANISM (Category A). This describes an implementation tool (a generator). However, it is largely redundant with the methodology described in the second idea. The latency numbers are performance claims (EXPERIMENTAL FINDING, Category C) rather than a novel hardware mechanism description, making the core contribution redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__TomeiDSBBKW21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on cache-block and link compression techniques for the memory hierarchy, proposing a new class of hardware compression algorithms, an automated methodology/hardware generator for them, and evaluating their compression/decompression latency in terms of hardware cycles.",
+    "title": "Byte-Select Compression",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Matthew Tomei",
+        "display_name": "Matthew Tomei",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shomit Das",
+        "display_name": "Shomit Das",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mohammad Seyedzadeh",
+        "display_name": "Mohammad Seyedzadeh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Philip Bedoukian",
+        "display_name": "Philip Bedoukian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bradford M. Beckmann",
+        "display_name": "Bradford M. Beckmann",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rakesh Kumar 0002",
+        "display_name": "Rakesh Kumar",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:David A. Wood 0001",
+        "display_name": "David A. Wood",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

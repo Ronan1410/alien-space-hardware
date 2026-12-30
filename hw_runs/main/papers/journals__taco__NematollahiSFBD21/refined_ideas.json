@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "Neighbor Data (NeDa) is an inter-core communication mechanism that replaces traditional shared memory or cache-based nearest-neighbor data exchange with a dedicated hardware path using two compiler-allocated registers embedded directly within each streaming processor (SP).",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific architectural approach (register-based dedicated communication paths) to replace cache-based data movement. It is actionable, identifiable, and stands as a complete technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A physical design integration technique for stencil-based GPU architectures that utilizes local wiring between adjacent SP cores to facilitate direct operand sharing, intended to minimize performance overheads associated with redundant memory access while maintaining area efficiency.",
+      "rationale": "This idea describes the physical implementation realization of the mechanism presented in the first idea. Because the first idea defines the architectural mechanism (NeDa) and this second idea describes the physical wiring implementation of that same mechanism, it is redundant. It does not introduce a separate technical innovation.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__NematollahiSFBD21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware architecture modification (Neighbor Data - NeDa) involving embedded register modifications and interconnect routing changes within a GPU streaming processor (SP) to optimize stencil computations.",
+    "title": "Efficient Nearest-Neighbor Data Sharing in GPUs",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Negin Mahani",
+        "display_name": "Negin Mahani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hajar Falahati",
+        "display_name": "Hajar Falahati",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Marzieh Barkhordar",
+        "display_name": "Marzieh Barkhordar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mario Drumond",
+        "display_name": "Mario Drumond",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hamid Sarbazi-Azad",
+        "display_name": "Hamid Sarbazi-Azad",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

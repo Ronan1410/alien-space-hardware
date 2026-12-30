@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Modular Neural Network Tree architecture: A hierarchical classification approach that decomposes a single large deep neural network into multiple smaller modules, where each module progressively filters categories based on visual similarity to minimize the number of computations and memory accesses required for inference.",
+      "rationale": "This idea describes a Technical Mechanism (A). It specifies a concrete structural approach—hierarchical decomposition of a model into similarity-based modules—which is a reusable architectural contribution. The mechanism is sufficiently defined to be understood and applied to other neural network architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Similarity-based module selection: An inference strategy where input data is routed through a specific sequence of neural network modules; subsequent modules are triggered only when necessary to distinguish between similar categories, thereby avoiding the redundant computations associated with classifying dissimilar groups.",
+      "rationale": "This is a Technical Mechanism (A), but it is redundant with the first idea. The 'Modular Neural Network Tree' architecture inherently implies the 'Similarity-based module selection' strategy as its operational logic. Because this idea does not provide an independent or orthogonal mechanism, it is downgraded to weak per the redundancy constraint.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__GoelATCTL20",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing deep neural network execution for embedded systems by introducing an architectural strategy to reduce memory access, computational load, and energy consumption under strict hardware constraints.",
+    "title": "Modular Neural Networks for Low-Power Image Classification on Embedded Devices",
+    "conference": "TODAES",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Abhinav Goel",
+        "display_name": "Abhinav Goel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sarah Aghajanzadeh",
+        "display_name": "Sarah Aghajanzadeh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Caleb Tung",
+        "display_name": "Caleb Tung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shuo-Han Chen",
+        "display_name": "Shuo-Han Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:George K. Thiruvathukal",
+        "display_name": "George K. Thiruvathukal",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yung-Hsiang Lu",
+        "display_name": "Yung-Hsiang Lu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

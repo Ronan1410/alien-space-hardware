@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Security Dependence Marking: A mechanism that flags speculative memory instructions in the Issue Queue based on potential security risks to distinguish them from standard out-of-order instructions.",
+      "rationale": "This is a technical mechanism (Category A) that describes a concrete architectural change to the Issue Queue. It is specific, actionable, and represents a clear hardware-level design approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Conditional Speculation Hazard Filtering: A dual-filter mechanism (Cache-hit-based and Trusted Page Buffer-based) that identifies and eliminates false security hazards during speculative execution to improve performance.",
+      "rationale": "This is a technical mechanism (Category A). It provides sufficient detail (dual-filter architecture) to be a distinct, reusable hardware technique that improves the efficiency of the security marking system.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Speculative Access Isolation: A method for handling true security hazards that either blocks unsafe memory accesses or redirects speculative data fetches to a temporary speculative buffer, preventing unauthorized updates to the cache state until the execution path is confirmed.",
+      "rationale": "This is a technical mechanism (Category A). It defines a specific architectural policy for handling hazard triggers, identifying both a logic-based response (blocking) and a structural response (speculative buffer).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ZhaoLHHLZM21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes modifications to processor microarchitecture, specifically the Issue Queue and pipeline execution logic, to mitigate speculative execution vulnerabilities (Spectre).",
+    "title": "Exploiting Security Dependence for Conditional Speculation Against Spectre Attacks",
+    "conference": "TC",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lutan Zhao",
+        "display_name": "Lutan Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Peinan Li",
+        "display_name": "Peinan Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rui Hou 0001",
+        "display_name": "Rui Hou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael C. Huang 0001",
+        "display_name": "Michael C. Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Peng Liu 0005",
+        "display_name": "Peng Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lixin Zhang 0002",
+        "display_name": "Lixin Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dan Meng 0002",
+        "display_name": "Dan Meng",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

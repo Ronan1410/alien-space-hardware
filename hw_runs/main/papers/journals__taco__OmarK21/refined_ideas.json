@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Cluster-level hardware resource partitioning: A multicore architectural design that creates isolated, redundant clusters of cores by enforcing hardware-level partitioning of shared resources, including queues, caches, and on-chip networks.",
+      "rationale": "This describes a technical mechanism (Category A). It identifies a specific structural approach—hardware-level resource partitioning—to achieve isolation. It is specific enough to be understood as a distinct architectural design principle.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Non-interference redundant execution: A fault-tolerance mechanism that prevents destructive resource interference between redundant processing clusters—where a soft error in one cluster is isolated from the other—without requiring intrusive modifications to complex communication protocols like hardware cache coherence.",
+      "rationale": "This is a technical mechanism (Category A). While it relates to the first idea, it provides the specific operational logic (fault isolation/redundant execution) that utilizes the partitioning defined in the first idea. It is distinct enough to be considered a specific application of the partitioning concept. It is not redundant because it defines the execution strategy, whereas the first focuses on the resource structure.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__OmarK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel multicore architecture (PRISM) that modifies hardware resource management to provide fault tolerance and performance isolation, specifically targeting processor architecture and hardware-based fault resilience.",
+    "title": "PRISM: Strong Hardware Isolation-based Soft-Error Resilient Multicore Architecture with High Performance and Availability at Low Hardware Overheads",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hamza Omar",
+        "display_name": "Hamza Omar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Omer Khan",
+        "display_name": "Omer Khan",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

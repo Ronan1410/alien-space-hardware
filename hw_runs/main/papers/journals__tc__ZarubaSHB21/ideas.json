@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a specific computer processor architecture (Snitch) and introduces two ISA extensions to modify the core's control-to-compute ratio and pipeline behavior, which are fundamental hardware architecture contributions.",
+  "ideas": [
+    "Stream Semantic Registers (SSR): An ISA extension that allows memory load/store instructions to be implicitly encoded as register reads and writes, reducing the need for explicit instruction management for data movement.",
+    "Floating-point Repetition Instruction (FREP): A mechanism that decouples the floating-point and integer pipelines by sequencing instructions from a micro-loop buffer, enabling pseudo dual-issue capability between a control core and an FPU.",
+    "Small-core/Large-FPU Coupling: An architectural design principle that pairs a minimal-area control core (approx. 10kGE) with an FPU to optimize area and energy efficiency for floating-point intensive workloads by adjusting the compute-to-control ratio."
+  ]
+}

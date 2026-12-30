@@ -1,0 +1,43 @@
+{
+  "ratings": [
+    {
+      "idea": "Background Disseminated Ring (BDR) algorithm: An all-gather mechanism that employs an auxiliary background thread to perform early data exchange from faster processes to slower ones, mitigating the performance degradation caused by imbalanced arrival patterns in parallel ring communication.",
+      "rationale": "This is a technical mechanism (Type A). It defines a clear, reusable algorithm that addresses a specific problem (imbalanced arrival in ring communication) using a concrete strategy (background threads for early exchange). It is specific and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Background Sorted Linear synchronized tree with Broadcast (BSLB) algorithm: A two-phase communication strategy that combines a sorted linear synchronized gather tree—which utilizes background threads to manage imbalanced arrival—with a subsequent broadcast operation to disseminate data across all processes.",
+      "rationale": "This is a technical mechanism (Type A). It provides a distinct algorithmic approach compared to BDR. While it shares the 'background thread' concept, its two-phase structure (gather tree followed by broadcast) represents a unique design contribution for all-gather operations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Process Arrival Pattern (PAP) monitoring and evaluation methodology: A technique for observing and characterizing the timing variations in process arrivals within HPC clusters to inform and optimize communication algorithm selection.",
+      "rationale": "This is an experimental procedure (Type D). While it is described as a methodology, it lacks the technical depth to be considered a reusable 'technical mechanism'. It describes the act of measuring and characterizing data rather than providing a new, specific circuit, architecture, or algorithmic technique. It serves more as an evaluation framework for the other proposed algorithms.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__Proficz21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents algorithmic optimizations for communication operations in HPC clusters, specifically addressing the impact of Process Arrival Patterns (PATs) on hardware resource utilization and communication latency.",
+    "title": "All-gather Algorithms Resilient to Imbalanced Process Arrival Patterns",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jerzy Proficz",
+        "display_name": "Jerzy Proficz",
+        "position": 0
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

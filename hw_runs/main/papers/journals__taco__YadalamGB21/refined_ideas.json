@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-software co-designed memory management mechanism utilizing large pages (mapping address ranges at least 512x larger than default page size) to lower the resolution of leaked page address streams and mitigate page address-based side-channel attacks in hardware-protected enclaves.",
+      "rationale": "This describes a concrete technical mechanism (Category A) involving a specific architectural approach to side-channel mitigation. It is actionable, distinguishable, and specifies the 'how' (mapping address ranges at a specific granularity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware enhancements and software stack modifications designed to enforce and guarantee the utilization of large pages for enclave memory even in the presence of adversarial system software such as a malicious OS or hypervisor.",
+      "rationale": "This idea is redundant (Category A). It describes the same enforcement mechanism as the first idea, framed as an adversarial security property rather than a distinct technical contribution. It lacks the specificity of the first idea and overlaps entirely in scope.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YadalamGB21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software co-designed system requiring minor hardware enhancements and modifications to the software stack to guarantee the use of large pages for memory management in Intel SGX enclaves.",
+    "title": "SGXL: Security and Performance for Enclaves Using Large Pages",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sujay Yadalam",
+        "display_name": "Sujay Yadalam",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vinod Ganapathy",
+        "display_name": "Vinod Ganapathy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arkaprava Basu",
+        "display_name": "Arkaprava Basu",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

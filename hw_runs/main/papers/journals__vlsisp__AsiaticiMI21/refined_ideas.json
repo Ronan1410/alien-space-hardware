@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid CPU-FPGA execution model for string sorting that offloads highly parallelizable kernels of a multi-core software algorithm to dedicated FPGA processing elements (PEs) while keeping high-level control flow and small-scale data processing on the host CPU.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architectural execution model with a clear, identifiable strategy for workload partitioning (parallel kernels to FPGA PEs and control flow to the CPU) applied to a specific problem domain (string sorting).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous job scheduling mechanism that extends multi-core CPU scheduling to incorporate specialized FPGA processing elements as available computational resources for task distribution.",
+      "rationale": "This represents a technical mechanism (heterogeneous scheduling), but it is underspecified. It describes the objective (extending CPU scheduling to include FPGAs) without explaining the underlying technical approach, such as the specific heuristic, priority logic, or resource management algorithm used to perform the extension.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous job scheduling mechanism that integrates specialized FPGA processing elements into a multi-core CPU scheduler to facilitate task distribution across heterogeneous computational resources."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__AsiaticiMI21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a hardware/software co-design approach involving the implementation of specialized processing elements (PEs) on an FPGA to accelerate specific kernels of a sorting algorithm within a heterogeneous CPU-FPGA system.",
+    "title": "How Many CPU Cores is an FPGA Worth? Lessons Learned from Accelerating String Sorting on a CPU-FPGA System",
+    "conference": "VLSISP",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mikhail Asiatici",
+        "display_name": "Mikhail Asiatici",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Damian Maiorano",
+        "display_name": "Damian Maiorano",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Paolo Ienne",
+        "display_name": "Paolo Ienne",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

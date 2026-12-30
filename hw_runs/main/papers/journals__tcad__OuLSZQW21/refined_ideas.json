@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A theoretical analytical framework for characterizing the signal-to-noise ratio (SNR) of power traces to improve the identification of leakage-based Points-of-Interest (POIs).",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It proposes a formal framework for SNR characterization, which provides a reusable method for side-channel analysis, independent of a specific dataset.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The 'Shortest Distance First' (SDF) extraction method, which identifies and extracts power traces with the minimum estimated noise by leveraging known plaintext information.",
+      "quality": "strong",
+      "rationale": "This is a TECHNICAL MECHANISM. It describes a concrete algorithmic approach for trace selection based on a specific heuristic (SDF) to enhance signal quality.",
+      "revised_idea": null
+    },
+    {
+      "idea": "The 'Maximizing Estimated SNR First' (MESF) extractor, which utilizes an SNR estimation model to select power traces that maximize the variance of the data-dependent power component while simultaneously minimizing the noise component.",
+      "quality": "strong",
+      "rationale": "This is a TECHNICAL MECHANISM. It defines a distinct algorithmic selector that optimizes the SNR objective function, providing a clear methodology for trace extraction.",
+      "revised_idea": null
+    },
+    {
+      "idea": "The 'Mean-optimized MESF' (MMESF) extractor, which refines the estimation of data-dependent power consumption by incorporating the mean power consumption associated with each individual plaintext byte value.",
+      "quality": "strong",
+      "rationale": "This is a TECHNICAL MECHANISM. It builds upon the MESF method by introducing a specific refinement step (mean-based optimization), which is a distinct, reusable algorithmic contribution.",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__OuLSZQW21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses hardware security through the analysis of power-based side-channel attacks, focusing on the physical leakage characteristics and signal-to-noise ratio (SNR) of microcontroller power consumption.",
+    "title": "SNR-Centric Power Trace Extractors for Side-Channel Attacks",
+    "conference": "TCAD",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Changhai Ou",
+        "display_name": "Changhai Ou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Siew-Kei Lam",
+        "display_name": "Siew-Kei Lam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Degang Sun",
+        "display_name": "Degang Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xinping Zhou",
+        "display_name": "Xinping Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kexin Qiao",
+        "display_name": "Kexin Qiao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Qu Wang",
+        "display_name": "Qu Wang",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

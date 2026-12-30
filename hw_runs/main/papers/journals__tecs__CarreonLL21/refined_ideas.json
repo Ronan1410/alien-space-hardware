@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A timing-based anomaly detection model that utilizes cumulative distribution functions (CDFs) of timing data gathered within sliding execution windows to specify 'normal' software execution path behavior.",
+      "rationale": "This is a Technical Mechanism (Category A). It identifies a specific statistical method (CDFs) applied to a specific data source (sliding window timing data) to solve a concrete problem (anomaly detection). It is sufficiently specific to be a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A probabilistic formulation for estimating the likelihood of malware presence by evaluating both individual operations and entire sequences of operations within a software execution path.",
+      "rationale": "This is an Analytical Contribution (Category B). It describes a mathematical/probabilistic framework for multi-granularity (operation and sequence level) threat assessment. It is distinct from the timing-based mechanism in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A threshold-based classification mechanism that derives specific operation-level and path-level timing thresholds during training to minimize false positives in anomaly detection.",
+      "rationale": "This is a Technical Mechanism (Category A). It represents a secondary stage of the detection pipeline—the optimization/classification logic. While related to the first idea, it provides a distinct procedural contribution for tuning the detection model.",
+      "quality": "medium",
+      "revised_idea": "A threshold-based classification mechanism that computes operation-level and path-level timing bounds during a training phase to establish sensitivity limits and reduce false positives in timing-based anomaly detection."
+    },
+    {
+      "idea": "An optimization framework for assisting developers in selecting specific operations to monitor, mapped against target optimization goals and system resource constraints.",
+      "rationale": "This is an Analytical Contribution/Framework (Category B). It provides a decision-support methodology for resource-constrained hardware monitoring. It is a distinct, reusable contribution for system design.",
+      "quality": "medium",
+      "revised_idea": "An optimization framework that maps monitorable software operations against resource constraints and performance goals to provide a selection policy for hardware-based instrumentation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__CarreonLL21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on runtime security and anomaly detection for embedded systems (pacemakers, UAVs) by monitoring execution timing paths, which directly relates to the operational constraints and performance monitoring of embedded hardware.",
+    "title": "Probabilistic Estimation of Threat Intrusion in Embedded Systems for Runtime Detection",
+    "conference": "TECS",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nadir Carreon",
+        "display_name": "Nadir Carreon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sixing Lu",
+        "display_name": "Sixing Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Roman L. Lysecky",
+        "display_name": "Roman L. Lysecky",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

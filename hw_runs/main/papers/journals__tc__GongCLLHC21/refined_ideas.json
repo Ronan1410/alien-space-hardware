@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Vector Loss metric for DNN weight quantization: A novel loss metric that decomposes direct quantization loss (DQL) minimization into two independent optimization processes to control quantization precision more accurately than traditional iterative L2 minimization.",
+      "rationale": "This is a strong contribution (Type B/A). It describes a specific analytical framework (the decomposition of the loss function) that is distinct from standard L2 minimization, offering a clear methodological shift.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Parameterized probability estimation for quantization: A computational method used during the quantization process to accelerate the estimation of probability distributions, facilitating faster model training.",
+      "rationale": "This is a medium contribution (Type A). While it identifies an optimization target, it lacks sufficient detail on the nature of the 'parameterized' method to distinguish it from generic performance optimization. It remains a technical mechanism, but it is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A parameterized probability estimation technique that replaces iterative estimation with a pre-defined functional approximation to accelerate probability distribution modeling during DNN quantization."
+    },
+    {
+      "idea": "Template-based derivation calculation: An algorithmic optimization technique that utilizes pre-defined templates to compute derivatives during the quantization process, reducing the overhead of the training-time quantization workflow.",
+      "rationale": "This is a strong contribution (Type A). It provides a concrete algorithmic mechanism (template-based calculation) that solves a specific computational bottleneck (derivative overhead) in a recognizable way.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__GongCLLHC21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on model compression and weight quantization, which are techniques directly used to optimize neural networks for deployment on hardware accelerators, targeting storage and computation cost reduction.",
+    "title": "VecQ: Minimal Loss DNN Model Compression With Vectorized Weight Quantization",
+    "conference": "TC",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Cheng Gong",
+        "display_name": "Cheng Gong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yao Chen 0008",
+        "display_name": "Yao Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ye Lu 0004",
+        "display_name": "Ye Lu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tao Li 0022",
+        "display_name": "Tao Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cong Hao",
+        "display_name": "Cong Hao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Deming Chen",
+        "display_name": "Deming Chen",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

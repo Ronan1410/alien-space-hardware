@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents specific architectural modifications to the memory hierarchy, specifically focused on the design and logic of a Data Filter Cache (DFC) and its interaction with the L1 data cache.",
+  "ideas": [
+    "Lazy word-filling of Data Filter Cache (DFC) lines: A mechanism that populates words within a DFC line from the L1 cache only when individually referenced, rather than loading the entire line, to increase energy efficiency and reduce wasted data loads.",
+    "Data word packing in DFC: A strategy that utilizes lazily filled cache lines to pack and share data words from multiple L1 cache lines into a single DFC, thereby increasing effective capacity and reducing the DFC miss rate.",
+    "Speculative DFC tag checking: A method to eliminate performance penalties by performing tag comparisons early in the pipeline and gating DFC data access to occur only when a cache hit is guaranteed, allowing for zero-cycle-penalty operation."
+  ]
+}

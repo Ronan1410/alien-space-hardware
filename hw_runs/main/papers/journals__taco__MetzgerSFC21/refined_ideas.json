@@ -1,0 +1,70 @@
+{
+  "ratings": [
+    {
+      "idea": "A mid-kernel migration mechanism for heterogeneous systems that enables switching between OpenMP, OpenCL, and CUDA execution contexts during application runtime.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific architectural capability (context switching/migration across different APIs). It defines the problem and the intended function clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation partitioning strategy that subdivides iteration spaces into discrete slices, enabling migration decisions to be evaluated and executed on a slice-by-slice basis.",
+      "rationale": "Category A (Technical Mechanism). This is the fundamental algorithm that enables the migration described in the first idea. It is a discrete, actionable method for workload granularity control.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A machine learning-based approach to determine optimal slice sizes for workload partitioning in an offline phase.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific design-time optimization. While 'machine learning-based' is broad, as a strategy for determining parameters for the partitioning strategy, it qualifies as a technical contribution.",
+      "quality": "medium",
+      "revised_idea": "An offline machine learning model that determines optimal iteration space slice sizes to balance migration overhead and workload distribution in heterogeneous systems."
+    },
+    {
+      "idea": "A migration-aware memory transfer strategy designed to reduce the overhead associated with moving data between heterogeneous CPU and GPU memory domains during mid-kernel migration.",
+      "rationale": "Category A (Technical Mechanism). This addresses the critical overhead of data coherence during migration. It identifies a specific technical bottleneck and proposes a targeted strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-level programming model abstraction that encapsulates the complexity of mid-kernel state management and migration, allowing developers to implement migratable kernels with reduced code requirements.",
+      "rationale": "Category A (Technical Mechanism). This addresses the usability of the proposed hardware/software architecture. It represents a concrete abstraction layer or API-level contribution.",
+      "quality": "medium",
+      "revised_idea": "A programming model abstraction layer that automates state serialization and restoration for mid-kernel migration, reducing developer-side manual implementation logic."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MetzgerSFC21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on kernel scheduling and application migration techniques for heterogeneous CPU + GPU systems, establishing a direct connection to the execution efficiency and hardware utilization of heterogeneous architectures.",
+    "title": "Device Hopping: Transparent Mid-Kernel Runtime Switching for Heterogeneous Systems",
+    "conference": "TACO",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Paul Metzger",
+        "display_name": "Paul Metzger",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Volker Seeker",
+        "display_name": "Volker Seeker",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christian Fensch",
+        "display_name": "Christian Fensch",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Murray Cole",
+        "display_name": "Murray Cole",
+        "position": 3
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

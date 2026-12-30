@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Stream Semantic Registers (SSR): An ISA extension that allows memory load/store instructions to be implicitly encoded as register reads and writes, reducing the need for explicit instruction management for data movement.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a clear, concrete architectural approach to ISA optimization that is distinct and reusable. It provides sufficient detail to understand the core improvement.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Floating-point Repetition Instruction (FREP): A mechanism that decouples the floating-point and integer pipelines by sequencing instructions from a micro-loop buffer, enabling pseudo dual-issue capability between a control core and an FPU.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific architectural technique (micro-loop buffering) used to achieve pipeline decoupling and dual-issue capability. It is well-defined and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Small-core/Large-FPU Coupling: An architectural design principle that pairs a minimal-area control core (approx. 10kGE) with an FPU to optimize area and energy efficiency for floating-point intensive workloads by adjusting the compute-to-control ratio.",
+      "rationale": "This is an EXPERIMENTAL FINDING or DESIGN HEURISTIC (Category C). While it describes a 'principle', it lacks the specific mechanism for how this coupling is achieved at the architectural or circuit level, bordering on a high-level design objective rather than a concrete technical contribution.",
+      "quality": "medium",
+      "revised_idea": "An architectural design approach for floating-point intensive workloads that optimizes area-efficiency by minimizing the control core complexity (e.g., ~10kGE) relative to a high-throughput FPU, shifting the area budget toward computation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ZarubaSHB21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific computer processor architecture (Snitch) and introduces two ISA extensions to modify the core's control-to-compute ratio and pipeline behavior, which are fundamental hardware architecture contributions.",
+    "title": "Snitch: A Tiny Pseudo Dual-Issue Processor for Area and Energy Efficient Execution of Floating-Point Intensive Workloads",
+    "conference": "TC",
+    "venue_year": 2021,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Florian Zaruba",
+        "display_name": "Florian Zaruba",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fabian Schuiki",
+        "display_name": "Fabian Schuiki",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Torsten Hoefler",
+        "display_name": "Torsten Hoefler",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
