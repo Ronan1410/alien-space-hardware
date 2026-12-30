@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a specialized hashing data structure designed to optimize the interaction between specific hardware technologies: Remote Direct Memory Access (RDMA) and Persistent Memory (PM), addressing hardware-specific constraints such as RDMA access amplification and PM write overhead.",
+  "ideas": [
+    "A contiguous shared region mechanism (referred to as SBuckets) that provides standby positions for neighboring hash buckets, allowing a single RDMA read to fetch both the home bucket and potential collision positions to reduce RDMA access amplification.",
+    "A log-free persistent memory (PM) consistency mechanism for write operations that utilizes atomically modifiable indicators to ensure data consistency while avoiding the overhead associated with traditional logging."
+  ]
+}

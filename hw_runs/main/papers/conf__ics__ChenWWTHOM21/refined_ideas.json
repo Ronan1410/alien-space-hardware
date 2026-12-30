@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Back-projection algorithms designed to robustly enable vectorization, optimizing the mapping of compute-intense 3D imaging operations to CPU SIMD (Single Instruction, Multiple Data) units.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization goal (SIMD vectorization for back-projection), but it is rated medium because it does not specify the actual method or transformation used to achieve 'robust' vectorization.",
+      "quality": "medium",
+      "revised_idea": "Back-projection algorithms optimized for CPU SIMD units through design modifications that enable the robust vectorization of compute-intense 3D imaging operations."
+    },
+    {
+      "idea": "The enforcement of regular memory access patterns within back-projection algorithms to maximize data locality and improve cache utilization on CPU architectures.",
+      "rationale": "This is a Technical Mechanism. While it identifies the mechanism (regularizing memory access), it is underspecified as it does not explain how these patterns are enforced (e.g., via tiling, padding, or data restructuring).",
+      "quality": "medium",
+      "revised_idea": "A method for enforcing regular memory access patterns within back-projection algorithms to improve data locality and cache utilization on CPU architectures."
+    },
+    {
+      "idea": "A performance-portable kernel implementation strategy for back-projection that maintains high efficiency across a diverse range of CPU vendors and hardware generations.",
+      "rationale": "This is a research objective or a general goal. 'Performance portability' is a broad topic, and the idea provides no specific technical mechanism or strategy (such as a particular abstraction layer or template metaprogramming technique) to achieve it.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ChenWWTHOM21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing back-projection algorithms specifically for CPU hardware architectures, addressing low-level hardware concerns such as vectorization (SIMD), memory access patterns, and data locality to achieve performance portability across different CPU vendors and generations.",
+    "title": "Performance portable back-projection algorithms on CPUs: agnostic data locality and vectorization optimizations",
+    "conference": "ICS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Peng Chen 0035",
+        "display_name": "Peng Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohamed Wahib",
+        "display_name": "Mohamed Wahib",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiao Wang 0004",
+        "display_name": "Xiao Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shin'ichiro Takizawa",
+        "display_name": "Shin'ichiro Takizawa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Takahiro Hirofuchi",
+        "display_name": "Takahiro Hirofuchi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hirotaka Ogawa",
+        "display_name": "Hirotaka Ogawa",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Satoshi Matsuoka",
+        "display_name": "Satoshi Matsuoka",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

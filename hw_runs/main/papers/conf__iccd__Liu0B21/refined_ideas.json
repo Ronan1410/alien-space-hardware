@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A contiguous shared region mechanism (referred to as SBuckets) that provides standby positions for neighboring hash buckets, allowing a single RDMA read to fetch both the home bucket and potential collision positions to reduce RDMA access amplification.",
+      "rationale": "This is a technical mechanism. It describes a specific architectural approach (contiguous shared regions/standby positions) to solve a specific problem (RDMA access amplification in hash tables). The mechanism is clear and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A log-free persistent memory (PM) consistency mechanism for write operations that utilizes atomically modifiable indicators to ensure data consistency while avoiding the overhead associated with traditional logging.",
+      "rationale": "This is a technical mechanism. It specifies a concrete method (atomically modifiable indicators) for achieving a specific system goal (PM consistency without logging), making it a reusable and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__Liu0B21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a specialized hashing data structure designed to optimize the interaction between specific hardware technologies: Remote Direct Memory Access (RDMA) and Persistent Memory (PM), addressing hardware-specific constraints such as RDMA access amplification and PM write overhead.",
+    "title": "Consistent RDMA-Friendly Hashing on Remote Persistent Memory",
+    "conference": "ICCD",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xinxin Liu",
+        "display_name": "Xinxin Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yu Hua 0001",
+        "display_name": "Yu Hua",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rong Bai",
+        "display_name": "Rong Bai",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

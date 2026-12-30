@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A predictive layer fusion mechanism for convolutional neural networks that dynamically predicts ReLU nonlinearities to skip computations for activations that do not survive the ReLU operation, reducing the total multiplication count within bottleneck block structures.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the approach (predictive layer fusion), the specific method (predicting ReLU nonlinearities to skip computations), and the target structure (bottleneck blocks).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "FusioNet, a convolutional neural network architecture specifically optimized to leverage predictive layer fusion techniques.",
+      "rationale": "This is weak because it is redundant. It describes a network architecture that simply implements the technical mechanism already described in the first idea, without introducing any additional distinct technical contributions.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "ARCHON, a hardware accelerator design featuring a dataflow optimized for the execution of fused convolutional neural network layers.",
+      "rationale": "This is a technical mechanism (hardware architecture), but it is medium because it is underspecified. It mentions a 'dataflow optimized for fused layers' but does not explain the specific nature or mechanism of that dataflow.",
+      "quality": "medium",
+      "revised_idea": "ARCHON, a hardware accelerator featuring a specialized dataflow designed to optimize the execution of fused convolutional neural network layers."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__OlyaiyNL21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel hardware accelerator design (ARCHON) with a specialized dataflow, along with a CNN architecture (FusioNet) specifically optimized for hardware-level layer fusion.",
+    "title": "Accelerating DNNs inference with predictive layer fusion",
+    "conference": "ICS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:MohammadHossein Olyaiy",
+        "display_name": "MohammadHossein Olyaiy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christopher Ng",
+        "display_name": "Christopher Ng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mieszko Lis",
+        "display_name": "Mieszko Lis",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
