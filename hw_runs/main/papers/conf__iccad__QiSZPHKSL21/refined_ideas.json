@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "A closed-loop acceleration framework that selects the optimal hardware device for deploying a Transformer model by evaluating the model and dataset against specific latency and accuracy constraints.",
+      "rationale": "This is primarily a description of a design flow or experimental procedure. Evaluating a model against constraints to select a device is a standard deployment objective rather than a novel technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hierarchical Pruning (HP), a model compression technique for Transformer models designed to achieve high sparsity ratios and greater structural flexibility than conventional sparsity patterns.",
+      "rationale": "This is a technical mechanism (optimization technique). It identifies a specific method (HP) and its objective, but it is rated medium because it does not explain the actual mechanism of the 'hierarchy' used to achieve the sparsity.",
+      "quality": "medium",
+      "revised_idea": "Hierarchical Pruning (HP), a model compression technique for Transformer models that employs a hierarchical sparsity pattern to achieve higher sparsity ratios and greater structural flexibility than conventional pruning."
+    },
+    {
+      "idea": "A specialized sparse matrix storage format optimized specifically for hierarchical pruning (HP) matrices to reduce memory footprint during FPGA implementation.",
+      "rationale": "This is a technical mechanism (data structure/hardware optimization). It targets a specific problem (memory footprint) for a specific pruning method on a specific target (FPGA). It is medium because the specifics of the format's organization are not described.",
+      "quality": "medium",
+      "revised_idea": "A specialized sparse matrix storage format designed for hierarchical pruning (HP) matrices to minimize memory footprint during FPGA implementation."
+    },
+    {
+      "idea": "An FPGA accelerator architecture designed to leverage hierarchical pruning to resolve bottlenecks associated with concurrent random memory access.",
+      "rationale": "This is a technical mechanism (hardware architecture). It identifies a specific hardware bottleneck (concurrent random memory access) and a solution strategy. It is medium because it lacks the architectural details (e.g., dataflow, buffering, or interconnects) used to resolve the bottleneck.",
+      "quality": "medium",
+      "revised_idea": "An FPGA accelerator architecture that resolves concurrent random memory access bottlenecks by leveraging the structural properties of hierarchical pruning."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__QiSZPHKSL21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes an FPGA-based hardware accelerator, a specialized sparse matrix storage format for FPGA memory optimization, and a hardware-algorithm co-optimization framework for deploying models on embedded devices.",
+    "title": "Accelerating Framework of Transformer by Hardware Design and Model Compression Co-Optimization",
+    "conference": "ICCAD",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Panjie Qi",
+        "display_name": "Panjie Qi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Edwin H.-M. Sha",
+        "display_name": "Edwin H.-M. Sha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qingfeng Zhuge",
+        "display_name": "Qingfeng Zhuge",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hongwu Peng",
+        "display_name": "Hongwu Peng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shaoyi Huang",
+        "display_name": "Shaoyi Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhenglun Kong",
+        "display_name": "Zhenglun Kong",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yuhong Song",
+        "display_name": "Yuhong Song",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Bingbing Li",
+        "display_name": "Bingbing Li",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

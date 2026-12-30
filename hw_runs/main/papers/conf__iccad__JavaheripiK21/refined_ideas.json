@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A sensitivity analysis scheme designed to identify the specific layers of a Deep Neural Network (DNN) most vulnerable to fault-injection attacks, enabling targeted protection of critical weights.",
+      "rationale": "This is an analytical contribution, but it is too broad. 'Sensitivity analysis' is a general class of techniques; the idea describes the purpose and objective of the scheme rather than the specific technical method or algorithm used to perform the analysis. It reads more like a research objective than a concrete, reusable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime weight integrity verification mechanism that uses low-collision hash functions to create ground-truth signatures of vulnerable DNN layers prior to deployment, which are then compared against hashes generated during inference to detect bit-flip attacks.",
+      "rationale": "This is a strong technical mechanism. It specifies the tool used (low-collision hash functions), the workflow (pre-deployment signature generation vs. runtime comparison), and the target (bit-flip attacks in vulnerable layers), making it a distinct and identifiable hardware/system contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__JavaheripiK21",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on detecting hardware-level fault-injection attacks (specifically bit-flips in DRAM) targeting Deep Neural Networks on embedded platforms, which falls under hardware security and fault tolerance.",
+    "title": "HASHTAG: Hash Signatures for Online Detection of Fault-Injection Attacks on Deep Neural Networks",
+    "conference": "ICCAD",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mojan Javaheripi",
+        "display_name": "Mojan Javaheripi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Farinaz Koushanfar",
+        "display_name": "Farinaz Koushanfar",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

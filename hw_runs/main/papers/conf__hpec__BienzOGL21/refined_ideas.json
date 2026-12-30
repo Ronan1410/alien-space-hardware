@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Performance models for inter-node communication in heterogeneous architectures that characterize the cost of various data movement paths, specifically analyzing the trade-off between GPUDirect communication (direct GPU-to-GPU transfer) and copying data to CPU memory for transmission.",
+      "rationale": "This is an analytical contribution (Type B). It provides a specific, reusable modeling framework that characterizes the cost and trade-offs of different data movement paths in a heterogeneous environment.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An inter-node communication optimization mechanism that leverages all available CPU cores within a node to accelerate data movement, utilizing performance models to guide the selection of optimal communication paths.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it is underspecified. It does not explain the actual algorithm or method used to leverage CPU cores (e.g., parallelizing memory copies or managing protocol stacks) to achieve acceleration.",
+      "quality": "medium",
+      "revised_idea": "An inter-node communication optimization mechanism that leverages all available CPU cores within a node to accelerate data movement, utilizing performance models to guide the selection of optimal communication paths."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__BienzOGL21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on performance modeling and optimization of data movement across heterogeneous hardware architectures, specifically analyzing inter-GPU communication paths and the trade-offs between GPUDirect and CPU-mediated transfers.",
+    "title": "Modeling Data Movement Performance on Heterogeneous Architectures",
+    "conference": "HPEC",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Amanda Bienz",
+        "display_name": "Amanda Bienz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Luke N. Olson",
+        "display_name": "Luke N. Olson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:William Gropp",
+        "display_name": "William Gropp",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shelby Lockhart",
+        "display_name": "Shelby Lockhart",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
