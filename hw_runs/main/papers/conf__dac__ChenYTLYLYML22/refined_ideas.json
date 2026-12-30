@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A computing-in-memory (CiM) architecture that utilizes ROM instead of SRAM to provide higher on-chip memory capacity, which reduces the energy consumption associated with reloading weights from off-chip DRAM.",
+      "rationale": "This is a Technical Mechanism. While it describes a specific architectural choice (ROM-based CiM), it is rated medium because it focuses heavily on the motivation (reducing DRAM energy) rather than the specific circuit or structural mechanism that allows the ROM to function as a compute-in-memory element.",
+      "quality": "medium",
+      "revised_idea": "A computing-in-memory (CiM) architecture that employs ROM instead of SRAM for weight storage to increase on-chip memory density and minimize off-chip DRAM data movement."
+    },
+    {
+      "idea": "A hybrid weight fine-tuning mechanism called Residual Branch (ReBranch) that combines ROM-based computing-in-memory with assisting SRAM-based computing-in-memory to provide architectural versatility for different neural network weight requirements.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, named architectural approach (ReBranch) and explains the technical method (combining ROM-CiM for static weights and SRAM-CiM for tuning) to achieve a specific goal (versatility/fine-tuning).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChenYTLYLYML22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes innovations in computing-in-memory (CiM) architectures, specifically utilizing ROM and SRAM to improve on-chip capacity and energy efficiency in hardware accelerators.",
+    "title": "YOLoC: deploy large-scale neural network by ROM-based computing-in-memory using residual branch on a chip",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yiming Chen",
+        "display_name": "Yiming Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Guodong Yin",
+        "display_name": "Guodong Yin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhanhong Tan",
+        "display_name": "Zhanhong Tan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mingyen Lee",
+        "display_name": "Mingyen Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zekun Yang",
+        "display_name": "Zekun Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yongpan Liu",
+        "display_name": "Yongpan Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Huazhong Yang",
+        "display_name": "Huazhong Yang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kaisheng Ma",
+        "display_name": "Kaisheng Ma",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xueqing Li 0002",
+        "display_name": "Xueqing Li",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

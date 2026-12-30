@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A layer-to-accelerator mapping strategy for neural network inference that distributes layers across heterogeneous accelerators (e.g., performance-optimized vs. power-optimized) to enable dynamic energy-performance trade-offs.",
+      "rationale": "This idea is a redundant restatement of the technical mechanism described in Idea 3. It describes the research objective and topic rather than the specific technical implementation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An empirical modeling methodology to characterize execution times for neural network layers and the inter-layer transition latencies incurred when moving data between different accelerators in a heterogeneous SoC.",
+      "rationale": "This is an analytical contribution (Type B), but it is underspecified. While it identifies what is being modeled, it does not describe the specific mathematical or formal technique used to perform the modeling.",
+      "quality": "medium",
+      "revised_idea": "An empirical modeling methodology to characterize neural network layer execution times and inter-layer transition latencies in heterogeneous SoCs."
+    },
+    {
+      "idea": "An optimization-based scheduling mechanism that models the layer-to-accelerator mapping as a linear programming problem and utilizes an SMT solver to generate execution schedules that meet specific energy consumption targets.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies the specific optimization approach (linear programming) and the implementation tool (SMT solver) used to achieve the mapping goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__DagliCMB22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the mapping and scheduling of neural network workloads onto heterogeneous accelerators within a System-on-Chip (SoC), specifically targeting the optimization of hardware-level energy and performance trade-offs.",
+    "title": "AxoNN: energy-aware execution of neural network inference on multi-accelerator heterogeneous SoCs",
+    "conference": "DAC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ismet Dagli",
+        "display_name": "Ismet Dagli",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alexander Cieslewicz",
+        "display_name": "Alexander Cieslewicz",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jedidiah McClurg",
+        "display_name": "Jedidiah McClurg",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mehmet Esat Belviranli",
+        "display_name": "Mehmet Esat Belviranli",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
