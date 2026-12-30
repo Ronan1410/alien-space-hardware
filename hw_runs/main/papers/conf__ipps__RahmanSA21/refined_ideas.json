@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified matrix multiplication kernel (FusedMM) that integrates sampled dense-dense matrix multiplication (SDDMM) and sparse-dense matrix multiplication (SpMM) using user-defined functions to accommodate diverse computational patterns in graph processing.",
+      "rationale": "This is a strong technical mechanism (Algorithm/Kernel design). It identifies a specific, named contribution (FusedMM) and explains the exact method of integration (using user-defined functions to fuse SDDMM and SpMM), making it a clear and reusable research idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimization strategy for graph kernels that utilizes low-level vectorized instructions, a load balancing scheme, and efficient memory bandwidth management to improve computational throughput.",
+      "rationale": "This is a medium technical mechanism. While it identifies specific optimization directions (vectorization, load balancing, and bandwidth management), it lacks the specific implementation details or the unique logic that defines the 'how' of the contribution, making it somewhat underspecified.",
+      "quality": "medium",
+      "revised_idea": "An optimization strategy for graph kernels that utilizes low-level vectorized instructions, a load balancing scheme, and efficient memory bandwidth management to improve computational throughput."
+    },
+    {
+      "idea": "A code-generation mechanism designed to tune kernel performance and enable efficient execution across heterogeneous processor architectures, including Intel, AMD, and ARM.",
+      "rationale": "This is a medium technical mechanism. It identifies a functional component (a code-generation mechanism for cross-architecture tuning), but it does not explain the underlying technical approach (e.g., whether it uses template metaprogramming, a specific compiler heuristic, or a search-based optimizer) used to achieve the tuning.",
+      "quality": "medium",
+      "revised_idea": "A code-generation mechanism designed to tune kernel performance and enable efficient execution across heterogeneous processor architectures, including Intel, AMD, and ARM."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__RahmanSA21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on GPU kernel optimization, specifically addressing hardware-level concerns such as memory bandwidth utilization, load balancing, and the use of vectorized instructions across different processor architectures (Intel, AMD, and ARM).",
+    "title": "FusedMM: A Unified SDDMM-SpMM Kernel for Graph Embedding and Graph Neural Networks",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Md. Khaledur Rahman",
+        "display_name": "Md. Khaledur Rahman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Majedul Haque Sujon",
+        "display_name": "Majedul Haque Sujon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ariful Azad",
+        "display_name": "Ariful Azad",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

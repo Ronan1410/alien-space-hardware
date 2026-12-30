@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed symbolic step for SpGEMM that pre-calculates memory requirements and determines the necessary number of computation batches to ensure the output size does not exceed available system memory.",
+      "rationale": "This is a Technical Mechanism. It describes a specific algorithmic step (distributed symbolic step) with a clear objective and mechanism (pre-calculating memory and determining batch size) to solve a concrete problem (system memory overflow).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication-avoiding SpGEMM approach that integrates output batching with 3-D process grid techniques to minimize communication overhead in distributed-memory environments.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete combination of techniques (output batching and 3-D process grids) applied to a specific problem (communication overhead in distributed SpGEMM), making it a reusable architectural/algorithmic contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sort-free SpGEMM and merging algorithm designed to increase in-node computational efficiency by eliminating sorting operations from the multiplication process.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific algorithmic change (sort-free merging) to improve efficiency by removing a known bottleneck (sorting), which is a distinct and identifiable contribution to the computation phase of SpGEMM.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HussainSBA21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses fundamental physical constraints of supercomputing architectures, specifically managing memory capacity limits and reducing communication overhead through 3-D process grids and optimized in-node algorithms.",
+    "title": "Communication-Avoiding and Memory-Constrained Sparse Matrix-Matrix Multiplication at Extreme Scale",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Md Taufique Hussain",
+        "display_name": "Md Taufique Hussain",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oguz Selvitopi",
+        "display_name": "Oguz Selvitopi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aydin Buluç",
+        "display_name": "Aydin Buluç",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ariful Azad",
+        "display_name": "Ariful Azad",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

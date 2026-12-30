@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A deep learning framework for heterogeneous CPU+GPU architectures that utilizes asynchronous message passing to distribute computations, accounting for the differences in processing power and memory hierarchy between the two resource types.",
+      "rationale": "Type A. While it describes a system architecture/mechanism (asynchronous message passing), the description of how it accounts for processing power and memory hierarchy is vague and provides no specific technical implementation details, making it an underspecified system description.",
+      "quality": "medium",
+      "revised_idea": "A deep learning framework for heterogeneous CPU+GPU architectures that utilizes asynchronous message passing to distribute computations, accounting for the differences in processing power and memory hierarchy between the two resource types."
+    },
+    {
+      "idea": "A heterogeneous asynchronous stochastic gradient descent (SGD) mechanism that maximizes hardware utilization by assigning different batch sizes to different hardware types, specifically combining small batches on the CPU with large batches on the GPU.",
+      "rationale": "Type A. This idea is redundant with Idea 3. Idea 3 describes a more complete and specific version of the same mechanism (an adaptive approach rather than a static assignment).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive batch sizing mechanism for asynchronous SGD that continuously evolves batch sizes based on the relative processing speeds of the CPU and GPU to balance the ratio of model updates and maintain statistical convergence.",
+      "rationale": "Type A. This is a strong technical mechanism. It identifies a specific control variable (relative processing speeds) and a specific objective (balancing update ratios and statistical convergence) for an adaptive algorithm.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MaRWS21",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing deep learning training by explicitly leveraging the heterogeneous computational power and memory hierarchies of CPU+GPU architectures through a specialized framework and load-balancing algorithms.",
+    "title": "Adaptive Stochastic Gradient Descent for Deep Learning on Heterogeneous CPU+GPU Architectures",
+    "conference": "IPPS",
+    "venue_year": 2021,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yujing Ma",
+        "display_name": "Yujing Ma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Florin Rusu",
+        "display_name": "Florin Rusu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kesheng Wu",
+        "display_name": "Kesheng Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alex Sim",
+        "display_name": "Alex Sim",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
