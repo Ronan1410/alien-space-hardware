@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An architectural approach that decouples the processing of feedforward synaptic connections from recurrent connections to enable spatiotemporal parallelism across multiple time points in recurrent spiking neural networks.",
+      "rationale": "Technical Mechanism. This describes a specific architectural modification (decoupling feedforward and recurrent processing) to achieve a specific performance goal (spatiotemporal parallelism) in a specific domain (RSNNs). It is concrete and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A time window size optimization (TWSO) technique that optimizes temporal granularity by adjusting time window sizes and reconfiguring the systolic array based on layer-dependent connectivity.",
+      "rationale": "Technical Mechanism. The idea specifies a technique (TWSO) and the concrete hardware action taken (reconfiguring the systolic array) based on a specific driver (layer-dependent connectivity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A joint optimization strategy for stationary dataflow and time window size to balance the trade-off between weight data reuse and the movement of partial sums, addressing latency and energy dissipation bottlenecks.",
+      "rationale": "Technical Mechanism. While it identifies the variables being optimized (stationary dataflow and time window size) and the specific hardware trade-off (weight reuse vs. partial sum movement), the term 'strategy' is slightly underspecified compared to the 'mechanism' described in the previous ideas. It describes the goal and the parameters but not the specific method of optimization.",
+      "quality": "medium",
+      "revised_idea": "A joint optimization strategy that balances weight data reuse against partial sum movement by co-optimizing stationary dataflow and time window size to reduce latency and energy dissipation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__LeeZXL22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific systolic-array architecture (SaARSP) for accelerating recurrent spiking neural networks, focusing on hardware dataflow, architectural decoupling, and reconfiguration techniques.",
+    "title": "SaARSP: An Architecture for Systolic-Array Acceleration of Recurrent Spiking Neural Networks",
+    "conference": "JETC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jeong-Jun Lee",
+        "display_name": "Jeong-Jun Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wenrui Zhang",
+        "display_name": "Wenrui Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peng Li 0001",
+        "display_name": "Peng Li",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
