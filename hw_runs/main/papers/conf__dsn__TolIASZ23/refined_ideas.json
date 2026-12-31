@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for end-to-end backdoor injection in deep neural networks (DNNs) deployed on actual hardware, utilizing Rowhammer as the physical fault injection mechanism to flip specific bits in model weights stored in memory.",
+      "rationale": "This is a broad description of the research objective. It describes the overall goal (backdoor injection via Rowhammer) rather than a specific, novel technical mechanism. Furthermore, it is redundant as the actual technical contributions are detailed in the subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A network training algorithm based on constrained optimization designed to map desired weight perturbations to a sparse, device-specific set of vulnerable memory locations, enabling realistic hardware-based fault injection.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific algorithmic approach (constrained optimization) and a concrete technical problem (mapping perturbations to device-specific vulnerable memory locations), making it a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A joint optimization technique that simultaneously optimizes the target trigger pattern and the weight modifications across convolutional and fully-connected layers to maximize attack success while minimizing the total number of required bit flips.",
+      "rationale": "This is a strong technical mechanism. It defines a specific joint optimization objective and the variables involved (trigger pattern and weights across specific layer types) to balance a performance trade-off (success rate vs. bit flip count).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsn__TolIASZ23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware fault injection using Rowhammer to corrupt memory locations containing DNN weights, directly involving hardware security and memory technology vulnerabilities.",
+    "title": "Don't Knock! Rowhammer at the Backdoor of DNN Models",
+    "conference": "DSN",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Caner Tol",
+        "display_name": "Caner Tol",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Saad Islam",
+        "display_name": "Saad Islam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrew J. Adiletta",
+        "display_name": "Andrew J. Adiletta",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Berk Sunar",
+        "display_name": "Berk Sunar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ziming Zhang",
+        "display_name": "Ziming Zhang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

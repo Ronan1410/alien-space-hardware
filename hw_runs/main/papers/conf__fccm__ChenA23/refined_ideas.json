@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A compute-in-BRAM architecture that utilizes a small, dedicated dummy BRAM array to perform multiply-accumulate (MAC) operations, offloading computation from the main memory array.",
+      "rationale": "This is a redundant restatement of Idea 3. While it describes the core architecture, Idea 3 provides a much more specific and detailed explanation of the technical mechanism (decoupling/simultaneous access).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid bit-serial and bit-parallel dataflow mechanism designed to execute low-precision (2- to 8-bit) 2's complement multiply-accumulate operations within a BRAM-based compute-in-memory structure.",
+      "rationale": "This is a strong technical mechanism. It specifies the type of dataflow (hybrid bit-serial/bit-parallel), the specific operation (2's complement MAC), the precision (2- to 8-bit), and the target structure (BRAM-based CIM).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural mechanism that decouples memory access from computation by allowing simultaneous read/write operations on the primary BRAM array while the dummy array performs MAC operations, enabling tiling-based inference.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the functional contribution (decoupling memory access from computation) and the implementation method (simultaneous operations on primary and dummy arrays).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Architectural implementation variants for BRAM-based computation that employ either multiple synchronous dummy arrays or a single double-pumped dummy array to manage computational throughput.",
+      "rationale": "This is a medium contribution. While it identifies specific, reusable technical methods (multiple synchronous arrays vs. single double-pumped array), the phrasing as 'implementation variants' makes it feel more like a description of design choices than a single unified mechanism.",
+      "quality": "medium",
+      "revised_idea": "BRAM-based computation architectures employing either multiple synchronous dummy arrays or a single double-pumped dummy array to manage computational throughput."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__ChenA23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new FPGA architecture (BRAMAC) that modifies Block RAM (BRAM) to perform compute-in-memory operations, involving architectural design and dataflow optimization.",
+    "title": "BRAMAC: Compute-in-BRAM Architectures for Multiply-Accumulate on FPGAs",
+    "conference": "FCCM",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuzong Chen 0001",
+        "display_name": "Yuzong Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohamed S. Abdelfattah",
+        "display_name": "Mohamed S. Abdelfattah",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

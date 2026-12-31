@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A Chisel-based hardware generation framework designed to automate the deployment of highly quantized neural networks (using bitwidths less than 8 bits) and pruned connections onto FPGAs.",
+      "rationale": "This is a Technical Mechanism (Design Method). It describes a concrete tool and the specific constraints it handles (sub-8-bit quantization and pruning). It is rated medium because while the goal and tool are clear, the specific logic or methodology the framework uses to achieve this automation is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A Chisel-based hardware generation framework that automates the mapping of pruned connections and highly quantized weights (under 8 bits) to FPGA hardware resources."
+    },
+    {
+      "idea": "A hardware architectural approach for neural network inference that constructs the network as a single combinational circuit interleaved with pipeline registers between layers to enable full parallelization and low-latency throughput.",
+      "rationale": "This is a Technical Mechanism (Architecture). It defines a specific structural approach (fully unrolled combinational logic with inter-layer registers) and the resulting benefit. It is specific enough to be understood and implemented without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for implementing heterogeneous quantization in hardware accelerators, allowing for distinct bitwidths and precision levels to be assigned to each individual layer of a neural network.",
+      "rationale": "This is rated weak because it describes a research objective or a general feature (mixed-precision/heterogeneous quantization) rather than a specific technical mechanism. It does not explain how the hardware actually supports these distinct bitwidths (e.g., via reconfigurable datapaths or flexible multipliers).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__VrecaB23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a hardware generation framework (chisel4ml) specifically for designing FPGA-based accelerators, focusing on circuit structures like combinational logic, pipeline registers, and quantization bitwidths.",
+    "title": "Towards Deploying Highly Quantized Neural Networks on FPGA Using Chisel",
+    "conference": "DSD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jure Vreca",
+        "display_name": "Jure Vreca",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anton Biasizzo",
+        "display_name": "Anton Biasizzo",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for scaling hardware resource allocation across different segments of a neural network based on the statistical probability of early exits at those stages.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific logic for resource allocation based on a concrete metric (statistical probability of early exits). It is rated medium because while the approach is identifiable, the specific implementation of the 'scaling' (e.g., linear, discrete, or adaptive) is not fully specified.",
+      "quality": "medium",
+      "revised_idea": "A hardware resource allocation method that scales the distribution of resources across neural network segments based on the statistical probability of early exits at those stages to optimize hardware utilization."
+    },
+    {
+      "idea": "An extension of the fpgaConvNet data-flow model to support early-exit architectures, enabling the generation of streaming hardware that can handle input-dependent, conditional computation.",
+      "rationale": "This is a Technical Mechanism (A). It is a strong contribution because it specifies a concrete architectural extension to an existing data-flow model to enable a new capability (input-dependent conditional computation in streaming hardware). It is specific and distinguishable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design space exploration (DSE) methodology for optimizing streaming hardware architectures in early-exit networks to balance the trade-offs between throughput, hardware area, and classification accuracy.",
+      "rationale": "This is primarily an Experimental Procedure (D). Describing a DSE to balance standard trade-offs (area, throughput, accuracy) is a generic research objective rather than a novel technical mechanism. It lacks a specific, reusable algorithm or analytical framework that distinguishes it from a standard parameter sweep.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__BiggsBC23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes an automated FPGA toolflow for designing hardware accelerators (streaming architectures) for deep neural networks, specifically focusing on resource allocation, data-flow models, and design space exploration for hardware implementation.",
+    "title": "ATHEENA: A Toolflow for Hardware Early-Exit Network Automation",
+    "conference": "FCCM",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Benjamin Biggs",
+        "display_name": "Benjamin Biggs",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christos-Savvas Bouganis",
+        "display_name": "Christos-Savvas Bouganis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

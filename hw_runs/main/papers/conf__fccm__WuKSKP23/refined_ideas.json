@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A template-driven design methodology (implemented via Intel oneAPI) to generate customized FPGA hardware kernels for a large number (256) of different ERI quartet classes based on orbital configurations, allowing the accelerator to support varied computational patterns beyond basic cases.",
+      "rationale": "This is a Technical Mechanism. It describes a specific methodology for automating the generation of hardware kernels based on problem-domain configurations. It is rated medium because while the objective and the tool (oneAPI) are clear, the actual logic of how the templates map to hardware kernels is slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A template-driven design methodology that utilizes a set of hardware templates to automatically generate specialized FPGA kernels tailored to the specific orbital configurations of different Electron Repulsion Integral (ERI) quartet classes, enabling the support of diverse computational patterns."
+    },
+    {
+      "idea": "A specialized on-chip memory buffering strategy using customized layouts to store pre-calculated intermediates, specifically designed to resolve data dependencies inherent in multi-dimensional recurrence relations and maximize data reuse.",
+      "rationale": "This is a Technical Mechanism. It identifies a concrete hardware structure (customized memory layouts) and a specific technical problem it solves (data dependencies in multi-dimensional recurrence relations). It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of a lossy compression algorithm using arbitrary bitwidth integers directly into the computation kernels, enabling the immediate compression of computed values to reduce data volume before off-chip transfer.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware-algorithm integration (inline lossy compression with arbitrary bitwidths) and the resulting system-level benefit (reduced off-chip bandwidth).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__WuKSKP23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and implementation of a hardware accelerator on FPGAs, specifically detailing customized memory layouts, kernel generation techniques, and integrated hardware compression.",
+    "title": "Computing and Compressing Electron Repulsion Integrals on FPGAs",
+    "conference": "FCCM",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xin Wu 0017",
+        "display_name": "Xin Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tobias Kenter",
+        "display_name": "Tobias Kenter",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Robert Schade",
+        "display_name": "Robert Schade",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Thomas D. Kühne",
+        "display_name": "Thomas D. Kühne",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Christian Plessl",
+        "display_name": "Christian Plessl",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
