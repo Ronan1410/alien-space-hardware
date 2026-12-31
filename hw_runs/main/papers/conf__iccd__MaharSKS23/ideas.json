@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on userspace crash consistency mechanisms and memory management tailored for persistent memory and CXL (Compute Express Link) memory semantic hardware, connecting systems software to advanced memory architectures.",
+  "ideas": [
+    "A userspace implementation of failure-atomic msync() (FAMS) that uses compiler-based annotations to transparently track data updates in userspace and synchronize them with a backing byte-addressable storage copy only upon an msync() call.",
+    "A caching mechanism that maintains a copy of application data in DRAM to improve access latency while utilizing automatic tracking to provide crash-consistency guarantees over persistent memory and CXL memory semantic storage."
+  ]
+}

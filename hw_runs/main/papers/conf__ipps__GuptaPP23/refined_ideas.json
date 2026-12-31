@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-software co-design framework for CNN inference that evaluates the interaction between BLIS-like algorithmic optimizations (loop unrolling, packing, prefetching) and specific vector microarchitectural parameters including vector lanes, vector lengths, and cache hierarchies.",
+      "rationale": "Contribution Type: EXPERIMENTAL PROCEDURE / EXPERIMENTAL FINDING. The idea describes a framework used to evaluate interactions and parameter sweeps (BLIS optimizations vs. microarchitectural parameters). While it mentions specific concepts, it outlines an evaluation methodology and configuration space exploration rather than presenting a concrete, standalone technical mechanism or architectural block. It is primarily an experimental setup and methodology, making it weak under strict criteria.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An inter-tile parallelization technique for Winograd convolution that distributes 8x8 tiles across input/output channels to enable efficient vectorization on vector length agnostic (VLA) architectures, maximizing memory reuse and cache efficiency.",
+      "rationale": "Contribution Type: TECHNICAL MECHANISM. This idea proposes a specific parallelization and mapping technique (distributing 8x8 Winograd tiles across input/output channels) targeting VLA architectures to optimize vectorization and memory reuse. It identifies a clear, concrete technical method that can stand alone as a reusable algorithmic/microarchitectural mapping contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GuptaPP23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the co-design and architectural exploration of vector processing units for CPU-based CNN inference, involving simulation and evaluation of microarchitectural parameters such as vector length, cache sizing, and pipeline integration.",
+    "title": "Accelerating CNN inference on long vector architectures via co-design",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sonia Rani Gupta",
+        "display_name": "Sonia Rani Gupta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nikela Papadopoulou",
+        "display_name": "Nikela Papadopoulou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Miquel Pericàs",
+        "display_name": "Miquel Pericàs",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

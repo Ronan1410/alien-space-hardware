@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper addresses FPGA hardware architecture (configurable logic block input interconnect blocks) and physical design/CAD algorithms for FPGA routing.",
+  "ideas": [
+    "A decoupled multi-stage FPGA routing methodology that first legally routes signals through the general interconnect only up to the inputs of each configurable logic block's (CLB) sparse input interconnect block (IIB), rather than to the final target pins. Once general interconnect routing reaches the IIB inputs, the remaining last-mile intra-CLB routing through the IIB is solved independently for each FPGA tile and merged with the general interconnect routes to form the complete routing solution, reducing the runtime bottleneck of last-mile routing.",
+    "An FPGA architecture and CAD co-design enhancement that modifies the sparse input interconnect block (IIB) of configurable logic blocks at minimal hardware cost to increase intra-CLB routing success rates. By mitigating architectural properties of modern IIBs that cause intra-CLB routing failures, this enhancement avoids the need to revisit and re-route signals in the general interconnect during decoupled multi-stage routing."
+  ]
+}

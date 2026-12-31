@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "Decomposition of 3D embedding grids into separate color and density branches, utilizing distinct grid sizes and update frequencies to reduce computational redundancy during NeRF training.",
+      "rationale": "Type A (Technical Mechanism). It defines a specific architectural/algorithmic strategy for NeRF training by decoupling color and density grids with distinct scales and update rates. It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level memory read optimization that maps multiple nearby point-sampling requests from the embedding grid into single memory access operations during feed-forward inference.",
+      "rationale": "Type A (Technical Mechanism). It describes a concrete hardware-level memory access optimization (coalescing/mapping multiple sampling requests into single accesses) for inference. The mechanism is clear and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Back-propagation update merging mechanism that aggregates embedding grid gradient updates within a sliding time window to reduce total memory write traffic.",
+      "rationale": "Type A (Technical Mechanism). It presents a specific algorithm/hardware mechanism (sliding time window gradient aggregation) to reduce write traffic during back-propagation. It is clear and non-redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fused computation core architecture designed to support dynamic, heterogeneous grid size requirements for the independent color and density branches of the NeRF model.",
+      "rationale": "Type A (Technical Mechanism). It proposes a specialized hardware core architecture tailored to dynamic and heterogeneous grid sizes. While slightly high-level, it outlines a concrete architectural requirement and mechanism tied to the previous decomposition idea without being redundant in its implementation focus (compute core vs. grid decomposition).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiLZYZWYSL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware co-design framework including a custom hardware accelerator architecture specifically designed to optimize memory access patterns and computational resource allocation for NeRF training.",
+    "title": "Instant-3D: Instant Neural Radiance Field Training Towards On-Device AR/VR 3D Reconstruction",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sixu Li",
+        "display_name": "Sixu Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chaojian Li",
+        "display_name": "Chaojian Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wenbo Zhu",
+        "display_name": "Wenbo Zhu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Boyang Tony Yu",
+        "display_name": "Boyang Tony Yu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yang Zhao 0013",
+        "display_name": "Yang Zhao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Cheng Wan 0005",
+        "display_name": "Cheng Wan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haoran You",
+        "display_name": "Haoran You",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Huihong Shi",
+        "display_name": "Huihong Shi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yingyan (Celine) Lin",
+        "display_name": "Yingyan (Celine) Lin",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A persistent kernel execution model for iterative memory-bound GPU applications that moves the time loop inside the persistent kernel and uses device-wide barriers for synchronization instead of relying on host-side loop invocations.",
+      "rationale": "This describes a clear, reusable technical mechanism (Category A). It identifies the specific shift in execution strategy (in-kernel looping) and the required synchronization change (device-wide barriers) to achieve the stated goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory traffic reduction technique for iterative GPU solvers that caches subsets of output data for each time step within unused hardware registers and shared memory.",
+      "rationale": "This describes a technical mechanism (Category A) for data locality optimization. While the specific caching policy (what to cache, eviction strategy) is not detailed, it provides a sufficient architectural direction to be considered a viable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ZhangWCMWEM23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a locality-optimized execution model for GPUs (PERKS) that modifies how iterative memory-bound kernels handle time loops and synchronization on hardware, utilizing on-chip resources like registers and shared memory to reduce device memory traffic.",
+    "title": "PERKS: a Locality-Optimized Execution Model for Iterative Memory-bound GPU Applications",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lingqi Zhang 0001",
+        "display_name": "Lingqi Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohamed Wahib",
+        "display_name": "Mohamed Wahib",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Peng Chen 0035",
+        "display_name": "Peng Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jintao Meng 0001",
+        "display_name": "Jintao Meng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiao Wang 0004",
+        "display_name": "Xiao Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Toshio Endo",
+        "display_name": "Toshio Endo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Satoshi Matsuoka",
+        "display_name": "Satoshi Matsuoka",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

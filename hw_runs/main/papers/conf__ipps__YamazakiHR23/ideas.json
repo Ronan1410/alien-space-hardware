@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research describes optimization strategies for scientific computing solvers on GPU architectures, specifically investigating the use of NVIDIA Multi-Process Service (MPS) for multi-process decomposition and evaluating the performance impacts of numerical precision and specific local solver types on GPU hardware.",
+  "ideas": [
+    "A domain decomposition implementation strategy that utilizes NVIDIA Multi-Process Service (MPS) to run multiple MPI processes on a single GPU, aimed at reducing the computational and storage costs of Schwarz-type preconditioners.",
+    "The use of iterative variants of incomplete LU factorization and sparse-triangular solves as approximate local subdomain solvers within a two-level Schwarz preconditioner to optimize GPU-based sparse linear system solvers.",
+    "The application of low-precision arithmetic specifically to the preconditioner computation stage in Krylov subspace iterative methods to improve overall solver performance on GPU architectures."
+  ]
+}

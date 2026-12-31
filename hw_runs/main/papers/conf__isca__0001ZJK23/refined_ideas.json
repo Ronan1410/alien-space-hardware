@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Implicit Memory Tagging (IMT): A memory safety mechanism that eliminates metadata storage and memory access overhead by embedding memory tags within existing system error-correcting code (ECC) bits, enabling the ECC logic to simultaneously verify data integrity and tag equivalence.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a specific, concrete hardware architecture and design mechanism (embedding memory tags into existing ECC bits for simultaneous validation) that is understandable, distinct, and directly applicable to memory safety and ECC logic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Alias-Free Tagged ECC (AFT-ECC): A specialized class of error-correcting codes engineered to enable the simultaneous detection of memory tag mismatches and data errors, ensuring that tag validation remains robust even when the ECC mechanism performs its standard data error correction duties.",
+      "rationale": "Classified as A (Technical Mechanism). While closely related to the first idea (IMT), AFT-ECC specifies the underlying algorithmic/coding class (error-correcting codes engineered for simultaneous tag mismatch and data error detection) that enables the mechanism. However, it heavily overlaps with the core concept established in the first idea regarding tag-embedded ECC. Following the redundancy guidelines to not treat different descriptions of the same underlying mechanism as independent unless they provide genuinely distinct technical methods, this is marked weak due to redundancy with the primary IMT mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__0001ZJK23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel memory architecture design (Implicit Memory Tagging) and a specific error-correcting code innovation (Alias-Free Tagged ECC) to enable memory safety at the hardware level.",
+    "title": "Implicit Memory Tagging: No-Overhead Memory Safety Using Alias-Free Tagged ECC",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael B. Sullivan 0001",
+        "display_name": "Michael B. Sullivan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:M. Tarek Ibn Ziad",
+        "display_name": "M. Tarek Ibn Ziad",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Stephen W. Keckler",
+        "display_name": "Stephen W. Keckler",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents an algorithm-hardware co-design framework including a custom hardware accelerator architecture specifically designed to optimize memory access patterns and computational resource allocation for NeRF training.",
+  "ideas": [
+    "Decomposition of 3D embedding grids into separate color and density branches, utilizing distinct grid sizes and update frequencies to reduce computational redundancy during NeRF training.",
+    "Hardware-level memory read optimization that maps multiple nearby point-sampling requests from the embedding grid into single memory access operations during feed-forward inference.",
+    "Back-propagation update merging mechanism that aggregates embedding grid gradient updates within a sliding time window to reduce total memory write traffic.",
+    "Fused computation core architecture designed to support dynamic, heterogeneous grid size requirements for the independent color and density branches of the NeRF model."
+  ]
+}

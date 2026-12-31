@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A decoupled SSD system architecture that separates the front-end resources (such as cores, system-bus, and DRAM) from the back-end flash memory to eliminate resource-sharing interference between incoming I/O requests and internal garbage collection.",
+      "rationale": "This is a technical mechanism (Type A). It defines a clear architectural boundary and a specific design intent (resource separation) to solve a well-known problem (GC interference). It is specific enough to be understood as a distinct architectural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flash-controller network-on-chip (fNoC) that interconnects multiple flash controllers to decouple the I/O path from the garbage collection path.",
+      "rationale": "This is a technical mechanism (Type A). It provides a concrete structural implementation (NoC) to realize the decoupling mentioned in the first idea. While related to the first, it constitutes a specific architectural component used for the isolation mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A global copyback mechanism extending standard copyback commands across the flash-controller network-on-chip (fNoC) to enable efficient garbage collection operations.",
+      "rationale": "This is a technical mechanism (Type A). It specifies a command-level protocol enhancement enabled by the fNoC infrastructure. It is a discrete, reusable functional extension to standard flash operations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based offloading mechanism utilizing a superblock recycle table within the flash controller to dynamically re-organize and recycle superblocks without modifying the flash translation layer (FTL).",
+      "rationale": "This is a technical mechanism (Type A). It defines a specific hardware structure (recycle table) and a constraint (FTL-transparency) for achieving an optimization. It is highly specific and clearly constitutes a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__KimJK23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel Solid State Drive (SSD) hardware architecture (Decoupled SSD) that restructures the internal flash controller organization, introduces a flash-controller network-on-chip (fNoC), and implements hardware-based offloading mechanisms for memory management.",
+    "title": "Decoupled SSD: Rethinking SSD Architecture through Network-based Flash Controllers",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiho Kim",
+        "display_name": "Jiho Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Myoungsoo Jung",
+        "display_name": "Myoungsoo Jung",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:John Kim 0001",
+        "display_name": "John Kim",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified FPGA-based accelerator architecture that decouples GNN computation kernels from basic primitives to support diverse GNN model execution patterns.",
+      "rationale": "This represents a Technical Mechanism (Category A). It describes a clear architectural design strategy—decoupling kernels from primitives—which is a reusable, identifiable design principle for GNN acceleration. It is specific enough to distinguish from general acceleration goals.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tightly coupled soft-processor-based runtime system that performs on-the-fly dynamic kernel-to-primitive mapping based on real-time data sparsity analysis.",
+      "rationale": "This represents a Technical Mechanism (Category A). It defines a specific management layer (a soft-processor runtime) and its operational logic (dynamic mapping based on sparsity). It is distinct from the architectural decoupling described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integrated hardware mechanisms for on-the-fly profiling of data sparsity and automated data format transformation to optimize input data for specific computation primitives.",
+      "rationale": "This is a Technical Mechanism (Category A); however, it overlaps significantly with the dynamic mapping and runtime analysis functionality described in the second idea. While the focus on transformation is distinct, it is presented as a component of the overall runtime system described previously. It is redundant as a standalone contribution relative to the runtime system.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ZhangP23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a comprehensive hardware-software codesign involving a unified FPGA accelerator, a customized soft processor, and specific hardware mechanisms for data sparsity profiling and format transformation.",
+    "title": "Dynasparse: Accelerating GNN Inference through Dynamic Sparsity Exploitation",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bingyi Zhang",
+        "display_name": "Bingyi Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Viktor Prasanna 0001",
+        "display_name": "Viktor Prasanna",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

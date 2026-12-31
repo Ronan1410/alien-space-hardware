@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A quantum circuit compilation heuristic that accounts for the impact of single-qubit gates on overall circuit depth when determining SWAP gate insertion, preventing the doubling of depth caused by neglecting these gates during the qubit mapping process.",
+      "rationale": "This describes a concrete technical mechanism (a heuristic for SWAP insertion). It is specific enough to be understood as a distinct algorithmic modification for quantum compilation. It is rated as strong because it identifies a specific technical deficiency and proposes a targeted procedural correction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A modular compilation strategy designed to augment existing qubit mapping algorithms (such as the SABRE algorithm) by integrating a cost-aware objective function that balances both SWAP-induced routing overhead and single-qubit gate scheduling to minimize total circuit depth.",
+      "rationale": "This idea is redundant with the first idea. Both describe the same underlying technical mechanism—modifying the qubit mapping/routing process to account for single-qubit gate scheduling alongside SWAP costs. As the first idea is more direct in identifying the 'why' (preventing depth doubling), this is marked as weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LiNCF23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on quantum circuit compilation (qubit mapping), which is a critical software-level optimization step required to execute algorithms on physical quantum hardware given its specific connectivity and gate constraints.",
+    "title": "Single-Qubit Gates Matter for Optimising Quantum Circuit Depth in Qubit Mapping",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sanjiang Li",
+        "display_name": "Sanjiang Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ky Dan Nguyen",
+        "display_name": "Ky Dan Nguyen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zachary Clare",
+        "display_name": "Zachary Clare",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuan Feng 0001",
+        "display_name": "Yuan Feng",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

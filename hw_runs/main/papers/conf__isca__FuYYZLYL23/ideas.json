@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents an algorithm-hardware co-design framework including a customized accelerator micro-architecture, specialized dataflow, and memory storage strategies specifically designed for NeRF workloads.",
+  "ideas": [
+    "Coarse-then-focus sampling strategy: An algorithmic method that selectively samples 3D scene regions based on their contribution to pixel rendering, enabling sparse, compute-efficient density estimation.",
+    "Ray-Mixer module: A replacement for ray transformers that reduces workload heterogeneity in generalizable NeRFs by simplifying the density estimation process.",
+    "Epipolar-geometry-based data reuse: A hardware acceleration technique that maps NeRF rays to hardware resources by exploiting the epipolar geometric relationship between rays to maximize data reuse across the processing units.",
+    "Customized point-to-hardware mapping dataflow: A hardware-specific execution pattern designed to improve data locality and optimize the movement of scene features during the ray marching process.",
+    "Optimized scene feature storage strategy: A memory organization method that arranges scene features to minimize memory bank conflicts when accessing data across different camera rays, thereby reducing latency in memory-bounded NeRF operations."
+  ]
+}

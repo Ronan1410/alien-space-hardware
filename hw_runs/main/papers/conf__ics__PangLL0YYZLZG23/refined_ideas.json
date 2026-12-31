@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A preference-aware co-location scheduling scheme for heterogeneous NUMA architectures that manages the coexistence of latency-critical and best-effort applications by accounting for variations in core capabilities, memory latencies, and interconnect delays.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific scheduling approach targeting a defined problem space (heterogeneous NUMA) using identified criteria (core capability, latency, and interconnect variations). It is a coherent, actionable, and non-redundant architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance monitoring mechanism designed to identify 'dangerous' latency-critical applications that are at risk of violating Quality of Service (QoS) requirements, triggering necessary core allocation upgrades.",
+      "rationale": "This is a technical mechanism (Category A). It describes a monitoring-to-actuation loop. While slightly underspecified regarding the specific detection metric, it represents a distinct and reusable system-level component that is clearly differentiated from the core scheduler logic.",
+      "quality": "medium",
+      "revised_idea": "A monitoring mechanism for latency-critical applications that detects potential QoS violations and triggers core allocation upgrades based on application-specific performance thresholds."
+    },
+    {
+      "idea": "Low-overhead scheduling strategies that identify application-specific bottlenecks to dynamically adjust core allocations within heterogeneous NUMA environments.",
+      "rationale": "This is redundant (Category A). It overlaps significantly with the first idea (preference-aware scheduling) and the second idea (dynamic core allocation). It lacks sufficient technical specificity to differentiate itself as a unique mechanism and serves more as a restatement of the overall system goals.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__PangLL0YYZLZG23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a scheduling and resource management scheme that is explicitly designed to mitigate the performance impacts of heterogeneous NUMA architectures, including varying core computational abilities, memory access latencies, and network communication delays.",
+    "title": "PAC: Preference-Aware Co-location Scheduling on Heterogeneous NUMA Architectures To Improve Resource Utilization",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pu Pang",
+        "display_name": "Pu Pang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yaoxuan Li",
+        "display_name": "Yaoxuan Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bo Liu 0122",
+        "display_name": "Bo Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhou Yu 0003",
+        "display_name": "Zhou Yu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhibin Yu 0001",
+        "display_name": "Zhibin Yu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Deze Zeng",
+        "display_name": "Deze Zeng",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Jieru Zhao",
+        "display_name": "Jieru Zhao",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

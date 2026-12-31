@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "E2Softmax approximation mechanism: A hardware-oriented approach to Softmax computation that replaces standard exponent and division operations with log2 quantization of the exponent function and log-based division to reduce computational and memory overhead.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific, identifiable hardware optimization technique (log2 quantization of exponents and log-based division) to replace standard Softmax operations. It is sufficiently detailed to stand alone as a reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "AILayerNorm statistic calculation: A low-precision statistical computation technique for Layer Normalization that enables reduced bit-width storage and calculation requirements for Transformer inference.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it identifies a low-precision statistical calculation technique for LayerNorm, it lacks specific detail regarding *how* this low-precision calculation is achieved beyond stating its purpose (reduced bit-width storage and calculation). It is underspecified compared to a strong mechanism.",
+      "quality": "medium",
+      "revised_idea": "AILayerNorm statistic calculation: A low-precision statistical computation technique for Layer Normalization designed to reduce bit-width storage and calculation requirements for Transformer inference."
+    },
+    {
+      "idea": "Unified hardware-software co-design for Transformer normalization: An integrated architectural approach that optimizes both Softmax and LayerNorm operations to simultaneously achieve low-precision calculation and low bit-width storage without the need for retraining-based error compensation.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / Redundancy. This idea acts as a high-level umbrella statement encompassing the specific mechanisms described in the first two ideas (E2Softmax and AILayerNorm). It functions more as a system-level objective and architectural framing rather than a distinct, standalone technical mechanism, and substantially overlaps with the components already captured.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__WangZSSL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software co-design architecture (SOLE) specifically targeting the optimization of Transformer-related operations (Softmax and LayerNorm) through custom hardware-level arithmetic approximations and storage schemes.",
+    "title": "SOLE: Hardware-Software Co-design of Softmax and LayerNorm for Efficient Transformer Inference",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenxun Wang",
+        "display_name": "Wenxun Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuchang Zhou 0001",
+        "display_name": "Shuchang Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wenyu Sun",
+        "display_name": "Wenyu Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peiqin Sun",
+        "display_name": "Peiqin Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yongpan Liu",
+        "display_name": "Yongpan Liu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

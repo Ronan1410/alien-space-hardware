@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Integration of C++ parallel execution constructs (`std::thread`) into a quantum-classical programming model (QCOR) to enable the parallel execution of quantum kernels across multiple hardware threads.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific way to extend a programming model to support parallelism. However, it is rated medium because the 'integration' is underspecified; it describes the 'what' (using std::thread) but not the 'how' (the underlying scheduling or synchronization mechanism that allows quantum kernels to be mapped to hardware threads).",
+      "quality": "medium",
+      "revised_idea": "A quantum-classical programming model (QCOR) that integrates C++ parallel execution constructs (`std::thread`) to map and execute quantum kernels concurrently across multiple hardware threads."
+    },
+    {
+      "idea": "Implementation of asynchronous execution (`std::async`) within a quantum-classical runtime to enhance resource utilization by concurrently processing distinct quantum algorithms (such as Bell state preparation and Shor's algorithm).",
+      "rationale": "This is a Technical Mechanism, but it is redundant with the first idea. Both describe the application of standard C++ concurrency primitives to a quantum runtime to achieve parallelism. The use of `std::async` instead of `std::thread` is an implementation detail, not a distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Application-level runtime modifications—specifically introducing thread-safety to user-facing API routines and removing internal data races—to support concurrent multi-threaded execution on multi-core host architectures.",
+      "rationale": "This is a Technical Mechanism, but it is weak because it describes standard software engineering practices (adding thread-safety and fixing race conditions) required to make any program multi-threaded. It does not represent a novel research contribution in computer architecture or systems.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HayashiAYMDSC23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses software programming models, runtime thread-safety, and parallelism for heterogeneous quantum-classical computing platforms, bridging software constructs (C++ multi-threading) with parallel execution on underlying computing hardware.",
+    "title": "Enabling Multi-threading in Heterogeneous Quantum-Classical Programming Models",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Akihiro Hayashi",
+        "display_name": "Akihiro Hayashi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Austin J. Adams",
+        "display_name": "Austin J. Adams",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jeffrey Young 0001",
+        "display_name": "Jeffrey Young",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alex McCaskey",
+        "display_name": "Alex McCaskey",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Eugene F. Dumitrescu",
+        "display_name": "Eugene F. Dumitrescu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Vivek Sarkar",
+        "display_name": "Vivek Sarkar",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Thomas M. Conte",
+        "display_name": "Thomas M. Conte",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

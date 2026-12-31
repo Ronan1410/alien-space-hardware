@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a locality-optimized execution model for GPUs (PERKS) that modifies how iterative memory-bound kernels handle time loops and synchronization on hardware, utilizing on-chip resources like registers and shared memory to reduce device memory traffic.",
+  "ideas": [
+    "A persistent kernel execution model for iterative memory-bound GPU applications that moves the time loop inside the persistent kernel and uses device-wide barriers for synchronization instead of relying on host-side loop invocations.",
+    "A memory traffic reduction technique for iterative GPU solvers that caches subsets of output data for each time step within unused hardware registers and shared memory."
+  ]
+}

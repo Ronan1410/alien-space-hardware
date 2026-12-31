@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on an MPI-based communication runtime for FPGAs, specifically addressing how to orchestrate inter-FPGA data movement via host-based PCIe interconnects to minimize hardware-level staging overhead.",
+  "ideas": [
+    "FPGA-aware MPI runtime architecture: A communication framework that facilitates inter-FPGA message passing by utilizing the host-side PCIe interconnect and existing inter-host network infrastructure, bypassing the need for dedicated inter-FPGA network hardware or soft logic implementation.",
+    "Host-orchestrated data movement mechanism: A strategy for reducing explicit device-to-host data staging in FPGA applications by centralizing communication management at the host, thereby optimizing the data path between compute kernels across different FPGAs."
+  ]
+}

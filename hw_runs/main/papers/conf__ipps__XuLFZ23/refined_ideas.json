@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A Byzantine fault-tolerant consensus algorithm that enforces 'voting validity,' ensuring that non-faulty nodes reach consensus on the exact plurality of input values provided by non-faulty nodes.",
+      "rationale": "This is a technical mechanism (Type A). It defines a specific functional objective for a consensus algorithm, though it lacks details on the logic of the mechanism itself, keeping it as medium.",
+      "quality": "medium",
+      "revised_idea": "A Byzantine fault-tolerant consensus algorithm that incorporates a 'voting validity' constraint, designed to force consensus outcomes toward the exact plurality of input values provided by non-faulty nodes."
+    },
+    {
+      "idea": "A 'safety-critical tolerance' protocol that prioritizes the maintenance of voting validity over the termination property of the consensus process to ensure output exactness under varying vote distributions.",
+      "rationale": "This describes a high-level design priority/objective rather than a concrete mechanism. It explains the trade-off (validity vs. termination) but does not detail how the protocol achieves this, making it weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An incremental threshold algorithm designed to accelerate the operational speed of distributed consensus protocols by optimizing the threshold-based decision-making process.",
+      "rationale": "This describes a specific technical optimization approach (Type A). While it is conceptually clear, it lacks specific algorithmic details regarding how the threshold is optimized, placing it in medium.",
+      "quality": "medium",
+      "revised_idea": "An incremental threshold algorithm that optimizes the threshold-based decision-making process to reduce latency in distributed consensus protocols."
+    },
+    {
+      "idea": "A consensus optimization method utilizing a local broadcast model to improve the system's fault-tolerance capabilities in distributed environments.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a clear architectural approach (local broadcast model) for a specific goal (improving fault tolerance), satisfying the requirements for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__XuLFZ23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses fault-tolerant distributed consensus mechanisms. These algorithms are fundamental to the reliability and coordination of distributed hardware systems, such as multicore interconnects, distributed memory architectures, and fault-tolerant computing clusters where hardware-level consensus protocols are required to maintain state consistency in the presence of component failures.",
+    "title": "Exact Fault-Tolerant Consensus with Voting Validity",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhangchen Xu",
+        "display_name": "Zhangchen Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuetai Li",
+        "display_name": "Yuetai Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chenglin Feng",
+        "display_name": "Chenglin Feng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lei Zhang 0035",
+        "display_name": "Lei Zhang",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

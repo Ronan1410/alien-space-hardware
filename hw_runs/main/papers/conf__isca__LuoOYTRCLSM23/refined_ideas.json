@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of 'RowPress', a read-disturb phenomenon where maintaining a DRAM row in an open state for an extended duration causes bitflips in physically adjacent rows, distinct from the traditional RowHammer mechanism.",
+      "rationale": "Contribution Type: C (Experimental Finding). This idea describes a newly discovered reliability phenomenon and empirical observation rather than an architectural mechanism, analytical model, or mitigation technique. While scientifically valuable, as a standalone hardware contribution it represents a measured finding/observation rather than a reusable design mechanism. Therefore, it is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Characterization of DRAM vulnerability showing that RowPress effectiveness increases with decreasing technology node sizes and affects a distinct set of memory cells compared to those susceptible to retention failures.",
+      "rationale": "Contribution Type: C (Experimental Finding). This describes empirical observations and characterization results regarding technology scaling trends and failure mechanisms. It lacks an identifiable technical mechanism or reusable analytical model, making it an experimental finding rather than a strong architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Development of a mitigation methodology that adapts existing RowHammer protection mechanisms to address RowPress by modifying memory controller behavior to manage row activation duration, aiming for low performance overhead.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This proposes a specific technical method (modifying memory controller behavior to manage row activation duration and adapting existing protection mechanisms) to solve a hardware reliability problem. It is a concrete design approach, though broad, yet sufficiently identifiable as a technical mechanism. Rated medium because the exact algorithmic or architectural specifics of the controller modification are underspecified in the text.",
+      "quality": "medium",
+      "revised_idea": "Development of a mitigation methodology that adapts existing RowHammer protection mechanisms to address RowPress by modifying memory controller behavior to track and manage row activation duration."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LuoOYTRCLSM23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper investigates physical reliability and memory isolation vulnerabilities in modern DRAM hardware (DDR4), focusing on row-level access patterns and their impact on data integrity at the circuit level.",
+    "title": "RowPress: Amplifying Read Disturbance in Modern DRAM Chips",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yahya Can Tugrul",
+        "display_name": "Yahya Can Tugrul",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Steve Rhyner",
+        "display_name": "Steve Rhyner",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Meryem Banu Cavlak",
+        "display_name": "Meryem Banu Cavlak",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Joël Lindegger",
+        "display_name": "Joël Lindegger",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "A transfer learning software-hardware co-design framework that exploits dual delta sparsity in both weights and activations to boost data sharing and reduce computation costs across multiple natural language processing tasks.",
+      "rationale": "Classification: A (Technical Mechanism). Rating: WEAK. This is a high-level system-level objective and framework description rather than a specific, identifiable technical mechanism. It lacks the architectural or algorithmic detail needed to be a standalone reusable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A training technique using L1 regularization on delta activations to explicitly learn inter-task data redundancies for parameter-shared models.",
+      "rationale": "Classification: A (Technical Mechanism). Rating: STRONG. This describes a specific, concrete algorithmic technique (L1 regularization applied to delta activations) for a well-defined purpose (learning inter-task data redundancies in parameter-shared models), making it a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-aware sub-task inference algorithm designed to exploit dual delta sparsity for multi-task model execution.",
+      "rationale": "Classification: A (Technical Mechanism). Rating: MEDIUM. The idea introduces a specific type of algorithm (hardware-aware sub-task inference), but it is underspecified regarding *how* dual delta sparsity is exploited during the execution, making it incomplete as a standalone mechanism without further details.",
+      "quality": "medium",
+      "revised_idea": "A hardware-aware sub-task inference algorithm that exploits dual delta sparsity in weights and activations for multi-task model execution."
+    },
+    {
+      "idea": "A dedicated heterogeneous hardware architecture paired with optimized scheduling to increase hardware utilization and reduce off-chip memory access during multi-task inference.",
+      "rationale": "Classification: A (Technical Mechanism). Rating: WEAK. This describes a generic hardware-software approach (heterogeneous architecture with optimized scheduling) without detailing any specific architectural structures, dataflows, or scheduling policies.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__Fan0ASLBKS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a software-hardware co-design (TaskFusion) involving a dedicated heterogeneous hardware architecture, a hardware-aware sub-task inference algorithm, and optimized scheduling to accelerate multi-task natural language processing on edge devices.",
+    "title": "TaskFusion: An Efficient Transfer Learning Architecture with Dual Delta Sparsity for Multi-Task Natural Language Processing",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zichen Fan",
+        "display_name": "Zichen Fan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qirui Zhang 0001",
+        "display_name": "Qirui Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pierre Abillama",
+        "display_name": "Pierre Abillama",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sara Shoouri",
+        "display_name": "Sara Shoouri",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Changwoo Lee 0001",
+        "display_name": "Changwoo Lee",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David T. Blaauw",
+        "display_name": "David T. Blaauw",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hun-Seok Kim",
+        "display_name": "Hun-Seok Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dennis Sylvester",
+        "display_name": "Dennis Sylvester",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

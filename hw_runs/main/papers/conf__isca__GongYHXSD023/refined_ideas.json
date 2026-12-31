@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A tensor core construction and computation ordering mechanism designed to simultaneously reduce stage-wise computation and storage costs in Tensor-Train based neural network accelerators.",
+      "rationale": "This describes a concrete technical mechanism (a specific hardware architecture/dataflow approach) that is non-trivial and provides a clear path for implementation. It is a strong candidate as it specifies both the construction and the ordering strategy to optimize TT-based acceleration.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lookahead-style across-stage processing scheme for hardware accelerators that eliminates unnecessary stage-wise data movement.",
+      "rationale": "This is a technical mechanism. While the term 'lookahead-style' is slightly high-level, it provides a specific, identifiable architectural strategy (across-stage processing) to solve a concrete hardware problem (data movement). It is sufficiently distinct from the tensor core mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory partition-free access scheme that leverages decoupled input and output dimension factors to efficiently support matrix transformations without hardware memory bottlenecks.",
+      "rationale": "This describes a technical mechanism (a memory access scheme). It is well-defined, identifying the specific method (decoupling dimension factors) to achieve the goal (avoiding partition-based bottlenecks). It is a strong, reusable architectural optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__GongYHXSD023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm and hardware co-optimization framework (ETTE) for a Tensor-Train deep neural network accelerator, including a 16-PE hardware prototype implemented in CMOS 28nm technology.",
+    "title": "ETTE: Efficient Tensor-Train-based Computing Engine for Deep Neural Networks",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu Gong 0003",
+        "display_name": "Yu Gong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miao Yin",
+        "display_name": "Miao Yin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lingyi Huang",
+        "display_name": "Lingyi Huang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinqi Xiao",
+        "display_name": "Jinqi Xiao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yang Sui 0001",
+        "display_name": "Yang Sui",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chunhua Deng",
+        "display_name": "Chunhua Deng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bo Yuan 0001",
+        "display_name": "Bo Yuan",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

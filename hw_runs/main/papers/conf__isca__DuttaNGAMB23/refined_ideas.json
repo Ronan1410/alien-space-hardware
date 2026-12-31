@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Reverse engineering of multi-GPU interconnected cache hierarchies, revealing cross-GPU L2 cache contention vulnerabilities within Nvidia DGX systems.",
+      "rationale": "This is an experimental finding/research objective. It describes the process performed (reverse engineering) and the outcome (discovering vulnerabilities), but it does not describe a reusable technical mechanism, analytical model, or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cross-GPU covert channel attack mechanism that leverages L2 cache contention to enable data transmission between separate physical GPUs.",
+      "rationale": "This is a technical mechanism (covert channel), but it is underspecified. While it identifies the medium (L2 cache contention) and the goal (data transmission), it does not explain the specific technical approach or how the contention is modulated to enable communication.",
+      "quality": "medium",
+      "revised_idea": "A cross-GPU covert channel mechanism that leverages L2 cache contention to enable data transmission between separate physical GPUs."
+    },
+    {
+      "idea": "A remote prime-and-probe side-channel attack methodology that recovers the cache access patterns of workloads running on a different GPU, enabling application fingerprinting and machine learning hyperparameter extraction.",
+      "rationale": "This is a technical methodology (side-channel attack), but it is underspecified. It identifies the technique (prime-and-probe) and the targets, but lacks the technical detail of how the 'remote' access is achieved across the GPU interconnect/hierarchy.",
+      "quality": "medium",
+      "revised_idea": "A remote prime-and-probe side-channel attack methodology that recovers cache access patterns of workloads running on a different GPU to enable application fingerprinting and machine learning hyperparameter extraction."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__DuttaNGAMB23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on microarchitectural security vulnerabilities within multi-GPU systems, specifically through reverse-engineering cache hierarchies and demonstrating side-channel and covert channel attacks targeting hardware interconnects (NVLink/PCIe) and L2 cache contention.",
+    "title": "Spy in the GPU-box: Covert and Side Channel Attacks on Multi-GPU Systems",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sankha Baran Dutta",
+        "display_name": "Sankha Baran Dutta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hoda Naghibi Jouybari",
+        "display_name": "Hoda Naghibi Jouybari",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arjun Gupta",
+        "display_name": "Arjun Gupta",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nael B. Abu-Ghazaleh",
+        "display_name": "Nael B. Abu-Ghazaleh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Andrés Márquez 0001",
+        "display_name": "Andrés Márquez",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kevin J. Barker",
+        "display_name": "Kevin J. Barker",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

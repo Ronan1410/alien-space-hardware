@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A selective static binary rewriting mechanism for ARM platforms that intercepts specific functions in optimized binaries by redirecting execution flow through structured trampoline sections to external instrumentation libraries.",
+      "rationale": "This describes a concrete technical mechanism (Type A). It is sufficiently specific to be actionable, identifies the target architecture (ARM), and defines the method (function interception via structured trampolines), meeting the requirements for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive instruction eviction strategy for binary rewriting that manages the replacement of existing instructions when inserting jumps to instrumentation trampolines, reducing the probability of execution errors in highly optimized binaries.",
+      "rationale": "This describes a technical mechanism (Type A) that acts as a refinement or sub-component of the binary rewriting process. While technically sound, it is highly dependent on the 'binary rewriting' context established in the first idea. It is distinct enough to be considered a separate contribution (policy vs. framework), but its description is slightly generic regarding the 'adaptive' logic. It qualifies as a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "An adaptive instruction eviction policy for binary rewriting that dynamically selects which original instructions to overwrite or relocate when inserting instrumentation trampolines, designed to preserve semantic correctness in highly optimized binaries."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LeiYYLQ23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on binary instrumentation and rewriting specifically for the ARM architecture, addressing reliability and performance constraints associated with executing optimized binaries on that hardware platform.",
+    "title": "BiRFIA: Selective Binary Rewriting for Function Interception on ARM",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kelun Lei",
+        "display_name": "Kelun Lei",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xin You 0001",
+        "display_name": "Xin You",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hailong Yang 0002",
+        "display_name": "Hailong Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhongzhi Luan",
+        "display_name": "Zhongzhi Luan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Depei Qian 0001",
+        "display_name": "Depei Qian",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

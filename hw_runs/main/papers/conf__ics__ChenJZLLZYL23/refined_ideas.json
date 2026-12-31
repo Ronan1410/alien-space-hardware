@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A tiling algorithm based on column-order designed for high-dimensional vectorization to improve data locality and eliminate the computational overhead of data transposition in 3D FFT.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific approach (column-order tiling), a specific target application (3D FFT), and the specific technical problems it addresses (data locality and transposition overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache-aware search algorithm designed to optimize memory access patterns within the butterfly network of 1D Fast Fourier Transform (FFT) computations.",
+      "rationale": "This is a medium contribution. While it identifies a technical mechanism (cache-aware search) and a specific context (1D FFT butterfly network), it is underspecified because it does not explain the specific logic or method of the search algorithm itself.",
+      "quality": "medium",
+      "revised_idea": "A cache-aware search algorithm designed to optimize memory access patterns within the butterfly network of 1D Fast Fourier Transform (FFT) computations."
+    },
+    {
+      "idea": "An adaptive multi-thread allocation model that distributes computational tasks based on an analysis of the CPU's cache hierarchy and specific task sizes.",
+      "rationale": "This is a weak contribution. It is a generic statement of an optimization objective/approach that describes a common system design concept rather than a specific, novel technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ChenJZLLZYL23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research optimizes the performance of a fundamental algorithm (3D FFT) by explicitly addressing hardware-level constraints, including cache hierarchy, memory access patterns, and multicore thread allocation on ARM architectures.",
+    "title": "OpenFFT: An Adaptive Tuning Framework for 3D FFT on ARM Multicore CPUs",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tun Chen",
+        "display_name": "Tun Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haipeng Jia",
+        "display_name": "Haipeng Jia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunquan Zhang",
+        "display_name": "Yunquan Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kun Li 0016",
+        "display_name": "Kun Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhihao Li 0001",
+        "display_name": "Zhihao Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiang Zhao",
+        "display_name": "Xiang Zhao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jianyu Yao",
+        "display_name": "Jianyu Yao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Chendi Li",
+        "display_name": "Chendi Li",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

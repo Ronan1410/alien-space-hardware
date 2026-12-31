@@ -1,0 +1,82 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism to decouple the temporal ordering of instructions from their physical queue positions using a system of matrices—specifically an age matrix with bit count encoding, a commit dependency matrix, and a memory disambiguation matrix—to support ordered issue and unordered commit using non-collapsible queues.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a concrete architectural approach for out-of-order execution management. The logic (age, commit dependency, and memory disambiguation matrices) is sufficiently specific to be understood as a reusable architecture component.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware implementation of scheduling matrices using a Processing-in-Memory (PIM) approach based on 8T SRAM arrays to efficiently determine and prioritize instructions for issue and commit.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific implementation strategy (PIM/8T SRAM) for the scheduling logic defined in the first idea. While related, it represents a distinct hardware design choice for realizing the scheduling matrices. It is rated medium because, while it provides a clear implementation path, it is somewhat dependent on the context of the first mechanism and could be more detailed regarding the specific memory operations used for prioritization.",
+      "quality": "medium",
+      "revised_idea": "A PIM-based hardware implementation for scheduling matrices using 8T SRAM arrays to perform in-place priority determination and instruction scheduling, offloading the issue and commit logic from the core pipeline."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ChenZH0LGFLWL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a microarchitecture and circuit co-design for out-of-order processors, specifically targeting instruction scheduling and hardware implementation using 8T SRAM arrays and Processing-in-Memory (PIM) techniques.",
+    "title": "Orinoco: Ordered Issue and Unordered Commit with Non-Collapsible Queues",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dibei Chen",
+        "display_name": "Dibei Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tairan Zhang",
+        "display_name": "Tairan Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yi Huang 0036",
+        "display_name": "Yi Huang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jianfeng Zhu 0001",
+        "display_name": "Jianfeng Zhu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yang Liu 0326",
+        "display_name": "Yang Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Pengfei Gou",
+        "display_name": "Pengfei Gou",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chunyang Feng",
+        "display_name": "Chunyang Feng",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Binghua Li",
+        "display_name": "Binghua Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Shaojun Wei",
+        "display_name": "Shaojun Wei",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Leibo Liu",
+        "display_name": "Leibo Liu",
+        "position": 9
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

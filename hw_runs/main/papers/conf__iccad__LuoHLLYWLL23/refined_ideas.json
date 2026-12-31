@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "DSP-packing algorithm for FPGAs: A systematic method to pack multiple lower-precision Multiply-Accumulate (MAC) operations into a single physical primitive Digital Signal Processing (DSP) slice to increase hardware resource utilization.",
+      "rationale": "Contribution type: Technical Mechanism. While packing multiple low-precision MACs into a single FPGA DSP slice is a genuine hardware optimization mechanism, the description only states the goal and high-level concept without explaining how the packing algorithm handles bit-width allocation, operand alignment, guard bits, or accumulation boundaries. Because the central mechanism is underspecified without the original paper and cannot be completed without inventing details, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "DSP-packing algorithm for FPGAs: A systematic method to pack multiple lower-precision Multiply-Accumulate (MAC) operations into a single physical primitive Digital Signal Processing (DSP) slice to increase hardware resource utilization."
+    },
+    {
+      "idea": "Hardware-aware Neural Architecture Search (NAS) for DSP packing: A unified framework that integrates MPNN quantization with DSP-packing constraints, allowing the quantization process to remain aware of physical resource overhead and optimize for performance and accuracy simultaneously.",
+      "rationale": "Contribution type: Technical Mechanism. Coupling quantization and NAS with physical DSP-packing constraints represents a recognizable hardware-software co-design mechanism, but the idea is incomplete: it leaves the acronym MPNN undefined and omits how DSP-packing constraints are formulated, modeled, or integrated into the search and quantization optimization loop. Because meaningful elaboration requires unsupported assumptions, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "Hardware-aware Neural Architecture Search (NAS) for DSP packing: A unified framework that integrates MPNN quantization with DSP-packing constraints, allowing the quantization process to remain aware of physical resource overhead and optimize for performance and accuracy simultaneously."
+    },
+    {
+      "idea": "HLS-based fully-pipelined accelerator template: A hardware generation strategy that fine-tunes mixed-precision neural network models into a pre-defined, fully-pipelined HLS (High-Level Synthesis) architecture, specifically optimized to leverage available FPGA resources.",
+      "rationale": "Contribution type: Technical Mechanism (intended), but formulated as a generic implementation workflow and objective. Mapping mixed-precision models onto a pre-defined, fully-pipelined HLS template to leverage available FPGA resources does not identify any specific architectural structure, scheduling/dataflow technique, or optimization algorithm that distinguishes it from standard HLS deployment flows. Without an identifiable technical mechanism in the text, it is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LuoHLLYWLL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an FPGA-based hardware accelerator design framework, specifically focusing on DSP resource optimization and HLS-based architectural templates for hardware implementation.",
+    "title": "DeepBurning-MixQ: An Open Source Mixed-Precision Neural Network Accelerator Design Framework for FPGAs",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Erjing Luo",
+        "display_name": "Erjing Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haitong Huang",
+        "display_name": "Haitong Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cheng Liu 0008",
+        "display_name": "Cheng Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guoyu Li",
+        "display_name": "Guoyu Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bing Yang",
+        "display_name": "Bing Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ying Wang 0001",
+        "display_name": "Ying Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Huawei Li 0001",
+        "display_name": "Huawei Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xiaowei Li 0001",
+        "display_name": "Xiaowei Li",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

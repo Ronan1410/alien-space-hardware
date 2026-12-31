@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU memory management and caching mechanism designed to store large computational models in GPU memory and manage them globally, aimed at reducing the data transfer overhead between host and device memory in event-driven environments.",
+      "rationale": "This idea represents a technical mechanism (Category A) aimed at reducing host-device data transfer overhead for large models in event-driven environments. However, it remains high-level, describing the objective and domain rather than specifying the precise architectural components, caching policies, or eviction/placement algorithms used. It qualifies as a medium-quality contribution because it clearly defines a target mechanism, but lacks lower-level specificity.",
+      "quality": "medium",
+      "revised_idea": "A global GPU memory management and caching mechanism that coordinates model storage across GPU memory to minimize host-device data transfer overhead in event-driven execution environments."
+    },
+    {
+      "idea": "A locality-aware scheduling strategy that co-designs function scheduling with cache management to simultaneously maximize GPU compute core utilization and GPU memory cache hit rates.",
+      "rationale": "This idea represents a clear technical mechanism and algorithm (Category A) combining function scheduling and cache management. Unlike the first idea, it explicitly identifies the co-design approach and the dual optimization targets (compute core utilization and cache hit rates), making it a specific, identifiable, and reusable hardware-software co-design contribution. It is not redundant with the first idea, as it targets scheduling policy rather than solely memory and cache management architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ZhaoJH23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the utilization of GPU compute cores and GPU memory through specialized scheduling and memory management techniques within a cloud computing framework.",
+    "title": "GPU-enabled Function-as-a-Service for Machine Learning Inference",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ming Zhao 0002",
+        "display_name": "Ming Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kritshekhar Jha",
+        "display_name": "Kritshekhar Jha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sungho Hong",
+        "display_name": "Sungho Hong",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

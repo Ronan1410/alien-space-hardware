@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "Lightweight degree sorting stage: A pre-processing mechanism that groups nodes with similar degrees to organize graph data for more efficient memory access and load distribution across GPU threads.",
+      "rationale": "Classified as A (Technical Mechanism). The idea clearly specifies a pre-processing sorting mechanism based on node degrees to optimize memory access and load balancing on GPUs. It is sufficiently specific, understandable, and represents a reusable architectural/algorithmic contribution. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Block-level partition strategy: A workload management mechanism that dynamically adjusts warp workload sizes based on node degrees to improve shared memory locality, enhance workload balance, and reduce metadata overhead.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a concrete runtime workload management mechanism (adjusting warp sizes based on node degrees) with clear design goals (shared memory locality, load balance, metadata overhead reduction). It is distinct from the pre-processing stage and represents a valid standalone contribution. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Combined warp strategy for dense matrix columns: A parallel execution mechanism that improves memory coalescing and computational parallelism during the column-dimension processing of dense matrices in Sparse Matrix Multiplication (SpMM).",
+      "rationale": "Classified as A (Technical Mechanism). It outlines a parallel execution strategy targeted at a specific computational pattern (dense matrix columns in SpMM) to enhance memory coalescing and parallelism. While concise, it provides a clear, identifiable mechanism. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__XiePHHZFZGKD23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific GPU accelerator architecture (Accel-GCN) featuring novel data-partitioning and scheduling mechanisms to optimize Sparse Matrix Multiplication (SpMM) on hardware.",
+    "title": "Accel-GCN: High-Performance GPU Accelerator Design for Graph Convolution Networks",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xi Xie",
+        "display_name": "Xi Xie",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongwu Peng",
+        "display_name": "Hongwu Peng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amit Hasan 0001",
+        "display_name": "Amit Hasan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shaoyi Huang",
+        "display_name": "Shaoyi Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiahui Zhao",
+        "display_name": "Jiahui Zhao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haowen Fang",
+        "display_name": "Haowen Fang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wei Zhang 0052",
+        "display_name": "Wei Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tong Geng",
+        "display_name": "Tong Geng",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Omer Khan",
+        "display_name": "Omer Khan",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

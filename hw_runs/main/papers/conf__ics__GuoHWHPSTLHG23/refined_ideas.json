@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A SmartNIC-based cache architecture featuring local and remote caches designed to minimize data movement and mitigate memory lookup intensity in distributed machine learning workloads.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea proposes a specific architectural concept (local and remote caches on a SmartNIC) targeting distributed machine learning workloads. However, it is moderately specified as it lacks concrete details on the cache coherence, replacement, or lookup mechanisms, placing it at the medium level.",
+      "quality": "medium",
+      "revised_idea": "A SmartNIC-based cache architecture utilizing a hierarchy of local and remote caches designed to minimize data movement and mitigate memory lookup intensity in distributed machine learning workloads."
+    },
+    {
+      "idea": "Specialized computation kernels implemented on SmartNICs to offload specific tasks, thereby reducing data movement and alleviating memory bandwidth pressure on the primary GPU accelerator.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes the offloading of tasks via specialized computation kernels on SmartNICs. However, it is high-level and underspecified regarding which specific tasks, kernels, or execution models are used, making it a medium-quality contribution.",
+      "quality": "medium",
+      "revised_idea": "Specialized computation kernels implemented on SmartNICs to offload data-processing tasks, thereby reducing inter-node data movement and alleviating memory bandwidth pressure on the primary GPU accelerator."
+    },
+    {
+      "idea": "A graph algorithm designed to improve the data locality of queries within batches, facilitating higher data reuse and optimizing performance in distributed inference and training systems.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea outlines an algorithm for improving data locality via query batching. It provides a clear objective and context, but the specific algorithmic mechanism or data structure is not detailed, leaving it at a medium level.",
+      "quality": "medium",
+      "revised_idea": "A graph-based query reordering algorithm designed to improve data locality within batches, facilitating higher data reuse and optimizing performance in distributed inference and training systems."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__GuoHWHPSTLHG23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes specific architectural components for SmartNICs, including specialized cache systems (local and remote) and computation kernels, to optimize memory bandwidth and communication in distributed systems.",
+    "title": "Software-Hardware Co-design of Heterogeneous SmartNIC System for Recommendation Models Inference and Training",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Anqi Guo",
+        "display_name": "Anqi Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuchen Hao",
+        "display_name": "Yuchen Hao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chunshu Wu",
+        "display_name": "Chunshu Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pouya Haghi",
+        "display_name": "Pouya Haghi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhenyu Pan",
+        "display_name": "Zhenyu Pan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Min Si",
+        "display_name": "Min Si",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dingwen Tao",
+        "display_name": "Dingwen Tao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ang Li 0006",
+        "display_name": "Ang Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Martin C. Herbordt",
+        "display_name": "Martin C. Herbordt",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Tong Geng",
+        "display_name": "Tong Geng",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

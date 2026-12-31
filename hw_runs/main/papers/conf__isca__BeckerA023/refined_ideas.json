@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based compression technique for K-D trees that exploits value similarity and reduced-precision floating-point representations to reduce memory footprint during radius search operations.",
+      "rationale": "This describes a clear, concrete technical mechanism (A) for memory optimization. It specifies the input domain (K-D trees), the core optimization strategy (value similarity + reduced precision), and the target operation (radius search), making it a well-defined and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of ISA extensions (Bonsai-extensions) designed to integrate directly into a CPU to handle the compression, decompression, and operation on point cloud data points.",
+      "rationale": "This is a technical mechanism (A) representing a defined hardware/software interface (ISA extension). It is specific, actionable, and provides a clear architectural contribution to the compute pipeline.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-level precision monitoring mechanism that detects compression-induced errors during K-D tree operations and triggers a fallback to full-precision re-computation to maintain baseline safety and accuracy.",
+      "rationale": "This describes a specific technical mechanism (A) for error management in approximated hardware. It defines the trigger (error detection) and the resolution (fallback), providing a necessary control loop mechanism for the compression scheme mentioned in the first idea. It is distinct enough from the compression technique itself to warrant its own contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__BeckerA023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes custom ISA extensions (Bonsai-extensions) to CPU architecture and a hardware-level compression scheme for K-D tree data structures, resulting in specific area and performance metrics on hardware.",
+    "title": "K-D Bonsai: ISA-Extensions to Compress K-D Trees for Autonomous Driving Tasks",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pedro Henrique Exenberger Becker",
+        "display_name": "Pedro Henrique Exenberger Becker",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:José-María Arnau",
+        "display_name": "José-María Arnau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

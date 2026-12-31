@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Look Ahead ORAM (LAORAM) pre-processing mechanism: By leveraging the deterministic nature of ML training workloads, this mechanism identifies sets of memory blocks to be accessed together and clusters them into 'superblocks' to minimize the number of distinct ORAM paths required per fetch request.",
+      "rationale": "This is a Technical Mechanism. It describes a specific method (clustering blocks into superblocks based on workload determinism) to achieve a clear goal (reducing ORAM path requirements). The mechanism is identifiable, specific, and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fat-tree PathORAM architecture: A modified tree-based ORAM structure utilizing variable bucket sizes to reduce the frequency of background eviction operations and improve effective stash management within the memory controller hierarchy.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete architectural modification (variable bucket sizes within a fat-tree structure) to address specific ORAM bottlenecks (eviction frequency and stash management). It is sufficiently detailed to be distinguished from general ORAM research.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__RajatWA23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to ORAM (Oblivious RAM) memory controllers—specifically PathORAM—to optimize memory access patterns and data placement for hardware-based embedding table training.",
+    "title": "LAORAM: A Look Ahead ORAM Architecture for Training Large Embedding Tables",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rachit Rajat",
+        "display_name": "Rachit Rajat",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yongqin Wang",
+        "display_name": "Yongqin Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Murali Annavaram",
+        "display_name": "Murali Annavaram",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

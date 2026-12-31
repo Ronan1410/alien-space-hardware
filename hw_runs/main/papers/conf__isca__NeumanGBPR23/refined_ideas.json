@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A topology-based accelerator framework that embeds physical robot characteristics into architectural design by utilizing two primary computational patterns: topology traversals and large topology-based matrices.",
+      "rationale": "This describes a high-level architectural framework. It is classified as a Technical Mechanism (A). While it identifies the core approach, it is underspecified regarding how the physical characteristics are mapped to the traversal/matrix hardware units. It is a solid foundational concept but lacks sufficient detail to be 'strong'.",
+      "quality": "medium",
+      "revised_idea": "A robot-specific accelerator architecture that uses a hardware-level mapping of physical robot topology into two specialized execution engines: one optimized for graph-based topology traversals and the other for sparse, topology-aligned matrix operations."
+    },
+    {
+      "idea": "A hardware-level task scheduling and allocation strategy that leverages the spatial and connection-based geometry of robot systems to optimize computational mapping onto hardware resources.",
+      "rationale": "This is a Technical Mechanism (A). It describes an allocation strategy, but the mechanism for 'leveraging geometry' is not defined. It is redundant with the architectural goals of the first idea, as the scheduling strategy is a subset of the overarching accelerator framework.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data management technique that maps sparse I/O data and block matrix operations directly from robot topology patterns to improve performance in hardware-accelerated dynamics calculations.",
+      "rationale": "This is a Technical Mechanism (A). It provides more specific detail than the other two ideas by mentioning the mapping of sparse I/O and block matrix operations. It is distinct enough from the general architectural framework to be considered a valuable reusable technique.",
+      "quality": "medium",
+      "revised_idea": "A hardware memory-management unit (MMU) that maps sparse robot I/O data and dynamic block-matrix structures onto memory banks based on the physical robot's topology to maximize bandwidth and minimize latency in dynamics solvers."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__NeumanGBPR23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents RoboShape, an accelerator framework for FPGAs that introduces specific architectural mechanisms for hardware deployment in robotics, such as task scheduling, data placement, and block matrix operations based on physical robot topology.",
+    "title": "RoboShape: Using Topology Patterns to Scalably and Flexibly Deploy Accelerators Across Robots",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sabrina M. Neuman",
+        "display_name": "Sabrina M. Neuman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Radhika Ghosal",
+        "display_name": "Radhika Ghosal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Thomas Bourgeat",
+        "display_name": "Thomas Bourgeat",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Brian Plancher",
+        "display_name": "Brian Plancher",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Vijay Janapa Reddi",
+        "display_name": "Vijay Janapa Reddi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "ratings": [
+    {
+      "idea": "EMISSARY (Enhanced Miss Awareness Replacement Policy): A cost-aware cache replacement policy for L2 instruction caches that prioritizes cache lines based on the potential impact of a miss on processor decode starvation, rather than just miss frequency.",
+      "rationale": "This idea represents a technical mechanism (Category A) introducing a specific cache replacement policy that uses decode starvation impact instead of miss frequency. However, it is slightly broad regarding the exact metric or tracking mechanism used to determine decode starvation, placing it in the medium category as a recognizable but slightly underspecified architectural technique.",
+      "quality": "medium",
+      "revised_idea": "EMISSARY (Enhanced Miss Awareness Replacement Policy): An L2 instruction cache replacement policy that prioritizes lines based on the predicted impact of a miss on processor decode starvation rather than raw miss frequency."
+    },
+    {
+      "idea": "Instruction-specific cost-aware replacement logic: A mechanism that distinguishes between instruction cache misses by identifying and resisting the eviction of cache lines whose absence directly causes costly stalls in the processor front-end, designed for systems with aggressive fetch-directed prefetching.",
+      "rationale": "This idea is largely redundant with the first idea (EMISSARY), as both describe the exact same underlying mechanism: a cost-aware instruction cache replacement policy that prevents the eviction of lines causing front-end stalls or decode starvation. Per redundancy guidelines, the overlapping candidate is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__NagendraGCPKMSP23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific L2 cache replacement policy architecture designed for instruction caching, which is a core component of computer processor architecture.",
+    "title": "EMISSARY: Enhanced Miss Awareness Replacement Policy for L2 Instruction Caching",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nayana P. Nagendra",
+        "display_name": "Nayana P. Nagendra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bhargav Reddy Godala",
+        "display_name": "Bhargav Reddy Godala",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ishita Chaturvedi",
+        "display_name": "Ishita Chaturvedi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Atmn Patel",
+        "display_name": "Atmn Patel",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Svilen Kanev",
+        "display_name": "Svilen Kanev",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tipp Moseley",
+        "display_name": "Tipp Moseley",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jared Stark",
+        "display_name": "Jared Stark",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Gilles Pokam",
+        "display_name": "Gilles Pokam",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Simone Campanoni",
+        "display_name": "Simone Campanoni",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:David I. August",
+        "display_name": "David I. August",
+        "position": 9
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific architectural modification to ORAM (Oblivious RAM) memory controllers—specifically PathORAM—to optimize memory access patterns and data placement for hardware-based embedding table training.",
+  "ideas": [
+    "Look Ahead ORAM (LAORAM) pre-processing mechanism: By leveraging the deterministic nature of ML training workloads, this mechanism identifies sets of memory blocks to be accessed together and clusters them into 'superblocks' to minimize the number of distinct ORAM paths required per fetch request.",
+    "Fat-tree PathORAM architecture: A modified tree-based ORAM structure utilizing variable bucket sizes to reduce the frequency of background eviction operations and improve effective stash management within the memory controller hierarchy."
+  ]
+}

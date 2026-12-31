@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "FPGA-aware MPI runtime architecture: A communication framework that facilitates inter-FPGA message passing by utilizing the host-side PCIe interconnect and existing inter-host network infrastructure, bypassing the need for dedicated inter-FPGA network hardware or soft logic implementation.",
+      "rationale": "This describes a Technical Mechanism (Category A). It identifies a clear, novel architectural approach for inter-FPGA communication by leveraging existing host infrastructure rather than dedicated hardware. It is sufficiently specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Host-orchestrated data movement mechanism: A strategy for reducing explicit device-to-host data staging in FPGA applications by centralizing communication management at the host, thereby optimizing the data path between compute kernels across different FPGAs.",
+      "rationale": "This describes a Technical Mechanism (Category A). However, it is largely redundant with the first idea, as the 'FPGA-aware MPI runtime' described previously is inherently a form of host-orchestrated communication. Because the first idea defines the framework and this one describes the general optimization strategy, it provides little independent technical value.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__Contini0STMAS023",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on an MPI-based communication runtime for FPGAs, specifically addressing how to orchestrate inter-FPGA data movement via host-based PCIe interconnects to minimize hardware-level staging overhead.",
+    "title": "Enabling Reconfigurable HPC through MPI-based Inter-FPGA Communication",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nicholas Contini",
+        "display_name": "Nicholas Contini",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bharath Ramesh 0005",
+        "display_name": "Bharath Ramesh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaushik Kandadi Suresh",
+        "display_name": "Kaushik Kandadi Suresh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tu Tran",
+        "display_name": "Tu Tran",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Benjamin Michalowicz",
+        "display_name": "Benjamin Michalowicz",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mustafa Abdul Jabbar",
+        "display_name": "Mustafa Abdul Jabbar",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hari Subramoni",
+        "display_name": "Hari Subramoni",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dhabaleswar K. Panda 0001",
+        "display_name": "Dhabaleswar K. Panda",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "DRAM Translation Layer (DTL): An abstraction layer implemented within the CXL memory controller that provides flexible address mapping between host physical addresses and DRAM device physical addresses, enabling software-transparent memory management.",
+      "rationale": "This is a strong technical mechanism (A). It describes a specific hardware structure (the DTL within a CXL controller) and its core technical function (flexible address mapping for software-transparent management).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Host-Transparent Page Migration: A mechanism enabled by the DTL that allows for the physical relocation of memory pages across DRAM ranks without requiring modifications to the host operating system or memory controller stack.",
+      "rationale": "This is a weak idea because it is redundant with Idea 1. The 'host-transparent migration' is a functional consequence of the 'flexible address mapping' and 'software-transparent memory management' already described in the DTL contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Rank-Level Power-Down Consolidation: A power management technique that consolidates unallocated memory pages into a subset of DRAM ranks during VM deallocation, allowing the remaining idle ranks to enter a low-power state transparently.",
+      "rationale": "This is a strong technical mechanism (A). It describes a specific optimization technique/policy (consolidation of unallocated pages) with a clear trigger (VM deallocation) and a clear technical objective (rank-level power-down).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hotness-Aware Self-Refresh: A power management strategy that migrates cold memory pages into a specific rank to enable that rank to enter a self-refresh power-saving mode, optimizing energy efficiency based on workload access patterns.",
+      "rationale": "This is a strong technical mechanism (A). It describes a specific optimization strategy (hotness-aware migration) and its mechanism for achieving power savings (enabling self-refresh via cold page consolidation).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__0001JP00L23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-level architectural mechanism (DRAM Translation Layer) implemented within a CXL memory controller to manage memory mapping and DRAM power states, directly impacting hardware-level resource management.",
+    "title": "DRAM Translation Layer: Software-Transparent DRAM Power Savings for Disaggregated Memory",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenjing Jin 0001",
+        "display_name": "Wenjing Jin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wonsuk Jang",
+        "display_name": "Wonsuk Jang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haneul Park",
+        "display_name": "Haneul Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jongsung Lee 0001",
+        "display_name": "Jongsung Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Soosung Kim 0001",
+        "display_name": "Soosung Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jae W. Lee",
+        "display_name": "Jae W. Lee",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

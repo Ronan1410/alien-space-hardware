@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Cell-based parallelization for high-dimensional equations using sparse matrix-vector products (SpMV) integrated with existing linear algebra libraries.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific parallelization strategy for high-dimensional equations. However, it is quite generic and lacks sufficient algorithmic or architectural detail to be fully reproducible or uniquely distinct, placing it at the medium level.",
+      "quality": "medium",
+      "revised_idea": "A cell-based parallelization method for solving high-dimensional equations using sparse matrix-vector products (SpMV) integrated with standard linear algebra libraries."
+    },
+    {
+      "idea": "A hybrid parallelization strategy that combines cell-based decomposition with band-dimension parallelization to exploit low inter-band communication costs.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a well-defined technical mechanism that clearly outlines a hybrid parallelization strategy combining two specific decomposition methods (cell-based and band-dimension) and provides the underlying rationale (exploiting low inter-band communication costs). It is sufficiently specific to stand as a strong, reusable research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A batched sparse matrix-vector product (SpMV) mechanism that enables the simultaneous solution of multiple linear systems by merging MPI messages to reduce communication overhead and maintain scalability at small grain sizes.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete mechanism (batched SpMV with MPI message merging) addressing a specific bottleneck (communication overhead and scalability at small grain sizes). It is detailed enough to be a strong, standalone technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__TranSSMS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on high-performance computing (HPC) optimization techniques, specifically parallelization strategies, load balancing, and reducing communication overhead (via MPI message merging) in large-scale parallel systems.",
+    "title": "Scalable parallelization for the solution of phonon Boltzmann Transport Equation",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Han D. Tran",
+        "display_name": "Han D. Tran",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Siddharth Saurav",
+        "display_name": "Siddharth Saurav",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:P. Sadayappan",
+        "display_name": "P. Sadayappan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sandip Mazumder",
+        "display_name": "Sandip Mazumder",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hari Sundar",
+        "display_name": "Hari Sundar",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

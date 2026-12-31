@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A decoupled multi-stage FPGA routing methodology that first legally routes signals through the general interconnect only up to the inputs of each configurable logic block's (CLB) sparse input interconnect block (IIB), rather than to the final target pins. Once general interconnect routing reaches the IIB inputs, the remaining last-mile intra-CLB routing through the IIB is solved independently for each FPGA tile and merged with the general interconnect routes to form the complete routing solution, reducing the runtime bottleneck of last-mile routing.",
+      "rationale": "This describes a concrete technical mechanism (a specific CAD methodology/algorithm) that is self-contained and reusable for FPGA CAD tool developers. It fits the 'Technical Mechanism' category and is described with sufficient detail to distinguish it from generic routing approaches.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An FPGA architecture and CAD co-design enhancement that modifies the sparse input interconnect block (IIB) of configurable logic blocks at minimal hardware cost to increase intra-CLB routing success rates. By mitigating architectural properties of modern IIBs that cause intra-CLB routing failures, this enhancement avoids the need to revisit and re-route signals in the general interconnect during decoupled multi-stage routing.",
+      "rationale": "This is a 'Technical Mechanism' (hardware-software co-design). While the specific modification to the IIB is not detailed (e.g., specific MUX structures or routing patterns), it defines a clear architectural strategy to enable the routing methodology described in the first idea. It is distinct enough from the first idea as it focuses on structural changes rather than just the CAD flow, though it is slightly underspecified, warranting a medium rating.",
+      "quality": "medium",
+      "revised_idea": "An FPGA architecture and CAD co-design enhancement that modifies the sparse input interconnect block (IIB) structure to improve intra-CLB routing connectivity. This architecture-specific improvement increases routing success rates within the local IIB, thereby eliminating the need for iterative global routing re-entry during the decoupled last-mile routing phase."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ShrivastavaNRGS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper addresses FPGA hardware architecture (configurable logic block input interconnect blocks) and physical design/CAD algorithms for FPGA routing.",
+    "title": "IIBLAST: Speeding Up Commercial FPGA Routing by Decoupling and Mitigating the Intra-CLB Bottleneck",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shashwat Shrivastava",
+        "display_name": "Shashwat Shrivastava",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stefan Nikolic 0001",
+        "display_name": "Stefan Nikolic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chirag Ravishankar",
+        "display_name": "Chirag Ravishankar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dinesh Gaitonde",
+        "display_name": "Dinesh Gaitonde",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mirjana Stojilovic",
+        "display_name": "Mirjana Stojilovic",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

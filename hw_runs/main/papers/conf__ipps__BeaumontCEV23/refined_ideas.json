@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A generalized data distribution method for non-symmetric (LU) matrix factorizations that eliminates the constraint requiring the number of compute nodes to be a product of two closely valued integers, enabling 2D Block-Cyclic distribution on any number of nodes.",
+      "rationale": "This is a strong technical mechanism (algorithm). It identifies the specific mathematical problem (LU factorization), the technical constraint being addressed (node count requirements), and the specific mechanism (generalized 2D Block-Cyclic distribution) that provides the solution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A generalization of the Symmetric Block Cyclic (SBC) distribution for Cholesky factorizations that relaxes fixed-node-count requirements, allowing the distribution to scale to an arbitrary number of homogeneous nodes.",
+      "rationale": "This is a strong technical mechanism (algorithm). While similar in intent to the first idea, it addresses a distinct mathematical problem (Cholesky factorization) and a distinct distribution mechanism (Symmetric Block Cyclic), making it a non-redundant, specific technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integration of generalized tiling distributions with task-based runtime systems (specifically Chameleon and StarPU) to manage data placement and dynamic task scheduling in parallel systems with non-standard node counts.",
+      "rationale": "This is a weak idea because it describes an implementation task or an experimental setup (the integration of existing methods into specific runtimes) rather than a standalone, identifiable technical mechanism or analytical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BeaumontCEV23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses data distribution schemes for parallel computing architectures, focusing on load balancing and memory mapping constraints for dense linear algebra on distributed systems.",
+    "title": "Data Distribution Schemes for Dense Linear Algebra Factorizations on Any Number of Nodes",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Olivier Beaumont",
+        "display_name": "Olivier Beaumont",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jean-Alexandre Collin",
+        "display_name": "Jean-Alexandre Collin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lionel Eyraud-Dubois",
+        "display_name": "Lionel Eyraud-Dubois",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mathieu Vérité",
+        "display_name": "Mathieu Vérité",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

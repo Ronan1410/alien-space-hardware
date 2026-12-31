@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Embedding matrix tiling: A technique to partition embedding matrices into smaller blocks to improve data locality and reduce read latency by minimizing cache misses during collaborative filtering.",
+      "rationale": "Classification: A (Technical Mechanism). The idea describes a concrete architectural optimization (matrix tiling) applied to embedding matrices to improve data locality and reduce cache misses. It is specific, identifiable, and represents a reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Vector product-based parallelization for SGD: A strategy for stochastic gradient descent that prioritizes the parallelization of individual vector products over matrix-matrix multiplications, eliminating the need for redundant memory copies associated with matrix data preparation.",
+      "rationale": "Classification: A (Technical Mechanism). It specifies a concrete execution strategy/algorithm optimization (vector product-based parallelization prioritizing vectors over matrix multiplications) to eliminate redundant memory copies during SGD. The mechanism is clear and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Intermediate result reuse in SGD: An optimization that preserves and reuses computed intermediate values from the forward phase during the backward phase of the gradient descent process to eliminate redundant CPU computations.",
+      "rationale": "Classification: A (Technical Mechanism). This describes a specific algorithmic optimization technique (storing and reusing intermediate values between forward and backward passes) to avoid redundant computations. It is clear, specific, and constitutes a valid hardware/software co-design or algorithmic optimization mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__0006SSTSYSHT23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing software-level recommendation algorithm implementations (SimpleX) specifically to maximize hardware utilization (multi-level cache, multi-threading) on x86 and ARM CPU architectures.",
+    "title": "HEAT: A Highly Efficient and Affordable Training System for Collaborative Filtering Based Recommendation on CPUs",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chengming Zhang 0006",
+        "display_name": "Chengming Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shaden Smith",
+        "display_name": "Shaden Smith",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Baixi Sun",
+        "display_name": "Baixi Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiannan Tian",
+        "display_name": "Jiannan Tian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jonathan Soifer",
+        "display_name": "Jonathan Soifer",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaodong Yu 0001",
+        "display_name": "Xiaodong Yu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shuaiwen Song",
+        "display_name": "Shuaiwen Song",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yuxiong He",
+        "display_name": "Yuxiong He",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Dingwen Tao",
+        "display_name": "Dingwen Tao",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

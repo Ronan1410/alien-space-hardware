@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on optimizing memory access patterns and data locality for sparse matrix-vector multiplication (SpMV) sequences, specifically addressing the interaction between software-defined matrix partitioning and the memory hierarchies of multi-core processors (ARM and Intel).",
+  "ideas": [
+    "A partitioning strategy for sparse matrices that groups submatrices to enable a computation pipeline across sequences of sparse matrix-vector multiplications (e.g., Ax, A^2x), reducing redundant memory access to the sparse matrix.",
+    "A data locality optimization technique for dense vectors in SpMV sequences that caches or reuses vector elements across multiple kernel invocations within a combined computation pipeline.",
+    "An integrated parallelization scheme that maps partitioned sparse matrix computation pipelines onto multi-core architectures to balance workload while respecting data locality constraints."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An operator scheduler for NPU architectures that enables concurrent execution of operators on the systolic array and the vector unit, providing flexibility for priority-based resource-sharing mechanisms.",
+      "rationale": "Technical Mechanism. The idea identifies a specific hardware structure (operator scheduler), the specific target units (systolic array and vector unit), and the functional goal (concurrent execution and priority-based sharing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for fine-grained operator preemption and lightweight context switching within an NPU to support efficient multi-tenancy.",
+      "rationale": "Technical Mechanism. It describes a valid technical contribution for multi-tenancy, but it is underspecified. The term 'mechanism' is generic and the text does not explain how the preemption is made 'fine-grained' or the switching 'lightweight'.",
+      "quality": "medium",
+      "revised_idea": "A hardware mechanism for fine-grained operator preemption and lightweight context switching within an NPU to support efficient multi-tenancy."
+    },
+    {
+      "idea": "A clustering-based workload collocation mechanism designed to identify compatible machine learning services to optimize resource utilization when sharing an NPU.",
+      "rationale": "Technical Mechanism. It defines a specific algorithmic approach (clustering) applied to a concrete system problem (workload collocation for NPU resource optimization).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__XueLN023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes architectural modifications to Neural Processing Units (NPUs), specifically focusing on the concurrent utilization of hardware components like systolic arrays and vector units through new scheduling and context-switching mechanisms.",
+    "title": "V10: Hardware-Assisted NPU Multi-tenancy for Improved Resource Utilization and Fairness",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuqi Xue",
+        "display_name": "Yuqi Xue",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yiqi Liu",
+        "display_name": "Yiqi Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lifeng Nai",
+        "display_name": "Lifeng Nai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jian Huang 0006",
+        "display_name": "Jian Huang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

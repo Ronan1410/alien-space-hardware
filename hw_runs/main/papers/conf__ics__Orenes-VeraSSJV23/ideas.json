@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents an implementation of fast Fourier transforms mapped directly onto a wafer-scale system (Cerebras CS-2), utilizing its physical two-dimensional mesh of processing elements, on-wafer local memory, and high-bandwidth nearest-neighbor interconnections.",
+  "ideas": [
+    "A wafer-scale parallelization strategy for multi-dimensional fast Fourier transforms (FFTs) that maps an n-dimensional problem onto a two-dimensional mesh of processing elements (PEs) where each PE processes a single vector (pencil) of the domain per superstep.",
+    "A data redistribution and transposition mechanism that performs all-to-all communication along mesh dimensions between supersteps to align input array axes with PE memories, leveraging high on-wafer mesh interconnect bandwidth to handle tiny message sizes effectively."
+  ]
+}

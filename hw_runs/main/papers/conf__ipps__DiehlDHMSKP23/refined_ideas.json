@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Utilization of Kokkos as an abstraction layer to manage compute kernel execution across heterogeneous hardware environments with varying execution characteristics.",
+      "rationale": "Category: D (Experimental Procedure/Context). This describes the usage of an existing, well-known third-party framework (Kokkos) as a tool for the study. It does not introduce a novel technical mechanism, algorithm, or hardware design, but rather reports the application of a standard abstraction layer. It is a description of the methodology, not the contribution itself.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integration of the HPX runtime system with standard C++ constructs to facilitate performance and code portability for astrophysics applications on ARM A64FX architectures.",
+      "rationale": "Category: D (Experimental Procedure). Similar to the first idea, this describes the application of the HPX runtime to a specific domain (astrophysics) on specific hardware (A64FX). The 'integration' is not defined as a novel technical mechanism (e.g., a new scheduler, runtime modification, or hardware bridge) but rather the utilization of existing software libraries to achieve porting.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Leveraging standard C++ interfaces to implement ARM Scalable Vector Extension (SVE) vectorization within simulation kernels without requiring platform-specific code rewrites.",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific software engineering technique to abstract hardware-specific ISA features (SVE) via standard C++ interfaces. While it touches upon compiler/abstraction techniques, it lacks detail on the 'how'—e.g., whether it uses specific template metaprogramming, intrinsic wrappers, or compiler-hinting mechanisms. It is a borderline contribution that describes an implementation approach.",
+      "quality": "medium",
+      "revised_idea": "Implementation of an abstraction layer using standard C++ interfaces to map simulation kernel operations to ARM Scalable Vector Extension (SVE) primitives, enabling portable vectorization without platform-specific code rewrites."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__DiehlDHMSKP23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on strategies for achieving code and performance portability across heterogeneous hardware architectures (ARM A64FX vs. GPUs) using specific software abstractions (HPX and Kokkos) within the context of scientific simulations.",
+    "title": "Simulating Stellar Merger using HPX/Kokkos on A64FX on Supercomputer Fugaku",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Patrick Diehl",
+        "display_name": "Patrick Diehl",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gregor Daiß",
+        "display_name": "Gregor Daiß",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kevin A. Huck",
+        "display_name": "Kevin A. Huck",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dominic Marcello",
+        "display_name": "Dominic Marcello",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sagiv Shiber",
+        "display_name": "Sagiv Shiber",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hartmut Kaiser",
+        "display_name": "Hartmut Kaiser",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dirk Pflüger",
+        "display_name": "Dirk Pflüger",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

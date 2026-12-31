@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An algorithm-architecture co-designed parallel map search mechanism for 3D sparse convolution that uses octree encoding to accelerate neighbor lookup operations.",
+      "rationale": "Identifies a concrete Technical Mechanism (Category A) specifying the use of octree encoding to execute parallel neighbor lookups for map search in 3D sparse convolution architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained, voxel-level sparsity-aware processing scheme that detects and exploits the inherent sparsity within individual voxels to prune redundant operations in 3D sparse convolution.",
+      "rationale": "Represents a Technical Mechanism (Category A) targeting intra-voxel operational pruning in 3D sparse convolution, but it is underspecified regarding the specific detection mechanism or execution flow.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained processing scheme for 3D sparse convolution that detects intra-voxel zero values to dynamically prune redundant computation operations."
+    },
+    {
+      "idea": "A 3D sparse-convolution-oriented non-uniform caching strategy designed for on-chip memory management to reduce off-chip memory access frequency and access energy.",
+      "rationale": "Describes a Technical Mechanism (Category A) for on-chip memory optimization, but lacks detail on how the non-uniform caching policy allocates, maps, or manages data relative to 3D sparse access patterns.",
+      "quality": "medium",
+      "revised_idea": "An on-chip memory management caching strategy for 3D sparse convolution that non-uniformly allocates cache resources based on workload access patterns to reduce off-chip memory transactions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LyuLCZXH23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents SpOctA, a custom hardware accelerator for 3D sparse convolution implemented in a 40nm technology, addressing computation, memory, and map search bottlenecks.",
+    "title": "SpOctA: A 3D Sparse Convolution Accelerator with Octree-Encoding-Based Map Search and Inherent Sparsity-Aware Processing",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dongxu Lyu",
+        "display_name": "Dongxu Lyu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhenyu Li",
+        "display_name": "Zhenyu Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuzhou Chen",
+        "display_name": "Yuzhou Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinming Zhang",
+        "display_name": "Jinming Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ningyi Xu",
+        "display_name": "Ningyi Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Guanghui He 0002",
+        "display_name": "Guanghui He",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

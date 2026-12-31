@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents an end-to-end FPGA hardware accelerator architecture (Edge-MoE) for multi-task Vision Transformers with Mixture-of-Experts, including hardware resource sharing, data reordering mechanisms, and hardware-friendly approximations implemented on a Xilinx ZCU102 FPGA.",
+  "ideas": [
+    "A self-attention computation reordering mechanism for Vision Transformer hardware accelerators that keeps memory bandwidth requirements constant regardless of the target hardware parallelism, rather than scaling proportionally with parallelism.",
+    "A fast single-pass approximation of the softmax operation designed for FPGA implementation to reduce computation latency and logic resource (LUT) utilization.",
+    "A low-cost approximation of the GELU activation function tailored for FPGA hardware to substantially decrease resource consumption and computation latency while preserving accuracy.",
+    "A unified, flexible hardware computing unit architecture that can be shared across nearly all computational layers in Vision Transformer and Mixture-of-Experts models to minimize overall FPGA resource usage despite heterogeneous layer types.",
+    "A patch reordering method for Mixture-of-Experts (MoE) multi-task Vision Transformers that eliminates memory access overhead arising from the sparse and dynamic activation of task-specific subnetwork experts."
+  ]
+}

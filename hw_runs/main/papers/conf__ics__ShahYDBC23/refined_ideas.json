@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Dictionary-based codebook selection for Huffman coding: Instead of dynamically computing custom Huffman codebooks for each dataset, a pre-computed dictionary of codebooks is derived from modeled probability distributions and selected at runtime to reduce computational overhead.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly identifies the approach (dictionary-based codebook selection), the method of generation (deriving codebooks from modeled probability distributions), and the method of application (runtime selection), making it a complete and specific contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Runtime codebook selection heuristic: A mechanism that evaluates probability distributions at runtime to choose an optimal pre-computed codebook from a predefined dictionary, minimizing the latency overhead associated with Huffman coding in GPU-based lossy compression.",
+      "rationale": "This idea is redundant with the first idea. While it provides specific context (GPU-based lossy compression), it is a restatement of the selection mechanism already described in the first idea and lacks the critical technical detail regarding how the dictionary itself is derived (modeled probability distributions).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ShahYDBC23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing a specific software compression component (Huffman coding) running on GPU hardware (NVIDIA A100) to improve end-to-end performance in I/O and communication tasks.",
+    "title": "Lightweight Huffman Coding for Efficient GPU Compression",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Milan Shah",
+        "display_name": "Milan Shah",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaodong Yu 0001",
+        "display_name": "Xiaodong Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sheng Di",
+        "display_name": "Sheng Di",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michela Becchi",
+        "display_name": "Michela Becchi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Franck Cappello",
+        "display_name": "Franck Cappello",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

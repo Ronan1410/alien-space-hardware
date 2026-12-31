@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "idea": "Coarse-then-focus sampling strategy: An algorithmic method that selectively samples 3D scene regions based on their contribution to pixel rendering, enabling sparse, compute-efficient density estimation.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a specific algorithmic method (coarse-then-focus sampling) for sparse density estimation based on scene region contributions. It is identifiable, specific, and constitutes a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Ray-Mixer module: A replacement for ray transformers that reduces workload heterogeneity in generalizable NeRFs by simplifying the density estimation process.",
+      "rationale": "Type A (Technical Mechanism). The Ray-Mixer module is introduced as a specific architectural replacement to address workload heterogeneity. While high-level, it outlines an identifiable hardware/algorithmic building block.",
+      "quality": "medium",
+      "revised_idea": "Ray-Mixer module: An architectural replacement for ray transformers designed to reduce workload heterogeneity in generalizable NeRFs through simplified density estimation."
+    },
+    {
+      "idea": "Epipolar-geometry-based data reuse: A hardware acceleration technique that maps NeRF rays to hardware resources by exploiting the epipolar geometric relationship between rays to maximize data reuse across the processing units.",
+      "rationale": "Type A (Technical Mechanism). This is a clear, specific hardware acceleration technique leveraging epipolar geometry for resource mapping and data reuse, making it a strong standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Customized point-to-hardware mapping dataflow: A hardware-specific execution pattern designed to improve data locality and optimize the movement of scene features during the ray marching process.",
+      "rationale": "Type A (Technical Mechanism). It proposes a specific execution pattern (dataflow) for ray marching to improve data locality. However, it lacks detail on the exact mapping mechanism, making it moderately underspecified.",
+      "quality": "medium",
+      "revised_idea": "Customized point-to-hardware mapping dataflow: A hardware execution pattern that optimizes data locality and scene feature movement during ray marching."
+    },
+    {
+      "idea": "Optimized scene feature storage strategy: A memory organization method that arranges scene features to minimize memory bank conflicts when accessing data across different camera rays, thereby reducing latency in memory-bounded NeRF operations.",
+      "rationale": "Type A (Technical Mechanism). This describes a concrete memory organization method targeting bank conflicts and latency reduction in memory-bounded operations, representing a solid, reusable hardware/system design optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__FuYYZLYL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware co-design framework including a customized accelerator micro-architecture, specialized dataflow, and memory storage strategies specifically designed for NeRF workloads.",
+    "title": "Gen-NeRF: Efficient and Generalizable Neural Radiance Fields via Algorithm-Hardware Co-Design",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yonggan Fu",
+        "display_name": "Yonggan Fu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhifan Ye",
+        "display_name": "Zhifan Ye",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiayi Yuan 0001",
+        "display_name": "Jiayi Yuan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shunyao Zhang",
+        "display_name": "Shunyao Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sixu Li",
+        "display_name": "Sixu Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haoran You",
+        "display_name": "Haoran You",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yingyan (Celine) Lin",
+        "display_name": "Yingyan (Celine) Lin",
+        "position": 6
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

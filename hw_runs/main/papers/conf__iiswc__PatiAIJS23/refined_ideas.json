@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A projection-based performance modeling methodology that uses operator-level execution regions to estimate compute and communication costs, enabling the study of large-scale Transformer training across diverse future model and hardware configurations without full-scale profiling.",
+      "rationale": "This is an ANALYTICAL CONTRIBUTION. It describes a reusable methodological framework (operator-level execution regions) for performance estimation that provides a concrete technical approach to a system-level problem. It is distinct from simple measurement-based benchmarking.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A comparative scaling analysis framework that evaluates the divergence between compute and communication requirements, identifying that communication overhead becomes a non-maskable bottleneck as model scale increases and memory capacity growth fails to keep pace with model size.",
+      "rationale": "This is an EXPERIMENTAL FINDING. While it mentions an 'analysis framework,' the core of the idea is the observation of the divergence/bottleneck phenomenon. It lacks the specificity of a mechanism or a formal modeling technique, functioning more as an observation derived from the previous methodology.",
+      "quality": "medium",
+      "revised_idea": "An analytical observation regarding the scaling divergence between compute and communication requirements in large-scale Transformer models, identifying communication overhead as a non-maskable bottleneck caused by the mismatch between model size growth and memory capacity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__PatiAIJS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on the architectural and systemic relationship between compute and communication in distributed training, providing a methodology for hardware-software co-design by modeling how future hardware constraints (memory, communication bandwidth) impact model execution.",
+    "title": "Tale of Two Cs: Computation vs. Communication Scaling for Future Transformers on Future Hardware",
+    "conference": "IISWC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Suchita Pati",
+        "display_name": "Suchita Pati",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shaizeen Aga",
+        "display_name": "Shaizeen Aga",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahzabeen Islam",
+        "display_name": "Mahzabeen Islam",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nuwan Jayasena",
+        "display_name": "Nuwan Jayasena",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Matthew D. Sinclair",
+        "display_name": "Matthew D. Sinclair",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A dedicated hardware module for continuous and transparent monitoring of volatile memory modifications, enabling differential check-pointing by tracking state changes at the hardware level rather than through software instrumentation.",
+      "rationale": "Category: A (Technical Mechanism). This idea describes a clear architectural component and a specific functional approach (hardware-level differential tracking) to address memory state monitoring. It is a reusable mechanism that is distinct from traditional software-based overheads.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-driven triggering mechanism that dynamically calculates the energy required for state preservation based on the volume of modified memory and initiates a check-point routine via a non-maskable interrupt (NMI) at the optimal point before energy depletion.",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific control-logic mechanism. While it shares a goal with the first idea (check-pointing), it provides a distinct technical method (predictive energy-based triggering vs. state tracking). It is a complete, identifiable mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__NetoCAN23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware module for monitoring volatile memory and estimating energy consumption to facilitate differential check-pointing in intermittently powered embedded systems.",
+    "title": "$\\mathcal{D}\\mathsf{iCA}$: A Hardware-Software Co-Design for Differential Check-Pointing in Intermittently Powered Devices",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Antonio Joia",
+        "display_name": "Antonio Joia",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Adam Caulfield",
+        "display_name": "Adam Caulfield",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chistabelle Alvares",
+        "display_name": "Chistabelle Alvares",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ivan Oliveira Nunes",
+        "display_name": "Ivan Oliveira Nunes",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

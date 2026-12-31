@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "Simple Operator Graph (SOG) representation: A bit-level design representation for HDL code that utilizes only single-bit simple operators to unify diverse design styles and improve structural similarity to gate-level netlists.",
+      "rationale": "A. TECHNICAL MECHANISM. The idea presents a concrete, identifiable design representation that lowers HDL designs into bit-level graphs restricted to single-bit simple operators to normalize coding-style differences and mirror gate-level netlist structure. It is sufficiently specific and understandable as a standalone technical contribution and is non-redundant with the downstream modeling framework.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "RTL-stage PPA modeling methodology: A framework that leverages the SOG representation to perform independent machine learning-based modeling for timing (TNS and WNS), power, and area estimation prior to physical synthesis.",
+      "rationale": "B. ANALYTICAL CONTRIBUTION. This describes a distinct, potentially reusable pre-synthesis PPA estimation framework built on top of SOG rather than a redundant restatement of SOG itself. However, it is rated medium because the modeling mechanism is underspecified: it states that independent ML models predict TNS, WNS, power, and area from SOG, but does not explain the feature extraction, model architecture, or how graph properties map to each metric.",
+      "quality": "medium",
+      "revised_idea": "RTL-stage PPA modeling methodology: A pre-physical-synthesis estimation framework that uses the bit-level Simple Operator Graph (SOG) representation of HDL designs as input to separate machine learning models for predicting timing (Total Negative Slack and Worst Negative Slack), power, and area."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__FangLLZXWZX23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on pre-synthesis PPA (Power, Performance, and Area) estimation for RTL designs, which is a core task in VLSI design flow and physical design methodology.",
+    "title": "MasterRTL: A Pre-Synthesis PPA Estimation Framework for Any RTL Design",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenji Fang",
+        "display_name": "Wenji Fang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yao Lu 0031",
+        "display_name": "Yao Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shang Liu 0006",
+        "display_name": "Shang Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qijun Zhang",
+        "display_name": "Qijun Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ceyu Xu",
+        "display_name": "Ceyu Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lisa Wu Wills",
+        "display_name": "Lisa Wu Wills",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hongce Zhang",
+        "display_name": "Hongce Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Zhiyao Xie",
+        "display_name": "Zhiyao Xie",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

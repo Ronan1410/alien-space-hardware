@@ -1,0 +1,87 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory management mechanism that partitions physical memory into two distinct continuous regions—one for movable allocations and one for unmovable allocations—and dynamically adjusts the boundary between these regions based on memory demand to prevent fragmentation.",
+      "rationale": "This is a technical mechanism (A) that describes a concrete architectural approach (partitioning with a dynamic boundary adjustment) and a clear objective (preventing fragmentation). It is specific and understandable without further context.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware extensions within the last-level cache (LLC) that enable the transparent and efficient migration of unmovable pages while they are actively in use, aimed at reducing the overhead associated with TLB shootdowns and page-copying downtime.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. While it identifies the location (LLC) and the intended benefit (reduced migration overhead), it does not describe the specific hardware logic or mechanism used to achieve the transparent migration.",
+      "quality": "medium",
+      "revised_idea": "Hardware extensions within the last-level cache (LLC) designed to facilitate the transparent migration of unmovable pages during active use to reduce TLB shootdown and page-copying downtime."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ZhaoXWSYMWRST023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a co-design of operating system memory management and specific hardware extensions in the last-level cache to enable efficient page migration.",
+    "title": "Contiguitas: The Pursuit of Physical Memory Contiguity in Datacenters",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kaiyang Zhao 0002",
+        "display_name": "Kaiyang Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kaiwen Xue",
+        "display_name": "Kaiwen Xue",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ziqi Wang 0007",
+        "display_name": "Ziqi Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Schatzberg",
+        "display_name": "Dan Schatzberg",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Leon Yang",
+        "display_name": "Leon Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Antonis Manousis",
+        "display_name": "Antonis Manousis",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Johannes Weiner",
+        "display_name": "Johannes Weiner",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Rik van Riel",
+        "display_name": "Rik van Riel",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Bikash Sharma",
+        "display_name": "Bikash Sharma",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Chunqiang Tang",
+        "display_name": "Chunqiang Tang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Dimitrios Skarlatos 0002",
+        "display_name": "Dimitrios Skarlatos",
+        "position": 10
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

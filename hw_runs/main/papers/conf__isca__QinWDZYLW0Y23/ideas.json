@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes an algorithm-hardware co-design (FACT accelerator) for Transformer inference, including custom hardware designs such as log-based add-only prediction operations, an out-of-order execution scheduler, and a specialized diagonal storage pattern to resolve memory access conflicts.",
+  "ideas": [
+    "An eager prediction algorithm that estimates the attention matrix prior to QKV generation, allowing the detection of unnecessary computations in QKV generation and the assignment of mixed-precision FFN workloads.",
+    "A hardware accelerator design utilizing log-based add-only operations to eliminate the large computational overhead associated with attention matrix prediction.",
+    "An out-of-order execution scheduler that overlaps eager prediction with subsequent computations to achieve a fully pipelined execution flow.",
+    "A diagonal data storage pattern designed to prevent memory access conflicts when executing mixed-precision Feed-Forward Network operations."
+  ]
+}

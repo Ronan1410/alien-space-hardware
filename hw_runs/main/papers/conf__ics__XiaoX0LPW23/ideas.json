@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on cache performance modeling, specifically the Miss Ratio Curve (MRC), and proposes a software-based methodology that interfaces with hardware performance counters and cache set-level pollution to optimize cache partitioning in multiprogrammed workloads.",
+  "ideas": [
+    "Introduction of the 'cache miss distribution' metric, which characterizes cache miss behavior as a function of individual cache sets rather than aggregate miss rates.",
+    "A software-based cache MRC estimation technique that approximates target workload performance by using a microbenchmark to pollute a tunable number of cache lines within selected sets while monitoring results via precise event-based sampling (PEBS).",
+    "A predictive modeling framework that converts set-level cache miss distributions into workload-specific cache Miss Ratio Curves (MRCs) to guide dynamic cache partitioning strategies in multiprogrammed systems."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "An integer-only softmax implementation designed for quantized transformer accelerators that enables the softmax operation to be performed without the need for floating-point arithmetic.",
+      "rationale": "This is a technical mechanism (an algorithm/implementation), but it is underspecified. While it identifies the goal (integer-only softmax for quantized transformers), it fails to explain the actual technical approach or method (e.g., using lookup tables, bit-shifting, or specific polynomial approximations) used to replace floating-point arithmetic.",
+      "quality": "medium",
+      "revised_idea": "An integer-only softmax implementation designed for quantized transformer accelerators that enables the softmax operation to be performed without the need for floating-point arithmetic."
+    },
+    {
+      "idea": "A streaming-mode dataflow for softmax computation that enables on-the-fly processing to minimize data movement and energy consumption during inference.",
+      "rationale": "This is a technical mechanism (a dataflow architecture), but it is underspecified. It identifies the category of the contribution (streaming-mode dataflow) and the objective (minimizing data movement), but it does not describe the specific architectural structure or scheduling mechanism that enables this on-the-fly processing.",
+      "quality": "medium",
+      "revised_idea": "A streaming-mode dataflow for softmax computation that enables on-the-fly processing to minimize data movement and energy consumption during inference."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__IslamogluSPFJGB23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel hardware accelerator architecture (ITA) specifically for transformer models, detailing an integer-only softmax implementation and a streaming dataflow, with results provided for a 22 nm silicon implementation.",
+    "title": "ITA: An Energy-Efficient Attention and Softmax Accelerator for Quantized Transformers",
+    "conference": "ISLPED",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gamze Islamoglu",
+        "display_name": "Gamze Islamoglu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Moritz Scherer 0001",
+        "display_name": "Moritz Scherer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gianna Paulin",
+        "display_name": "Gianna Paulin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tim Fischer 0001",
+        "display_name": "Tim Fischer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Victor J. B. Jung",
+        "display_name": "Victor J. B. Jung",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Angelo Garofalo",
+        "display_name": "Angelo Garofalo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

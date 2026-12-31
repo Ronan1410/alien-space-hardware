@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Adaptive pipeline parallelism configuration: An online algorithm that dynamically adjusts the granularity of pipeline stages for Mixture-of-Experts (MoE) training to optimize execution based on model and system characteristics.",
+      "rationale": "Category: A (TECHNICAL MECHANISM). This describes a specific, actionable algorithmic approach to solving a known problem in system performance. It is distinct and provides a clear technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Memory-reusing strategy for MoE training: A technique that eliminates memory redundancies in activations and temporary buffers by identifying and reusing memory footprints during the training process.",
+      "rationale": "Category: A (TECHNICAL MECHANISM). This describes a concrete optimization technique. While concise, the mechanism (identifying and reusing memory footprints of activations/buffers) is sufficiently specific as a technical method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive selection component for memory management: A runtime mechanism that evaluates model characteristics and available hardware capacities to select the optimal memory-reusing strategy, reducing the total memory footprint during large-scale model training.",
+      "rationale": "Category: A (TECHNICAL MECHANISM). This is technically redundant with the memory-reusing strategy (Idea 2). It attempts to frame the 'control logic' or 'policy' of the previous idea as a standalone contribution. In system architecture, a strategy and its selection policy are often tightly coupled; separating them dilutes the technical contribution and creates redundancy. It is classified as weak due to overlap with Idea 2.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ZhangYXDTZC23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on memory optimization and pipeline parallelism for large-scale model training, directly addressing hardware resource constraints (memory footprint and communication efficiency) in distributed computing clusters.",
+    "title": "MPipeMoE: Memory Efficient MoE for Pre-trained Models with Adaptive Pipeline Parallelism",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zheng Zhang 0036",
+        "display_name": "Zheng Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Donglin Yang",
+        "display_name": "Donglin Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yaqi Xia",
+        "display_name": "Yaqi Xia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Liang Ding 0006",
+        "display_name": "Liang Ding",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dacheng Tao",
+        "display_name": "Dacheng Tao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaobo Zhou 0002",
+        "display_name": "Xiaobo Zhou",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dazhao Cheng",
+        "display_name": "Dazhao Cheng",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

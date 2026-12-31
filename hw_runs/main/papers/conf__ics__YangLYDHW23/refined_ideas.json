@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A matrix splitting strategy combined with a revised computation formula designed to reduce computation operations and memory accesses during symmetric Gauss-Seidel (SYMGS) execution on multi-core processors.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a concrete algorithmic optimization (matrix splitting and formula revision) and identifies the specific target (SYMGS) and the technical objectives (reducing operations and memory accesses).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A component-merging approach that consolidates the two most time-consuming operations of multigrid algorithms by leveraging the optimized symmetric Gauss-Seidel strategy.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because the 'component-merging approach' is underspecified. It describes the goal and the context but lacks the specific details of the mechanism used to perform the merge.",
+      "quality": "medium",
+      "revised_idea": "A component-merging approach that consolidates the two most time-consuming operations of multigrid algorithms by leveraging the optimized symmetric Gauss-Seidel strategy."
+    },
+    {
+      "idea": "An asynchronous parallelization scheme designed to decrease synchronization overhead when executing parallel symmetric Gauss-Seidel workloads on multi-core architectures.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural optimization technique (asynchronous parallelization) aimed at a specific hardware problem (synchronization overhead) in a specific context (SYMGS on multi-core).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__YangLYDHW23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing multi-grid computations and parallelization of the symmetric Gauss-Seidel method specifically for multi-core CPU architectures (including ARMv8 and x86 platforms), addressing hardware-level performance bottlenecks such as memory accesses and synchronization overhead.",
+    "title": "Optimizing Multi-grid Computation and Parallelization on Multi-cores",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaojian Yang",
+        "display_name": "Xiaojian Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shengguo Li",
+        "display_name": "Shengguo Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fan Yuan",
+        "display_name": "Fan Yuan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dezun Dong",
+        "display_name": "Dezun Dong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chun Huang 0006",
+        "display_name": "Chun Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zheng Wang 0001",
+        "display_name": "Zheng Wang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

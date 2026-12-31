@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid compiler scheduling framework that combines an exact Mixed Integer Linear Programming (MILP) solver with a scalable modularity-based splitting heuristic to automatically partition and map deep neural networks across interconnected heterogeneous devices using both data and model parallelism.",
+      "rationale": "This represents a concrete technical mechanism. It clearly identifies the central algorithmic approach—combining an exact MILP formulation with a modularity-based graph splitting heuristic—and defines its functional role in partitioning and mapping deep neural networks across heterogeneous hardware.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A theoretical lower bound formulation for heterogeneous deep neural network mapping, enabling analytical assessment of the solution quality of scheduling heuristics against the theoretical optimum.",
+      "rationale": "This represents an analytical contribution aimed at benchmarking heuristic solution quality against an optimal baseline. However, it is underspecified because it does not describe the mathematical basis or mechanism used to derive the lower bound (e.g., relaxation, graph cuts, or critical path analysis).",
+      "quality": "medium",
+      "revised_idea": "A theoretical lower-bound analytical framework for heterogeneous deep neural network mapping that establishes an analytical baseline to quantify the solution quality and optimality gap of scheduling heuristics against the theoretical optimum."
+    },
+    {
+      "idea": "A technique for scaling neural network partitioning across distributed heterogeneous clusters by exploiting physical symmetry in multi-server hardware topologies.",
+      "rationale": "This idea describes an optimization objective and a high-level observation (exploiting physical symmetry) rather than an identifiable technical mechanism. It fails to explain how physical symmetry is detected, represented, or leveraged algorithmically, and it redundantly overlaps with the scaling aspect of the partitioning framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__GhannaneA23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a compiler-level scheduling and partitioning framework (DiviML) designed to map neural networks across heterogeneous hardware devices (CPUs and multiple distinct GPUs) by leveraging both data and model parallelism under hardware latency and throughput constraints.",
+    "title": "DiviML: A Module-based Heuristic for Mapping Neural Networks onto Heterogeneous Platforms",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yassine Ghannane",
+        "display_name": "Yassine Ghannane",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohamed S. Abdelfattah",
+        "display_name": "Mohamed S. Abdelfattah",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

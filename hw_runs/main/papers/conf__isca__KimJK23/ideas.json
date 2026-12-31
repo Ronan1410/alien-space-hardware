@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a novel Solid State Drive (SSD) hardware architecture (Decoupled SSD) that restructures the internal flash controller organization, introduces a flash-controller network-on-chip (fNoC), and implements hardware-based offloading mechanisms for memory management.",
+  "ideas": [
+    "A decoupled SSD system architecture that separates the front-end resources (such as cores, system-bus, and DRAM) from the back-end flash memory to eliminate resource-sharing interference between incoming I/O requests and internal garbage collection.",
+    "A flash-controller network-on-chip (fNoC) that interconnects multiple flash controllers to decouple the I/O path from the garbage collection path.",
+    "A global copyback mechanism extending standard copyback commands across the flash-controller network-on-chip (fNoC) to enable efficient garbage collection operations.",
+    "A hardware-based offloading mechanism utilizing a superblock recycle table within the flash controller to dynamically re-organize and recycle superblocks without modifying the flash translation layer (FTL)."
+  ]
+}

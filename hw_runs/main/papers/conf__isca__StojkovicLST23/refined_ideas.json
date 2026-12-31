@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A partitioned hardware cache coherence mechanism that utilizes multiple small, independent cache-coherent domains (referred to as 'Villages') instead of a single manycore-wide coherence protocol to reduce overhead.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (partitioned 'Villages' domains) to solve a concrete problem (manycore coherence overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An on-package leaf-spine network topology designed to interconnect clusters of cache-coherent domains using redundant, low-hop-count paths to minimize communication latency.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific topology (on-package leaf-spine) and structural details (redundant, low-hop-count) applied to a specific system component (cache-coherent domains).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-based scheduling and queuing of service requests to reduce the latency overhead typically associated with managing microservice-style workloads.",
+      "rationale": "This is a medium technical mechanism (Type A). While it identifies the functional components (scheduling and queuing) and the target workload (microservices), it is underspecified as it does not explain the specific algorithm or logic used to perform the scheduling.",
+      "quality": "medium",
+      "revised_idea": "Hardware-based scheduling and queuing of service requests to reduce the latency overhead typically associated with managing microservice-style workloads."
+    },
+    {
+      "idea": "Specialized hardware support for saving and restoring process states to accelerate the context-switching process.",
+      "rationale": "This is a weak idea. It is a generic statement of a research objective or motivation rather than a specific technical mechanism or identifiable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__StojkovicLST23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new CPU architecture ($\\mu$Manycore) featuring specific hardware-level mechanisms including partitioned cache coherence domains, a specialized on-package interconnect topology, and hardware-accelerated scheduling and context switching.",
+    "title": "μManycore: A Cloud-Native CPU for Tail at Scale",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jovan Stojkovic",
+        "display_name": "Jovan Stojkovic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chunao Liu",
+        "display_name": "Chunao Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Muhammad Shahbaz 0001",
+        "display_name": "Muhammad Shahbaz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

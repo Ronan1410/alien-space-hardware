@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A userspace implementation of failure-atomic msync() (FAMS) that uses compiler-based annotations to transparently track data updates in userspace and synchronize them with a backing byte-addressable storage copy only upon an msync() call.",
+      "rationale": "This is a Technical Mechanism (Category A). It clearly defines the component (compiler-based annotations), the objective (failure-atomic updates), and the method (transparent tracking of memory updates synchronized at the msync boundary). It is specific, actionable, and sufficiently detailed to be a reusable technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A caching mechanism that maintains a copy of application data in DRAM to improve access latency while utilizing automatic tracking to provide crash-consistency guarantees over persistent memory and CXL memory semantic storage.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a hybrid caching architecture involving DRAM and persistent/CXL memory with an integrated consistency tracking mechanism. It is sufficiently specific to be considered a distinct technical contribution and provides a clear architectural concept.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__MaharSKS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on userspace crash consistency mechanisms and memory management tailored for persistent memory and CXL (Compute Express Link) memory semantic hardware, connecting systems software to advanced memory architectures.",
+    "title": "Snapshot: Fast, Userspace Crash Consistency for CXL and PM Using msync",
+    "conference": "ICCD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Suyash Mahar",
+        "display_name": "Suyash Mahar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mingyao Shen",
+        "display_name": "Mingyao Shen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Terence Kelly",
+        "display_name": "Terence Kelly",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Steven Swanson",
+        "display_name": "Steven Swanson",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

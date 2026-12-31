@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU-based General Matrix Multiplication (GEMM) design integrating algorithm-based fault tolerance at the thread, warp, and threadblock levels to detect and correct silent data corruptions at computing units on-the-fly.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific architectural approach to fault tolerance (multi-level ABFT) integrated into a compute-heavy kernel. It is distinct and actionable as a research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A kernel fusion strategy designed to overlap and mitigate memory latency introduced by fault tolerance mechanisms with the original matrix multiplication computation on GPUs.",
+      "rationale": "This is a technical mechanism (Category A). It proposes a specific optimization (kernel fusion) to address the overhead of the previously mentioned fault tolerance. It is sufficiently specific to be a reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A template-based automatic code generation approach to produce both fault-tolerant and non-fault-tolerant GEMM implementations supporting a wide range of input matrix shapes on GPUs.",
+      "rationale": "This is a technical mechanism (Category A). It describes an implementation methodology (template-based code generation). While it relates to the previous ideas, the mechanism of templating is a distinct engineering contribution compared to the algorithm-level fault tolerance or kernel-level fusion.",
+      "quality": "medium",
+      "revised_idea": "A template-based code generation framework for GPUs that parameterizes GEMM kernels to automatically inject multi-level algorithm-based fault tolerance (ABFT) across varying matrix dimensions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__WuZLHJWC23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents GPU-specific implementations for General Matrix Multiplication (GEMM) integrating hardware-level fault tolerance (algorithm-based detection of silent data corruptions), thread/warp/threadblock level fault-tolerant designs, and kernel fusion strategies to mitigate memory latency on GPUs.",
+    "title": "Anatomy of High-Performance GEMM with Online Fault Tolerance on GPUs",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shixun Wu",
+        "display_name": "Shixun Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yujia Zhai",
+        "display_name": "Yujia Zhai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jinyang Liu 0003",
+        "display_name": "Jinyang Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiajun Huang 0001",
+        "display_name": "Jiajun Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zizhe Jian",
+        "display_name": "Zizhe Jian",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Bryan M. Wong",
+        "display_name": "Bryan M. Wong",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zizhong Chen",
+        "display_name": "Zizhong Chen",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

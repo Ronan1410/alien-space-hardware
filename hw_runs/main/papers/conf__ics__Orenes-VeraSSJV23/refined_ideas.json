@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A wafer-scale parallelization strategy for multi-dimensional fast Fourier transforms (FFTs) that maps an n-dimensional problem onto a two-dimensional mesh of processing elements (PEs) where each PE processes a single vector (pencil) of the domain per superstep.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a concrete architectural mapping and parallelization strategy for multi-dimensional FFTs onto a 2D mesh of processing elements at wafer scale. It is specific, identifiable, and constitutes a reusable systems/architecture mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data redistribution and transposition mechanism that performs all-to-all communication along mesh dimensions between supersteps to align input array axes with PE memories, leveraging high on-wafer mesh interconnect bandwidth to handle tiny message sizes effectively.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific communication and data transposition mechanism designed to work with the parallelization strategy by using all-to-all communication across mesh dimensions. It is distinct from the compute mapping strategy (Idea 1) and provides a clear hardware-software mechanism to handle fine-grained communication over high-bandwidth interconnects.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__Orenes-VeraSSJV23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an implementation of fast Fourier transforms mapped directly onto a wafer-scale system (Cerebras CS-2), utilizing its physical two-dimensional mesh of processing elements, on-wafer local memory, and high-bandwidth nearest-neighbor interconnections.",
+    "title": "Wafer-Scale Fast Fourier Transforms",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Marcelo Orenes-Vera",
+        "display_name": "Marcelo Orenes-Vera",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ilya Sharapov",
+        "display_name": "Ilya Sharapov",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Robert S. Schreiber",
+        "display_name": "Robert S. Schreiber",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mathias Jacquelin",
+        "display_name": "Mathias Jacquelin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Philippe Vandermersch",
+        "display_name": "Philippe Vandermersch",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sharan Chetlur",
+        "display_name": "Sharan Chetlur",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Hybrid training framework for single-node heterogeneous systems: A system architecture that enables collaborative GNN model training by partitioning computational workloads between processors (CPUs) and accelerators (GPUs or FPGAs) to bypass single-device memory capacity constraints.",
+      "rationale": "This describes a high-level system architecture (Type A). While it identifies the motivation (memory constraints) and the components (CPU/accelerator partition), it lacks the technical specificity regarding the partitioning logic or the communication protocol required to be considered a strong, self-contained technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous system architecture for GNN training that utilizes a workload-partitioning strategy between CPUs and accelerators to address single-device memory capacity constraints during model training."
+    },
+    {
+      "idea": "Two-stage data pre-fetching scheme: A communication optimization mechanism designed to reduce overhead during GNN training by pre-fetching graph data ahead of computational requirements within a heterogeneous architecture.",
+      "rationale": "This is a technical mechanism (Type A). However, it is underspecified; it names a 'two-stage' process but does not define what those stages entail, making it impossible to understand the actual technical contribution without the source paper.",
+      "quality": "medium",
+      "revised_idea": "A two-stage data pre-fetching mechanism for GNN training in heterogeneous systems that decouples graph data retrieval from computation to mask communication overhead."
+    },
+    {
+      "idea": "Dynamic resource management mechanism: A runtime scheduling strategy that adjusts workload assignment and hardware resource allocation dynamically to improve task mapping efficiency in heterogeneous GNN training environments.",
+      "rationale": "This is a functional description of a control mechanism (Type A). It is currently generic and suffers from redundancy; the 'workload assignment' aspect is largely overlapping with the hybrid training framework mentioned in the first idea. It lacks the specific scheduling policy or heuristics to be useful as an independent contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__LinP23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GNN training performance through architectural-aware system design, specifically addressing the interaction between heterogeneous hardware (CPU-GPU and CPU-FPGA) and computational workload distribution.",
+    "title": "HyScale-GNN: A Scalable Hybrid GNN Training System on Single-Node Heterogeneous Architecture",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yi-Chien Lin",
+        "display_name": "Yi-Chien Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Viktor Prasanna 0001",
+        "display_name": "Viktor Prasanna",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

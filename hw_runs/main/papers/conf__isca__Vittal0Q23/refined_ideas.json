@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A real-time hardware decoding mechanism for surface codes (up to distance d=7) that utilizes an exhaustive search of error pairings. The approach leverages the low Hamming weight of syndromes in near-term implementations to perform an accurate brute-force search of the limited possible decoding options within nanosecond-scale latency.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware decoding strategy (exhaustive search of error pairings) and the specific technical insight that enables it (leveraging low Hamming weight of syndromes). The mechanism is clearly defined and distinguishable from general decoding research.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A greedy hardware decoding architecture (Astrea-G) for larger surface codes that optimizes search efficiency through weight filtering and likelihood-based reordering. The mechanism improves speed by discarding high-cost error pairings with probabilities significantly lower than the code's logical error rate and reordering the search process to prioritize high-likelihood pairings.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete architecture with two identifiable optimization techniques: weight filtering based on the logical error rate and likelihood-based search reordering. It provides sufficient detail to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__Vittal0Q23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes hardware-based decoding solutions (Astrea and Astrea-G) designed to meet real-time latency constraints for quantum error correction, specifically targeting the implementation of Minimum-Weight Perfect Matching (MWPM) in hardware.",
+    "title": "Astrea: Accurate Quantum Error-Decoding via Practical Minimum-Weight Perfect-Matching",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Suhas Vittal",
+        "display_name": "Suhas Vittal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Poulami Das 0005",
+        "display_name": "Poulami Das",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Moinuddin K. Qureshi",
+        "display_name": "Moinuddin K. Qureshi",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

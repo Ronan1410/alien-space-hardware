@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "Outlier-Victim Pair (OVP) Quantization: A quantization scheme that identifies outlier values in LLMs and pairs them with neighboring 'victim' values, which are sacrificed to store the outlier data.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a novel, specific logic for data representation and quantization that serves as a reusable architectural building block for LLM hardware acceleration.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Memory-aligned OVP Encoding: A data representation technique that organizes outlier-victim pairs in a memory-aligned format, allowing them to be processed directly by hardware accelerators such as systolic arrays and tensor cores without requiring global sparsity orchestration controllers.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). While it relates to the OVP concept, it describes a distinct, complementary architectural optimization (data alignment/layout strategy) that addresses the bottleneck of hardware orchestration, making it a distinct contribution from the quantization algorithm itself.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__0003THL00LG023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm/architecture co-designed solution for hardware accelerators (systolic arrays and tensor cores) specifically to optimize LLM quantization and inference performance.",
+    "title": "OliVe: Accelerating Large Language Models via Hardware-friendly Outlier-Victim Pair Quantization",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Cong Guo 0003",
+        "display_name": "Cong Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaming Tang",
+        "display_name": "Jiaming Tang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Weiming Hu 0005",
+        "display_name": "Weiming Hu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chen Zhang 0001",
+        "display_name": "Chen Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Fan Yang 0024",
+        "display_name": "Fan Yang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yunxin Liu 0001",
+        "display_name": "Yunxin Liu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yuhao Zhu 0001",
+        "display_name": "Yuhao Zhu",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

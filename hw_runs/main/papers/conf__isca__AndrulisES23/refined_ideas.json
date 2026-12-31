@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Weight encoding for analog PIM to produce near-zero analog values, allowing for the use of lower-resolution analog-to-digital converters (ADCs) without requiring DNN retraining.",
+      "rationale": "Category A (Technical Mechanism). This idea clearly identifies a specific architectural/algorithmic mechanism (weight encoding to map near-zero analog values) and its direct functional benefit (allowing lower-resolution ADCs without retraining). It is sufficiently specific and constitutes a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Layer-specific adaptive weight slicing, a technique that adjusts the representation of DNN weights per layer to reduce the resolution of computed analog values.",
+      "rationale": "Category A (Technical Mechanism). This describes a concrete technical mechanism (layer-specific adaptive weight slicing) aimed at reducing computed analog value resolution. It is clearly identifiable and distinct from the weight encoding idea, targeting layer-wise adaptation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic input slicing using speculation and recovery, a mechanism to manage the resolution of analog values during inference to reduce the number of ADC conversion operations.",
+      "rationale": "Category A (Technical Mechanism). This outlines a distinct runtime mechanism (dynamic input slicing using speculation and recovery) for managing analog resolution and cutting down ADC operations during inference. It is specific, technically sound, and non-redundant with the other two ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__AndrulisES23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural design (RAELLA) for Resistor RAM (ReRAM) based Processing-In-Memory (PIM) accelerators, focusing on circuit-level optimizations for analog-to-digital conversion and data computation.",
+    "title": "RAELLA: Reforming the Arithmetic for Efficient, Low-Resolution, and Low-Loss Analog PIM: No Retraining Required!",
+    "conference": "ISCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tanner Andrulis",
+        "display_name": "Tanner Andrulis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vivienne Sze",
+        "display_name": "Vivienne Sze",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

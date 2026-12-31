@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed graph processing strategy that stores compressed sparse graph representations in each cluster process and executes local Floyd operations alongside global Dijkstra algorithms simultaneously to bypass expensive global communication.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific architectural strategy—the decomposition of graph operations into simultaneous local Floyd and global Dijkstra tasks—to address a clear bottleneck (communication overhead). It is sufficiently specific to be a reusable research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel scheduling framework designed to match the number of available GPUs with the divisible blocks of a graph to resolve workload mapping mismatches.",
+      "rationale": "This is a medium-rated contribution. It describes a scheduler (Category A), but it is underspecified. It describes the goal ('resolve workload mapping mismatches') rather than the underlying mechanism or algorithm used to perform the matching. It is difficult to distinguish from a general objective or research motivation as stated.",
+      "quality": "medium",
+      "revised_idea": "A parallel scheduling framework that dynamically partitions graph blocks based on available GPU counts to optimize resource utilization and resolve workload mapping mismatches."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__YangLWHT23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a distributed graph algorithm (Fast APSP) implemented and evaluated on GPU clusters, addressing parallel computing frameworks, memory overhead for sparse graph storage, and communication reduction strategies relevant to hardware execution.",
+    "title": "Fast All-Pairs Shortest Paths Algorithm in Large Sparse Graph",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shaofeng Yang",
+        "display_name": "Shaofeng Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiandong Liu",
+        "display_name": "Xiandong Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunting Wang",
+        "display_name": "Yunting Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xin He",
+        "display_name": "Xin He",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Guangming Tan",
+        "display_name": "Guangming Tan",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "ratings": [
+    {
+      "idea": "A self-attention computation reordering mechanism for Vision Transformer hardware accelerators that keeps memory bandwidth requirements constant regardless of the target hardware parallelism, rather than scaling proportionally with parallelism.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, actionable architectural scheduling/dataflow technique to solve a well-defined hardware bottleneck (memory bandwidth scaling). It is a distinct, non-redundant contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fast single-pass approximation of the softmax operation designed for FPGA implementation to reduce computation latency and logic resource (LUT) utilization.",
+      "rationale": "Category A (Technical Mechanism). It identifies a specific computational bottleneck (softmax) and proposes an implementation strategy (single-pass approximation) for a specific target (FPGA).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-cost approximation of the GELU activation function tailored for FPGA hardware to substantially decrease resource consumption and computation latency while preserving accuracy.",
+      "rationale": "Category A (Technical Mechanism). Similar to the softmax idea, this proposes a specific hardware-oriented functional approximation to improve efficiency.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified, flexible hardware computing unit architecture that can be shared across nearly all computational layers in Vision Transformer and Mixture-of-Experts models to minimize overall FPGA resource usage despite heterogeneous layer types.",
+      "rationale": "Category A (Technical Mechanism). Proposes a unified hardware architecture as a design pattern for heterogeneous workloads. It is specific enough to constitute a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A patch reordering method for Mixture-of-Experts (MoE) multi-task Vision Transformers that eliminates memory access overhead arising from the sparse and dynamic activation of task-specific subnetwork experts.",
+      "rationale": "Category A (Technical Mechanism). It describes a concrete methodology for handling sparse data movements in MoE architectures to reduce memory overhead.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__SarkarLFWH23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an end-to-end FPGA hardware accelerator architecture (Edge-MoE) for multi-task Vision Transformers with Mixture-of-Experts, including hardware resource sharing, data reordering mechanisms, and hardware-friendly approximations implemented on a Xilinx ZCU102 FPGA.",
+    "title": "Edge-MoE: Memory-Efficient Multi-Task Vision Transformer Architecture with Task-Level Sparsity via Mixture-of-Experts",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rishov Sarkar",
+        "display_name": "Rishov Sarkar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hanxue Liang",
+        "display_name": "Hanxue Liang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhiwen Fan",
+        "display_name": "Zhiwen Fan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhangyang Wang",
+        "display_name": "Zhangyang Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cong Hao",
+        "display_name": "Cong Hao",
+        "position": 4
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

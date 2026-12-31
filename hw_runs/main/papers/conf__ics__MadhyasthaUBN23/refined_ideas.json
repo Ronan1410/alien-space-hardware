@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed, RDMA-enabled learning model repository architecture designed to bypass traditional POSIX file system serialization and bulk I/O overheads for deep learning models.",
+      "rationale": "This is primarily a research objective or a broad system description. While it mentions RDMA, it describes the goal (bypassing POSIX overheads) rather than a specific, novel technical mechanism. It is also redundant as it serves as a high-level wrapper for the more specific mechanisms described in the other ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained tensor-level access mechanism that enables direct retrieval of individual or subsets of raw tensors to support advanced AI access patterns without bulk reading.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific problem (bulk reading) and a specific solution (fine-grained tensor-level access). It is rated medium because the actual implementation details of how the access is managed (e.g., indexing, mapping) are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained tensor-level access mechanism that enables the direct retrieval of individual or subsets of raw tensors, eliminating the need for bulk model reading to support advanced AI access patterns."
+    },
+    {
+      "idea": "A compact architecture graph representation utilizing stable hashing and client-side metadata caching to optimize model metadata access and structure management.",
+      "rationale": "This is a Strong Technical Mechanism. It provides a clear, identifiable technical approach (stable hashing and client-side metadata caching) applied to a specific structure (compact architecture graph) to achieve a specific goal (optimizing metadata access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An RDMA-optimized data staging and scalable load-balancing mechanism distributing requests across multiple storage providers to reduce network bandwidth and serialization bottlenecks.",
+      "rationale": "This is a weak Technical Mechanism. The terms 'RDMA-optimized' and 'scalable load-balancing' are generic industry terms. The idea does not describe a specific new algorithm or hardware structure, making it a generic statement of intended improvement rather than a reusable research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__MadhyasthaUBN23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses distributed storage, I/O performance, network bandwidth utilization, and RDMA-optimized data staging for deep learning workloads, establishing a clear connection to systems and hardware communication performance.",
+    "title": "DStore: A Lightweight Scalable Learning Model Repository with Fine-Grain Tensor-Level Access",
+    "conference": "ICS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Meghana Madhyastha",
+        "display_name": "Meghana Madhyastha",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Robert Underwood",
+        "display_name": "Robert Underwood",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Randal C. Burns",
+        "display_name": "Randal C. Burns",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bogdan Nicolae",
+        "display_name": "Bogdan Nicolae",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of an algorithmic-to-microarchitectural leakage vulnerability in Dynamic Time Warping (DTW) time-series classification, where execution path selection (warping path choice) correlates directly with input classification labels.",
+      "rationale": "This idea represents an experimental finding or vulnerability observation rather than an independent technical mechanism. Furthermore, this insight is the foundational premise of the attack framework described in the second idea, making it largely redundant with the more complete methodology.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A side-channel label-inference attack framework that monitors Dynamic Time Warping (DTW) execution using microarchitectural side channels—specifically Flush+Reload cache attacks and Hardware Performance Counters (HPCs)—to capture warping path choices and train a predictor that maps microarchitectural traces to private input labels.",
+      "rationale": "This idea describes a concrete technical mechanism and attack methodology. It clearly identifies the microarchitectural observation primitives (Flush+Reload and HPCs), the target intermediate program state (warping paths), and the end-to-end inference flow (trace-to-predictor mapping) needed to extract private labels.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LiuHFMW23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper investigates microarchitectural security by leveraging hardware side-channel channels (Flush+Reload cache timing attacks and Hardware Performance Counters) to extract sensitive computational state from Dynamic Time Warping execution.",
+    "title": "Side Channel-Assisted Inference Attacks on Machine Learning-Based ECG Classification",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jialin Liu 0006",
+        "display_name": "Jialin Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Houman Homayoun",
+        "display_name": "Houman Homayoun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chongzhou Fang",
+        "display_name": "Chongzhou Fang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ning Miao",
+        "display_name": "Ning Miao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Han Wang 0020",
+        "display_name": "Han Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

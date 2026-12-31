@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A collaborative serving mechanism for Graph Neural Networks (GNNs) that partitions node representation updates between a background update phase and a foreground inference phase to mitigate the computational overhead caused by neighbor explosion.",
+      "rationale": "This describes a concrete technical mechanism (Type A) for task scheduling/partitioning. The approach is identifiable, reusable in hardware-accelerated GNN serving systems, and provides a clear strategy for addressing a specific bottleneck (neighbor explosion).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An additivity-based incremental propagation strategy that eliminates redundant computation in dynamic graphs by reusing intermediate data during the node representation update process.",
+      "rationale": "This describes a concrete algorithmic/computational optimization (Type A) for GNN execution. It defines a clear technical method (additivity-based incremental reuse) that is distinct from the scheduling mechanism in the first idea and is highly reusable for graph-processing architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__WangCZSCG23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a serving framework designed to optimize the system performance (latency, staleness, and throughput) of GNN-based services. It addresses fundamental computational bottlenecks—specifically 'neighbor explosion' and duplicated computation—which are critical constraints in the architecture and implementation of high-performance serving systems.",
+    "title": "STAG: Enabling Low Latency and Low Staleness of GNN-based Services with Dynamic Graphs",
+    "conference": "ICCD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiawen Wang",
+        "display_name": "Jiawen Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Deze Zeng",
+        "display_name": "Deze Zeng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhuo Song",
+        "display_name": "Zhuo Song",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chen Chen 0067",
+        "display_name": "Chen Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

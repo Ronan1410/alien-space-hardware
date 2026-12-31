@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a hardware-software co-design architecture (SOLE) specifically targeting the optimization of Transformer-related operations (Softmax and LayerNorm) through custom hardware-level arithmetic approximations and storage schemes.",
+  "ideas": [
+    "E2Softmax approximation mechanism: A hardware-oriented approach to Softmax computation that replaces standard exponent and division operations with log2 quantization of the exponent function and log-based division to reduce computational and memory overhead.",
+    "AILayerNorm statistic calculation: A low-precision statistical computation technique for Layer Normalization that enables reduced bit-width storage and calculation requirements for Transformer inference.",
+    "Unified hardware-software co-design for Transformer normalization: An integrated architectural approach that optimizes both Softmax and LayerNorm operations to simultaneously achieve low-precision calculation and low bit-width storage without the need for retraining-based error compensation."
+  ]
+}

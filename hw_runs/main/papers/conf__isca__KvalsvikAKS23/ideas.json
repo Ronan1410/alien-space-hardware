@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a microarchitectural optimization technique for processor speculative execution, specifically addressing memory parallelism and security in CPU design.",
+  "ideas": [
+    "Doppelganger Loads: A speculative execution mechanism that predicts the addresses of unsafe, slow-to-issue loads using an address predictor trained on non-speculative data. This technique allows for the preloading of registers with speculative values, enabling faster execution upon correct prediction while maintaining the security guarantees of the underlying speculation scheme.",
+    "Threat-model transparent optimization for secure speculation: A method for increasing memory parallelism in secure processor designs (such as NDA, STT, or DoM) that reuses existing core resources, like stride prefetchers, without requiring modifications to the memory hierarchy outside the processor core."
+  ]
+}

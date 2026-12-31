@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A domain decomposition implementation strategy that utilizes NVIDIA Multi-Process Service (MPS) to run multiple MPI processes on a single GPU, aimed at reducing the computational and storage costs of Schwarz-type preconditioners.",
+      "rationale": "This is a technical mechanism (Type A) representing an implementation strategy. It specifies a concrete method (using MPS to run multiple MPI processes) to achieve a specific system-level goal (managing domain decomposition on a single GPU to reduce costs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of iterative variants of incomplete LU factorization and sparse-triangular solves as approximate local subdomain solvers within a two-level Schwarz preconditioner to optimize GPU-based sparse linear system solvers.",
+      "rationale": "This is a technical mechanism (Type A) describing an algorithmic contribution. It identifies the specific mathematical components (iterative ILU and sparse-triangular solves) and their structural role (local subdomain solvers) within a larger framework (two-level Schwarz preconditioner).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of low-precision arithmetic specifically to the preconditioner computation stage in Krylov subspace iterative methods to improve overall solver performance on GPU architectures.",
+      "rationale": "This is a technical mechanism (Type A) focused on a numerical optimization technique. It is sufficiently specific by targeting a particular phase (preconditioner computation) of a specific class of algorithms (Krylov subspace methods) rather than being a generic statement about low precision.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__YamazakiHR23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes optimization strategies for scientific computing solvers on GPU architectures, specifically investigating the use of NVIDIA Multi-Process Service (MPS) for multi-process decomposition and evaluating the performance impacts of numerical precision and specific local solver types on GPU hardware.",
+    "title": "An Experimental Study of Two-level Schwarz Domain-Decomposition Preconditioners on GPUs",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ichitaro Yamazaki",
+        "display_name": "Ichitaro Yamazaki",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alexander Heinlein",
+        "display_name": "Alexander Heinlein",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sivasankaran Rajamanickam",
+        "display_name": "Sivasankaran Rajamanickam",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A partitioning strategy for sparse matrices that groups submatrices to enable a computation pipeline across sequences of sparse matrix-vector multiplications (e.g., Ax, A^2x), reducing redundant memory access to the sparse matrix.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, identifiable algorithmic and data-organization mechanism (submatrix grouping for multi-step SpMV sequences) aimed at a concrete hardware-efficiency goal (reducing memory traffic). It is sufficiently specific to be distinguished from a broad research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data locality optimization technique for dense vectors in SpMV sequences that caches or reuses vector elements across multiple kernel invocations within a combined computation pipeline.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a clear caching/reuse strategy for vector elements tailored to multi-kernel SpMV pipelines. It provides an identifiable technical approach distinct from the matrix partitioning strategy, addressing vector-side data locality.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An integrated parallelization scheme that maps partitioned sparse matrix computation pipelines onto multi-core architectures to balance workload while respecting data locality constraints.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it builds upon the partitioning and vector reuse concepts, it describes the specific system-level parallelization and mapping scheme needed to execute the pipelines across multi-core architectures under locality constraints. However, it borders on high-level system integration; given its strong connection to the first two ideas, it represents the mapping aspect of the proposed hardware/software co-design.",
+      "quality": "medium",
+      "revised_idea": "An integrated parallelization scheme that maps partitioned sparse matrix computation pipelines onto multi-core architectures to balance workload while respecting data locality constraints.",
+      "idea_as_returned": "An integrated parallelization scheme that maps partitioned sparse matrix computation pipelines onto multi-resourced architectures to balance workload while respecting data locality constraints."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ZhangLYDYLW23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing memory access patterns and data locality for sparse matrix-vector multiplication (SpMV) sequences, specifically addressing the interaction between software-defined matrix partitioning and the memory hierarchies of multi-core processors (ARM and Intel).",
+    "title": "Memory-aware Optimization for Sequences of Sparse Matrix-Vector Multiplications",
+    "conference": "IPPS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yichen Zhang",
+        "display_name": "Yichen Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shengguo Li",
+        "display_name": "Shengguo Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fan Yuan",
+        "display_name": "Fan Yuan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dezun Dong",
+        "display_name": "Dezun Dong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaojian Yang",
+        "display_name": "Xiaojian Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tiejun Li",
+        "display_name": "Tiejun Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zheng Wang 0001",
+        "display_name": "Zheng Wang",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
