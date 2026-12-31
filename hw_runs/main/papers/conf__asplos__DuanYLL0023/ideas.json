@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing data structures and data movement specifically for byte-addressable non-volatile memory (NVM) architectures, addressing hardware-specific constraints such as serialization overhead and hybrid memory speed imbalances.",
+  "ideas": [
+    "Replacement of traditional block-based on-disk LSM-tree data structures with byte-addressable and persistent skip lists to leverage the native properties of non-volatile memory (NVM).",
+    "A 'one-piece flushing' mechanism designed to minimize the computational and latency costs of data serialization when transferring data from volatile DRAM to byte-addressable NVM.",
+    "An elastic, multi-level NVM buffer combined with zero-copy compaction to eliminate write stalls and reduce write amplification by avoiding redundant data movement.",
+    "A parallel compaction strategy that orchestrates data flushing and compaction operations concurrently across all levels of the LSM-tree to balance the throughput between memory and storage."
+  ]
+}

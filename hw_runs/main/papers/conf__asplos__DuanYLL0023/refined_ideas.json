@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "Replacement of traditional block-based on-disk LSM-tree data structures with byte-addressable and persistent skip lists to leverage the native properties of non-volatile memory (NVM).",
+      "rationale": "This is a Technical Mechanism. It proposes a specific architectural change (replacing block-based LSM-trees with persistent skip lists) to exploit a specific hardware property (byte-addressability of NVM). The approach is clear and distinguishable from a general research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 'one-piece flushing' mechanism designed to minimize the computational and latency costs of data serialization when transferring data from volatile DRAM to byte-addressable NVM.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific optimization technique ('one-piece flushing') and explains its function (minimizing serialization costs during DRAM-to-NVM transfers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An elastic, multi-level NVM buffer combined with zero-copy compaction to eliminate write stalls and reduce write amplification by avoiding redundant data movement.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete hardware/software structure (elastic multi-level NVM buffer) and a specific algorithmic technique (zero-copy compaction) to solve defined problems (write stalls and write amplification).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel compaction strategy that orchestrates data flushing and compaction operations concurrently across all levels of the LSM-tree to balance the throughput between memory and storage.",
+      "rationale": "This is a Technical Mechanism. It defines a specific scheduling and orchestration strategy (concurrent flushing and compaction across all levels) to achieve a technical goal (throughput balancing).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__DuanYLL0023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing data structures and data movement specifically for byte-addressable non-volatile memory (NVM) architectures, addressing hardware-specific constraints such as serialization overhead and hybrid memory speed imbalances.",
+    "title": "Revisiting Log-Structured Merging for KV Stores in Hybrid Memory Systems",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhuohui Duan",
+        "display_name": "Zhuohui Duan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiabo Yao",
+        "display_name": "Jiabo Yao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haikun Liu",
+        "display_name": "Haikun Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yu Zhang 0027",
+        "display_name": "Yu Zhang",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

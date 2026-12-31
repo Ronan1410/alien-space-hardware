@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research directly investigates vulnerabilities in a specific processor component (the Intel IP-stride prefetcher) and explores hardware-based side-channels and security mechanisms.",
+  "ideas": [
+    "A side-channel mechanism that exploits the state of the Intel IP-stride prefetcher to leak control flow data and track memory load operations. The technique involves training the prefetcher with attacker-controlled values and monitoring state changes upon returning to the attacker's context, bypassing the need for speculative execution or cache-based transmission.",
+    "A technical reverse-engineering of the Intel IP-stride prefetcher, providing the architectural understanding of its internal logic and state management necessary to exploit prefetcher-based side-channels.",
+    "A technique for using hardware prefetcher state transitions as high-precision synchronization markers to enhance the resolution and effectiveness of power side-channel attacks.",
+    "A method for establishing a covert channel by leveraging the internal state and update logic of hardware prefetchers to facilitate controlled information transfer across different protection domains, such as between the kernel and user space or within SGX."
+  ]
+}

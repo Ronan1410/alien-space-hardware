@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A static Bulk-Synchronous Parallel (BSP) execution model for hardware accelerators that utilizes a compiler to pre-schedule resource allocation and communication. This approach eliminates runtime synchronization overhead, enabling efficient exploitation of fine-grained parallelism in workloads with low execution path divergence.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific execution model (static BSP) and a concrete implementation method (compiler-driven pre-scheduling of resources and communication) to solve a specific problem (runtime synchronization overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware design strategy for increasing many-core density by simplifying individual processor cores through the removal of runtime synchronization and scheduling logic. By offloading these responsibilities to a compiler, the reduced complexity of each core allows a significantly higher number of cores to be integrated onto a single chip or FPGA.",
+      "rationale": "This idea is a redundant restatement of the first idea. While it describes the motivation (increasing density) and the general approach (offloading logic to a compiler), it lacks the specific technical mechanism (Static BSP model) provided in the first idea and effectively describes the same underlying contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__EmamiKKPRL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a specialized parallel computer (Manticore) on an FPGA, focusing on architectural principles like the Bulk-Synchronous Parallel (BSP) model and static scheduling to achieve high-density multi-core hardware acceleration.",
+    "title": "Manticore: Hardware-Accelerated RTL Simulation with Static Bulk-Synchronous Parallelism",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mahyar Emami",
+        "display_name": "Mahyar Emami",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sahand Kashani",
+        "display_name": "Sahand Kashani",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Keisuke Kamahori",
+        "display_name": "Keisuke Kamahori",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mohammad Sepehr Pourghannad",
+        "display_name": "Mohammad Sepehr Pourghannad",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ritik Raj",
+        "display_name": "Ritik Raj",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:James R. Larus",
+        "display_name": "James R. Larus",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

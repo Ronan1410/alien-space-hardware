@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A training framework for WDM-based Mach-Zehnder Interferometer Optical Convolutional Neural Networks (MZI-OCNNs) that incorporates models of wavelength-dependent physical imperfections, specifically split ratio deviations and phase shift errors, into the training process to improve inference accuracy.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware-aware training method for a particular architecture (WDM-based MZI-OCNNs) and identifies the exact physical parameters (split ratio deviations and phase shift errors) being modeled to achieve the improvement.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A quantization-aware tuning mechanism for the electronic configuration modules of optical neural networks that mitigates quantization errors, enabling the use of low-bit quantization (reducing bit-width from floating-point to 4-6 bits) while maintaining inference accuracy and reducing electronic module complexity.",
+      "rationale": "This is a genuine technical mechanism (quantization-aware tuning), but it is rated medium because it is underspecified. While it defines the target (electronic configuration modules) and the goal (4-6 bit quantization), it does not explain the underlying mechanism of how the 'tuning' is performed (e.g., whether it is a specific algorithm, a circuit-level adjustment, or a training-time constraint).",
+      "quality": "medium",
+      "revised_idea": "A quantization-aware tuning mechanism for the electronic configuration modules of optical neural networks that mitigates quantization errors to enable low-bit quantization (4-6 bits) without significant loss in inference accuracy."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__ZhuLXWXY23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing a hardware accelerator (WDM-based Mach-Zehnder Interferometer Optical Convolutional Neural Networks) by modeling physical device imperfections (wavelength-dependent phase shifts and split ratios) and addressing electronic hardware constraints (quantization errors in configuration modules).",
+    "title": "Multi-Wavelength Parallel Training and Quantization-Aware Tuning for WDM-Based Optical Convolutional Neural Networks Considering Wavelength-Relative Deviations",
+    "conference": "ASPDAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ying Zhu",
+        "display_name": "Ying Zhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Min Liu 0021",
+        "display_name": "Min Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lu Xu",
+        "display_name": "Lu Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lei Wang 0187",
+        "display_name": "Lei Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xi Xiao 0004",
+        "display_name": "Xi Xiao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shaohua Yu",
+        "display_name": "Shaohua Yu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

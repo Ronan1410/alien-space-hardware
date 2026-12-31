@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Non-Uniform Bandwidth Architecture (NUBA): A partitioned GPU architecture where SMs, LLC slices, and memory controllers are grouped into local partitions. Within a partition, SMs utilize high-bandwidth point-to-point links for local LLC access, while a Network-on-Chip (NoC) is used only for remote inter-partition data access to reduce power and complexity.",
+      "rationale": "This is a technical mechanism (Architecture). It describes a specific, identifiable hardware structure and a hybrid interconnect approach (point-to-point for local, NoC for remote) that is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Local-And-Balanced (LAB) page placement policy: A system software mechanism designed for non-uniform bandwidth architectures that manages data placement by prioritizing local partitions to maximize bandwidth while simultaneously mitigating load imbalance across the GPU.",
+      "rationale": "This is a technical mechanism (Algorithm/Policy). It specifies a clear objective (bandwidth maximization and load balancing) and a method (prioritizing local partitions) for a specific architectural context.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Model-Driven Replication (MDR): A hardware-software co-design technique that combines compile-time data-flow analysis to identify read-only shared data with a runtime architectural mechanism that replicates such data across LLC slices, provided the replication does not exceed cache capacity limits.",
+      "rationale": "This is a technical mechanism (Hardware-Software Co-design). It clearly outlines the two-stage approach (compile-time analysis and runtime replication) and the specific type of data targeted (read-only shared data).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0004JTZE23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new GPU system architecture (NUBA) involving partitioned hardware components, Network-on-Chip (NoC) configurations, and hardware-software co-design for memory management and data replication.",
+    "title": "NUBA: Non-Uniform Bandwidth GPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xia Zhao 0004",
+        "display_name": "Xia Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Magnus Jahre",
+        "display_name": "Magnus Jahre",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuhua Tang",
+        "display_name": "Yuhua Tang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guangda Zhang",
+        "display_name": "Guangda Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
