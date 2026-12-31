@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A resource-usage metric called Minimum Satisfactory Share that determines the minimum number of GPUs required for a distributed training job to meet a specific deadline, serving as the basis for system admission control.",
+      "rationale": "This is an analytical contribution (Type B). It defines a specific metric (Minimum Satisfactory Share) and explains its technical purpose and logic (mapping deadlines to minimum GPU requirements for admission control) clearly enough to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic resource allocation mechanism using a greedy algorithm based on the principle of diminishing returns to distribute GPUs among admitted jobs, accounting for the non-linear scaling of training throughput relative to the number of GPUs.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific algorithmic approach (greedy algorithm) and the underlying principle (diminishing returns/non-linear scaling) used to solve a resource distribution problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A worker placement strategy employing buddy allocation to map distributed training workers to physical GPU resources, intended to eliminate performance degradation caused by the cluster's underlying network or hardware topology.",
+      "rationale": "This is a technical mechanism (Type A). It specifies a concrete technique (buddy allocation) applied to a specific problem (mapping workers to physical resources to mitigate topology-induced degradation).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GuZZXHCYHJL23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on GPU cluster resource management and scheduling, specifically addressing the physical placement of workers to mitigate the effects of hardware topology on training throughput.",
+    "title": "ElasticFlow: An Elastic Serverless Training Platform for Distributed Deep Learning",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Diandian Gu",
+        "display_name": "Diandian Gu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yihao Zhao",
+        "display_name": "Yihao Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yinmin Zhong",
+        "display_name": "Yinmin Zhong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yifan Xiong 0001",
+        "display_name": "Yifan Xiong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhenhua Han",
+        "display_name": "Zhenhua Han",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Peng Cheng 0005",
+        "display_name": "Peng Cheng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Fan Yang 0024",
+        "display_name": "Fan Yang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Gang Huang 0001",
+        "display_name": "Gang Huang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xin Jin 0008",
+        "display_name": "Xin Jin",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xuanzhe Liu",
+        "display_name": "Xuanzhe Liu",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

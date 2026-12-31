@@ -1,0 +1,82 @@
+{
+  "ratings": [
+    {
+      "idea": "A transport-transparent in-network aggregation (INA) mechanism that performs data aggregation within network switches while preserving existing transport layer connections (e.g., RoCE). This allows collective communication operations, such as All-Reduce, to be offloaded to network hardware without the need for specialized or custom network stacks.",
+      "rationale": "This is a technical mechanism (A) that defines a specific architectural approach (transport-transparent INA) and identifies the central method (preserving existing transport layer connections) to achieve a distinct hardware offloading capability.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel all-reduce algorithm designed to work with in-network aggregation primitives to optimize distributed training across multiple machines by efficiently utilizing both intra-machine and inter-machine bandwidth.",
+      "rationale": "This is a technical mechanism (A) in the form of an algorithm, but it is underspecified. It describes the functional goal and the context of use, but fails to explain the specific algorithmic logic or communication pattern used to optimize the bandwidth.",
+      "quality": "medium",
+      "revised_idea": "A parallel all-reduce algorithm designed to work with in-network aggregation primitives to optimize distributed training across multiple machines by efficiently utilizing both intra-machine and inter-machine bandwidth."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LiuWZWLLXCCH23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves designing and prototyping an in-network aggregation primitive implemented on an FPGA-based Ethernet switch to offload communication tasks from the CPU.",
+    "title": "In-Network Aggregation with Transport Transparency for Distributed Training",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuo Liu 0002",
+        "display_name": "Shuo Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qiaoling Wang",
+        "display_name": "Qiaoling Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Junyi Zhang 0005",
+        "display_name": "Junyi Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wenfei Wu",
+        "display_name": "Wenfei Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Qinliang Lin",
+        "display_name": "Qinliang Lin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yao Liu 0006",
+        "display_name": "Yao Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Meng Xu",
+        "display_name": "Meng Xu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Marco Canini",
+        "display_name": "Marco Canini",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Ray C. C. Cheung",
+        "display_name": "Ray C. C. Cheung",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jianfei He",
+        "display_name": "Jianfei He",
+        "position": 9
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

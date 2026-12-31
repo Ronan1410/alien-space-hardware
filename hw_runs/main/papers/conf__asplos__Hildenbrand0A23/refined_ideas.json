@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "The Copy-on-Pin (COP) scheme, an extension of the Copy-on-Write (COW) mechanism that ensures memory correctness by making pinned pages (pages locked in memory for efficient access or direct I/O) and shared pages mutually exclusive.",
+      "rationale": "This is a Technical Mechanism. It clearly defines a specific extension to an existing memory management technique (COW) and identifies the central technical approach: enforcing mutual exclusivity between pinned and shared pages.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A relaxed-COP design that optimizes the Copy-on-Pin mechanism by removing the requirement for precise tracking of page sharing, thereby reducing implementation complexity and performance overhead while maintaining correctness.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization (removing precise tracking) to improve a base mechanism. It is rated medium because it is slightly underspecified regarding how correctness is maintained despite the removal of precise tracking.",
+      "quality": "medium",
+      "revised_idea": "A relaxed-COP design that reduces implementation complexity and performance overhead of the Copy-on-Pin mechanism by removing the requirement for precise tracking of page sharing while maintaining memory correctness."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__Hildenbrand0A23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses memory management mechanisms (Copy-on-Write and page pinning) specifically in the context of direct I/O, which involves critical interactions between the operating system and hardware memory access/DMA operations.",
+    "title": "Copy-on-Pin: The Missing Piece for Correct Copy-on-Write",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:David Hildenbrand",
+        "display_name": "David Hildenbrand",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Martin Schulz 0001",
+        "display_name": "Martin Schulz",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nadav Amit",
+        "display_name": "Nadav Amit",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

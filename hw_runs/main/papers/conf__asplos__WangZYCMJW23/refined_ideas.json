@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A decoupled system architecture that separates the sampling process from walker processing, allowing the system to reserve only pre-sample results in memory rather than the entire edge set of the graph.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific structural approach (decoupling sampling from processing) and a clear, quantifiable technical benefit (reducing memory footprint by storing pre-samples instead of the full edge set).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A walker-oriented scheduling mechanism that prioritizes maintaining the continuous forward movement of a small subset of walkers, rather than processing all walkers simultaneously, to maximize the throughput of steps moved per second.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a concrete scheduling policy (subset prioritization vs. simultaneous processing) and defines the target performance metric (throughput of steps per second).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive memory management technique that flexibly adjusts the distribution of reserved pre-sample results in memory to optimize performance based on available memory capacity.",
+      "rationale": "This is a medium contribution (Type A). While it describes a genuine technical goal, the 'how' is underspecified; it lacks a description of the specific control logic or mechanism used to adjust the distribution (e.g., a threshold-based algorithm or a hardware controller).",
+      "quality": "medium",
+      "revised_idea": "An adaptive memory management technique that dynamically adjusts the allocation of reserved pre-sample results in memory to optimize performance based on available memory capacity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__WangZYCMJW23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses out-of-core processing for large-scale graphs, specifically focusing on optimizing performance under strict physical memory constraints through architectural decoupling and memory management strategies.",
+    "title": "NosWalker: A Decoupled Architecture for Out-of-Core Random Walk Processing",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuke Wang",
+        "display_name": "Shuke Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mingxing Zhang",
+        "display_name": "Mingxing Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ke Yang",
+        "display_name": "Ke Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kang Chen 0001",
+        "display_name": "Kang Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shaonan Ma",
+        "display_name": "Shaonan Ma",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jinlei Jiang",
+        "display_name": "Jinlei Jiang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yongwei Wu 0001",
+        "display_name": "Yongwei Wu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

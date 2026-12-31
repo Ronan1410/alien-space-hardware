@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on GPU cluster resource management and scheduling, specifically addressing the physical placement of workers to mitigate the effects of hardware topology on training throughput.",
+  "ideas": [
+    "A resource-usage metric called Minimum Satisfactory Share that determines the minimum number of GPUs required for a distributed training job to meet a specific deadline, serving as the basis for system admission control.",
+    "A dynamic resource allocation mechanism using a greedy algorithm based on the principle of diminishing returns to distribute GPUs among admitted jobs, accounting for the non-linear scaling of training throughput relative to the number of GPUs.",
+    "A worker placement strategy employing buddy allocation to map distributed training workers to physical GPU resources, intended to eliminate performance degradation caused by the cluster's underlying network or hardware topology."
+  ]
+}

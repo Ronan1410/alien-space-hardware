@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on managing memory pressure in hybrid memory systems by extending a managed runtime (JVM) to utilize fast storage devices as a secondary heap, specifically addressing hardware-related constraints like memory capacity and the overhead of data movement between memory tiers.",
+  "ideas": [
+    "Extending a managed runtime to support a secondary high-capacity heap (H2) located on a fast storage device, eliminating the need for serialization and deserialization when moving objects off-heap.",
+    "A hint-based interface that allows big data frameworks to use application-level knowledge to determine which objects should be placed in a secondary memory tier.",
+    "A garbage collection fencing mechanism that prevents the collector from scanning objects in a secondary high-capacity heap while preserving the abstraction of a single, unified managed heap to reduce GC overhead."
+  ]
+}

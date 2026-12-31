@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for initializing Variational Quantum Algorithms (VQAs) using a hardware-efficient ansatz composed exclusively of Clifford gates, allowing the initial parameters to be determined via exact classical simulation in polynomial time before deployment on quantum hardware.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific structural approach (Clifford-only ansatz) for a specific task (VQA initialization) and provides a clear, quantifiable technical advantage (polynomial-time classical simulation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of Bayesian Optimization to efficiently search the discrete parameter space of Clifford-based circuits during classical simulation to find high-accuracy starting states for VQAs.",
+      "rationale": "This is a technical optimization technique (Type A), but it is rated medium because it describes the application of an existing method (Bayesian Optimization) to a specific problem without detailing a novel adaptation or specific mechanism for handling the discrete parameter space.",
+      "quality": "medium",
+      "revised_idea": "A discrete parameter search method using Bayesian Optimization to identify high-accuracy starting states for VQAs within Clifford-based circuits during classical simulation."
+    },
+    {
+      "idea": "A simulation framework that extends Clifford-only ansätze by incorporating a limited number of non-Clifford (T) gates, increasing the accuracy of state initialization while maintaining classical simulability.",
+      "rationale": "This is a strong technical mechanism (Type A). It proposes a specific technical extension (incorporating limited T gates into a Clifford-based structure) to solve a specific engineering trade-off between accuracy and classical simulability.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__RaviG0KSBLHBC23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the physical constraints of NISQ (Noisy Intermediate-Scale Quantum) devices—specifically their noise and high operational cost—by proposing a hardware-efficient initialization method to reduce the number of iterations and improve accuracy on actual quantum hardware.",
+    "title": "CAFQA: A Classical Simulation Bootstrap for Variational Quantum Algorithms",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gokul Subramanian Ravi",
+        "display_name": "Gokul Subramanian Ravi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pranav Gokhale",
+        "display_name": "Pranav Gokhale",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yi Ding 0006",
+        "display_name": "Yi Ding",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:William M. Kirby",
+        "display_name": "William M. Kirby",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kaitlin N. Smith",
+        "display_name": "Kaitlin N. Smith",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jonathan M. Baker",
+        "display_name": "Jonathan M. Baker",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Peter J. Love",
+        "display_name": "Peter J. Love",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Henry Hoffmann",
+        "display_name": "Henry Hoffmann",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Kenneth R. Brown",
+        "display_name": "Kenneth R. Brown",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Fred Chong",
+        "display_name": "Fred Chong",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

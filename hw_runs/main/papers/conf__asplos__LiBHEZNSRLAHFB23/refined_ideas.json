@@ -1,0 +1,103 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory pooling architecture that leverages the Compute Express Link (CXL) standard to provide load/store access to shared DRAM resources.",
+      "rationale": "This is a weak contribution as it describes a broad application of an existing industry standard (CXL.mem) rather than a novel technical mechanism or architectural innovation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A small-pool memory design strategy that limits the scope of memory pooling to a finite number of sockets (8-16) to balance DRAM utilization improvements with the need for low access latency.",
+      "rationale": "This is an experimental finding presented as a design strategy. Specifying a range of sockets based on an observed trade-off is a description of a measured result/parameter choice, not a reusable technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A predictive resource allocation mechanism using machine learning models to determine the optimal ratio of local vs. pooled memory for virtual machines, intended to approximate the performance of same-NUMA-node memory access.",
+      "rationale": "This is a technical mechanism. It proposes a specific approach (ML-based prediction) to solve a specific problem (memory tiering/allocation). It is rated medium because the specific nature of the ML models and the input features are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A predictive resource allocation mechanism that employs machine learning models to dynamically determine the optimal ratio of local to pooled memory for virtual machines to minimize the performance gap between pooled and same-NUMA-node memory access."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LiBHEZNSRLAHFB23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory architectures and interconnects, specifically utilizing the Compute Express Link (CXL) standard for memory pooling and addressing hardware-level performance constraints like access latency and NUMA effects.",
+    "title": "Pond: CXL-Based Memory Pooling Systems for Cloud Platforms",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Huaicheng Li",
+        "display_name": "Huaicheng Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Daniel S. Berger",
+        "display_name": "Daniel S. Berger",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lisa Hsu",
+        "display_name": "Lisa Hsu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Daniel Ernst",
+        "display_name": "Daniel Ernst",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pantea Zardoshti",
+        "display_name": "Pantea Zardoshti",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Stanko Novakovic",
+        "display_name": "Stanko Novakovic",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Monish Shah",
+        "display_name": "Monish Shah",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Samir Rajadnya",
+        "display_name": "Samir Rajadnya",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Scott Lee",
+        "display_name": "Scott Lee",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Ishwar Agarwal",
+        "display_name": "Ishwar Agarwal",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Mark D. Hill",
+        "display_name": "Mark D. Hill",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Marcus Fontoura",
+        "display_name": "Marcus Fontoura",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Ricardo Bianchini",
+        "display_name": "Ricardo Bianchini",
+        "position": 12
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

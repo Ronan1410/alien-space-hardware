@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "The Sparse Abstract Machine (SAM) is a streaming dataflow abstraction model designed to target reconfigurable and fixed-function spatial dataflow accelerators for sparse tensor algebra. It utilizes sparse primitives to represent a wide range of scheduled tensor algebra expressions and decouples tensor formats from algorithms to support hardware-specific optimizations and arbitrary iteration orderings within its dataflow graphs.",
+      "rationale": "Technical Mechanism. It defines a specific abstraction model (SAM) for sparse tensor algebra on spatial accelerators, identifying the central technical approach of using sparse primitives and decoupling tensor formats from algorithms to enable hardware optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Custard is a compiler that translates high-level language expressions into the Sparse Abstract Machine (SAM) intermediate representation, facilitating the mapping of high-level sparse tensor computations onto hardware-optimized dataflow graphs.",
+      "rationale": "Technical Mechanism. While it describes a functional compiler, the contribution is underspecified. It states the input and output (high-level language to SAM IR) but does not explain the underlying translation mechanism, lowering strategy, or specific optimization passes used to achieve the mapping.",
+      "quality": "medium",
+      "revised_idea": "Custard is a compiler that maps high-level sparse tensor computations onto hardware-optimized dataflow graphs by translating high-level language expressions into the Sparse Abstract Machine (SAM) intermediate representation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HsuSSWOEHK23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a compiler and an abstract machine model (intermediate representation) specifically designed to map high-level sparse tensor algebra to spatial dataflow hardware accelerators.",
+    "title": "The Sparse Abstract Machine",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Olivia Hsu",
+        "display_name": "Olivia Hsu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maxwell Strange",
+        "display_name": "Maxwell Strange",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ritvik Sharma",
+        "display_name": "Ritvik Sharma",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jaeyeon Won",
+        "display_name": "Jaeyeon Won",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kunle Olukotun",
+        "display_name": "Kunle Olukotun",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mark Horowitz",
+        "display_name": "Mark Horowitz",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Fredrik Kjolstad",
+        "display_name": "Fredrik Kjolstad",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

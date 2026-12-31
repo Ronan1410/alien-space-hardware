@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A modular query processing architecture that combines a state-driven classifier with depth-stack automata to support complex JSONPath operators, such as descendants and wildcards. This mechanism enables SIMD-accelerated fast-forwarding of irrelevant document segments within a streamed JSON input.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly identifies a concrete architecture, its specific structural components (state-driven classifier and depth-stack automata), the functional requirement it meets (JSONPath operators), and the specific performance mechanism (SIMD-accelerated fast-forwarding).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A query rewriting methodology that reformulates JSONPath queries to leverage descendant operators, aiming to improve execution performance during data processing.",
+      "rationale": "This represents a technical mechanism (Type A) in the form of an optimization methodology, but it is underspecified. It describes the objective (leveraging descendant operators) but fails to explain the actual logic, rules, or mathematical approach used to perform the reformulation.",
+      "quality": "medium",
+      "revised_idea": "A query rewriting methodology that reformulates JSONPath queries to leverage descendant operators."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GienieczkoMP23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing data processing by leveraging SIMD (Single Instruction, Multiple Data) hardware acceleration and implementing fast-forwarding techniques to skip irrelevant data segments during JSONPath querying.",
+    "title": "Supporting Descendants in SIMD-Accelerated JSONPath",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mateusz Gienieczko",
+        "display_name": "Mateusz Gienieczko",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Filip Murlak",
+        "display_name": "Filip Murlak",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Charles Paperman",
+        "display_name": "Charles Paperman",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

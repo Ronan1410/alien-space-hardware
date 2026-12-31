@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A logical volume manager that implements a redundant array (RAID) for Zoned Namespace (ZNS) SSDs by striping data and parity across devices while preserving and exposing a ZNS interface to higher software layers.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architecture (an LVM for ZNS SSDs) and identifies the approach used to achieve its goals (striping and parity while preserving the ZNS interface), providing enough detail to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for managing metadata updates and persisting partial stripe writes in a redundant storage array tailored for hardware that lacks native overwrite support, such as ZNS SSDs.",
+      "rationale": "This is a Technical Mechanism, but it is redundant with the first idea. It describes the internal functional requirements and challenges (metadata management and partial stripe writes) that are addressed by the RAID implementation mentioned in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__KimJALKAGAB23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a logical volume manager designed specifically to address the physical constraints (lack of overwrite support) and performance characteristics (device-level garbage collection) of Zoned Namespace (ZNS) SSD hardware.",
+    "title": "RAIZN: Redundant Array of Independent Zoned Namespaces",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thomas Kim",
+        "display_name": "Thomas Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jekyeom Jeon",
+        "display_name": "Jekyeom Jeon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nikhil Arora",
+        "display_name": "Nikhil Arora",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Huaicheng Li",
+        "display_name": "Huaicheng Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Michael Kaminsky",
+        "display_name": "Michael Kaminsky",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David G. Andersen",
+        "display_name": "David G. Andersen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Gregory R. Ganger",
+        "display_name": "Gregory R. Ganger",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:George Amvrosiadis",
+        "display_name": "George Amvrosiadis",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Matias Bjørling",
+        "display_name": "Matias Bjørling",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A disaggregated database architecture that separates compute nodes from persistent memory (PM) nodes, allowing compute nodes to remain 'data-light' by utilizing remote PM for large buffer pools and fast data persistence.",
+      "rationale": "This is a broad architectural description and a research objective rather than a specific technical mechanism. It describes the high-level goal of disaggregation without specifying the unique technical mechanism that enables this specific implementation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compute-node-driven log organization mechanism designed to reduce network and persistent memory bandwidth consumption by shifting the management of log structures to the compute nodes.",
+      "rationale": "This is a concrete technical mechanism (log organization) with a clearly identifiable approach (shifting management responsibility to the compute nodes) to address a specific problem (bandwidth consumption).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A log-pull design for remote persistent memory access that enables compute nodes to perform fast, optimistic reads of log data while bypassing the CPUs on the remote PM nodes to minimize latency and overhead.",
+      "rationale": "This is a strong technical mechanism. It specifies both the operational method (optimistic reads) and the hardware-level optimization (CPU bypass on remote nodes) to achieve a specific performance goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__RuanZBMC0YLAX23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory disaggregation, specifically utilizing the physical properties of persistent memory (PM) and RDMA (Remote Direct Memory Access) to design a new memory and storage architecture for databases.",
+    "title": "Persistent Memory Disaggregation for Cloud-Native Relational Databases",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chaoyi Ruan",
+        "display_name": "Chaoyi Ruan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yingqiang Zhang",
+        "display_name": "Yingqiang Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chao Bi",
+        "display_name": "Chao Bi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaosong Ma",
+        "display_name": "Xiaosong Ma",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hao Chen 0080",
+        "display_name": "Hao Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Feifei Li 0001",
+        "display_name": "Feifei Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xinjun Yang",
+        "display_name": "Xinjun Yang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Cheng Li 0001",
+        "display_name": "Cheng Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Ashraf Aboulnaga",
+        "display_name": "Ashraf Aboulnaga",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yinlong Xu 0001",
+        "display_name": "Yinlong Xu",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

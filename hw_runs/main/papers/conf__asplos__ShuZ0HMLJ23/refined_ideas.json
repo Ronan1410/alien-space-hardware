@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "Peer-to-peer disaggregated data access to reduce network interface card (NIC) bandwidth consumption during both normal operation and degraded-state recovery in a RAID system.",
+      "rationale": "This is a strong technical mechanism. It proposes a specific architectural shift (peer-to-peer disaggregated access) to solve a concrete hardware bottleneck (NIC bandwidth) within a well-defined context (RAID systems), specifying its utility in both normal and recovery states.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Non-blocking multi-stage write operations designed to maximize parallelism across multiple nodes in a disaggregated storage environment.",
+      "rationale": "This is a technical mechanism, but it is rated medium because 'multi-stage' is underspecified. While it identifies the approach (non-blocking) and the goal (parallelism), the specific nature of the stages is not explained enough to be a standalone strong contribution.",
+      "quality": "medium",
+      "revised_idea": "A non-blocking, multi-stage write operation mechanism designed to maximize parallelism across multiple nodes in a disaggregated storage environment."
+    },
+    {
+      "idea": "Pipelined I/O processing to maximize parallelism across individual physical storage devices.",
+      "rationale": "This is weak. Pipelining for parallelism is a generic architectural principle rather than a specific research contribution. It describes a broad design objective rather than a novel mechanism or a specific implementation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bandwidth-aware reconstruction mechanism for RAID that optimizes load balancing during the data recovery process.",
+      "rationale": "This is a technical mechanism, but it is rated medium because 'bandwidth-aware' is a broad descriptor. It does not explain the specific logic or method used to achieve the load balancing, making it slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A RAID reconstruction mechanism that employs bandwidth-aware logic to optimize load balancing during the data recovery process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ShuZ0HMLJ23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on disaggregated storage architecture and explicitly addresses hardware-level constraints such as NIC bandwidth consumption and physical device parallelism.",
+    "title": "Disaggregated RAID Storage in Modern Datacenters",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junyi Shu",
+        "display_name": "Junyi Shu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ruidong Zhu",
+        "display_name": "Ruidong Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yun Ma 0002",
+        "display_name": "Yun Ma",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gang Huang 0001",
+        "display_name": "Gang Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hong Mei 0001",
+        "display_name": "Hong Mei",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xuanzhe Liu",
+        "display_name": "Xuanzhe Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xin Jin 0008",
+        "display_name": "Xin Jin",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

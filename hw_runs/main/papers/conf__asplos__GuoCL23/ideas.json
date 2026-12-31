@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research addresses the fundamental hardware constraints of memory capacity and IO latency on mobile SoCs. It proposes system-level architectural mechanisms (pipelining and sharding) to manage the tension between execution latency and memory footprint during NLP inference.",
+  "ideas": [
+    "A model parameter management technique that decomposes large models into independently tunable shards and profiles their relative importance to model accuracy, allowing for selective parameter loading to balance resource usage.",
+    "An IO-and-compute pipelining mechanism that employs a preload buffer to bootstrap execution and mitigate stalls caused by the high latency gap between IO and computation. This mechanism enables resource-elastic execution by judiciously selecting and assembling shards based on their importance to the task."
+  ]
+}

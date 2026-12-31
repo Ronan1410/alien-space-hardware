@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A cooperative para-virtualized scheduling framework (CPS) that implements a proactive, bidirectional exchange of timely scheduling information between the hypervisor and guest VMs to resolve the absence of runtime hypervisor-internal states (RHS).",
+      "rationale": "This is a Technical Mechanism. It describes a specific framework (CPS) and a clear, identifiable technical approach (proactive, bidirectional exchange of information) to solve a defined problem (the absence of RHS).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to expose hypervisor-internal states, specifically physical CPU (pCPU) load and vCPU-to-pCPU mappings, to the guest VM to prevent inefficient guest scheduling decisions caused by a lack of visibility into the underlying physical hardware state.",
+      "rationale": "This is a weak idea because it is a redundant restatement of the first idea. While it provides more specific examples of the data being exchanged, it describes the same underlying technical contribution (the communication of hypervisor state to the guest) already captured by the framework described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LiuXM0Z023",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on virtual machine scheduling on manycore machines and explicitly addresses hardware-level constraints such as NUMA architecture, deep memory hierarchies, physical CPU (pCPU) load, and dynamic cache group mapping.",
+    "title": "CPS: A Cooperative Para-virtualized Scheduling Framework for Manycore Machines",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuxuan Liu 0019",
+        "display_name": "Yuxuan Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tianqiang Xu",
+        "display_name": "Tianqiang Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zeyu Mi",
+        "display_name": "Zeyu Mi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhichao Hua 0001",
+        "display_name": "Zhichao Hua",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Binyu Zang",
+        "display_name": "Binyu Zang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haibo Chen 0001",
+        "display_name": "Haibo Chen",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

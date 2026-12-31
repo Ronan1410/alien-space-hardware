@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A storage engine architecture that natively integrates two heterogeneous NVMe storage tiers—3D XPoint for high performance and QLC NAND for low cost-per-bit—to balance system performance and hardware expenditure.",
+      "rationale": "This idea functions primarily as a research objective and a description of a system configuration. While it identifies the components (3D XPoint and QLC NAND), it lacks a specific, identifiable technical mechanism or design method that explains how the integration is achieved, focusing instead on the intended improvement (balancing performance and cost).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-tiered storage compaction algorithm that uses cost-benefit analysis to determine data migration, balancing the benefit of reclaiming space for frequently accessed (hot) objects in the fast storage tier against the I/O overhead of compaction operations in the slow storage tier.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete algorithm and identifies the specific analytical approach (cost-benefit analysis) used to manage a clearly defined technical trade-off (space reclamation vs. I/O overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__RainaLCF23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a storage engine (PrismDB) specifically designed to optimize the utilization of two distinct NVMe hardware tiers (3D XPoint and QLC NAND) by managing the trade-offs between performance and cost-per-bit.",
+    "title": "Efficient Compactions between Storage Tiers with PrismDB",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashwini Raina",
+        "display_name": "Ashwini Raina",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianan Lu",
+        "display_name": "Jianan Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Asaf Cidon",
+        "display_name": "Asaf Cidon",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael J. Freedman",
+        "display_name": "Michael J. Freedman",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

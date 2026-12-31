@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A low-level intermediate representation (IR) that treats both multi-dimensional data and execution threads as first-class tensors, providing a domain-specific abstraction for GPU tensor computations that avoids the limitations of one-dimensional memory buffers.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural change to a compiler IR (treating threads and data as tensors) to solve a concrete problem (the limitation of 1D buffers in GPU tensor operations). The approach is identifiable and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for representing optimized tensor computations as mappings between hierarchically decomposable data tiles and thread tiles, enabling the expression of complex data-to-thread mappings required by GPU hardware tensor instructions.",
+      "rationale": "This is a Technical Mechanism. It defines a specific method (hierarchical decomposition of data and thread tiles) to implement complex mappings for hardware instructions. While related to the IR in the first idea, it describes the specific mapping logic rather than the general representation, making it a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HagedornFCCGG23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper introduces a compiler intermediate representation (IR) specifically designed to optimize the mapping of multi-dimensional tensor computations to GPU hardware resources (threads and data buffers), focusing on the efficient utilization of GPU tensor instructions.",
+    "title": "Graphene: An IR for Optimized Tensor Computations on GPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bastian Hagedorn",
+        "display_name": "Bastian Hagedorn",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bin Fan",
+        "display_name": "Bin Fan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hanfeng Chen",
+        "display_name": "Hanfeng Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cris Cecka",
+        "display_name": "Cris Cecka",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Michael Garland",
+        "display_name": "Michael Garland",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Vinod Grover",
+        "display_name": "Vinod Grover",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

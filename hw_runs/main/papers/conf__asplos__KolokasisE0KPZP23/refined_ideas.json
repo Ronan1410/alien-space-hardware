@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "Extending a managed runtime to support a secondary high-capacity heap (H2) located on a fast storage device, eliminating the need for serialization and deserialization when moving objects off-heap.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete architectural change to a managed runtime (adding a secondary heap on fast storage) and specifies the technical benefit (removal of serialization overhead). It is specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hint-based interface that allows big data frameworks to use application-level knowledge to determine which objects should be placed in a secondary memory tier.",
+      "rationale": "This is a Technical Mechanism. While it describes a specific interface, it is somewhat underspecified regarding the nature of the hints or the mechanism by which the runtime acts upon them, making it a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "A hint-based interface for big data frameworks that enables the explicit steering of objects into a secondary memory tier based on application-level knowledge."
+    },
+    {
+      "idea": "A garbage collection fencing mechanism that prevents the collector from scanning objects in a secondary high-capacity heap while preserving the abstraction of a single, unified managed heap to reduce GC overhead.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific optimization (GC fencing) and explains how it achieves its goal (preventing scans of the secondary heap) while maintaining a specific system invariant (unified heap abstraction).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__KolokasisE0KPZP23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on managing memory pressure in hybrid memory systems by extending a managed runtime (JVM) to utilize fast storage devices as a secondary heap, specifically addressing hardware-related constraints like memory capacity and the overhead of data movement between memory tiers.",
+    "title": "TeraHeap: Reducing Memory Pressure in Managed Big Data Frameworks",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Iacovos G. Kolokasis",
+        "display_name": "Iacovos G. Kolokasis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Giannos Evdorou",
+        "display_name": "Giannos Evdorou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shoaib Akram 0001",
+        "display_name": "Shoaib Akram",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Christos Kozanitis",
+        "display_name": "Christos Kozanitis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Anastasios Papagiannis",
+        "display_name": "Anastasios Papagiannis",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Foivos S. Zakkak",
+        "display_name": "Foivos S. Zakkak",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Polyvios Pratikakis",
+        "display_name": "Polyvios Pratikakis",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Angelos Bilas",
+        "display_name": "Angelos Bilas",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

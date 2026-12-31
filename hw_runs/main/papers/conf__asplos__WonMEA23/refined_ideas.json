@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A lightweight cost model for predicting the runtime of sparse tensor programs that utilizes a sparse convolutional network to learn features from sparsity patterns and a specialized schedule template to capture the coupled behavior between data formats and execution schedules.",
+      "rationale": "This is a strong analytical contribution. It identifies a specific problem (runtime prediction for sparse tensor programs) and provides a clear, identifiable technical mechanism (a sparse convolutional network paired with a specialized schedule template) to address it, making it understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An approximate nearest neighbor search strategy used to efficiently navigate the large search space of possible format and schedule combinations to retrieve the optimal configuration for a given sparsity pattern.",
+      "rationale": "This is a technical mechanism (an optimization algorithm), but it is underspecified. While it identifies the class of algorithm (ANN) and the application (navigating the configuration search space), it does not explain how the search strategy is specifically adapted or implemented to handle the unique characteristics of tensor formats and schedules, which is necessary for a strong standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "An approximate nearest neighbor search strategy for navigating the combinatorial search space of data formats and execution schedules to identify optimal configurations for a given sparsity pattern."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__WonMEA23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the execution performance of sparse tensor programs through the co-optimization of data formats and execution schedules, which is a compiler-level optimization technique intended to improve software performance on hardware (specifically CPUs).",
+    "title": "WACO: Learning Workload-Aware Co-optimization of the Format and Schedule of a Sparse Tensor Program",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jaeyeon Won",
+        "display_name": "Jaeyeon Won",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Charith Mendis",
+        "display_name": "Charith Mendis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Saman P. Amarasinghe",
+        "display_name": "Saman P. Amarasinghe",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

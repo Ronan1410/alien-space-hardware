@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A model parameter management technique that decomposes large models into independently tunable shards and profiles their relative importance to model accuracy, allowing for selective parameter loading to balance resource usage.",
+      "rationale": "This is a Technical Mechanism. It describes a specific method for managing model parameters (sharding and profiling importance) to achieve a concrete goal (selective loading for resource balance). The mechanism is clearly defined and distinguishable from a broad research goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An IO-and-compute pipelining mechanism that employs a preload buffer to bootstrap execution and mitigate stalls caused by the high latency gap between IO and computation. This mechanism enables resource-elastic execution by judiciously selecting and assembling shards based on their importance to the task.",
+      "rationale": "This is a Technical Mechanism. It specifies a hardware/system architectural approach (preload buffer for IO-compute pipelining) to solve a specific problem (IO latency stalls) and explains how it integrates with the shard-based execution mentioned in the context. It is distinct from the first idea as it focuses on the execution pipeline rather than the parameter management logic.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GuoCL23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the fundamental hardware constraints of memory capacity and IO latency on mobile SoCs. It proposes system-level architectural mechanisms (pipelining and sharding) to manage the tension between execution latency and memory footprint during NLP inference.",
+    "title": "STI: Turbocharge NLP Inference at the Edge via Elastic Pipelining",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Liwei Guo",
+        "display_name": "Liwei Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wonkyo Choe",
+        "display_name": "Wonkyo Choe",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Felix Xiaozhu Lin",
+        "display_name": "Felix Xiaozhu Lin",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

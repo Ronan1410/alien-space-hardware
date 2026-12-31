@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A three-layer lookup system for embedding vector (EV) tables designed to mitigate the 'all-or-nothing' latency bottleneck in deep recommendation systems, where the slowest memory access determines the total inference time.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a concrete architecture (a three-layer lookup system) and identifies the specific problem it addresses (the 'all-or-nothing' latency bottleneck in embedding vector tables).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A caching mechanism for embedding vector lookups that leverages the structural regularity of inference operations and domain-specific approximations to reduce average and p90 latency and increase system throughput.",
+      "rationale": "This idea is a redundant restatement of the first idea. It describes the functional goal and underlying principle of the three-layer lookup system but lacks the structural specificity provided in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-reduction technique for deep recommendation systems that employs domain-specific approximations to significantly decrease the memory footprint of embedding tables while maintaining model accuracy.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It identifies the class of technique (domain-specific approximations) and the objective (memory reduction), but it does not describe the actual mechanism (e.g., quantization, pruning, or compression) used to achieve it.",
+      "quality": "medium",
+      "revised_idea": "A memory-reduction technique for deep recommendation systems that employs domain-specific approximations to significantly decrease the memory footprint of embedding tables while maintaining model accuracy."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__KurniawanWZWBVG23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and implementation of a multi-layer memory lookup and caching architecture specifically for managing large embedding tables, targeting core memory hierarchy challenges such as latency, throughput, and capacity.",
+    "title": "EVStore: Storage and Caching Capabilities for Scaling Embedding Tables in Deep Recommendation Systems",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daniar Heri Kurniawan",
+        "display_name": "Daniar Heri Kurniawan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ruipu Wang",
+        "display_name": "Ruipu Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kahfi S. Zulkifli",
+        "display_name": "Kahfi S. Zulkifli",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Fandi A. Wiranata",
+        "display_name": "Fandi A. Wiranata",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:John Bent",
+        "display_name": "John Bent",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ymir Vigfusson",
+        "display_name": "Ymir Vigfusson",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haryadi S. Gunawi",
+        "display_name": "Haryadi S. Gunawi",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

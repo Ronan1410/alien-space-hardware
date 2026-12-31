@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-software co-design that classifies write requests into independent and dependent types to decouple load balancing from synchronization requirements.",
+      "rationale": "This idea is a high-level summary of the architecture described in the subsequent ideas. Since ideas 2 and 3 provide the specific technical mechanisms for handling both types of requests, this idea is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Using a Network Interface Card (NIC) to dynamically partition independent write requests across threads, increasing load balancing flexibility and mitigating imbalance in write-intensive workloads.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware component (NIC) and a specific method (dynamic partitioning across threads) to solve a specific problem (imbalance in write-intensive workloads).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A software-based compaction layer that aggregates dependent write requests into batches to handle requests that must be queued for concurrency control.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific software structure (compaction layer) and a specific method (aggregating into batches) to handle concurrency control for dependent requests.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__SutherlandFD23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a hardware-software co-design involving a Network Interface Card (NIC) to optimize load balancing and concurrency control in Key-Value Stores.",
+    "title": "Cooperative Concurrency Control for Write-Intensive Key-Value Workloads",
+    "conference": "ASPLOS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mark Sutherland",
+        "display_name": "Mark Sutherland",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Babak Falsafi",
+        "display_name": "Babak Falsafi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexandros Daglis",
+        "display_name": "Alexandros Daglis",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
