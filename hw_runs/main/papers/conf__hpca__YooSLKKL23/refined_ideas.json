@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A GCN-friendly feature compression format designed to exploit high intermediate feature sparsity in deep architectures to reduce off-chip memory traffic.",
+      "rationale": "This is a technical mechanism (a data format), but it is underspecified because it does not describe the actual encoding method or structure used to achieve compression, making it difficult to understand the mechanism without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A GCN-friendly feature compression format designed to exploit high intermediate feature sparsity in deep architectures to reduce off-chip memory traffic."
+    },
+    {
+      "idea": "A microarchitecture incorporating a modified aggregation phase and a combination engine that allows for the seamless processing of compressed features and the generation of new compressed features without incurring additional memory traffic overhead.",
+      "rationale": "This is a strong technical mechanism. It identifies specific architectural components (a modified aggregation phase and a combination engine) and describes their functional role in the dataflow (on-the-fly processing and generation of compressed features).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparsity-aware cooperation mechanism that employs multiple reuse windows to allow caches to adapt to varying levels of sparsity and capture diverse working set sizes.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific method (the use of multiple reuse windows) and describes its technical purpose (enabling cache adaptation to sparsity and working set sizes).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__YooSLKKL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a specialized hardware accelerator (SGCN) for Graph Convolutional Networks, including microarchitectural modifications, feature compression formats, and cache management strategies.",
+    "title": "SGCN: Exploiting Compressed-Sparse Features in Deep Graph Convolutional Network Accelerators",
+    "conference": "HPCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mingi Yoo",
+        "display_name": "Mingi Yoo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaeyong Song 0002",
+        "display_name": "Jaeyong Song",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jounghoo Lee",
+        "display_name": "Jounghoo Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Namhyung Kim",
+        "display_name": "Namhyung Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Youngsok Kim",
+        "display_name": "Youngsok Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jinho Lee 0001",
+        "display_name": "Jinho Lee",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

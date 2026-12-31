@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A partitioning framework for multi-FPGA systems that integrates hypergraph partitioning with a legalization algorithm to minimize the cut size (inter-FPGA connections) while ensuring multiple hardware resource constraints are met without overflow.",
+      "rationale": "This is a Technical Mechanism. It describes a specific framework combining two identifiable techniques (hypergraph partitioning and a legalization algorithm) to solve a concrete problem (cut size minimization under resource constraints) in a specific domain (multi-FPGA systems).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A max_cut-driven maze routing algorithm designed to optimize the maximum number of inter-FPGA connections (max_cut), which serves to improve the system's operating frequency.",
+      "rationale": "This is a Technical Mechanism. While it identifies the algorithm type (maze routing) and the optimization metric (max_cut), it is underspecified because it does not explain the actual mechanism of how the max_cut drives the routing process.",
+      "quality": "medium",
+      "revised_idea": "A maze routing algorithm that utilizes a max-cut optimization objective to manage inter-FPGA connections and improve the system's operating frequency."
+    },
+    {
+      "idea": "A max_hop-driven refinement algorithm that optimizes the maximum number of hops (max_hop) signals must traverse between FPGAs to enhance overall system frequency.",
+      "rationale": "This is a Technical Mechanism. It specifies the goal (reducing max_hop) and the application (refinement algorithm), but like the previous idea, it lacks detail on the actual method used to perform the refinement.",
+      "quality": "medium",
+      "revised_idea": "A refinement algorithm that optimizes the maximum number of hops (max_hop) traversed by signals between FPGAs to enhance overall system frequency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__ZangYW23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on multi-FPGA system design, specifically addressing partitioning and routing algorithms to optimize hardware resource utilization and system frequency in circuit emulation and prototyping.",
+    "title": "SPARK: A Scalable Partitioning and Routing Framework for Multi-FPGA Systems",
+    "conference": "GLVLSI",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xinshi Zang",
+        "display_name": "Xinshi Zang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Evangeline F. Y. Young",
+        "display_name": "Evangeline F. Y. Young",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Martin D. F. Wong",
+        "display_name": "Martin D. F. Wong",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

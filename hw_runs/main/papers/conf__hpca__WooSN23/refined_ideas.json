@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "The Juggernaut attack pattern, which identifies a vulnerability in swap-based Row Hammer mitigations where the row-swap and unswap operations themselves induce additional target row activations that can be exploited by an attacker.",
+      "rationale": "This is an experimental finding/analytical contribution. It describes a specific and reusable technical relationship between memory swap operations and induced activations that leads to a vulnerability. It is rated medium because it describes the observation rather than a formal analytical model.",
+      "quality": "medium",
+      "revised_idea": "The Juggernaut attack pattern, which exploits swap-based Row Hammer mitigations by leveraging the additional target row activations induced by row-swap and unswap operations."
+    },
+    {
+      "idea": "A Secure Row-Swap mechanism that mitigates Row Hammer by swapping rows while specifically avoiding the additional row activations typically triggered by the swap and unswap operations.",
+      "rationale": "This is a technical mechanism. It proposes a concrete solution to the Juggernaut vulnerability. However, it is rated medium because it describes the goal (avoiding activations) without specifying the underlying technical approach or implementation (the 'how') used to achieve this.",
+      "quality": "medium",
+      "revised_idea": "A Secure Row-Swap mechanism for Row Hammer mitigation that eliminates the additional row activations typically triggered during row-swap and unswap operations."
+    },
+    {
+      "idea": "A scalable security approach that integrates attack detection with row-swapping to enable a reduced frequency of swaps, thereby minimizing storage overhead and performance impact while maintaining protection against future attacks.",
+      "rationale": "This is a technical mechanism. It describes a system-level architecture that optimizes the trade-off between security and performance through a feedback loop (detection $\\rightarrow$ swapping). It is rated medium because the specific detection logic and the mechanism for adjusting swap frequency are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A scalable security framework that integrates attack detection with row-swapping to dynamically reduce swap frequency, thereby minimizing storage overhead and performance impact."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__WooSN23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses Row Hammer vulnerabilities in DRAM and proposes architectural mitigation mechanisms involving row-swapping and attack detection within memory systems.",
+    "title": "Scalable and Secure Row-Swap: Efficient and Safe Row Hammer Mitigation in Memory Systems",
+    "conference": "HPCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jeonghyun Woo",
+        "display_name": "Jeonghyun Woo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gururaj Saileshwar",
+        "display_name": "Gururaj Saileshwar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

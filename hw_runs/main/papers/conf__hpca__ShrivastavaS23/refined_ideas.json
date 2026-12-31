@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Hardware-based tile version number generation through access pattern encoding: A mechanism that encodes memory access patterns to generate version numbers for tiles within a specific layer, eliminating the need for a dedicated hardware store for tile version numbers.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific hardware approach (access pattern encoding) to solve a specific problem (tile version number storage) and explains the mechanism clearly enough to be understood independently.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Layer-level Message Authentication Code (MAC) storage: A method of providing integrity guarantees by storing MACs at the layer level rather than the block or tile level, which removes the requirement for a specialized MAC cache.",
+      "rationale": "This is a technical mechanism (Type A). While it describes a concrete architectural change (changing MAC storage granularity), it is rated medium because it is underspecified; it does not explain the technical mechanism for how integrity is maintained at a coarser granularity or how the MACs are computed/verified without compromising security.",
+      "quality": "medium",
+      "revised_idea": "Layer-level Message Authentication Code (MAC) storage: A method of providing integrity guarantees by storing MACs at the layer level rather than the block or tile level, which removes the requirement for a specialized MAC cache."
+    },
+    {
+      "idea": "Reduced-granularity security state management for DNN accelerators: An architectural principle that exploits the deterministic memory access patterns of deep neural networks to maintain security state information only for the current tile and current layer, thereby reducing storage overhead and memory access frequency.",
+      "rationale": "This is a weak idea because it functions as a research topic, objective, or a high-level summary of the principle used by the specific mechanisms in Ideas 1 and 2. It describes the motivation and the general design philosophy rather than a standalone, specific technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__ShrivastavaS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware accelerator architecture (Securator) for Neural Processing Units (NPUs) and introduces hardware-based security mechanisms, including a version number generator and layer-level MAC storage, to provide integrity and tamper detection.",
+    "title": "Securator: A Fast and Secure Neural Processing Unit",
+    "conference": "HPCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nivedita Shrivastava",
+        "display_name": "Nivedita Shrivastava",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Smruti R. Sarangi",
+        "display_name": "Smruti R. Sarangi",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

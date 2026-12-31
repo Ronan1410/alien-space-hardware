@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on processor architecture, specifically the design of last-level caches (LLC) using hybrid SRAM and non-volatile memory (NVM) technologies, and proposes hardware-level insertion policies and fault-tolerance mechanisms.",
+  "ideas": [
+    "A fault-tolerance mechanism for hybrid LLCs that leverages data compression to utilize partially defective NVM cache entries, thereby increasing the effective cache capacity and hit rate.",
+    "A hybrid LLC insertion policy that steers incoming blocks based on both their reuse characteristics and their compressed size: read-reuse blocks or those with a compressed size below a specific threshold are placed in NVM, while write-reuse blocks or those exceeding the threshold are placed in SRAM.",
+    "A runtime tuning mechanism using set-dueling to dynamically adjust the compression threshold, serving as a control knob to regulate NVM write rates and balance the trade-off between performance and NVM write endurance."
+  ]
+}

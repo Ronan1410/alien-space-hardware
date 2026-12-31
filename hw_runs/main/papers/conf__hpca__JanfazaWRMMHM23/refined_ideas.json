@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A similarity detection mechanism that uses Random Projection with Quantization (RPQ) to transform high-dimensional input vectors into compact bit-sequence 'Signatures' for efficient comparison.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific algorithmic approach (RPQ) for a clear technical purpose (dimensionality reduction/signature generation) and is sufficiently detailed to be understood independently.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A signature-based computation reuse architecture that employs a dedicated cache (MCACHE) to store recent input signatures and their corresponding computed results, allowing the system to skip redundant dot product computations when a new input's signature matches a stored one.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete hardware architecture (MCACHE) and a specific optimization logic (signature-matching to skip dot products). While it relies on the concept of signatures from the first idea, it is a distinct architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__JanfazaWRMMHM23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator architecture (MERCURY) that incorporates a specialized cache (MCACHE) and a specific data transformation mechanism (RPQ) to optimize computation in deep neural network training.",
+    "title": "MERCURY: Accelerating DNN Training By Exploiting Input Similarity",
+    "conference": "HPCA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vahid Janfaza",
+        "display_name": "Vahid Janfaza",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kevin Weston",
+        "display_name": "Kevin Weston",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Moein Razavi",
+        "display_name": "Moein Razavi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shantanu Mandal",
+        "display_name": "Shantanu Mandal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Farabi Mahmud",
+        "display_name": "Farabi Mahmud",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Alex Hilty",
+        "display_name": "Alex Hilty",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Abdullah Muzahid",
+        "display_name": "Abdullah Muzahid",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

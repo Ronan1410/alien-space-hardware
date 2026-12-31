@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific hardware accelerator architecture (Securator) for Neural Processing Units (NPUs) and introduces hardware-based security mechanisms, including a version number generator and layer-level MAC storage, to provide integrity and tamper detection.",
+  "ideas": [
+    "Hardware-based tile version number generation through access pattern encoding: A mechanism that encodes memory access patterns to generate version numbers for tiles within a specific layer, eliminating the need for a dedicated hardware store for tile version numbers.",
+    "Layer-level Message Authentication Code (MAC) storage: A method of providing integrity guarantees by storing MACs at the layer level rather than the block or tile level, which removes the requirement for a specialized MAC cache.",
+    "Reduced-granularity security state management for DNN accelerators: An architectural principle that exploits the deterministic memory access patterns of deep neural networks to maintain security state information only for the current tile and current layer, thereby reducing storage overhead and memory access frequency."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware-software co-design including a specific distributed-memory architecture, specialized networking hardware, and task-scheduling hardware to address memory bottlenecks in memory-bound applications.",
+  "ideas": [
+    "A tile-based distributed-memory architecture where each processing tile holds an equal partition of the data, ensuring that all memory operations are performed locally to the tile to reduce off-chip bandwidth bottlenecks.",
+    "A task-based parallel programming model that enforces data locality by executing tasks on the processing unit co-located with the specific data targeted by the task.",
+    "A network architecture optimized for irregular traffic patterns that employs one-way communication and eliminates routing metadata from messages to reduce communication overhead.",
+    "Traffic-aware task scheduling hardware designed to maintain high core utilization by dynamically managing task execution based on network traffic conditions.",
+    "A data-placement strategy designed to optimize work balance across processing tiles in a distributed-memory system for irregular workloads such as graph and sparse linear algebra."
+  ]
+}

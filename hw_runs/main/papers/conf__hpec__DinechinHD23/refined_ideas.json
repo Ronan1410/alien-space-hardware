@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory-efficient FFT implementation strategy that combines in-place computation with the use of trigonometric recurrences to generate twiddle factors on-the-fly, reducing the requirement for local memory storage.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete combination of techniques (in-place computation and trigonometric recurrences) to solve a specific hardware constraint (local memory storage), making it a clear and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory access optimization for multi-banked local memory systems that maximizes bandwidth by ensuring cores utilize maximum-width aligned non-temporal SIMD accesses.",
+      "rationale": "This is a Technical Mechanism. While it describes a valid optimization, it is underspecified; it states the goal (ensuring aligned non-temporal accesses) without explaining the mechanism used to achieve this (e.g., a specific address mapping, a compiler transformation, or a hardware controller).",
+      "quality": "medium",
+      "revised_idea": "A memory access optimization for multi-banked local memory systems that maximizes bandwidth by enforcing maximum-width aligned non-temporal SIMD accesses."
+    },
+    {
+      "idea": "A multicore FFT mapping technique that combines SIMD lane-slicing and sample partitioning to eliminate the need for matrix transpositions and reduce bit-reverse unscrambling to a single stage.",
+      "rationale": "This is a Technical Mechanism. It describes a specific mapping strategy using two identifiable methods (lane-slicing and sample partitioning) to eliminate known bottlenecks in FFT hardware implementations (transpositions and unscrambling).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__DinechinHD23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the implementation of the Fast Fourier Transform (FFT) algorithm specifically to address the physical and architectural constraints of multicore processors with SIMD extensions and multi-banked local memory, targeting hardware-specific performance metrics like memory bandwidth.",
+    "title": "In-Place Multicore SIMD Fast Fourier Transforms",
+    "conference": "HPEC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Benoît Dupont de Dinechin",
+        "display_name": "Benoît Dupont de Dinechin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Julien Hascoet",
+        "display_name": "Julien Hascoet",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Orégane Desrentes",
+        "display_name": "Orégane Desrentes",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
