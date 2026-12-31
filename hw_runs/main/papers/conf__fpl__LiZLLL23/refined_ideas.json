@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A bandwidth-oriented column-wise pruning strategy for LSTM weights that optimizes memory access by removing all column indices and a subset of row indices, leveraging the principle of representing data sequences as linear functions of their indices.",
+      "rationale": "This is a Technical Mechanism. It provides a specific pruning method (column-wise), describes the exact operation (removing all column indices and a subset of row indices), and explains the underlying mathematical principle (linear functions of indices). It is specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized compressed data format designed to maximize memory bandwidth utilization when transferring sparse LSTM weights from off-chip DDR memory to an FPGA.",
+      "rationale": "This is a Technical Mechanism. While it describes a concrete contribution (a data format), it is underspecified because it does not explain the actual structure or logic of the compression mechanism, only its intended purpose and target hardware.",
+      "quality": "medium",
+      "revised_idea": "A compressed data format for sparse LSTM weights optimized to maximize memory bandwidth utilization during off-chip DDR to FPGA transfers."
+    },
+    {
+      "idea": "A fully pipelined hardware accelerator architecture for sparse LSTM operations designed to achieve workload balance and minimize the critical path.",
+      "rationale": "This is a Technical Mechanism, but it is phrased as a generic design objective. Pipelining, workload balancing, and critical path minimization are standard goals in digital design; the idea fails to specify any novel architectural feature or dataflow that achieves these goals.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__LiZLLL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design of a hardware accelerator implemented on an FPGA, focusing on architectural improvements like pipelining, specialized weight compression formats, and pruning strategies to optimize memory bandwidth.",
+    "title": "An Efficient Sparse LSTM Accelerator on Embedded FPGAs with Bandwidth-Oriented Pruning",
+    "conference": "FPL",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shiqing Li",
+        "display_name": "Shiqing Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shien Zhu",
+        "display_name": "Shien Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiangzhong Luo 0002",
+        "display_name": "Xiangzhong Luo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tao Luo 0014",
+        "display_name": "Tao Luo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

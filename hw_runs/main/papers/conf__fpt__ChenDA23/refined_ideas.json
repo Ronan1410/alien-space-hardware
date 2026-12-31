@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A compute-in-BRAM architecture designed for mixed-precision matrix-matrix multiplication, supporting configurable weight precisions (2, 4, or 8 bits) and activation precisions (2 to 8 bits).",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware architecture (compute-in-BRAM) with a clear application (mixed-precision matrix-matrix multiplication) and defined technical parameters (bit-widths), making it a strong, standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An in-BRAM data duplication scheme designed to maximize hardware utilization during mixed-precision matrix-matrix multiplication operations.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific technique (data duplication) and a goal (maximizing utilization), it is rated medium because it doesn't explain how the duplication specifically leads to higher utilization in the context of mixed-precision operations.",
+      "quality": "medium",
+      "revised_idea": "An in-BRAM data duplication scheme that increases hardware utilization during mixed-precision matrix-matrix multiplication by optimizing data availability for the compute units."
+    },
+    {
+      "idea": "A dual-purpose memory-compute architecture that enables concurrent mixed-precision computation and standard memory access, allowing other FPGA resources to access BRAM data without the use of a separate buffer.",
+      "rationale": "This is a Technical Mechanism. It defines a specific architectural capability (concurrency between compute and standard access) and a clear hardware benefit (elimination of a separate buffer), which is distinct from the other contributions.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpt__ChenDA23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel FPGA Block RAM (BRAM) architecture and dataflow for hardware acceleration, specifically focusing on compute-in-memory techniques and mixed-precision hardware support.",
+    "title": "M4BRAM: Mixed-Precision Matrix-Matrix Multiplication in FPGA Block RAMs",
+    "conference": "FPT",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuzong Chen 0001",
+        "display_name": "Yuzong Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jordan Dotzel",
+        "display_name": "Jordan Dotzel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mohamed S. Abdelfattah",
+        "display_name": "Mohamed S. Abdelfattah",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

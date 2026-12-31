@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research presents a custom FPGA accelerator design, including a novel data format, specialized processing engine (PE) architectures, and dedicated memory controllers for accelerating sparse tensor computations.",
+  "ideas": [
+    "FLYCOO, a novel tensor format designed to eliminate the need to write intermediate values back to external memory when computing spMTTKRP (Sparse Matricized Tensor Times Khatri-Rao Product) across all tensor modes, while providing mechanism for workload balancing across multiple processing engines.",
+    "A parallel computation algorithm for sparse tensors that processes multiple independent partitions concurrently and dynamically reorders the tensor at runtime to enhance the data locality of external memory accesses.",
+    "A hardware architecture for tensor processing featuring Processing Engines (PEs) composed of pipelines that enable the concurrent processing of multiple elements of the input tensor.",
+    "Custom memory controllers designed specifically to exploit the spatial and temporal locality of external memory access patterns inherent in sparse tensor decomposition."
+  ]
+}

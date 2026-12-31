@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A convolutional neural network (CNN) framework for automated logic locking assignment that maps extracted circuit features to an optimal locking scheme to balance security against SAT-based attacks and area overhead.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architecture (CNN) and its functional mapping (features to locking schemes) with a clear optimization objective. It is sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-label dataset construction methodology for hardware security, created by executing various attacks on benchmark circuits locked with different methods and key sizes to quantify the resulting security levels and area overhead.",
+      "rationale": "This is an experimental procedure (Type D). It describes the process of how a dataset was generated for evaluation purposes rather than introducing a new technical mechanism or analytical model.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A training strategy for hardware security models that incorporates multiple resynthesized versions of the same circuits to enable the model to learn generalized features beyond a single structural representation.",
+      "rationale": "This represents a technical mechanism (Type A) in the form of a data augmentation/training strategy. However, it is rated medium because the specific implementation (e.g., how the resynthesis is integrated into the loss function or training loop) is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A training strategy for hardware security models that utilizes multiple resynthesized versions of the same circuits to improve model generalization across varying structural representations."
+    },
+    {
+      "idea": "A quantization method for the feature extraction process in circuit classification that reduces computational overhead and accelerates the assignment of locking schemes for new, unseen data.",
+      "rationale": "This is a technical mechanism (Type A) for optimization. It is rated medium because it lacks specificity regarding the type of quantization used (e.g., weight quantization, feature bit-width reduction, or quantization-aware training).",
+      "quality": "medium",
+      "revised_idea": "A quantization method for the feature extraction process in circuit classification to reduce computational overhead and accelerate the assignment of locking schemes for new, unseen data."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__AghamohammadiR23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on logic locking and hardware obfuscation for Integrated Circuits (ICs), specifically addressing hardware security and area overhead in VLSI designs.",
+    "title": "CoLA: Convolutional Neural Network Model for Secure Low Overhead Logic Locking Assignment",
+    "conference": "GLVLSI",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yeganeh Aghamohammadi",
+        "display_name": "Yeganeh Aghamohammadi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amin Rezaei 0001",
+        "display_name": "Amin Rezaei",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Remote power trace collection using a Time-to-Digital Converter (TDC) to capture side-channel leakage from a target DNN accelerator without requiring physical access or intrusive probes.",
+      "rationale": "Technical Mechanism (A). The idea describes a specific method for side-channel acquisition using a TDC, but it is underspecified as it does not explain the technical mechanism by which the TDC enables 'remote' or 'non-intrusive' collection.",
+      "quality": "medium",
+      "revised_idea": "A method for remote power trace collection using a Time-to-Digital Converter (TDC) to capture side-channel leakage from a target DNN accelerator without physical access or intrusive probes."
+    },
+    {
+      "idea": "Formulating the recovery of DNN architecture details from side-channel power traces as a sequence-to-sequence (seq2seq) learning problem to automate model extraction without prior domain knowledge.",
+      "rationale": "Weak. This is a description of a research objective and problem formulation rather than a concrete technical mechanism, and it is redundant with the more informative Idea 3.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Applying an attention mechanism to a sequence-to-sequence model to identify and localize the specific leakage points within a power trace that contribute most significantly to the recovery of model architecture.",
+      "rationale": "Technical Mechanism (A). It identifies a specific algorithmic approach (attention-augmented seq2seq) to achieve a technical goal (leakage localization), though it is underspecified regarding the specific implementation of the attention mechanism.",
+      "quality": "medium",
+      "revised_idea": "An attention-based sequence-to-sequence model designed to identify and localize specific leakage points within a power trace to facilitate DNN architecture recovery."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpt__YanLXQGCZ23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on a side-channel attack targeting hardware accelerators (Nvidia GPUs) and utilizes a Time-to-Digital Converter (TDC) for power analysis, which falls under hardware security and hardware accelerators.",
+    "title": "MERCURY: An Automated Remote Side-channel Attack to Nvidia Deep Learning Accelerator",
+    "conference": "FPT",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaobei Yan",
+        "display_name": "Xiaobei Yan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaoxuan Lou",
+        "display_name": "Xiaoxuan Lou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guowen Xu",
+        "display_name": "Guowen Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Han Qiu 0001",
+        "display_name": "Han Qiu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shangwei Guo",
+        "display_name": "Shangwei Guo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chip-Hong Chang",
+        "display_name": "Chip-Hong Chang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tianwei Zhang 0004",
+        "display_name": "Tianwei Zhang",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

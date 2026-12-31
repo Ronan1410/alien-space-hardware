@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "FLYCOO, a novel tensor format designed to eliminate the need to write intermediate values back to external memory when computing spMTTKRP (Sparse Matricized Tensor Times Khatri-Rao Product) across all tensor modes, while providing mechanism for workload balancing across multiple processing engines.",
+      "rationale": "Type A (Technical Mechanism). This is a strong contribution as it identifies a specific named mechanism (FLYCOO format) and details its precise technical objectives (reducing external memory writes during spMTTKRP and providing workload balancing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel computation algorithm for sparse tensors that processes multiple independent partitions concurrently and dynamically reorders the tensor at runtime to enhance the data locality of external memory accesses.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a specific technical approach (concurrent partition processing and dynamic runtime reordering), but it is rated medium because it lacks a specific name or a more detailed description of the reordering logic, making it somewhat underspecified.",
+      "quality": "medium",
+      "revised_idea": "A parallel sparse tensor computation algorithm that employs concurrent processing of independent partitions and dynamic runtime tensor reordering to enhance external memory data locality."
+    },
+    {
+      "idea": "A hardware architecture for tensor processing featuring Processing Engines (PEs) composed of pipelines that enable the concurrent processing of multiple elements of the input tensor.",
+      "rationale": "Weak. This describes a generic research topic or architectural objective. The mention of 'pipelines enabling concurrent processing' is a fundamental property of most hardware pipelines and does not describe a specific, identifiable technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Custom memory controllers designed specifically to exploit the spatial and temporal locality of external memory access patterns inherent in sparse tensor decomposition.",
+      "rationale": "Weak. This is a generic statement of intended improvement/motivation. It describes what the controllers are intended to do (exploit locality) without identifying the specific mechanism or design technique used to achieve it.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__WijeratneWKP23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a custom FPGA accelerator design, including a novel data format, specialized processing engine (PE) architectures, and dedicated memory controllers for accelerating sparse tensor computations.",
+    "title": "Accelerating Sparse MTTKRP for Tensor Decomposition on FPGA",
+    "conference": "FPGA",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sasindu Wijeratne",
+        "display_name": "Sasindu Wijeratne",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ta-Yang Wang",
+        "display_name": "Ta-Yang Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rajgopal Kannan",
+        "display_name": "Rajgopal Kannan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Viktor Prasanna 0001",
+        "display_name": "Viktor Prasanna",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents the design of a hardware accelerator implemented on an FPGA, focusing on architectural improvements like pipelining, specialized weight compression formats, and pruning strategies to optimize memory bandwidth.",
+  "ideas": [
+    "A bandwidth-oriented column-wise pruning strategy for LSTM weights that optimizes memory access by removing all column indices and a subset of row indices, leveraging the principle of representing data sequences as linear functions of their indices.",
+    "A specialized compressed data format designed to maximize memory bandwidth utilization when transferring sparse LSTM weights from off-chip DDR memory to an FPGA.",
+    "A fully pipelined hardware accelerator architecture for sparse LSTM operations designed to achieve workload balance and minimize the critical path."
+  ]
+}
