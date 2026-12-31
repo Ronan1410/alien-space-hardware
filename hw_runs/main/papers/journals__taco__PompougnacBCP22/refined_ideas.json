@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An extension of the Static Single Assignment (SSA) form that incorporates synchronous programming semantics, specifically enabling external time-base synchronization, cyclic and reactive I/O, relaxed control flow dominance, and the modeling of absent values.",
+      "rationale": "This describes a concrete technical mechanism (Type A). It defines a specific modification to a known compiler intermediate representation (SSA) to address a set of clearly defined functional requirements. It is a reusable, identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A modular compilation approach that decouples initialization-related static analyses and code generation from memory management and causality analysis, allowing causality analysis to be handled by existing dominance-based SSA algorithms.",
+      "rationale": "This is a technical mechanism (Type A) describing a system architecture/methodology for compilation. It is distinct from the SSA extension in the first idea, as it focuses on the modular pipeline structure rather than the IR representation itself. It is specific and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified compilation framework that embeds the Lustre dataflow synchronous language into the MLIR/LLVM infrastructure to facilitate a single compilation flow for both high-performance components (such as deep neural network inference) and reactive, safety-critical feedback control logic.",
+      "rationale": "This is primarily a description of a system integration or research goal (Objective/Motivation). While it describes a 'unified framework,' the mechanism itself is dependent on the technical contributions of the first two ideas. It is redundant with the mechanism-level contributions already established and functions more as a high-level framing of the system.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__PompougnacBCP22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research develops compiler infrastructure (MLIR/LLVM) and synchronous language integration (Lustre) specifically to address the real-time, safety-critical execution requirements of reactive control systems and signal processing in embedded and high-performance computing contexts.",
+    "title": "Weaving Synchronous Reactions into the Fabric of SSA-form Compilers",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hugo Pompougnac",
+        "display_name": "Hugo Pompougnac",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ulysse Beaugnon",
+        "display_name": "Ulysse Beaugnon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Albert Cohen 0001",
+        "display_name": "Albert Cohen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dumitru Potop-Butucaru",
+        "display_name": "Dumitru Potop-Butucaru",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

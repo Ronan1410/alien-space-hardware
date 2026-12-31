@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A simulation-guided paradigm for logic synthesis and verification that uses pre-generated, expressive simulation patterns to filter optimization choices and verify circuit netlists, thereby reducing the dependency on computationally expensive satisfiability (SAT) solving.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a clear, high-level architectural shift in logic synthesis flow that replaces or complements SAT-based verification with simulation-based filtering. It is sufficiently specific to be understood as a distinct methodological contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bit-packing technique designed to compress simulation patterns, allowing for more efficient storage and reuse of patterns across multiple optimization and verification algorithms, including Boolean resubstitution and combinational equivalence checking.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a concrete implementation detail (bit-packing) applied to the storage of simulation data. While supporting the first idea, it constitutes a distinct algorithmic contribution for memory/storage efficiency in EDA flows.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A simulation-based filtering mechanism for Boolean resubstitution that prunes the search space of optimization candidates by evaluating them against a set of representative simulation patterns prior to formal SAT-based validation.",
+      "rationale": "This is redundant with the first idea. The first idea establishes the 'simulation-guided paradigm' for optimization choices; this idea is a specific instance of that paradigm applied to Boolean resubstitution. Per the redundancy rule, it is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__LeeRMBM22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on logic synthesis and combinational equivalence checking, which are fundamental processes in digital circuit design, VLSI CAD, and formal verification of hardware netlists.",
+    "title": "A Simulation-Guided Paradigm for Logic Synthesis and Verification",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Siang-Yun Lee",
+        "display_name": "Siang-Yun Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Heinz Riener",
+        "display_name": "Heinz Riener",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alan Mishchenko",
+        "display_name": "Alan Mishchenko",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Robert K. Brayton",
+        "display_name": "Robert K. Brayton",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Giovanni De Micheli",
+        "display_name": "Giovanni De Micheli",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

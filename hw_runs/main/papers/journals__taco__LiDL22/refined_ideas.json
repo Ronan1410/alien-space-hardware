@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Utility-of-Allocation (UoA): A metric designed to quantify the practical quality of switch allocation in on-chip routers by accounting for the interactions between different router pipeline stages.",
+      "rationale": "Category: B (Analytical Contribution). This is a well-defined analytical contribution. It proposes a specific metric for evaluating router performance by bridging the gap between decoupled pipeline stages, which is a reusable technical methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Collaborative router pipeline co-design: An architectural principle that maximizes allocation efficiency by enabling interaction and collaborative design between different router pipeline stages, such as routing computation and switch allocation.",
+      "rationale": "Category: A (Technical Mechanism). While framed as a 'principle,' it describes the architectural basis for the subsequent mechanisms. However, it is slightly broad. It is the foundation for the other ideas in the list.",
+      "quality": "medium",
+      "revised_idea": "A router architecture where the Routing Computation (RC) and Switch Allocation (SA) pipeline stages are co-designed to allow state exchange, enabling the SA stage to receive optimized input from the RC stage."
+    },
+    {
+      "idea": "Endpoint-congestion-aware switch allocation: A mechanism that mitigates the impact of endpoint congestion in the switch allocation stage through the co-design of the routing computation and switch allocation stages.",
+      "rationale": "Category: A (Technical Mechanism). This describes a concrete functional improvement to the SA stage. It is specific and distinguishes itself as a technical contribution within the co-design framework.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Feedback-driven request optimization: A mechanism that feeds switch allocation information back to the routing computation stage to provide the switch allocator with a higher volume of conflict-free requests.",
+      "rationale": "Category: A (Technical Mechanism). This provides a clear, actionable mechanism for improving router throughput. It complements the previous ideas without being redundant, as it specifies the direction of information flow (SA to RC).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiDL22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the architecture and pipeline optimization of Network-on-Chip (NoC) routers, specifically addressing switch allocation and routing computation.",
+    "title": "MUA-Router: Maximizing the Utility-of-Allocation for On-chip Pipelining Routers",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Cunlu Li",
+        "display_name": "Cunlu Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dezun Dong",
+        "display_name": "Dezun Dong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiangke Liao",
+        "display_name": "Xiangke Liao",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

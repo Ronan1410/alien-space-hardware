@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Movement-oblivious addressing (MOA): An architectural concept designed to maintain pointer validity for persistent data on non-volatile memory (NVM), ensuring that pointers to objects remain addressable even when the data is relocated by garbage collection.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a high-level architectural concept and objective (movement-oblivious addressing for persistent data on NVM during garbage collection). However, as a standalone idea, it describes the *what* rather than the concrete *how* (the specific mechanism). It is somewhat broad, serving primarily as the overarching concept for which the second idea provides the implementation. Rated Medium because it defines a genuine architectural concept but lacks the specific structural details needed to be a fully realized technical mechanism on its own.",
+      "quality": "medium",
+      "revised_idea": "Movement-oblivious addressing (MOA): An architectural concept that maintains pointer validity for persistent data on non-volatile memory (NVM) by ensuring object pointers remain addressable during garbage collection relocation."
+    },
+    {
+      "idea": "Hardware-supported Multi-Level GPointer: A hardware-based mechanism used to implement movement-oblivious addressing, designed to preserve object addressability during data movement in a manner that is efficient in both space and time.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a concrete hardware-supported mechanism (Multi-Level GPointer) to solve a specific problem (implementing movement-oblivious addressing efficiently in space and time). It identifies the structural approach (multi-level pointers) and its purpose. Although further circuit- or microarchitectural-level details could enrich it, it is sufficiently specific to be recognized as a distinct technical contribution. Rated Strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__YeXSJLS22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory architecture (Non-Volatile Memory) and proposes a hardware-supported mechanism (Multi-Level GPointer) to solve addressability issues during data movement.",
+    "title": "Preserving Addressability Upon GC-Triggered Data Movements on Non-Volatile Memory",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chencheng Ye 0001",
+        "display_name": "Chencheng Ye",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuanchao Xu 0001",
+        "display_name": "Yuanchao Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xipeng Shen",
+        "display_name": "Xipeng Shen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yan Solihin",
+        "display_name": "Yan Solihin",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

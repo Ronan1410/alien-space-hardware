@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A taxonomic classification of common semantics across state-of-the-art GPGPU APIs, spanning compute-only frameworks (CUDA, OpenCL), graphics-oriented pipelines (OpenGL, Direct3D11), and bare-metal APIs (Vulkan, Direct3D12).",
+      "rationale": "This is an analytical contribution (Category B). While it provides a systematic overview, it is primarily a literature/API survey. It lacks the depth of an analytical framework, but provides a useful taxonomy for the field.",
+      "quality": "medium",
+      "revised_idea": "A taxonomic classification of common execution, memory, and synchronization semantics across GPGPU APIs (CUDA, OpenCL, Vulkan, Direct3D), providing a unified framework for identifying cross-platform functional overlap."
+    },
+    {
+      "idea": "GUST (GPGPU Unified Specification and Translation): a unified specification framework that provides a common abstraction for GPU compute functionality while maintaining access to low-level hardware tuning knobs for kernel optimization.",
+      "rationale": "This is a technical mechanism (Category A). It proposes a concrete framework to solve a specific problem (API fragmentation) while preserving hardware-specific optimization paths. It is the core contribution of the set.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A transparent translation methodology designed to map a unified GPGPU specification into various target hardware-specific APIs, enabling cross-platform portability and standardized benchmarking without abstracting away performance-critical hardware features.",
+      "rationale": "This idea is redundant (Category A). It describes the operational component of the GUST framework identified in the second idea. Per the instructions, the redundant candidate is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__CapodieciCM22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on the abstraction and cross-platform compilation of GPGPU programming APIs, which are the primary software interfaces for controlling and optimizing GPU hardware accelerators.",
+    "title": "A Taxonomy of Modern GPGPU Programming Methods: On the Benefits of a Unified Specification",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nicola Capodieci",
+        "display_name": "Nicola Capodieci",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Roberto Cavicchioli",
+        "display_name": "Roberto Cavicchioli",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrea Marongiu",
+        "display_name": "Andrea Marongiu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Abstracting sparsity as a property of the tensor type within a compiler intermediate representation (IR), allowing computations to be defined in a sparsity-agnostic manner while the compiler manages the underlying data representation.",
+      "rationale": "This describes a clear architectural design for a compiler IR (Category A). It identifies a specific technical mechanism—separating computational logic from storage layout via type abstraction—that is reusable and conceptually complete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler transformation framework in MLIR that automatically generates efficient sparse code from high-level computational definitions by interpreting tensor sparsity attributes to optimize storage and execution.",
+      "rationale": "This is highly redundant with the first idea. While it specifies the MLIR platform, the core technical contribution—the automated generation of code based on tensor sparsity attributes—is effectively the implementation of the abstraction described in the first idea. Following the redundancy rules, this is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__BikKSVZK22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a compiler infrastructure (MLIR) for optimizing sparse tensor computations, which directly impacts hardware-level concerns such as memory storage efficiency and computational execution time on processors.",
+    "title": "Compiler Support for Sparse Tensor Computations in MLIR",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aart J. C. Bik",
+        "display_name": "Aart J. C. Bik",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Penporn Koanantakool",
+        "display_name": "Penporn Koanantakool",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tatiana Shpeisman",
+        "display_name": "Tatiana Shpeisman",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nicolas Vasilache",
+        "display_name": "Nicolas Vasilache",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bixia Zheng",
+        "display_name": "Bixia Zheng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Fredrik Kjolstad",
+        "display_name": "Fredrik Kjolstad",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

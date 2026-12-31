@@ -1,0 +1,97 @@
+{
+  "ratings": [
+    {
+      "idea": "A pair of dual programming abstractions (Yin-Yang) designed to enable cross-domain multi-acceleration on FPGAs by using the Yin abstraction for cross-domain algorithmic specification and the Yang abstraction to capture accelerator capabilities.",
+      "rationale": "Contribution type: Technical Mechanism. The idea identifies a clear architectural concept—decoupling algorithmic specification (Yin) from hardware accelerator capability modeling (Yang) to support cross-domain multi-acceleration on FPGAs. However, it is rated medium because it only states the roles of the two abstractions without explaining their concrete representations, primitives, or how they enable compilation or execution without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A pair of dual programming abstractions (Yin-Yang) designed to enable cross-domain multi-acceleration on FPGAs by using the Yin abstraction for cross-domain algorithmic specification and the Yang abstraction to capture accelerator capabilities."
+    },
+    {
+      "idea": "A dataflow virtual machine (Accelerator-Level Virtual Machine or XLVM) that transparently maps multi-domain algorithmic functions specified via Yin to the best-fit hardware accelerator capabilities represented by Yang.",
+      "rationale": "Contribution type: Technical Mechanism. The idea proposes a dataflow virtual machine (XLVM) as a distinct runtime/mapping layer built on top of the Yin-Yang abstractions. It is rated medium rather than strong because it states the intended behavior ('transparently maps... to the best-fit hardware accelerator capabilities') without explaining the dataflow execution model, cost metrics, or scheduling/mapping mechanism used to select and bind accelerators.",
+      "quality": "medium",
+      "revised_idea": "A dataflow virtual machine (Accelerator-Level Virtual Machine or XLVM) that transparently maps multi-domain algorithmic functions specified via Yin to the best-fit hardware accelerator capabilities represented by Yang."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__KimAKGMYWKSMMPE22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly focuses on FPGA accelerators, programming abstractions for cross-domain multi-acceleration, and hardware-level virtual machines to map domain functions to accelerator capabilities.",
+    "title": "Yin-Yang: Programming Abstractions for Cross-Domain Multi-Acceleration",
+    "conference": "MICRO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Joon Kyung Kim",
+        "display_name": "Joon Kyung Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Byung Hoon Ahn",
+        "display_name": "Byung Hoon Ahn",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sean Kinzer",
+        "display_name": "Sean Kinzer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Soroush Ghodrati",
+        "display_name": "Soroush Ghodrati",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rohan Mahapatra",
+        "display_name": "Rohan Mahapatra",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Brahmendra Reddy Yatham",
+        "display_name": "Brahmendra Reddy Yatham",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shu-Ting Wang",
+        "display_name": "Shu-Ting Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dohee Kim",
+        "display_name": "Dohee Kim",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Parisa Sarikhani",
+        "display_name": "Parisa Sarikhani",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Babak Mahmoudi",
+        "display_name": "Babak Mahmoudi",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Divya Mahajan 0001",
+        "display_name": "Divya Mahajan",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Jongse Park",
+        "display_name": "Jongse Park",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Hadi Esmaeilzadeh",
+        "display_name": "Hadi Esmaeilzadeh",
+        "position": 12
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

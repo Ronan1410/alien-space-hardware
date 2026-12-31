@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache-clustering OS policy that enables shared use of cache partitions among multiple applications, diverging from strict one-to-one cache partitioning to improve fairness and throughput.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a specific OS-level policy (cache-clustering) that deviates from strict partitioning to allow shared use of partitions. It is sufficiently specific, understandable, and represents a concrete architectural/policy mechanism rather than a mere metric or setup.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic application classification mechanism that utilizes performance counters to categorize workloads based on cache sensitivity and contentiousness for real-time resource management.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). It outlines a clear mechanism (using performance counters for workload classification based on cache sensitivity/contentiousness) intended to drive real-time resource management.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An OS-level resource management strategy that isolates cache-sensitive applications from aggressive (high-interference) programs within shared LLC partitions to mitigate shared-resource contention.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea heavily overlaps with the first idea (cache-clustering/partition sharing) as it describes a complementary strategy of isolating sensitive apps from aggressive ones within shared partitions. Under the redundancy check, this represents the same overarching resource-management and partitioning policy framework as Idea 1, but stated at a higher, more generic level without adding a distinct technical method beyond what is covered by the clustering and classification mechanisms.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__SaezCFP22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on an OS-level policy for managing hardware-level last-level cache (LLC) partitioning in commodity multicore processors, directly addressing resource contention in computer architecture.",
+    "title": "LFOC+: A Fair OS-Level Cache-Clustering Policy for Commodity Multicore Systems",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Juan Carlos Saez",
+        "display_name": "Juan Carlos Saez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fernando Castro",
+        "display_name": "Fernando Castro",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Graziano Fanizzi",
+        "display_name": "Graziano Fanizzi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Manuel Prieto 0001",
+        "display_name": "Manuel Prieto",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents an optimized GPU memory management framework (MemHC) targeting tensor contractions on accelerator hardware (NVIDIA and AMD GPUs), addressing hardware-specific concerns such as memory allocation redundancy, CPU-GPU communication overhead, and GPU memory oversubscription.",
+  "ideas": [
+    "A duplication-aware GPU memory management and lazy release strategy designed to improve data reusability by utilizing host management for intermediate outputs that serve as subsequent inputs.",
+    "A data reorganization and on-demand synchronization mechanism to eliminate redundant CPU-GPU data transfers for tensors utilized exclusively on the accelerator side.",
+    "A Pre-Protected Least Recently Used (LRU) memory eviction policy for GPU memory oversubscription that reduces cache evictions and increases memory hits compared to traditional LRU policies."
+  ]
+}

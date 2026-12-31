@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A static analysis technique for high-level synthesis that proves specific memory banks are exclusively accessed by certain parallel threads, using the Boogie verifier and a satisfiability modulo theories (SMT) solver.",
+      "rationale": "This idea describes the formal verification component of the contribution, which is redundant with the second idea. The second idea is more informative as it explains the actual hardware-level impact (arbitration optimization) and the applicability (irregular/indirect access).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory arbitration optimization method for multi-threaded high-level synthesis that simplifies or removes unnecessary memory bank arbiters by leveraging formal verification of thread-to-bank access patterns, supporting arbitrary input code with irregular memory access and indirect array addressing.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific hardware optimization (simplifying/removing arbiters), the method used to achieve it (formal verification of access patterns), and the specific complexity it handles (irregular and indirect memory access).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ChengFCAWC22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly focuses on high-level synthesis (HLS) for generating FPGA hardware from multi-threaded code, addressing memory partitioning, memory arbitration circuitry, and bandwidth utilization on FPGA devices.",
+    "title": "Efficient Memory Arbitration in High-Level Synthesis From Multi-Threaded Code",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jianyi Cheng",
+        "display_name": "Jianyi Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shane T. Fleming",
+        "display_name": "Shane T. Fleming",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yu Ting Chen",
+        "display_name": "Yu Ting Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jason Helge Anderson",
+        "display_name": "Jason Helge Anderson",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:John Wickerson",
+        "display_name": "John Wickerson",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Fine-grained coherence specialization architecture: A mechanism that allows for independent, low-complexity specialization of individual coherence requests within a heterogeneous system, built upon the flexible Spandex baseline coherence interface.",
+      "rationale": "Classified as a technical mechanism. The idea defines a concrete architectural concept—request-level coherence customization built upon the Spandex interface—but it leaves the hardware structures, encoding, and protocol mechanics underspecified, making it incomplete on its own.",
+      "quality": "medium",
+      "revised_idea": "A coherence architecture for heterogeneous systems that extends the Spandex baseline interface to support independent, per-request specialization of coherence protocol actions at low hardware complexity."
+    },
+    {
+      "idea": "Request-level coherence optimization: A method of optimizing individual memory request parameters to improve cache reuse and memory latency for heterogeneous workloads, facilitating implicit data movement without the overhead of explicit DMA transfers.",
+      "rationale": "Classified as a technical mechanism, but it functions primarily as a high-level optimization goal. Furthermore, it substantially overlaps with the fine-grained coherence specialization mechanism in the first idea while failing to specify concrete algorithms or parameter-selection policies.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AlsopNSGA22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to coherence protocols in heterogeneous systems to manage data movement and memory latency, which is a core concern of computer architecture and hardware communication.",
+    "title": "A Case for Fine-grain Coherence Specialization in Heterogeneous Systems",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Johnathan Alsop",
+        "display_name": "Johnathan Alsop",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weon Taek Na",
+        "display_name": "Weon Taek Na",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Matthew D. Sinclair",
+        "display_name": "Matthew D. Sinclair",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Samuel Grayson",
+        "display_name": "Samuel Grayson",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sarita V. Adve",
+        "display_name": "Sarita V. Adve",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

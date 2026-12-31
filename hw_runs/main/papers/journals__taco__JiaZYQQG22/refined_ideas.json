@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A many-to-one distributed hypervisor architecture built on a type-II hypervisor (QEMU-KVM) that combines distributed CPU virtualization, distributed I/O virtualization, and distributed shared memory (DSM) to aggregate hardware resources from multiple physical machines into a Single System Image capable of running conventional operating systems.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a concrete architectural design combining CPU, I/O, and memory virtualization atop a type-II hypervisor to achieve a Single System Image. It is specific, clearly identifiable, and outlines a reusable system architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A guest-level thread scheduling approach designed to be aware of distributed shared memory (DSM) bottlenecks, mitigating performance collapse in memory-intensive workloads caused by frequent cross-node page sharing across aggregated physical machines.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific scheduling technique (guest-level thread scheduling) targeted at mitigating a concrete architectural bottleneck (DSM cross-node page sharing overhead). It is well-defined and distinct from the underlying hypervisor architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource reallocation and migration mechanism that leverages a distributed hypervisor's Single System Image (SSI) abstraction to perform migration via guest-level thread scheduling rather than full virtual machine live migration, while relying on distributed shared memory to retain standby memory pages at the destination node and avoid transferring them over the network.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This outlines a specific migration technique utilizing thread scheduling and SSI abstractions instead of standard VM live migration. However, it heavily overlaps with the mechanisms defined in the first two ideas (relying on the distributed hypervisor and DSM components), making it partially redundant in terms of core underlying components, though it specifies a distinct policy/mechanism for migration. Given the strict criteria on redundancy and specificity, it can be seen as a medium-to-strong extension; however, it tightly couples migration policy to the previously stated architecture and scheduler, bordering on a system-level policy rather than an independent foundational mechanism. Rated medium due to its dependence on the preceding architectural components.",
+      "quality": "medium",
+      "revised_idea": "A resource reallocation and migration mechanism that performs migration via guest-level thread scheduling using a distributed hypervisor's Single System Image abstraction, utilizing distributed shared memory to retain standby memory pages at the destination node and avoid network transfers."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JiaZYQQG22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses operating system and hypervisor virtualization mechanisms (distributed CPU, I/O, and shared memory virtualization, plus guest-level thread scheduling) explicitly aimed at aggregating physical machine resources, mitigating cross-node memory sharing bottlenecks, and reducing physical network bandwidth and CPU utilization constraints.",
+    "title": "GiantVM: A Novel Distributed Hypervisor for Resource Aggregation with DSM-aware Optimizations",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xingguo Jia",
+        "display_name": "Xingguo Jia",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jin Zhang",
+        "display_name": "Jin Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Boshi Yu",
+        "display_name": "Boshi Yu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xingyue Qian",
+        "display_name": "Xingyue Qian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhengwei Qi",
+        "display_name": "Zhengwei Qi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haibing Guan",
+        "display_name": "Haibing Guan",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

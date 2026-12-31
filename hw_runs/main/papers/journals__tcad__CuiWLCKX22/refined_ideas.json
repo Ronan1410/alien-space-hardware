@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A bit-sharing quantization scheme for deep ensemble models that allows ensemble members to store shared values in less significant bit positions while maintaining member-specific values in significant bit positions.",
+      "rationale": "This is a Technical Mechanism (A). It proposes a specific structural approach to quantization that is conceptually clear, actionable, and distinct from general model compression. It defines a reusable method for data storage in ensemble models.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A differentiable and parallelizable quantization framework that enables joint optimization of shared bits across multiple ensemble members to improve storage efficiency without compromising inference latency.",
+      "rationale": "This is a Technical Mechanism (A). While it describes a 'framework', it effectively proposes an optimization strategy (differentiable joint optimization) to support the bit-sharing mechanism mentioned in the first idea. It is distinct enough to be considered a complementary technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An efficient encoding-decoding scheme designed to minimize the storage overhead required for implementing bit-sharing within deep neural network ensembles deployed on edge hardware.",
+      "rationale": "This is a Technical Mechanism (A), but it is currently too vague (Weak/Medium boundary). It describes the 'what' (encoding-decoding) but lacks the 'how'. It is highly redundant with the first idea, as the encoding-decoding logic is implied by the bit-sharing scheme. It provides no specific technical method to distinguish it as a standalone contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__CuiWLCKX22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses memory and storage constraints of deep neural networks on edge hardware through quantization and parameter sharing techniques, directly aiming to optimize hardware resource utilization.",
+    "title": "Bits-Ensemble: Toward Light-Weight Robust Deep Ensemble by Bits-Sharing",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yufei Cui",
+        "display_name": "Yufei Cui",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shangyu Wu",
+        "display_name": "Shangyu Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qiao Li 0001",
+        "display_name": "Qiao Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Antoni B. Chan",
+        "display_name": "Antoni B. Chan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tei-Wei Kuo",
+        "display_name": "Tei-Wei Kuo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chun Jason Xue",
+        "display_name": "Chun Jason Xue",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

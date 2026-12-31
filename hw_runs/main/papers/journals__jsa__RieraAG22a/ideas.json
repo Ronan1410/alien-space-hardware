@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware accelerator architecture incorporating an on-chip product buffer, computation-reuse dataflow, and compact weight representation for fully-connected neural network layers.",
+  "ideas": [
+    "A hardware computation-reuse mechanism for quantized fully-connected neural network layers that eliminates redundant multiplications by multiplying each input only by its unique weights, storing the resulting products in an on-chip buffer, and generating outputs by fetching and summing the required buffered products.",
+    "An offline weight-encoding mechanism for quantized fully-connected layers that replaces each quantized weight with a smaller index addressing a buffer of unique input-weight products, exploiting the lower cardinality of unique weights per input relative to the full quantized weight range to reduce memory footprint and memory bandwidth."
+  ]
+}

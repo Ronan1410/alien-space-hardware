@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware computation-reuse mechanism for quantized fully-connected neural network layers that eliminates redundant multiplications by multiplying each input only by its unique weights, storing the resulting products in an on-chip buffer, and generating outputs by fetching and summing the required buffered products.",
+      "rationale": "Category A (Technical Mechanism). This idea describes a clear, actionable architectural optimization for neural network acceleration. It specifies the logic (unique weight-input product pre-computation) and the storage/retrieval mechanism (buffer-based reuse), which is sufficiently distinct to be evaluated as a strong hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An offline weight-encoding mechanism for quantized fully-connected layers that replaces each quantized weight with a smaller index addressing a buffer of unique input-weight products, exploiting the lower cardinality of unique weights per input relative to the full quantized weight range to reduce memory footprint and memory bandwidth.",
+      "rationale": "Category A (Technical Mechanism). This idea is redundant with the first idea. Both describe the same fundamental mechanism: replacing traditional multiply-accumulate operations with indexed lookups from a buffer of pre-computed products based on weight cardinality. Since the first idea establishes the core mechanism and this one focuses on the memory-addressing aspect of the same system, it is considered a redundant description of the same contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__RieraAG22a",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator architecture incorporating an on-chip product buffer, computation-reuse dataflow, and compact weight representation for fully-connected neural network layers.",
+    "title": "CREW: Computation reuse and efficient weight storage for hardware-accelerated MLPs and RNNs",
+    "conference": "JSA",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Marc Riera",
+        "display_name": "Marc Riera",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:José-María Arnau",
+        "display_name": "José-María Arnau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

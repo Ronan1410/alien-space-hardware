@@ -1,0 +1,46 @@
+{
+  "ratings": [
+    {
+      "idea": "Prediction-guided task mapping and resource management for work-stealing runtimes on asymmetric multicore architectures, where an intra-application scheduler selects task resource configurations—such as heterogeneous CPU core types and core counts supporting moldable task execution via work-sharing—based on per-task energy consumption predictions while adapting to static frequency settings or externally controlled dynamic voltage and frequency scaling (DVFS) rather than relying on impractical per-task DVFS.",
+      "rationale": "This idea describes a Technical Mechanism (an intra-application scheduler for work-stealing runtimes on asymmetric multicores). While it clearly identifies the design context, inputs (per-task energy predictions, frequency settings), and resource tuning knobs (core types and counts for moldable tasks), it is rated medium because it does not detail the underlying selection policy algorithm, objective function, or optimization heuristic used to make the mapping decisions.",
+      "quality": "medium",
+      "revised_idea": "An intra-application task mapping and resource scheduling mechanism for work-stealing runtimes on asymmetric multicore architectures, which selects CPU core types and core counts for moldable tasks based on per-task energy consumption predictions while operating under static frequency settings or externally managed dynamic voltage and frequency scaling (DVFS)."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenMAP22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents an intra-application software task scheduler for work-stealing runtimes, explicitly targeting hardware constraints including asymmetric (heterogeneous) CPU core architectures, core counts, and chip/cluster-level dynamic voltage and frequency scaling (DVFS) to optimize energy consumption.",
+    "title": "ERASE: Energy Efficient Task Mapping and Resource Management for Work Stealing Runtimes",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jing Chen 0038",
+        "display_name": "Jing Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Madhavan Manivannan",
+        "display_name": "Madhavan Manivannan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mustafa Abdul Jabbar",
+        "display_name": "Mustafa Abdul Jabbar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Miquel Pericàs",
+        "display_name": "Miquel Pericàs",
+        "position": 3
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

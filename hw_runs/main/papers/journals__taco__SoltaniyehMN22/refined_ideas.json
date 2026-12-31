@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "An integrated hardware unit for Image to Column (Im2Col) transformation coupled with a systolic-array-based general matrix-matrix multiplication (GEMM) unit, designed to overlap transformation and computation phases to maximize parallelism.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This idea describes a concrete architectural integration (Im2Col unit coupled with a systolic array) and a clear operational mechanism (overlapping transformation and computation phases). It is specific, understandable, and represents a reusable hardware design concept for CNN acceleration.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An Im2Col transformation unit architecture utilizing a set of distributed local memories connected by a ring network to stream input feature maps exactly once, improving energy efficiency and latency.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This presents a specific architectural implementation for the Im2Col unit using distributed local memories and a ring network to achieve single-pass streaming. It is distinct from the first idea and provides sufficient structural detail to qualify as a strong technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamically reconfigurable systolic-array-based GEMM unit that can be configured either as multiple square-shaped systolic arrays or a single tall systolic array to effectively pipeline operations and maintain high processing element utilization across various CNN topologies.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This describes a concrete reconfigurable hardware mechanism (switching between multiple square arrays and a single tall array) to address a specific architectural challenge (PE utilization across different CNN shapes). It is clear, distinct, and well-specified.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparsity-aware hardware mapping technique that maps sparse feature maps and weights directly to processing elements to skip ineffectual operations and eliminate unnecessary data movements involving zeros.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This outlines a specific mapping algorithm/technique for exploiting sparsity to skip zero-valued operations and data movements. It is identifiable, distinct from the architectural units in the other ideas, and represents a valid hardware-software mapping contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SoltaniyehMN22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware accelerator architecture (SPOTS) for sparse convolutional neural networks, featuring custom hardware units for Image to Column transformations, systolic arrays, and dynamic reconfigurability.",
+    "title": "An Accelerator for Sparse Convolutional Neural Networks Leveraging Systolic General Matrix-matrix Multiplication",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammadreza Soltaniyeh",
+        "display_name": "Mohammadreza Soltaniyeh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Richard P. Martin",
+        "display_name": "Richard P. Martin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Santosh Nagarakatte",
+        "display_name": "Santosh Nagarakatte",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

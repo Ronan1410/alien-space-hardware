@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A selective tag comparison mechanism for STT-MRAM caches that reduces read disturbance errors by proactively disabling cache tags that cannot result in a cache hit.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the target technology (STT-MRAM), the specific problem being addressed (read disturbance errors), and the high-level architectural approach (selective tag comparison to disable non-matching tags).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tag filtering technique that utilizes low significant bits of tags during access requests to determine whether specific tags in a cache set should be read, thereby minimizing unnecessary read operations in the tag array.",
+      "rationale": "This idea is redundant. It describes the same underlying mechanism as the first idea (using a form of filtering to avoid reading all tags), focusing on the implementation detail (using LSBs) rather than the primary research contribution (mitigating STT-MRAM read disturbance).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__CheshmikhaniFA22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a cache architecture modification for STT-MRAM memory to address hardware-level reliability issues (read disturbance errors) and improve energy efficiency.",
+    "title": "3RSeT: Read Disturbance Rate Reduction in STT-MRAM Caches by Selective Tag Comparison",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Elham Cheshmikhani",
+        "display_name": "Elham Cheshmikhani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hamed Farbeh",
+        "display_name": "Hamed Farbeh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hossein Asadi 0001",
+        "display_name": "Hossein Asadi",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

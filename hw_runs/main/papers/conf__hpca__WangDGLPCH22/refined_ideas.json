@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A SuperCircuit training mechanism that decouples variational quantum circuit design search from parameter optimization by constructing an over-parameterized circuit template and iteratively sampling and training its sub-circuits, enabling candidate performance estimation without training each circuit from scratch.",
+      "rationale": "This idea describes a concrete technical mechanism (a weight-sharing SuperCircuit training procedure) that decouples architecture search from parameter training in variational quantum circuits. The technical approach is clearly identified, self-contained, and understandable without referring to the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A noise-adaptive evolutionary co-search that simultaneously searches for optimal variational sub-circuit architectures and physical qubit mappings by evaluating candidate fitness using parameters inherited from a SuperCircuit simulated under real device noise models.",
+      "rationale": "This idea represents a distinct technical mechanism specifying a joint search algorithm (co-searching architecture and qubit mapping simultaneously via an evolutionary algorithm and noise-aware evaluation with inherited parameters). It is specific, actionable, and independent of the training mechanism in Idea 1.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained post-search quantum gate reduction technique that applies iterative gate pruning followed by parameter finetuning to eliminate redundant quantum gates and improve error tolerance on NISQ devices.",
+      "rationale": "This idea represents a concrete post-processing technical mechanism involving iterative gate pruning followed by parameter fine-tuning. The multi-step flow is clearly defined, self-contained, and distinct from the search and training phases.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__WangDGLPCH22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a noise-adaptive quantum architecture search and qubit mapping framework targeting the physical noise constraints and topology of Noisy Intermediate-Scale Quantum (NISQ) hardware.",
+    "title": "QuantumNAS: Noise-Adaptive Search for Robust Quantum Circuits",
+    "conference": "HPCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hanrui Wang 0002",
+        "display_name": "Hanrui Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yongshan Ding 0001",
+        "display_name": "Yongshan Ding",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiaqi Gu 0002",
+        "display_name": "Jiaqi Gu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yujun Lin 0001",
+        "display_name": "Yujun Lin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:David Z. Pan",
+        "display_name": "David Z. Pan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Fred Chong",
+        "display_name": "Fred Chong",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Song Han 0003",
+        "display_name": "Song Han",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.6-flash"
+    }
+  }
+}

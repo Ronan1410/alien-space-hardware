@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A subQUBO model extraction method that reduces large quadratic unconstrained binary optimization (QUBO) problem sizes to fit within the hardware capacity limits of Ising machines by selecting variables whose values vary significantly across multiple quasi-optimal solution instances obtained from a classical computer.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a specific algorithmic mechanism (subQUBO model extraction based on variable variance across quasi-optimal solution instances) to address hardware capacity limits in Ising machines. It is sufficiently specific, identifiable, and acts as a reusable technical method. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An iterative hybrid solving loop that extracts a size-limited subQUBO model based on solution instance variance, solves it using an Ising machine to generate a new solution instance, and iteratively updates to find a quasi-ground-state solution for the original oversized problem.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes an iterative hybrid solving loop that integrates the subQUBO extraction method with an Ising machine and a classical update loop. However, this idea substantially overlaps with the first idea, as it restates the application of the subQUBO model extraction within an iterative loop. According to the redundancy check guidelines, when ideas substantially overlap, the more informative or foundational one should be retained and the redundant candidate marked weak. Quality: weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__AtobeTT22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a hybrid annealing method to address hardware limitation constraints (problem size bounds) of physical Ising machines used for combinatorial optimization.",
+    "title": "Hybrid Annealing Method Based on subQUBO Model Extraction With Multiple Solution Instances",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yuta Atobe",
+        "display_name": "Yuta Atobe",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Masashi Tawada",
+        "display_name": "Masashi Tawada",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nozomu Togawa",
+        "display_name": "Nozomu Togawa",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

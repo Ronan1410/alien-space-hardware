@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper proposes a data structure optimization (Circ-Tree) specifically designed to address write amplification issues inherent in the byte-addressable, non-volatile memory (NVM) architecture.",
+  "ideas": [
+    "Circular B+-Tree Node Structure: A tree node design that eliminates the requirement for a fixed base address by using a circular buffer arrangement for key-value pairs, which avoids the unidirectional data shifting required in traditional linear node structures.",
+    "Bidirectional KV Pair Shifting Mechanism: A data management technique for persistent memory that performs insertions and deletions by shifting key-value pairs in either direction within a circular node, thereby reducing the volume of write operations and associated write amplification."
+  ]
+}

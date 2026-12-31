@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Approximate Proportional Relation Construction (APRC): A predictive method that estimates the relative computational workload for each channel in a convolutional Spiking Neural Network to identify potential load imbalances.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a specific predictive method for estimating channel workload in a convolutional Spiking Neural Network. However, it lacks enough algorithmic or architectural detail regarding how the 'approximate proportional relation' is constructed to be considered a fully realized, strong technical mechanism. It is sufficiently specific to be categorized as Medium.",
+      "quality": "medium",
+      "revised_idea": "Approximate Proportional Relation Construction (APRC): A predictive method that estimates the relative computational workload for each channel in a convolutional Spiking Neural Network using proportional relation models to identify potential load imbalances."
+    },
+    {
+      "idea": "Channel-Balanced Workload Schedule (CBWS): A hardware scheduling strategy that dynamically distributes neural network tasks across FPGA resources based on APRC-derived predictions to maintain high hardware utilization and workload balance.",
+      "rationale": "Type A (Technical Mechanism). This idea presents a concrete hardware scheduling strategy utilizing predictions from the companion APRC method to distribute tasks across FPGA resources. While it relies on APRC, it describes a distinct scheduling mechanism (dynamic task distribution for hardware utilization). Like APRC, it is slightly high-level in its implementation specifics but clearly articulates a reusable technical approach, making it a solid Medium.",
+      "quality": "medium",
+      "revised_idea": "Channel-Balanced Workload Schedule (CBWS): A hardware scheduling strategy that dynamically distributes convolutional Spiking Neural Network tasks across FPGA processing resources based on APRC-derived workload predictions to maintain high hardware utilization and balance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ChenGFL22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific FPGA-based hardware accelerator architecture designed to address workload imbalance in Spiking Neural Networks.",
+    "title": "Skydiver: A Spiking Neural Network Accelerator Exploiting Spatio-Temporal Workload Balance",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qinyu Chen",
+        "display_name": "Qinyu Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chang Gao 0002",
+        "display_name": "Chang Gao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinyuan Fang",
+        "display_name": "Xinyuan Fang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haitao Luan",
+        "display_name": "Haitao Luan",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

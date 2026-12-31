@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid storage architecture for LSM-trees that partitions data between fast local storage (for metadata and frequently accessed data) and low-cost cloud storage (for the remaining bulk data) to optimize the cost-performance trade-off.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This is a high-level system architecture and data-partitioning strategy for storage systems. While it identifies a clear technical approach (tiering metadata/hot data locally and bulk data to the cloud), it reads more like a system-level design goal or high-level architecture rather than a detailed, standalone architectural mechanism, making it medium-strength.",
+      "quality": "medium",
+      "revised_idea": "A hybrid storage architecture for LSM-trees that dynamically partitions data by storing metadata and frequently accessed data in fast local storage while offloading remaining bulk data to low-cost cloud storage."
+    },
+    {
+      "idea": "An LSM-aware persistent cache that improves read performance and metadata space-efficiency by using compaction-aware layouts for storing popular data blocks.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This describes a specific technical mechanism (a persistent cache using compaction-aware layouts). Although concise, it identifies a distinct hardware/software data structure and layout strategy targeted at LSM-tree read and metadata efficiency, providing enough technical substance to qualify as a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An extended write-ahead log (WAL) design that enables fast, parallel data recovery in LSM-tree based key-value stores.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: The idea proposes an extended WAL design for parallel data recovery. However, it lacks sufficient detail regarding *how* the parallelism or extension is achieved (e.g., structural changes, indexing, or concurrency control), leaving it too underspecified to be considered strong.",
+      "quality": "medium",
+      "revised_idea": "An extended write-ahead log (WAL) design structured for parallel log processing to accelerate data recovery in LSM-tree based key-value stores."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__XuZWLCZALTT22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software storage structures (LSM-trees) to manage a heterogeneous storage hierarchy involving local and cloud storage, specifically addressing data placement, cache layouts, and recovery mechanisms influenced by storage performance characteristics.",
+    "title": "Building a Fast and Efficient LSM-tree Store by Integrating Local Storage with Cloud Storage",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Peng Xu",
+        "display_name": "Peng Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nannan Zhao",
+        "display_name": "Nannan Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiguang Wan 0001",
+        "display_name": "Jiguang Wan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wei Liu",
+        "display_name": "Wei Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shuning Chen",
+        "display_name": "Shuning Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yuanhui Zhou",
+        "display_name": "Yuanhui Zhou",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hadeel Albahar",
+        "display_name": "Hadeel Albahar",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hanyang Liu",
+        "display_name": "Hanyang Liu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Liu Tang",
+        "display_name": "Liu Tang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zhihu Tan",
+        "display_name": "Zhihu Tan",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

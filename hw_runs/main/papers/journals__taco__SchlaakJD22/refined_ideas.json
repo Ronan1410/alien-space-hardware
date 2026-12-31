@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory-aware functional Intermediate Representation (IR) for High-Level Synthesis (HLS) that explicitly expresses different forms of parallelism and hardware-specific memory features, such as synchronous on-chip buffers and asynchronous off-chip memories.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It proposes a specific abstraction layer (the IR) designed to bridge high-level functional semantics with low-level hardware constraints. It is well-defined, actionable, and represents a clear architectural contribution to the HLS domain.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synthesis methodology that mechanically lowers hardware-agnostic functional programming abstractions into a memory-aware IR to automatically generate low-level Hardware Description Language (VHDL) code for FPGA accelerators.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). While it is conceptually linked to the IR in the first idea, the lowering methodology—the translation logic or compiler pass strategy—is a distinct technical component from the IR structure itself. However, it is rated medium because it lacks detail on the transformation logic or the specific mapping strategy used to bridge the functional-to-hardware gap.",
+      "quality": "medium",
+      "revised_idea": "A synthesis methodology that employs compiler lowering passes to transform hardware-agnostic functional programming abstractions into a memory-aware IR, subsequently generating VHDL for FPGA accelerators."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SchlaakJD22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on High-Level Synthesis (HLS) for FPGA accelerators, specifically proposing a novel Intermediate Representation (IR) to manage hardware-specific memory features and parallelism to generate VHDL code.",
+    "title": "Memory-Aware Functional IR for Higher-Level Synthesis of Accelerators",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Christof Schlaak",
+        "display_name": "Christof Schlaak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tzung-Han Juang",
+        "display_name": "Tzung-Han Juang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christophe Dubach",
+        "display_name": "Christophe Dubach",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

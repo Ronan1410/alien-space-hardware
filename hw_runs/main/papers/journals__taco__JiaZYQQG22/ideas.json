@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper addresses operating system and hypervisor virtualization mechanisms (distributed CPU, I/O, and shared memory virtualization, plus guest-level thread scheduling) explicitly aimed at aggregating physical machine resources, mitigating cross-node memory sharing bottlenecks, and reducing physical network bandwidth and CPU utilization constraints.",
+  "ideas": [
+    "A many-to-one distributed hypervisor architecture built on a type-II hypervisor (QEMU-KVM) that combines distributed CPU virtualization, distributed I/O virtualization, and distributed shared memory (DSM) to aggregate hardware resources from multiple physical machines into a Single System Image capable of running conventional operating systems.",
+    "A guest-level thread scheduling approach designed to be aware of distributed shared memory (DSM) bottlenecks, mitigating performance collapse in memory-intensive workloads caused by frequent cross-node page sharing across aggregated physical machines.",
+    "A resource reallocation and migration mechanism that leverages a distributed hypervisor's Single System Image (SSI) abstraction to perform migration via guest-level thread scheduling rather than full virtual machine live migration, while relying on distributed shared memory to retain standby memory pages at the destination node and avoid transferring them over the network."
+  ]
+}

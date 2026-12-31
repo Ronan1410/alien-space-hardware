@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on compiler-level modifications (LLVM passes) to implement security mechanisms that leverage specific hardware features (ARM Pointer Authentication) to protect data at the architecture level (register spilling on the stack).",
+  "ideas": [
+    "Generalization of ARM Pointer Authentication (PA) to protect spilled register data on the stack, extending security beyond existing applications that primarily target code pointers like return addresses.",
+    "LLVM compiler-based instrumentation for register spilling that enforces integrity and confidentiality of stack-stored context data by utilizing hardware-backed authentication primitives.",
+    "A mitigation strategy for PA-related reuse attacks that integrates into the compiler’s register spill/fill process to ensure the security guarantees of the authenticated stack data."
+  ]
+}

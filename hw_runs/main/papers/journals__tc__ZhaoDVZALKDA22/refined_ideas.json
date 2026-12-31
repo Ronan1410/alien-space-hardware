@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A co-designed low-precision training framework (LNS-Madam) that jointly implements a logarithmic number system (LNS) and a multiplicative weight update algorithm (Madam) to maintain low quantization error and stable performance during deep neural network weight updates.",
+      "rationale": "This describes a technical mechanism (Category A). It identifies a specific architectural/algorithmic coupling (LNS + Madam) designed to solve a specific problem (quantization error in low-precision training). It is distinct, identifiable, and non-redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware datapath design for logarithmic number system computations that resolves practical implementation challenges by reducing energy overheads associated with number system conversions (such as LNS-to-integer) and partial sum accumulations.",
+      "rationale": "This describes a technical mechanism (Category A). While it identifies the goal (reducing energy overhead), it lacks specific detail on the actual hardware implementation or logic structures used to bypass the conversion bottlenecks. It is a genuine technical contribution but is currently underspecified.",
+      "quality": "medium",
+      "revised_idea": "A hardware datapath for LNS computations that reduces energy overhead by implementing circuits to minimize LNS-to-integer conversion frequency and optimizing partial sum accumulation paths."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ZhaoDVZALKDA22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a co-designed low-precision training framework combining a logarithmic number system and a multiplicative weight update algorithm, and explicitly proposes a hardware datapath implementation designed to reduce energy overheads such as number system conversions and partial sum accumulations.",
+    "title": "LNS-Madam: Low-Precision Training in Logarithmic Number System Using Multiplicative Weight Update",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiawei Zhao",
+        "display_name": "Jiawei Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steve Dai",
+        "display_name": "Steve Dai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rangharajan Venkatesan",
+        "display_name": "Rangharajan Venkatesan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Brian Zimmer",
+        "display_name": "Brian Zimmer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mustafa Fayez Ali",
+        "display_name": "Mustafa Fayez Ali",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ming-Yu Liu 0001",
+        "display_name": "Ming-Yu Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Brucek Khailany",
+        "display_name": "Brucek Khailany",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:William J. Dally",
+        "display_name": "William J. Dally",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Anima Anandkumar",
+        "display_name": "Anima Anandkumar",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

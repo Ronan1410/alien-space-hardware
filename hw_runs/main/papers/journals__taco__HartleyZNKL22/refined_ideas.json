@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Robust call-site implementation techniques for Managed Runtime Environments on architectures lacking hardware-enforced coherence for self-modifying code. These implementations manage control-flow redirection (patching) while compensating for the absence of automatic synchronization between instruction and data caches.",
+      "rationale": "Classified as a technical mechanism, but it is rated weak because it describes a high-level goal and operational context rather than an identifiable technical mechanism. It does not explain how call-site patching or synchronization compensation is actually performed.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Code-cache partitioning strategy for JIT compilers designed to mitigate the limited branch reach constraint on ARM architectures. This approach promotes localized code placement to ensure jump targets remain within the range of direct branch instructions.",
+      "rationale": "Classified as a technical mechanism. It identifies a clear architectural technique (code-cache partitioning to enforce localized allocation for direct branch reach), but is rated medium because it leaves the concrete partitioning policy, allocation rules, and cache layout underspecified.",
+      "quality": "medium",
+      "revised_idea": "A JIT compiler code-cache partitioning technique for ARM architectures that constrains code allocation to localized cache partitions, ensuring jump targets remain within the reach of direct branch instructions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HartleyZNKL22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the software-hardware interface constraints of ARM architectures, specifically the lack of hardware cache coherence for self-modifying code and limited branch reach, and provides strategies for MRE (Managed Runtime Environment) implementation to handle these architectural limitations.",
+    "title": "Just-In-Time Compilation on ARM - A Closer Look at Call-Site Code Consistency",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Tim Hartley",
+        "display_name": "Tim Hartley",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Foivos S. Zakkak",
+        "display_name": "Foivos S. Zakkak",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andy Nisbet",
+        "display_name": "Andy Nisbet",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Christos Kotselidis",
+        "display_name": "Christos Kotselidis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mikel Luján",
+        "display_name": "Mikel Luján",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

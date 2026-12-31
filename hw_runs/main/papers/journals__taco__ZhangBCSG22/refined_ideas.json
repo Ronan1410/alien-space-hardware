@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "ISA extension for sparse accumulation: A single instruction is introduced to perform the combined operation of searching for a partial sum index and accumulating the value, designed to eliminate data-dependent branches that typically hinder standard branch predictors.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architectural contribution (instruction fusion) and its specific purpose (eliminating data-dependent branches).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Pipelined hardware cache for accumulation: A dedicated on-chip cache architecture implements search and accumulation operations in a pipelined fashion to hide latency and minimize processing overhead.",
+      "rationale": "This is a technical mechanism (Type A) proposing a specific microarchitectural approach (pipelining the search-and-accumulate flow) to solve a latency problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Set-associative cache search for sparse updates: Utilizing the parallel search capability of a set-associative cache to reduce the latency of hash probing during sparse matrix-matrix multiplication.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific hardware structure (set-associative parallelism) and how it is applied to a specific task (hash probing in sparse matrices).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Overflow management mechanism: A hardware strategy that allows for delaying the merging of overflowed entries in the accumulation structure to prevent performance bottlenecks caused by hash collisions.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific control/logic strategy (delayed merging) to mitigate a known hardware issue (hash collision bottlenecks).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhangBCSG22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware architecture (ASA) featuring custom ISA extensions, a dedicated on-chip cache structure, and hardware-level pipelining to accelerate sparse matrix-matrix multiplication.",
+    "title": "ASA: Accelerating Sparse Accumulation in Column-wise SpGEMM",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chao Zhang 0039",
+        "display_name": "Chao Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maximilian H. Bremer",
+        "display_name": "Maximilian H. Bremer",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cy P. Chan",
+        "display_name": "Cy P. Chan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:John Shalf",
+        "display_name": "John Shalf",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaochen Guo",
+        "display_name": "Xiaochen Guo",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

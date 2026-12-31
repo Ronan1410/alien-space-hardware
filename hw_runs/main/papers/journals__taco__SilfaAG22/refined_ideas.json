@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A sequence concatenation-based batching runtime that mitigates padding overhead in RNN inference by dynamically aggregating input sequences into batches.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, actionable scheduling policy (dynamic aggregation of sequences) to solve a well-defined hardware/software bottleneck (padding overhead). It is a standalone, reusable optimization strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-runtime feedback mechanism where the accelerator provides completion notifications for individual input sequences to the runtime, enabling the immediate insertion of new sequences into active batches to reduce idle padding time.",
+      "rationale": "Category A (Technical Mechanism). This is a strong, distinct contribution describing a hardware-software interface mechanism. It complements the first idea by defining the control flow required to implement the dynamic batching, making it a concrete, reusable system design technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic workload-throttling controller that adjusts the number of RNN time-steps evaluated per batch based on the hardware platform to optimize the trade-off between inference latency and energy efficiency.",
+      "rationale": "Category A (Technical Mechanism). This describes a controller architecture/algorithm for power-performance management. While it deals with a trade-off (common in experimental findings), the mechanism itself is a specific control logic technique (adjusting time-steps per batch) that can be applied to other hardware platforms.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SilfaAG22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specialized runtime system and hardware-integrated batching scheme designed specifically to optimize RNN accelerators (E-PUR and TPU), addressing architectural bottlenecks like padding and energy efficiency in hardware inference.",
+    "title": "E-BATCH: Energy-Efficient and High-Throughput RNN Batching",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Franyell Silfa",
+        "display_name": "Franyell Silfa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:José-María Arnau",
+        "display_name": "José-María Arnau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

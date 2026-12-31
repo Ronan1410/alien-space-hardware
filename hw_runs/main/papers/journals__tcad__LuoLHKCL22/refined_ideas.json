@@ -1,0 +1,80 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic channel scaling: A mechanism for automating channel-level search in DNNs that accounts for the impact of channel counts on both model accuracy and hardware computational efficiency.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific automated search mechanism for hardware-aware neural architecture design. It is specific enough to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Progressive space shrinking: A search space optimization method that aligns DNN architectures with target hardware constraints to reduce search overheads during the architecture exploration process.",
+      "rationale": "Category A (Technical Mechanism). It defines a specific methodology (progressive shrinking) to solve the NP-hard problem of architecture search space complexity. It is distinct from channel scaling.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware performance modeling for DNNs: A technique that approximates runtime latency of specific neural network configurations on target hardware, allowing for latency-aware optimization without requiring iterative on-device performance measurements.",
+      "rationale": "Category B (Analytical Contribution). This provides a reusable analytical method to replace costly empirical measurements, which is a common and valuable contribution in hardware-aware design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive Batch Normalization (ABN): A technique designed to enable depthwise adaptiveness in neural network subnetworks, allowing models to maintain performance across dynamic operating environments.",
+      "rationale": "Category A (Technical Mechanism). While the description is slightly high-level regarding the implementation of the 'adaptiveness,' the specific application of ABN to depthwise-adaptive sub-networks is a concrete technical proposal.",
+      "quality": "medium",
+      "revised_idea": "Adaptive Batch Normalization (ABN): A technique for neural network subnetworks that adjusts normalization statistics to maintain performance across dynamic operating environments by enabling depthwise adaptiveness."
+    },
+    {
+      "idea": "Self-knowledge distillation (SKD) for adaptive sub-networks: A training strategy utilized to improve the accuracy of hardware-aware subnetworks by leveraging internal knowledge transfer during the optimization of depthwise-adaptive models.",
+      "rationale": "Category A (Technical Mechanism). This is a distinct training methodology that complements the architecture search contributions. It specifies a clear mechanism (internal knowledge transfer) to improve model performance.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__LuoLHKCL22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on Neural Architecture Search (NAS) specifically optimized for hardware performance metrics (runtime latency), bridging the gap between algorithmic network design and physical hardware constraints.",
+    "title": "Designing Efficient DNNs via Hardware-Aware Neural Architecture Search and Beyond",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xiangzhong Luo 0002",
+        "display_name": "Xiangzhong Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Di Liu 0002",
+        "display_name": "Di Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuo Huai",
+        "display_name": "Shuo Huai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hao Kong 0001",
+        "display_name": "Hao Kong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hui Chen 0016",
+        "display_name": "Hui Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 5
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

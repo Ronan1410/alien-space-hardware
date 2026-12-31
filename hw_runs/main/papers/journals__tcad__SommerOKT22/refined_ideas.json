@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware architecture for convolutional spiking neural networks consisting of a processing element (PE) array scaled to the size of the convolution kernel and paired with an intelligent spike queue to maintain high PE utilization under activation sparsity.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific architectural approach (kernel-sized PE array + intelligent spike queue) to address a well-defined hardware constraint (PE utilization under sparsity). It is sufficiently specific to be a reusable design principle.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A run-time feature map compression scheme using queues that enables a self-timed schedule, allowing processing time to dynamically scale with the number of active spikes.",
+      "rationale": "This is a technical mechanism (Category A). It describes a concrete logic/scheduling approach to achieve dynamic scaling. It is distinct from the PE array mechanism, as it focuses on the data flow and timing control rather than the compute fabric architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory organization scheme utilizing multiple small parallel on-chip RAMs hardwired to individual processing elements to efficiently store and retrieve neuronal membrane potentials while reducing switching circuitry.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific distributed memory topology. While it is a standard design technique in some contexts, it is presented here as a specific hardware organization scheme for a defined purpose (minimizing switching in SNNs), making it a valid technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__SommerOKT22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware architecture optimized for convolutional spiking neural networks, involving processing element arrays, feature map compression queues, parallel on-chip RAM organization, and an FPGA implementation.",
+    "title": "Efficient Hardware Acceleration of Sparsely Active Convolutional Spiking Neural Networks",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jan Sommer",
+        "display_name": "Jan Sommer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:M. Akif Özkan",
+        "display_name": "M. Akif Özkan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Oliver Keszöcze",
+        "display_name": "Oliver Keszöcze",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jürgen Teich",
+        "display_name": "Jürgen Teich",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

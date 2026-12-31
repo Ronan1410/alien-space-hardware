@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper addresses the software-hardware interface constraints of ARM architectures, specifically the lack of hardware cache coherence for self-modifying code and limited branch reach, and provides strategies for MRE (Managed Runtime Environment) implementation to handle these architectural limitations.",
+  "ideas": [
+    "Robust call-site implementation techniques for Managed Runtime Environments on architectures lacking hardware-enforced coherence for self-modifying code. These implementations manage control-flow redirection (patching) while compensating for the absence of automatic synchronization between instruction and data caches.",
+    "Code-cache partitioning strategy for JIT compilers designed to mitigate the limited branch reach constraint on ARM architectures. This approach promotes localized code placement to ensure jump targets remain within the range of direct branch instructions."
+  ]
+}

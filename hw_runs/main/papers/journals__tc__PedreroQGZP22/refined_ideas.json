@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of an Optimistic Speculative Barrier (SB) API that replaces traditional lock-based barriers by utilizing Hardware Transactional Memory (HTM) to permit parallel execution and defer serialization until conflict detection.",
+      "rationale": "This is a technical mechanism (A) that proposes a specific architectural/software interface (SB API) and a concrete method for its implementation (using HTM to defer serialization), distinguishing it from standard lock-based approaches.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A state-checking procedure for speculation that bridges transactional and non-transactional code segments, allowing the system to verify the validity of speculative progress when executing outside of a formal transaction.",
+      "rationale": "This represents a technical mechanism (A) for managing speculation across code boundaries, but it is underspecified; it lacks detail on the actual technical method or how the state is checked/verified.",
+      "quality": "medium",
+      "revised_idea": "A state-checking procedure for speculation that bridges transactional and non-transactional code segments, allowing the system to verify the validity of speculative progress when executing outside of a formal transaction."
+    },
+    {
+      "idea": "A conflict resolution enhancement for HTM that explicitly manages SB-related transactions by forcing stalls when they encounter conflicts with standard transactions, thereby prioritizing specific synchronization requirements within the hardware's conflict detection logic.",
+      "rationale": "This is a strong technical mechanism (A) that describes a specific microarchitectural modification to HTM conflict resolution logic (forcing stalls for SB transactions) to achieve a specific prioritization goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__PedreroQGZP22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on leveraging hardware transactional memory (HTM) features to implement synchronization primitives (speculative barriers), directly connecting high-level synchronization logic to low-level hardware concurrency control mechanisms.",
+    "title": "Speculative Barriers With Transactional Memory",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Manuel Pedrero",
+        "display_name": "Manuel Pedrero",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ricardo Quislant",
+        "display_name": "Ricardo Quislant",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eladio Gutiérrez",
+        "display_name": "Eladio Gutiérrez",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Emilio L. Zapata",
+        "display_name": "Emilio L. Zapata",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Oscar G. Plata",
+        "display_name": "Oscar G. Plata",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

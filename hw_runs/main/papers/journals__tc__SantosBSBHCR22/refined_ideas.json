@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "Reduced-Precision Duplication with Comparison (RP-DWC): A software-level fault tolerance and hardening mechanism that lowers the performance and energy overheads of traditional Duplication with Comparison (DWC) by executing redundant instruction copies in a reduced numerical precision, leveraging mixed-precision computing hardware units.",
+      "rationale": "This represents a Category A (Technical Mechanism) contribution. It clearly identifies a specific architectural optimization (using mixed-precision hardware for redundant check execution) to address a known problem (DWC overhead). The mechanism is sufficiently defined for a research audience.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Precision-bounded error bounding for fault tolerance: A fault detection methodology for mixed-precision architectures where undetected errors are bounded by the precision difference between full-precision and reduced-precision execution copies, ensuring that uncaptured faults inherently possess a smaller magnitude and impact on application outputs.",
+      "rationale": "This is a Category B (Analytical Contribution). It provides a formal/theoretical framework for understanding the safety guarantees of the mechanism described in the first idea. While related, it describes the analytical justification/guarantee of the mechanism rather than just the mechanism itself, providing a distinct, reusable theoretical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__SantosBSBHCR22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-oriented fault tolerance strategy (Reduced-Precision Duplication with Comparison) specifically tailored for mixed-precision hardware architectures and dedicated functional units in modern GPUs, evaluating its impact via fault injection and beam experiments.",
+    "title": "Reduced Precision DWC: An Efficient Hardening Strategy for Mixed-Precision Architectures",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Fernando Santos 0001",
+        "display_name": "Fernando Santos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marcelo Brandalero",
+        "display_name": "Marcelo Brandalero",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael B. Sullivan 0001",
+        "display_name": "Michael B. Sullivan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pedro Martins Basso",
+        "display_name": "Pedro Martins Basso",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Michael Hübner 0001",
+        "display_name": "Michael Hübner",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Luigi Carro",
+        "display_name": "Luigi Carro",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Paolo Rech",
+        "display_name": "Paolo Rech",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

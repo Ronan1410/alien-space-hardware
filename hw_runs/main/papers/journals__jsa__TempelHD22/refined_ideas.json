@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A concolic testing framework for IoT firmware that utilizes SystemC peripheral models to emulate hardware, allowing for the injection of concolic inputs directly through memory-mapped I/O (MMIO) interfaces.",
+      "rationale": "Classified as A (Technical Mechanism). It specifies a concrete technical approach (using SystemC peripheral models to inject concolic inputs via MMIO for IoT firmware testing), is identifiable, understandable, and sufficiently specific to be a reusable research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An OS-agnostic firmware testing methodology that decouples the symbolic execution engine from specific operating system internals by leveraging existing hardware peripheral models for input stimulus, thereby facilitating testing across diverse IoT software stacks.",
+      "rationale": "Classified as A (Technical Mechanism). However, it substantially overlaps with the first idea, as both describe the core mechanism of utilizing hardware peripheral models (specifically SystemC/hardware models) for input stimulus during firmware testing. Under the redundancy check, since it describes the same underlying mechanism and is less specific than the first idea regarding the implementation (MMIO and SystemC), it is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__TempelHD22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on a virtual prototype for firmware testing that interfaces with hardware models via memory-mapped I/O, bridging the gap between software-based concolic testing and hardware emulation.",
+    "title": "SymEx-VP: An open source virtual prototype for OS-agnostic concolic testing of IoT firmware",
+    "conference": "JSA",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sören Tempel",
+        "display_name": "Sören Tempel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vladimir Herdt",
+        "display_name": "Vladimir Herdt",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rolf Drechsler",
+        "display_name": "Rolf Drechsler",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

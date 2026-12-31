@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes the design and implementation of a custom sparse matrix-vector multiplication architecture on an FPGA (Xilinx XCKU115) specifically for LSTM acceleration.",
+  "ideas": [
+    "Shared Index Bank-Balanced Sparsity (SIBBS): A weight pruning method that divides weight matrix rows into bank clusters where banks within a cluster share indices for non-zero elements, significantly reducing the memory overhead required to store sparsity metadata.",
+    "Coarse-grained inputs similarity skipping: A computational reduction scheme that exploits the structured balance of SIBBS pruning to identify and skip redundant operations based on similarity between input vectors.",
+    "A hardware-optimized sparse matrix-vector multiplication (SpMV) architecture designed to natively support the Shared Index Bank-Balanced Sparsity (SIBBS) format, enabling efficient parallel processing on FPGAs by leveraging balanced non-zero weight distributions and reduced index fetching."
+  ]
+}

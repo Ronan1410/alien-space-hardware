@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "An AXI4-compliant network interface (NI) that decouples the NoC architecture from the AXI4 protocol by performing message format conversion between AXI4 signals and NoC-specific packet formats.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a concrete architectural component (an AXI4-compliant network interface) and its specific function (message format conversion to decouple protocol from NoC architecture). It is specific, understandable, and represents a reusable hardware design concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A QoS inheritance mechanism implemented in the slave-side network interface, designed to maintain and propagate quality-of-service requirements throughout the round-trip transfer of packets in the NoC.",
+      "rationale": "Type A (Technical Mechanism). It specifies a concrete mechanism (QoS inheritance) and its location/implementation context (slave-side network interface), clearly identifying how QoS requirements are propagated across round-trip packet transfers.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid NoC architecture utilizing both time-division multiplexing (TDM) and virtual channel (VC) subnetworks, with the network interface managing signal distribution between them based on QoS tags.",
+      "rationale": "Type A (Technical Mechanism). This proposes a distinct hybrid NoC architecture combining TDM and VC subnetworks controlled by network interface signal distribution based on QoS tags. It is a well-defined architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A traffic converter mechanism integrated into each network interface to perform load balancing between the TDM and VC subnetworks to optimize packet latency.",
+      "rationale": "Type A (Technical Mechanism). This describes a specific hardware mechanism (traffic converter) for load balancing between the previously mentioned TDM and VC subnetworks. However, it heavily overlaps with the functional management already covered by the network interface in the third idea regarding subnetwork usage, representing a specialized sub-function rather than a distinct top-level mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__WangL22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific Network-on-Chip (NoC) architecture design, including hardware interface components and communication subnetwork management for AXI4 protocols.",
+    "title": "Flexible and Efficient QoS Provisioning in AXI4-Based Network-on-Chip Architecture",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Boqian Wang",
+        "display_name": "Boqian Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhonghai Lu",
+        "display_name": "Zhonghai Lu",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

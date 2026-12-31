@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A scalable FPGA overlay architecture for CNN inference that can be reconfigured on the fly on a per-layer basis using host-generated control words, enabling dynamic adaptation to diverse convolution types (such as standard, point, and depthwise separable convolutions) by simultaneously exploiting fine-grained parallel dimensions inside convolution operations.",
+      "rationale": "Identifies a technical mechanism (a runtime-reconfigurable FPGA overlay controlled via per-layer host words). However, it is underspecified as it omits the underlying microarchitectural design (such as the processing element structure, interconnect topology, or execution dataflow) required to understand how fine-grained convolution dimensions are dynamically mapped.",
+      "quality": "medium",
+      "revised_idea": "A runtime-reconfigurable FPGA overlay architecture for CNN inference that dynamically adapts compute allocation on a per-layer basis via host-generated control words, reconfiguring intra-convolution parallel execution across standard, pointwise, and depthwise separable convolutions."
+    },
+    {
+      "idea": "A host-side constraint system for FPGA overlays that determines per-layer hardware configuration words to balance and map multi-dimensional convolution parallelism onto available compute and memory resources for maximum layer throughput.",
+      "rationale": "Identifies an analytical contribution or algorithmic mechanism in principle, but functions primarily as a statement of an optimization objective. It does not provide the concrete mathematical formulation, constraint definitions, or solving methodology used to perform the mapping.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChoudhurySRP22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an FPGA overlay accelerator architecture and a per-layer hardware reconfiguration mechanism designed to optimize CNN inference across diverse convolution types.",
+    "title": "An FPGA Overlay for CNN Inference with Fine-grained Flexible Parallelism",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ziaul Choudhury",
+        "display_name": "Ziaul Choudhury",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shashwat Shrivastava",
+        "display_name": "Shashwat Shrivastava",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lavanya Ramapantulu",
+        "display_name": "Lavanya Ramapantulu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Suresh Purini",
+        "display_name": "Suresh Purini",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

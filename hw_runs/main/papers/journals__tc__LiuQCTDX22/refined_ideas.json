@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic Sparse Attention (DSA): A mechanism that replaces static or fixed attention sparsity patterns with input-sequence-dependent sparse patterns to mitigate the quadratic complexity of Transformer attention operations.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific technical approach (input-sequence-dependent sparse patterns) to address a known problem (quadratic complexity in Transformers) and is sufficiently detailed to be understood independently.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-aware sparse attention implementation: A methodology for adapting dynamic sparse attention patterns for execution on existing GPU architectures and specialized hardware to realize practical speedup and efficiency improvements.",
+      "rationale": "This is a weak idea because it describes a research objective and the intent of the implementation rather than the specific technical methodology used. It lacks the 'how' (e.g., specific dataflow, memory management, or kernel optimization techniques) required to constitute a standalone technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LiuQCTDX22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the computational bottleneck of Transformer attention mechanisms by proposing a dynamic sparse pattern approach and explicitly discusses solutions for mapping these patterns onto existing (GPUs) and specialized hardware.",
+    "title": "Dynamic Sparse Attention for Scalable Transformer Acceleration",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Liu Liu 0017",
+        "display_name": "Liu Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zheng Qu 0002",
+        "display_name": "Zheng Qu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhaodong Chen 0001",
+        "display_name": "Zhaodong Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Fengbin Tu",
+        "display_name": "Fengbin Tu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yufei Ding 0001",
+        "display_name": "Yufei Ding",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

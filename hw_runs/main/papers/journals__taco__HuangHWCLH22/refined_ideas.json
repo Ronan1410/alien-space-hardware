@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained scheduling scheme for mapping computation and devices within a video frame to address differing computing behaviors of CNN and RNN components.",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific scheduling strategy to handle heterogeneous model components. It is a clear, reusable architectural optimization approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pipeline scheduling scheme designed to exploit maximum parallelism between the execution of adjacent video frames in hybrid models subject to data dependencies.",
+      "rationale": "Category: A (Technical Mechanism). This describes an inter-frame parallelization method. It is a distinct, concrete technical approach to scheduling.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A server-side scheduling method utilizing concurrent kernel execution mechanisms to improve GPU resource utilization.",
+      "rationale": "Category: A (Technical Mechanism). While this identifies a mechanism (concurrent kernel execution), the description is too generic; it describes an objective (improving utilization) rather than the specific, novel scheduling logic required to achieve it.",
+      "quality": "medium",
+      "revised_idea": "A server-side scheduling method that implements concurrent kernel execution to overlap GPU workloads, targeting improved hardware resource utilization."
+    },
+    {
+      "idea": "An edge-platform scheduling method that rearranges CNN computations among a CPU and EdgeTPUs, guided by the EdgeTPU's SRAM capacity, to achieve balanced computation and minimize off-chip memory overhead.",
+      "rationale": "Category: A (Technical Mechanism). This is a well-defined scheduling heuristic based on a specific hardware constraint (SRAM capacity). It is specific enough to be an identifiable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HuangHWCLH22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on accelerating hybrid CNN-RNN video captioning models on heterogeneous system architectures (such as CPU, GPU, and EdgeTPU combinations) via specific scheduling and mapping techniques.",
+    "title": "Accelerating Video Captioning on Heterogeneous System Architectures",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Horng-Ruey Huang",
+        "display_name": "Horng-Ruey Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ding-Yong Hong",
+        "display_name": "Ding-Yong Hong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jan-Jan Wu",
+        "display_name": "Jan-Jan Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kung-Fu Chen",
+        "display_name": "Kung-Fu Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pangfeng Liu",
+        "display_name": "Pangfeng Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wei-Chung Hsu",
+        "display_name": "Wei-Chung Hsu",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

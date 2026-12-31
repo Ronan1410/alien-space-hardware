@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based memory-safety mechanism that repurposes unused bits in 64-bit pointers to serve as indices into a bounds information table, enabling the detection of out-of-bounds and use-after-free errors without requiring changes to the binary layout.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, identifiable architectural mechanism (pointer tagging via unused bits combined with a bounds information table) to achieve spatial and temporal memory safety without binary modification. It is sufficiently detailed and distinct, satisfying the criteria for a strong rating.",
+      "quality": "strong",
+      "revised_idea": null,
+      "idea_as_returned": "A hardware-based memory-safety mechanism that repurposes unused bits in 64-bit pointers to use as indices into a bounds information table, enabling the detection of out-of-bounds and use-after-free errors without requiring changes to the binary layout."
+    },
+    {
+      "idea": "The use of a dedicated on-chip SRAM cache to store and quickly retrieve bounds information, minimizing the performance overhead of hardware-accelerated memory-safety checks.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a complementary structural optimization (an on-chip SRAM cache) tailored to the bounds-checking mechanism in the first idea. While closely related, it specifies a distinct hardware component and storage strategy to mitigate performance overhead. It is sufficiently concrete to be evaluated as a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SaileshwarBCSB22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-based memory-safety checking framework that involves repurposing processor pointer bits and implementing an on-chip SRAM cache for bounds information.",
+    "title": "HeapCheck: Low-cost Hardware Support for Memory Safety",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Gururaj Saileshwar",
+        "display_name": "Gururaj Saileshwar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rick Boivie",
+        "display_name": "Rick Boivie",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tong Chen 0001",
+        "display_name": "Tong Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Benjamin Segal",
+        "display_name": "Benjamin Segal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Alper Buyuktosunoglu",
+        "display_name": "Alper Buyuktosunoglu",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

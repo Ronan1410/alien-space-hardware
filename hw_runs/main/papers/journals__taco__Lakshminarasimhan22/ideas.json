@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific microarchitectural design for a processor core, involving hardware scheduling, dataflow organization, and memory disambiguation strategies.",
+  "ideas": [
+    "Forward-slice execution for in-order cores: A microarchitecture that extracts instruction-level and memory-hierarchy parallelism by identifying and steering forward-dependent slices of instructions into dedicated in-order FIFO queues, rather than using backward-slice extraction.",
+    "Load-consumer side-lining: A mechanism that redirects load-dependent instructions (consumers) to a side buffer when a load results in an L1 D-cache miss, allowing younger, independent instructions in the primary pipeline to proceed without stalling.",
+    "Replicated store-addressing for memory disambiguation: A method to eliminate dynamic memory disambiguation logic by replicating store-address instructions across dedicated queues, ensuring correct memory ordering without complex hardware structures."
+  ]
+}

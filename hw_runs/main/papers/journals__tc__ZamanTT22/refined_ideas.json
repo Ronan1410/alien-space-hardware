@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An abstraction-based framework for constructing Quadratic Unconstrained Binary Optimization (QUBO) and Ising models that decouples problem definition from the specific mathematical formatting required by Ising machine hardware.",
+      "rationale": "This idea represents a technical mechanism/framework (Type A) for software-to-hardware mapping in combinatorial optimization. However, it is stated at a high, architectural level without detailing the specific abstractions or transformation rules used to achieve the decoupling. It is sufficiently specific to be a distinct technical concept, but lacks the internal algorithmic details to be fully reproducible on its own, making it a medium-quality contribution.",
+      "quality": "medium",
+      "revised_idea": "An abstraction-based modeling framework that decouples combinatorial problem definitions from target-specific mathematical formatting requirements by introducing intermediate representation layers for QUBO and Ising machine architectures."
+    },
+    {
+      "idea": "A symbolic expression manipulation system that translates complex combinatorial optimization constraints and objective functions into the quadratic form necessary for hardware-level processing on quantum annealers.",
+      "rationale": "This idea describes a symbolic manipulation and translation system (Type A) that performs constraint and objective function mapping for quantum annealers. It substantially overlaps with the abstraction-based framework in the first idea, as both describe the core compilation/translation pipeline from high-level optimization problems to quadratic forms (QUBO/Ising) required by annealing hardware. Because it is largely redundant with the first idea and describes the same overarching compilation mechanism from a slightly different angle, it is classified as weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ZamanTT22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a software library that acts as an interface/compiler for mapping abstract optimization problems into the specific mathematical formats (QUBO/Ising models) required for execution on physical Ising machines and quantum annealing hardware.",
+    "title": "PyQUBO: Python Library for Mapping Combinatorial Optimization Problems to QUBO Form",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mashiyat Zaman",
+        "display_name": "Mashiyat Zaman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kotaro Tanahashi",
+        "display_name": "Kotaro Tanahashi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shu Tanaka",
+        "display_name": "Shu Tanaka",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

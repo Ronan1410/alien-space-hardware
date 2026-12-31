@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper focuses on designing a hardware accelerator and software-hardware co-design specifically for sparse CNNs on FPGAs, introducing custom hardware structures like a tile look-up table and channel multiplexer.",
+  "ideas": [
+    "A weight-oriented dataflow for sparse CNN accelerators that uses element-matrix multiplication as the key operation to process each weight individually and reduce decoding overhead.",
+    "A tile look-up table (TLUT) architecture designed to match indices between sparse weights and input pixels, mitigating runtime decoding overhead via an efficient indexing operation.",
+    "A weight layout paired with an integrated channel multiplexer (CMUX) to locate addresses and enable conflict-free on-chip memory access for sparse convolutional layers.",
+    "An FPGA-aware neural architecture search (NAS) engine that generates efficient CNN models and selects optimal hardware design parameters by leveraging FPGA reconfigurability."
+  ]
+}

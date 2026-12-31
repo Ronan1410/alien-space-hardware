@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A deep learning-based framework for runtime adjustment of per-application hardware prefetch configurations in multi-core processors, accounting for interference at shared memory resources.",
+      "rationale": "Category A (Technical Mechanism). The idea outlines a specific technical framework—a deep learning-based controller for runtime hardware prefetch configuration adjustments that accounts for shared memory interference. However, it lacks specific architectural details on how the model interfaces with the prefetchers or how interference is modeled, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A deep learning-based framework for runtime adjustment of per-application hardware prefetch configurations in multi-core processors that monitors shared memory resource interference to guide configuration decisions."
+    },
+    {
+      "idea": "A performance prediction model that uses processor-specific hardware events to estimate the impact of different prefetch configurations on application performance, facilitating the identification of optimal settings.",
+      "rationale": "Category B (Analytical Contribution) / Category A. It describes a prediction model leveraging hardware events to evaluate prefetch configurations. While it identifies the inputs (hardware events) and the objective (estimating performance impact for optimal settings), the inner workings of the model are absent, keeping it at a medium level.",
+      "quality": "medium",
+      "revised_idea": "A performance prediction model that takes processor-specific hardware events as inputs to estimate the impact of alternative prefetch configurations on application performance for optimal setting selection."
+    },
+    {
+      "idea": "A dynamic training methodology for neural network-based prefetcher controllers that continuously adapts to performance variations resulting from real-time changes in prefetch configuration and workload behavior.",
+      "rationale": "Category A (Technical Mechanism) / Redundancy check: This describes the training loop for the neural network controller mentioned in the first idea. While it specifies continuous adaptation to workload and configuration changes, it overlaps heavily with the overarching framework described in the first idea without providing a distinct structural or algorithmic method, rendering it redundant and weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LurbeFPGS22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on configuring hardware prefetchers within a specific processor architecture (IBM POWER 8) to optimize memory resource utilization at the microarchitectural level.",
+    "title": "DeepP: Deep Learning Multi-Program Prefetch Configuration for the IBM POWER 8",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Manel Lurbe",
+        "display_name": "Manel Lurbe",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Josué Feliu",
+        "display_name": "Josué Feliu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Salvador Petit",
+        "display_name": "Salvador Petit",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:María Engracia Gómez",
+        "display_name": "María Engracia Gómez",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Julio Sahuquillo",
+        "display_name": "Julio Sahuquillo",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

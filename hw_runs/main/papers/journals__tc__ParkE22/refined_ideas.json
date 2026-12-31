@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A lock acquisition mechanism for cache allocation that prioritizes applications based on assigned I/O weights by re-ordering the lock waiting queue.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific implementation technique (re-ordering the lock waiting queue) to achieve a specific architectural goal (weight-based prioritization in cache allocation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A weight-aware cache reclamation strategy that maintains the number of cache entries for each application proportional to its I/O weight to ensure application-level I/O proportionality.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific resource management strategy (weight-aware reclamation) with a clear rule (proportionality to I/O weights). It addresses a different aspect of cache management (capacity/eviction) than the first idea (concurrency/access control).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ParkE22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes mechanisms for cache management and I/O resource allocation in virtualized environments, which directly impacts the efficiency and proportionality of data movement between memory (page cache/bcache) and storage hardware.",
+    "title": "Weight-Aware Cache for Application-Level Proportional I/O Sharing",
+    "conference": "TC",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jonggyu Park",
+        "display_name": "Jonggyu Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Young Ik Eom",
+        "display_name": "Young Ik Eom",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on software-based shadow stacks and control-flow integrity mechanisms for x86-64 architectures, interacting with operating system constraints such as ASLR and arch_prctl(), and hardware security features.",
+  "ideas": [
+    "A dual-prologue approach implemented within functions to prevent Time-of-Check to Time-of-Use (TOCTTOU) attacks targeting shadow stack implementations on x86-64.",
+    "A parallel shadow stack memory mapping mechanism (Segment+Rsp-S) designed to allow efficient access while adhering to 64-bit Linux address space layout randomization (ASLR) and thread-specific register constraints.",
+    "A lightweight inspection mechanism (SideChannel-K) that detects entropy-reduction attacks and hardens parallel shadow stacks through a periodic shuffling policy."
+  ]
+}

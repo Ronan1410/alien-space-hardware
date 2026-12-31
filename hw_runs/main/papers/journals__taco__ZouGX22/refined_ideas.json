@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-prologue approach implemented within functions to prevent Time-of-Check to Time-of-Use (TOCTTOU) attacks targeting shadow stack implementations on x86-64.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. The idea describes a specific technical mechanism (a dual-prologue function approach) to address a well-defined security vulnerability (TOCTTOU attacks on shadow stacks). It is specific, identifiable, and understandable as a standalone security-oriented hardware/software interface defense mechanism on x86-64.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel shadow stack memory mapping mechanism (Segment+Rsp-S) designed to allow efficient access while adhering to 64-bit Linux address space layout randomization (ASLR) and thread-specific register constraints.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a specific memory mapping and architectural mechanism (Segment+Rsp-S) designed to solve concrete constraints (Linux ASLR and thread-specific registers). It provides sufficient technical detail to distinguish it as a reusable systems/architecture mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight inspection mechanism (SideChannel-K) that detects entropy-reduction attacks and hardens parallel shadow stacks through a periodic shuffling policy.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. The idea outlines a concrete inspection and hardening mechanism (SideChannel-K) utilizing a defined policy (periodic shuffling) to counter entropy reduction. It is sufficiently specific and distinct from the other mapping and prologue mechanisms.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZouGX22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on software-based shadow stacks and control-flow integrity mechanisms for x86-64 architectures, interacting with operating system constraints such as ASLR and arch_prctl(), and hardware security features.",
+    "title": "Practical Software-Based Shadow Stacks on x86-64",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Changwei Zou",
+        "display_name": "Changwei Zou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yaoqing Gao",
+        "display_name": "Yaoqing Gao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingling Xue",
+        "display_name": "Jingling Xue",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

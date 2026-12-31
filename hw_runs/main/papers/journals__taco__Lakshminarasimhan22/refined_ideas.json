@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Forward-slice execution for in-order cores: A microarchitecture that extracts instruction-level and memory-hierarchy parallelism by identifying and steering forward-dependent slices of instructions into dedicated in-order FIFO queues, rather than using backward-slice extraction.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (forward-slice execution), the mechanism (steering forward-dependent slices into FIFO queues), and the distinct advantage over existing methods (replacing backward-slice extraction) to achieve parallelism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Load-consumer side-lining: A mechanism that redirects load-dependent instructions (consumers) to a side buffer when a load results in an L1 D-cache miss, allowing younger, independent instructions in the primary pipeline to proceed without stalling.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly defines the trigger (L1 D-cache miss), the specific action (redirecting consumers to a side buffer), and the resulting architectural benefit (preventing pipeline stalls for independent instructions).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Replicated store-addressing for memory disambiguation: A method to eliminate dynamic memory disambiguation logic by replicating store-address instructions across dedicated queues, ensuring correct memory ordering without complex hardware structures.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific method (replicating store-address instructions) and the hardware structure used (dedicated queues) to solve a specific problem (memory disambiguation) while providing a clear architectural trade-off (eliminating complex logic).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__Lakshminarasimhan22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific microarchitectural design for a processor core, involving hardware scheduling, dataflow organization, and memory disambiguation strategies.",
+    "title": "The Forward Slice Core: A High-Performance, Yet Low-Complexity Microarchitecture",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kartik Lakshminarasimhan",
+        "display_name": "Kartik Lakshminarasimhan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ajeya Naithani",
+        "display_name": "Ajeya Naithani",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Josué Feliu",
+        "display_name": "Josué Feliu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

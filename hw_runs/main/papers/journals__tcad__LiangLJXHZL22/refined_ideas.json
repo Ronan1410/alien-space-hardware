@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A weight-oriented dataflow for sparse CNN accelerators that uses element-matrix multiplication as the key operation to process each weight individually and reduce decoding overhead.",
+      "rationale": "Type: A. It describes a specific technical mechanism (a weight-oriented dataflow) and a concrete arithmetic approach (element-matrix multiplication) to achieve a specific hardware goal (reducing decoding overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tile look-up table (TLUT) architecture designed to match indices between sparse weights and input pixels, mitigating runtime decoding overhead via an efficient indexing operation.",
+      "rationale": "Type: A. It identifies a specific hardware structure (TLUT) and its functional implementation (index matching/indexing operation) to solve a specific sparsity-related problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A weight layout paired with an integrated channel multiplexer (CMUX) to locate addresses and enable conflict-free on-chip memory access for sparse convolutional layers.",
+      "rationale": "Type: A. It describes a specific hardware/software combination (weight layout and CMUX) to solve a distinct technical problem (conflict-free memory access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An FPGA-aware neural architecture search (NAS) engine that generates efficient CNN models and selects optimal hardware design parameters by leveraging FPGA reconfigurability.",
+      "rationale": "Type: A. While it describes a mechanism (a NAS engine), it is underspecified regarding how the FPGA reconfigurability is actually leveraged within the search process, focusing more on the intended outcomes.",
+      "quality": "medium",
+      "revised_idea": "An FPGA-aware neural architecture search (NAS) engine that leverages FPGA reconfigurability to co-optimize CNN architectures and hardware design parameters."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__LiangLJXHZL22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on designing a hardware accelerator and software-hardware co-design specifically for sparse CNNs on FPGAs, introducing custom hardware structures like a tile look-up table and channel multiplexer.",
+    "title": "An Efficient Hardware Design for Accelerating Sparse CNNs With NAS-Based Models",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yun Liang 0001",
+        "display_name": "Yun Liang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Liqiang Lu",
+        "display_name": "Liqiang Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yicheng Jin",
+        "display_name": "Yicheng Jin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiaming Xie",
+        "display_name": "Jiaming Xie",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ruirui Huang",
+        "display_name": "Ruirui Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiansong Zhang 0001",
+        "display_name": "Jiansong Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wei Lin 0016",
+        "display_name": "Wei Lin",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

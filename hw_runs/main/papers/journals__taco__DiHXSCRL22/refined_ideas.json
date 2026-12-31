@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A software-based scheduling framework (TLB-pilot) that isolates GPU kernels by binding thread blocks to specific groups of streaming multiprocessors, leveraging hardware isolation properties of last-level TLBs.",
+      "rationale": "This describes a concrete technical mechanism (a framework) with a specific implementation approach (thread block binding to SMs) and a clear hardware interaction (leveraging TLB isolation). It is a distinct, reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A kernel scheduling strategy that combines lightweight online profiling with kernel splitting to manage resource requirements and reduce load imbalances when multiple kernels co-run on a GPU.",
+      "rationale": "This is a technical mechanism (a scheduling strategy) with two well-defined sub-components (profiling and splitting). It is a standard, reusable approach to resource management in heterogeneous computing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A microarchitecture-aware security mitigation technique that prevents Denial-of-Service attacks by enforcing execution constraints on kernels that exploit GPU translation lookaside buffer (TLB) contention.",
+      "rationale": "While this proposes a technical mechanism, it is largely redundant with the first idea. Both describe methods to address contention/isolation at the TLB level within the GPU architecture. Since 'TLB-pilot' (the first idea) provides a more specific implementation, this generic mitigation strategy is categorized as a redundant, weaker conceptual framing of the same underlying research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__DiHXSCRL22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses GPU microarchitectural security by proposing a software-based scheduling and isolation mechanism that interfaces with hardware TLB structures to mitigate contention-based attacks.",
+    "title": "TLB-pilot: Mitigating TLB Contention Attack on GPUs with Microarchitecture-Aware Scheduling",
+    "conference": "TACO",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Bang Di",
+        "display_name": "Bang Di",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Daokun Hu",
+        "display_name": "Daokun Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhen Xie",
+        "display_name": "Zhen Xie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jianhua Sun 0002",
+        "display_name": "Jianhua Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hao Chen 0002",
+        "display_name": "Hao Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jinkui Ren",
+        "display_name": "Jinkui Ren",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dong Li 0001",
+        "display_name": "Dong Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

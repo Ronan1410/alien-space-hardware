@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid scheduling methodology for high-level synthesis that combines static scheduling (mapping operations to clock cycles at compile-time) and dynamic scheduling (determining clock cycles at runtime) to balance hardware area reduction and performance benefits.",
+      "rationale": "This is a technical mechanism (Type A) that proposes a concrete approach to HLS. While it outlines the core concept of the research, it is slightly high-level but clearly defines the methodology, making it a strong contribution to the field.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A program partitioning technique for high-level synthesis that identifies program segments lacking performance advantages from dynamic scheduling and applies static scheduling to those parts.",
+      "rationale": "This is a technical mechanism (Type A) that functions as a heuristic or policy for the hybrid scheduler. It is distinct enough from the general methodology to be a supporting contribution, specifically addressing the decision logic for the hybrid system.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A circuit construction method where statically scheduled program segments are treated as black boxes when generating dataflow circuits for the remaining parts of the program that utilize dynamic scheduling.",
+      "rationale": "This is a technical mechanism (Type A) describing the integration of the two scheduling paradigms. It is effectively the implementation detail of the hybrid system. However, it is deeply intertwined with the first idea. It is retained as a medium contribution because it specifies the interface/abstraction mechanism (black-boxing) required to make the hybrid methodology physically viable in a dataflow architecture.",
+      "quality": "medium",
+      "revised_idea": "A dataflow circuit generation method for hybrid synthesis that encapsulates statically scheduled code segments as black boxes to ensure interface compatibility with dynamically scheduled logic."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ChengJCIW22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on high-level synthesis (HLS), operation scheduling, circuit simplicity, resource sharing, and generating dataflow circuits for hardware implementation.",
+    "title": "DASS: Combining Dynamic & Static Scheduling in High-Level Synthesis",
+    "conference": "TCAD",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jianyi Cheng",
+        "display_name": "Jianyi Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lana Josipovic",
+        "display_name": "Lana Josipovic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Paolo Ienne",
+        "display_name": "Paolo Ienne",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:John Wickerson",
+        "display_name": "John Wickerson",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
