@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A bridging methodology for Fully Homomorphic Encryption (FHE) that integrates fast, restricted modular arithmetic (for addition, subtraction, and multiplication) with slower, more comprehensive bit-level Boolean circuit arithmetic (for operations like comparison and division) within a single cryptographic scheme instantiation.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to FHE by combining two distinct arithmetic modes (modular and Boolean) and mapping specific operations to each to optimize the trade-off between performance and functionality.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A software mechanism for FHE acceleration utilizing specialized C++ types that represent distinct arithmetic modes (modular and bit-level), providing the ability to convert encrypted data between these two computational representations.",
+      "rationale": "This is a Technical Mechanism, but it is redundant. It describes the software implementation (C++ type system) used to realize the bridging methodology already described in the first idea. It represents an implementation detail rather than a distinct research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ChielleMGM22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a method to optimize the computational efficiency of Fully Homomorphic Encryption (FHE) by bridging different arithmetic modalities. Given that FHE is a major driver for specialized hardware acceleration research, and the work targets performance bottlenecks through algorithmic/structural optimization, it is hardware-adjacent.",
+    "title": "Accelerating Fully Homomorphic Encryption by Bridging Modular and Bit-Level Arithmetic",
+    "conference": "ICCAD",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Eduardo Chielle",
+        "display_name": "Eduardo Chielle",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oleg Mazonka",
+        "display_name": "Oleg Mazonka",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Homer Gamil",
+        "display_name": "Homer Gamil",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michail Maniatakos",
+        "display_name": "Michail Maniatakos",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

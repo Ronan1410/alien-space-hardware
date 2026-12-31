@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A supervised spectral framework that uses a generalized eigenvalue problem to produce low-dimensional vertex embeddings. This mechanism captures global hypergraph structure and balanced partitioning objectives by incorporating initial high-quality partitioning solutions as guidance (hints).",
+      "rationale": "This is a strong technical mechanism (algorithmic/analytical). It identifies the specific mathematical approach (generalized eigenvalue problem), the output (low-dimensional vertex embeddings), and the unique supervised mechanism (using hints to capture structure and balance).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tree-based partitioning method that constructs a family of trees from vertex embeddings and applies a tree-sweeping algorithm to generate partition solutions.",
+      "rationale": "This is a strong technical mechanism (algorithmic). It specifies the data structure used (family of trees derived from embeddings) and the specific algorithm (tree-sweeping) used to produce the output.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A refinement technique that overlays multiple tree-based partitioning solutions and lifts them to a coarsened hypergraph, where an Integer Linear Programming (ILP) instance is solved to prevent the refinement process from stagnating in local minima.",
+      "rationale": "This is a strong technical mechanism (optimization technique). It describes a distinct method for refinement using graph coarsening and ILP to overcome local minima, which is a separate technical step from the embedding or tree-sweeping phases.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__BustanyKKPW22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "Hypergraph partitioning is a fundamental algorithmic task in Electronic Design Automation (EDA) used for circuit partitioning, physical design, and VLSI layout optimization. The paper was published at ICCAD, a premier conference for computer-aided design in hardware.",
+    "title": "SpecPart: A Supervised Spectral Framework for Hypergraph Partitioning Solution Improvement",
+    "conference": "ICCAD",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ismail Bustany",
+        "display_name": "Ismail Bustany",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Andrew B. Kahng",
+        "display_name": "Andrew B. Kahng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ioannis Koutis",
+        "display_name": "Ioannis Koutis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bodhisatta Pramanik",
+        "display_name": "Bodhisatta Pramanik",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhiang Wang",
+        "display_name": "Zhiang Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
