@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A block-based batching strategy for computing the Gram matrix (AᵀA) that reduces memory complexity by processing intermediate factors in blocks, specifically designed for scenarios where the matrix size exceeds available device memory.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (memory limits for Gram matrix computation) and proposes a concrete algorithmic solution (block-based batching of intermediate factors) that is understandable and distinct from a general research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A latency-hiding mechanism for out-of-memory computations that utilizes CUDA streams to overlap host-to-device (H2D) and device-to-host (D2H) data transfers with computational tasks.",
+      "rationale": "This is a technical mechanism, but it describes a standard GPU optimization pattern (overlapping communication and computation using CUDA streams). While useful, it lacks a novel technical twist or a specific new scheduling logic to be rated strong. It is a genuine implementation detail but is conceptually basic.",
+      "quality": "medium",
+      "revised_idea": "A latency-hiding mechanism for out-of-memory computations that employs CUDA streams to concurrently execute host-to-device (H2D) and device-to-host (D2H) data transfers alongside computational kernels."
+    },
+    {
+      "idea": "The utilization of optimized NCCL-based communicators to minimize latency during both intra-node and inter-node collective communications in distributed heterogeneous high-performance computing environments.",
+      "rationale": "This is a weak contribution. It describes the use of an existing library (NCCL) to achieve a general goal (minimizing latency) without specifying any novel optimization, modification, or specific method. It is a description of an experimental configuration rather than a technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__BoureimaBESDA22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a large-scale algorithm by managing hardware-specific constraints, including device memory capacity (out-of-memory), host-to-device/device-to-host (H2D/D2H) I/O latency, and distributed communication overhead using NCCL and CUDA streams.",
+    "title": "Distributed Out-of-Memory SVD on CPU/GPU Architectures",
+    "conference": "HPEC",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ismael Boureima",
+        "display_name": "Ismael Boureima",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Manish Bhattarai",
+        "display_name": "Manish Bhattarai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Maksim Ekin Eren",
+        "display_name": "Maksim Ekin Eren",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nick Solovyev 0001",
+        "display_name": "Nick Solovyev",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hristo N. Djidjev",
+        "display_name": "Hristo N. Djidjev",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Boian S. Alexandrov",
+        "display_name": "Boian S. Alexandrov",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

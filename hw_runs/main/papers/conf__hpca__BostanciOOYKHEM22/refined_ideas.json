@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory controller mechanism that separates random number generation (RNG) requests from regular memory requests to reduce performance interference between RNG operations and standard memory accesses.",
+      "rationale": "Technical Mechanism. The idea describes a specific structural modification to a memory controller to isolate traffic streams and solve a concrete performance problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An RNG-aware memory request scheduler designed to improve system fairness by managing the prioritization between applications performing intensive random number generation and standard applications.",
+      "rationale": "Technical Mechanism. While it identifies a scheduler as the contribution, the specific mechanism for 'managing prioritization' is underspecified, making it less concrete than a fully defined algorithm or architecture.",
+      "quality": "medium",
+      "revised_idea": "An RNG-aware memory request scheduler that implements prioritization policies to balance memory access between RNG-intensive applications and standard applications to improve system fairness."
+    },
+    {
+      "idea": "A latency-hiding architecture for DRAM-based TRNGs that combines a random number buffering mechanism with a DRAM idleness predictor to identify and utilize idle memory periods.",
+      "rationale": "Technical Mechanism. It describes a clear and specific architectural approach combining two identifiable components (buffering and a predictor) to achieve a technical goal (latency hiding).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__BostanciOOYKHEM22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural modifications to a memory controller, specifically involving request separation, a specialized scheduling policy, and a latency-hiding mechanism utilizing a DRAM idleness predictor.",
+    "title": "DR-STRaNGe: End-to-End System Design for DRAM-based True Random Number Generators",
+    "conference": "HPCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Oguz Ergin",
+        "display_name": "Oguz Ergin",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

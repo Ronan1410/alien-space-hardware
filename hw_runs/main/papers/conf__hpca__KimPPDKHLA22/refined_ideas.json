@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A cooperative Row Hammer protection scheme (Mithril) that leverages the DDR5/LPDDR5 Refresh Management (RFM) command to divide mitigation tasks between the memory controller and the DRAM. The memory controller generates RFM commands at specific activation frequencies, while the DRAM executes protection measures within a defined time window, providing deterministic protection while maintaining standard interface compatibility.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly defines a specific architectural approach (cooperative division of tasks using the RFM command) and describes how the mechanism functions (MC-driven activation frequencies and DRAM-side time windows) in a way that is understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural extension (Mithril+) designed to minimize performance overhead in cooperative Row Hammer protection by performing minor modifications to the memory controller to better utilize existing DRAM commands.",
+      "rationale": "This idea is weak because it lacks a specific, identifiable technical mechanism. It describes an objective (minimizing overhead) and a very vague implementation strategy (minor modifications to better utilize commands) without explaining the actual method. It also lacks sufficient detail to be a standalone contribution and is essentially a redundant, underspecified description of an optimization for the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__KimPPDKHLA22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory architectures (DDR5/LPDDR5), memory controller design, and hardware-level mitigation mechanisms for Row Hammer attacks using specific hardware commands like Refresh Management (RFM).",
+    "title": "Mithril: Cooperative Row Hammer Protection on Commodity DRAM Leveraging Managed Refresh",
+    "conference": "HPCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Jaemin Kim",
+        "display_name": "Michael Jaemin Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaehyun Park 0006",
+        "display_name": "Jaehyun Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yeonhong Park",
+        "display_name": "Yeonhong Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wanju Doh",
+        "display_name": "Wanju Doh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Namhoon Kim",
+        "display_name": "Namhoon Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tae Jun Ham",
+        "display_name": "Tae Jun Ham",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jae W. Lee",
+        "display_name": "Jae W. Lee",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

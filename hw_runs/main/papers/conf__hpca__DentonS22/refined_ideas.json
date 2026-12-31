@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "Direct spatial implementation of fixed, sparse matrices in hardware to enable constant propagation and logic minimization, reducing computational work, latency, and power.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific implementation strategy (direct spatial implementation of fixed sparse matrices) and the exact technical levers used to achieve optimization (constant propagation and logic minimization), making it a clear and reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bit-serial arithmetic approach for implementing massive static matrices, facilitating large-scale matrix multiplication within hardware resource constraints.",
+      "rationale": "This is weak because bit-serial arithmetic is a well-known general technique. The statement describes the use of a standard approach to achieve a general goal (resource constraint management) without specifying a novel mechanism or optimization unique to this implementation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of canonical signed digit (CSD) representation within bit-serial matrix multipliers to reduce logic utilization.",
+      "rationale": "This is weak as it describes the application of a standard, textbook optimization (CSD) to a common hardware structure (multipliers). It is a standard implementation detail rather than a novel research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A simple and extensible cost model for evaluating the resource and performance characteristics of FPGA-based sparse matrix implementations.",
+      "rationale": "This is weak because it is a generic statement about the existence of a model. It does not provide the analytical basis, the parameters, or the methodology of the cost model, making it a description of a performed task rather than a reusable analytical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__DentonS22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the hardware architecture and implementation of sparse matrix multipliers on FPGAs, utilizing specific digital design techniques like bit-serial arithmetic and logic minimization to optimize performance.",
+    "title": "Direct Spatial Implementation of Sparse Matrix Multipliers for Reservoir Computing",
+    "conference": "HPCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Matthew Denton",
+        "display_name": "Matthew Denton",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Herman Schmit",
+        "display_name": "Herman Schmit",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing a large-scale algorithm by managing hardware-specific constraints, including device memory capacity (out-of-memory), host-to-device/device-to-host (H2D/D2H) I/O latency, and distributed communication overhead using NCCL and CUDA streams.",
+  "ideas": [
+    "A block-based batching strategy for computing the Gram matrix (AᵀA) that reduces memory complexity by processing intermediate factors in blocks, specifically designed for scenarios where the matrix size exceeds available device memory.",
+    "A latency-hiding mechanism for out-of-memory computations that utilizes CUDA streams to overlap host-to-device (H2D) and device-to-host (D2H) data transfers with computational tasks.",
+    "The utilization of optimized NCCL-based communicators to minimize latency during both intra-node and inter-node collective communications in distributed heterogeneous high-performance computing environments."
+  ]
+}

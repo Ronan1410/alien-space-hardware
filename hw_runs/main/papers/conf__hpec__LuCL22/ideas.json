@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper proposes an algorithmic data transformation (im2win) specifically designed to optimize memory access patterns (consecutive vs. non-consecutive) and reduce memory footprint for convolution operations on SIMD architectures.",
+  "ideas": [
+    "The im2win data transformation algorithm refactorizes rows of square or rectangular dot product windows from an input image and flattens the unique elements within these windows into a row in the output tensor. This mechanism is designed to enable consecutive memory access and improve data reuse, thereby reducing memory overhead and improving computational performance on SIMD architectures compared to im2col-based or direct convolution approaches."
+  ]
+}

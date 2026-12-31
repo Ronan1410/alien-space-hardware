@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A full-system in-storage computing architecture for recommendation inference that offloads the entire model—including both embedding lookups and Multi-Layer Perceptron (MLP) computations—directly into the SSD to overcome physical memory capacity constraints.",
+      "rationale": "This idea describes a high-level research objective and a system goal. While it specifies what is being offloaded and the motivation (memory capacity), it does not provide an identifiable technical mechanism, dataflow, or architectural design method. It is a description of a system's purpose rather than a specific contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of a resource-efficient, low-end FPGA integrated within an SSD to provide unified hardware acceleration for both memory-intensive embedding lookups and compute-intensive MLP layers in recommendation models.",
+      "rationale": "This idea describes a hardware configuration (low-end FPGA in an SSD) and a functional goal (unified acceleration). Like the first idea, it lacks a specific technical mechanism—it does not explain how the FPGA is architected to handle both memory-intensive and compute-intensive workloads. It is also redundant as it is simply the implementation detail of the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__SunWLYKX22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture utilizing an SSD-side FPGA to implement in-storage computing for recommendation system inference, directly involving FPGA architectures and memory systems.",
+    "title": "RM-SSD: In-Storage Computing for Large-Scale Recommendation Inference",
+    "conference": "HPCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xuan Sun 0003",
+        "display_name": "Xuan Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hu Wan 0001",
+        "display_name": "Hu Wan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qiao Li 0001",
+        "display_name": "Qiao Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chia-Lin Yang",
+        "display_name": "Chia-Lin Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tei-Wei Kuo",
+        "display_name": "Tei-Wei Kuo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chun Jason Xue",
+        "display_name": "Chun Jason Xue",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

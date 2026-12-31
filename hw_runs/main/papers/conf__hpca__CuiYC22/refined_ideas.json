@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A timing-based covert channel mechanism (WB channel) that exploits the latency differences encountered during cache line replacement in write-back caches, specifically leveraging the timing variation when replacing a 'dirty' (modified) cache line compared to a clean one.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific method for constructing a covert channel by exploiting a concrete hardware behavior (write-back latency differentials between dirty and clean cache lines). It is specific, understandable, and describes the implementation approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for increasing the transmission bandwidth of cache-based covert channels by encoding multiple bits per symbol based on the varying number of dirty cache lines present within a targeted cache set.",
+      "rationale": "This is a technical mechanism (Type A). It describes a distinct optimization technique for data modulation. While it builds upon the concept of the first idea, it introduces a specific, different method for increasing throughput (N-ary encoding via dirty line cardinality) rather than just the binary exploitation of a single line's state.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__CuiYC22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the microarchitectural behavior of write-back caches, specifically exploiting cache line states (dirty vs. clean) and replacement latency, which are fundamental aspects of processor and memory architecture.",
+    "title": "Abusing Cache Line Dirty States to Leak Information in Commercial Processors",
+    "conference": "HPCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yujie Cui",
+        "display_name": "Yujie Cui",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chun Yang",
+        "display_name": "Chun Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xu Cheng 0001",
+        "display_name": "Xu Cheng",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
