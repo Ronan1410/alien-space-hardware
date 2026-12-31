@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Persist-On-Write (POW), a technique that achieves crash consistency in persistent memory by issuing non-temporal, cache-bypassing stores on volatile data objects during modification, eliminating the requirement for explicit flush and fence instructions.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific technique (POW), explains the underlying mechanism (non-temporal, cache-bypassing stores), the context (crash consistency in persistent memory), and the technical benefit (eliminating flush/fence instructions). It is specific, self-contained, and understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for providing ordering and persistence guarantees in failure-atomic transactions by leveraging existing concurrency control instructions (such as x86_64 lock or xchg) to function as fence-like mechanisms, thereby reducing the overhead of explicit fence instructions.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific approach to replacing fence instructions by repurposing existing concurrency control instructions (lock/xchg) to provide ordering and persistence guarantees. The mechanism is clearly identifiable and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__SohSZ23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses memory architecture challenges related to persistent memory (PMEM) and crash consistency. It proposes mechanisms that manipulate memory access patterns via non-temporal (cache-bypassing) stores and leverages specific hardware instruction behaviors (such as x86_64 lock or xchg) to manage data persistence and ordering.",
+    "title": "ENTS: Flush-and-Fence-Free Failure Atomic Transactions",
+    "conference": "MEMSYS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yun Joon Soh",
+        "display_name": "Yun Joon Soh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steven Swanson",
+        "display_name": "Steven Swanson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jishen Zhao",
+        "display_name": "Jishen Zhao",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

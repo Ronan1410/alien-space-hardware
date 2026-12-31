@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware-centric memory management architecture, including a hardware object allocator, a hardware page allocator, ISA extensions, and a DRAM bypass mechanism, which falls directly under computer and memory architecture.",
+  "ideas": [
+    "A hardware object allocator that performs arena-based memory allocation and deallocation operations directly within the cache to eliminate the overhead of userspace and kernel-level memory management.",
+    "A hardware page allocator that manages a small pool of physical pages dedicated to replenishing the arenas used by a hardware-based object allocator.",
+    "A set of ISA extensions that provide a hardware interface for software language runtimes to seamlessly integrate with hardware-centric memory allocation mechanisms.",
+    "A main memory bypass mechanism that leverages hardware allocation semantics to avoid unnecessary DRAM accesses for newly allocated objects."
+  ]
+}

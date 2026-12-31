@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic repurposing of existing Branch Target Buffer (BTB) storage to serve as metadata storage for a Dedicated Instruction Prefetcher (DIP). This mechanism leverages the insight that workloads benefiting from a DIP can often tolerate increased BTB misses, allowing for a trade-off between BTB capacity and prefetcher metadata without increasing area overhead.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware structure (BTB), a specific application (DIP metadata), and a clear technical trade-off (BTB miss rate vs. prefetcher metadata capacity) to achieve an objective (no area overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime configuration selection mechanism that employs a decision tree, trained on performance counters, to dynamically switch between hardware configurations optimized for either performance or energy efficiency.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it defines the trigger (performance counters) and the tool (decision tree), it does not specify what the 'hardware configurations' are, making the contribution feel generic.",
+      "quality": "medium",
+      "revised_idea": "A runtime configuration selection mechanism that utilizes a decision tree, trained on hardware performance counters, to dynamically switch between predefined hardware configurations to optimize for either performance or energy efficiency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__00040B23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on processor architecture components, specifically instruction prefetching mechanisms and the dynamic management of Branch Target Buffer (BTB) storage.",
+    "title": "Protean: Resource-efficient Instruction Prefetching",
+    "conference": "MEMSYS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Muhammad Hassan 0004",
+        "display_name": "Muhammad Hassan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chang Hyun Park 0001",
+        "display_name": "Chang Hyun Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David Black-Schaffer",
+        "display_name": "David Black-Schaffer",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

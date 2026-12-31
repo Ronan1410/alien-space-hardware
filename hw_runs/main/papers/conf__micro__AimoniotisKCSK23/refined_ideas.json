@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An efficient detection mechanism for non-speculative information leakage that identifies leakage by specifically monitoring pairs of directly-dependent loads that perform pointer dereferencing or base-address indexing.",
+      "rationale": "This is a Technical Mechanism (Type A). It identifies a specific, concrete approach for detection (monitoring specific pairs of dependent loads) and defines the trigger conditions (pointer dereferencing/base-address indexing), making it a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for propagating non-speculative leakage information by piggybacking the leakage state onto the existing hardware cache coherence protocol, allowing the system to remember and communicate which data is safe to dereference during speculative execution.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a specific implementation strategy (piggybacking state onto cache coherence) to achieve a technical goal (information propagation), providing enough detail to be understood as a reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__AimoniotisKCSK23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses processor architecture, specifically focusing on speculative execution security, memory-level parallelism, and the integration of security information within cache coherence protocols.",
+    "title": "ReCon: Efficient Detection, Management, and Use of Non-Speculative Information Leakage",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pavlos Aimoniotis",
+        "display_name": "Pavlos Aimoniotis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amund Bergland Kvalsvik",
+        "display_name": "Amund Bergland Kvalsvik",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaoyue Chen 0011",
+        "display_name": "Xiaoyue Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Magnus Själander",
+        "display_name": "Magnus Själander",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Stefanos Kaxiras",
+        "display_name": "Stefanos Kaxiras",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

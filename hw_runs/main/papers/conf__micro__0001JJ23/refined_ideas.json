@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based store integrity mechanism that retains store operands in a physical register file (PRF) even after the stores have committed, enabling the preservation, persistence, and replay of operands during power failure recovery.",
+      "rationale": "This is a technical mechanism (A) that identifies a specific hardware structure (PRF) and a specific modification (retaining operands post-commit) to achieve a clear objective (power failure recovery).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A region-level persistence management scheme that organizes execution into regions, triggering the start of a new region only after ensuring all stores from the preceding region have been successfully written to persistent memory once the PRF reaches capacity.",
+      "rationale": "This is a technical mechanism (A) describing a specific management policy/algorithm. It clearly defines the trigger (PRF capacity) and the operational logic (region-based synchronization) for persistent memory management.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An asynchronous store write-back mechanism designed to overlap the latency of writing region-level stores to persistent memory with the execution of instructions in the current region to minimize pipeline stalls.",
+      "rationale": "This is a technical mechanism (A) providing a specific optimization technique (asynchronous write-back) to address the latency issues inherent in the previously described region-level management scheme.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__0001JJ23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific microarchitectural modification (Persistent Processor Architecture) that involves changes to the Physical Register File (PRF) and the management of pipeline stalls and memory write-back mechanisms to achieve hardware-level crash consistency.",
+    "title": "Persistent Processor Architecture",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jianping Zeng 0001",
+        "display_name": "Jianping Zeng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jungi Jeong",
+        "display_name": "Jungi Jeong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

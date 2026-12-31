@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a new hardware accelerator (MAID) for near-data processing (NDP) and examines its integration and placement within the CPU memory hierarchy to optimize sparse data handling for vector extensions.",
+  "ideas": [
+    "A memory-side integer acceleration unit (MAID) that handles irregular memory accesses associated with sparse data formats (such as Compressed Sparse Row) and streams the resulting aligned data to a primary processor core.",
+    "A decoupled execution architecture for sparse matrix operations where irregular data fetching is offloaded to a near-data processing (NDP) unit, allowing the primary vectorized CPU to concurrently execute multiply-accumulate operations on aligned data.",
+    "A hardware placement strategy that positions a near-data processing accelerator at the L2 or Last Level Cache (LLC) to minimize data transfer to the L1 cache and eliminate cache conflicts caused by irregular memory access patterns."
+  ]
+}

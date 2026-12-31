@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware object allocator that performs arena-based memory allocation and deallocation operations directly within the cache to eliminate the overhead of userspace and kernel-level memory management.",
+      "rationale": "This is a technical mechanism (Type A). It defines a specific architecture (arena-based allocator), a specific location (within the cache), and a clear technical objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware page allocator that manages a small pool of physical pages dedicated to replenishing the arenas used by a hardware-based object allocator.",
+      "rationale": "This is a technical mechanism (Type A). It describes a distinct hardware structure (page allocator) and a specific functional role (replenishing arenas) that is separate from the object-level allocation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of ISA extensions that provide a hardware interface for software language runtimes to seamlessly integrate with hardware-centric memory allocation mechanisms.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the approach (ISA extensions), it does not describe the nature of the interface or the specific functionality provided by the extensions.",
+      "quality": "medium",
+      "revised_idea": "ISA extensions that provide a hardware-software interface to enable software language runtimes to coordinate with hardware-managed memory allocation mechanisms."
+    },
+    {
+      "idea": "A main memory bypass mechanism that leverages hardware allocation semantics to avoid unnecessary DRAM accesses for newly allocated objects.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific optimization technique (main memory bypass) driven by a specific logic (allocation semantics) to achieve a performance goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__00070LJKM023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-centric memory management architecture, including a hardware object allocator, a hardware page allocator, ISA extensions, and a DRAM bypass mechanism, which falls directly under computer and memory architecture.",
+    "title": "Memento: Architectural Support for Ephemeral Memory Management in Serverless Environments",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ziqi Wang 0007",
+        "display_name": "Ziqi Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kaiyang Zhao 0002",
+        "display_name": "Kaiyang Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pei Li",
+        "display_name": "Pei Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andrew Jacob",
+        "display_name": "Andrew Jacob",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Michael A. Kozuch",
+        "display_name": "Michael A. Kozuch",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Todd C. Mowry",
+        "display_name": "Todd C. Mowry",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dimitrios Skarlatos 0002",
+        "display_name": "Dimitrios Skarlatos",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

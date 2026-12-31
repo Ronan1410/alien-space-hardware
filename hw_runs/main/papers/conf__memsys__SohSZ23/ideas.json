@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research addresses memory architecture challenges related to persistent memory (PMEM) and crash consistency. It proposes mechanisms that manipulate memory access patterns via non-temporal (cache-bypassing) stores and leverages specific hardware instruction behaviors (such as x86_64 lock or xchg) to manage data persistence and ordering.",
+  "ideas": [
+    "Persist-On-Write (POW), a technique that achieves crash consistency in persistent memory by issuing non-temporal, cache-bypassing stores on volatile data objects during modification, eliminating the requirement for explicit flush and fence instructions.",
+    "A method for providing ordering and persistence guarantees in failure-atomic transactions by leveraging existing concurrency control instructions (such as x86_64 lock or xchg) to function as fence-like mechanisms, thereby reducing the overhead of explicit fence instructions."
+  ]
+}

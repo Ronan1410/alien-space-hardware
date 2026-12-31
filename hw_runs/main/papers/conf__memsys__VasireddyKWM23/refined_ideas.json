@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory-side integer acceleration unit (MAID) that handles irregular memory accesses associated with sparse data formats (such as Compressed Sparse Row) and streams the resulting aligned data to a primary processor core.",
+      "rationale": "This idea is a redundant restatement of the architectural mechanism described in Idea 2; it focuses on the specific component (MAID) rather than the system-level decoupled architecture which is the primary contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A decoupled execution architecture for sparse matrix operations where irregular data fetching is offloaded to a near-data processing (NDP) unit, allowing the primary vectorized CPU to concurrently execute multiply-accumulate operations on aligned data.",
+      "rationale": "Technical mechanism (A); it describes a complete architectural approach (decoupled execution) including the functional interaction between the NDP unit and the CPU for a specific workload.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware placement strategy that positions a near-data processing accelerator at the L2 or Last Level Cache (LLC) to minimize data transfer to the L1 cache and eliminate cache conflicts caused by irregular memory access patterns.",
+      "rationale": "Technical mechanism (A); it describes a specific design method/placement strategy for an NDP accelerator to optimize memory hierarchy performance.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__VasireddyKWM23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware accelerator (MAID) for near-data processing (NDP) and examines its integration and placement within the CPU memory hierarchy to optimize sparse data handling for vector extensions.",
+    "title": "Streaming Sparse Data on Architectures with Vector Extensions using Near Data Processing",
+    "conference": "MEMSYS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pranathi Vasireddy",
+        "display_name": "Pranathi Vasireddy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Krishna M. Kavi",
+        "display_name": "Krishna M. Kavi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alex Weaver",
+        "display_name": "Alex Weaver",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gayatri Mehta",
+        "display_name": "Gayatri Mehta",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

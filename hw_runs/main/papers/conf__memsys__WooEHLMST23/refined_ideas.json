@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "An address remapping mechanism for DRAM that confines RowHammer-induced bit flips to a single device. By limiting the scope of errors to a single device, this mechanism enables existing error detection and correction techniques, such as Single Device Data Correction (SDDC) and patrol scrubbing, to effectively repair bit flips resulting from a RowHammer attack.",
+      "rationale": "This is a Strong Technical Mechanism. It clearly identifies the method (address remapping), the specific technical goal (confining flips to a single device), and the resulting benefit (compatibility with SDDC and patrol scrubbing), making it understandable and reusable without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "BRC-VL, a variation of the DDR5 Bounded Refresh Configuration (BRC) designed to reduce the performance overhead associated with RowHammer mitigation. This variation is compatible with probabilistic sampling methods to defend against victim-focused attacks like Half-Double.",
+      "rationale": "This is a Medium Technical Mechanism. While it identifies a specific variation of a standard (DDR5 BRC) and its intended purpose, it is underspecified. It does not explain the actual technical change that distinguishes BRC-VL from standard BRC, making the mechanism a 'black box'.",
+      "quality": "medium",
+      "revised_idea": "BRC-VL, a variation of the DDR5 Bounded Refresh Configuration (BRC) that reduces performance overhead during RowHammer mitigation while maintaining compatibility with probabilistic sampling methods to defend against victim-focused attacks such as Half-Double."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__WooEHLMST23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on DRAM memory architectures, RowHammer mitigation techniques, and DDR5 standard features, which are core components of computer hardware and memory systems.",
+    "title": "RAMPART: RowHammer Mitigation and Repair for Server Memory Systems",
+    "conference": "MEMSYS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Steven C. Woo",
+        "display_name": "Steven C. Woo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wendy Elsasser",
+        "display_name": "Wendy Elsasser",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael Hamburg",
+        "display_name": "Michael Hamburg",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Eric Linstadt",
+        "display_name": "Eric Linstadt",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Michael R. Miller",
+        "display_name": "Michael R. Miller",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Taeksang Song",
+        "display_name": "Taeksang Song",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:James Tringali",
+        "display_name": "James Tringali",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

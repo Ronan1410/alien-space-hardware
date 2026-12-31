@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A single-round Ternary Variable-Bitwidth Accumulation scheme that extends the sign bit of addition results without requiring multi-round accumulation or additional memory write overhead.",
+      "rationale": "Technical Mechanism: This idea provides a specific, identifiable hardware mechanism (sign-bit extension) to solve a concrete problem (single-round ternary accumulation) and avoids typical overheads.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Sparse Dot Product Unit for in-memory computing that exploits weight sparsity in ternary neural networks by skipping operations involving zero weights to reduce latency and power consumption.",
+      "rationale": "Technical Mechanism: It describes a specific architectural component (Sparse Dot Product Unit) and a clear operational method (zero-weight skipping) applied to a specific domain (ternary networks in IMC).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fused Scaling Functions that combine scaling, activation, normalization, and quantization layers into a single hardware operation to reduce overall hardware complexity.",
+      "rationale": "Technical Mechanism: While it identifies a valid design method (layer fusion), it is underspecified because it does not explain the underlying technical implementation (e.g., logic fusion, pipeline integration, or LUT-based approximation).",
+      "quality": "medium",
+      "revised_idea": "A hardware mechanism that combines scaling, activation, normalization, and quantization layers into a single hardware operation to reduce overall hardware complexity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__ZhuHXL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes an in-memory computing (IMC) accelerator, specifically detailing architectural components like sensing circuits, a Sparse Dot Product Unit, and fused functional layers for hardware implementation.",
+    "title": "iMAT: Energy-Efficient In-Memory Acceleration for Ternary Neural Networks With Sparse Dot Product",
+    "conference": "ISLPED",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shien Zhu",
+        "display_name": "Shien Zhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuo Huai",
+        "display_name": "Shuo Huai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guochu Xiong",
+        "display_name": "Guochu Xiong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

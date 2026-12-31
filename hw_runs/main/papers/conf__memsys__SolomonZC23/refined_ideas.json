@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "PTE Coalescing: A hardware mechanism that transparently creates medium-sized (16 KB or 32 KB) TLB mappings from existing consecutive and aligned 4 KB mappings in the page table to reduce virtual-to-physical address translation latency.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific hardware structure/logic (transparently creating medium-sized mappings from aligned 4 KB mappings) and a clear objective (reducing translation latency), making it understandable without the original text.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Coalescing-aware software optimization: A strategy for operating systems and compiler toolchains to manage memory allocation and data placement to maximize the contiguity and alignment of 4 KB mappings, thereby increasing the efficiency of hardware-level PTE coalescing.",
+      "rationale": "This is a strong technical mechanism (Type A). While it targets the software layer, it specifies a clear technical approach (managing allocation and placement for contiguity/alignment) that is distinct from the hardware mechanism in the first idea, representing a co-design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__memsys__SolomonZC23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software components (operating systems and compiler toolchains) to specifically exploit a hardware-level feature (PTE Coalescing) to improve TLB performance.",
+    "title": "An Empirical Evaluation of PTE Coalescing",
+    "conference": "MEMSYS",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Eliot H. Solomon",
+        "display_name": "Eliot H. Solomon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yufeng Zhou",
+        "display_name": "Yufeng Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alan L. Cox",
+        "display_name": "Alan L. Cox",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

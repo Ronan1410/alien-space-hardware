@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific microarchitectural modification (Persistent Processor Architecture) that involves changes to the Physical Register File (PRF) and the management of pipeline stalls and memory write-back mechanisms to achieve hardware-level crash consistency.",
+  "ideas": [
+    "A hardware-based store integrity mechanism that retains store operands in a physical register file (PRF) even after the stores have committed, enabling the preservation, persistence, and replay of operands during power failure recovery.",
+    "A region-level persistence management scheme that organizes execution into regions, triggering the start of a new region only after ensuring all stores from the preceding region have been successfully written to persistent memory once the PRF reaches capacity.",
+    "An asynchronous store write-back mechanism designed to overlap the latency of writing region-level stores to persistent memory with the execution of instructions in the current region to minimize pipeline stalls."
+  ]
+}

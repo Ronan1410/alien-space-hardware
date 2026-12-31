@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "Fused Multiply-Accumulate and Load (Mac&Load) mixed-precision dot product instructions designed to increase the throughput of Quantized Neural Network (QNN) inference.",
+      "rationale": "This is a strong technical mechanism (Type A) that describes a specific instruction set architecture (ISA) extension—fusing MAC and Load operations—to address a specific performance goal in QNNs.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to manage ISA encoding space for mixed-precision variants by encoding data formats into Control-Status Registers (CSRs) rather than the instructions themselves.",
+      "rationale": "This is a strong technical mechanism (Type A) that provides a specific, identifiable architectural method (using CSRs for format state) to solve the problem of ISA encoding limitations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tightly-coupled cluster architecture integrating eight RISC-V processors to enable parallel execution of mixed-precision quantized neural networks.",
+      "rationale": "This is a strong technical mechanism (Type A) defining a specific multi-core architectural organization (tightly-coupled RISC-V cluster) tailored for a specific class of workloads.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-aware deployment flow and software stack, including a compiler and optimized libraries, specifically designed to map Deep Neural Networks (DNNs) onto a mixed-precision hardware cluster.",
+      "rationale": "This is a technical mechanism (Type A) regarding a software-hardware co-design contribution, but it is medium quality because it is underspecified; it describes the components (compiler, libraries) and the goal (memory-aware mapping) without explaining the actual technical method or algorithm used to achieve memory awareness.",
+      "quality": "medium",
+      "revised_idea": "A memory-aware deployment flow and software stack, including a compiler and optimized libraries, specifically designed to map Deep Neural Networks (DNNs) onto a mixed-precision hardware cluster."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isvlsi__NadaliniRBBGBCR23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and implementation of a custom RISC-V processor (Flex-V) and a multi-core cluster architecture implemented in 22nm FDX technology, focusing on ISA extensions and hardware-software co-design for neural network inference.",
+    "title": "A 3 TOPS/W RISC-V Parallel Cluster for Inference of Fine-Grain Mixed-Precision Quantized Neural Networks",
+    "conference": "ISVLSI",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alessandro Nadalini",
+        "display_name": "Alessandro Nadalini",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Georg Rutishauser",
+        "display_name": "Georg Rutishauser",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alessio Burrello",
+        "display_name": "Alessio Burrello",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nazareno Bruschi",
+        "display_name": "Nazareno Bruschi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Angelo Garofalo",
+        "display_name": "Angelo Garofalo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Francesco Conti 0001",
+        "display_name": "Francesco Conti",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Davide Rossi 0001",
+        "display_name": "Davide Rossi",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
