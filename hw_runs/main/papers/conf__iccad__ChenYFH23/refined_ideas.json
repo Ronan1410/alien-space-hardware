@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "GPU-resident dataset storage using Implicit Neural Representations (INR) to eliminate the data communication overhead between the CPU and GPU during DNN training by representing the dataset as continuous functions stored directly in GPU memory.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific technical approach (representing datasets as continuous functions via INR) and a specific application/target (GPU-resident storage to eliminate CPU-GPU communication overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A highly parallelized, on-the-fly decoding mechanism executed on the GPU that converts data from INR format to RGB format during the training process.",
+      "rationale": "This is a medium technical mechanism. While it identifies a mechanism (on-the-fly decoding), it is underspecified because 'highly parallelized' is a qualitative descriptor rather than a specific, identifiable implementation method or architecture.",
+      "quality": "medium",
+      "revised_idea": "An on-the-fly decoding mechanism executed on the GPU that converts data from Implicit Neural Representation (INR) format to RGB format during the training process."
+    },
+    {
+      "idea": "A memory-reduction technique for Implicit Neural Representations that employs iterative and dynamic pruning along with layer-wise quantization to further compress the storage footprint of the dataset on the GPU.",
+      "rationale": "This is a strong technical mechanism. It provides a specific, identifiable optimization technique (iterative and dynamic pruning combined with layer-wise quantization) applied to a specific context (INR storage on GPU).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ChenYFH23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the data path between the CPU and GPU by storing datasets in a compressed Implicit Neural Representation (INR) format directly on the GPU to mitigate communication overhead and improve memory efficiency.",
+    "title": "Rapid-INR: Storage Efficient CPU-Free DNN Training Using Implicit Neural Representation",
+    "conference": "ICCAD",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hanqiu Chen",
+        "display_name": "Hanqiu Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hang Yang",
+        "display_name": "Hang Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Stephen B. R. Fitzmeyer",
+        "display_name": "Stephen B. R. Fitzmeyer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cong Hao",
+        "display_name": "Cong Hao",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
