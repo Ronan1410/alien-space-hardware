@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on exploiting microarchitectural features of processors—specifically instruction-level parallelism (ILP) and out-of-order execution—to create timing side-channel vulnerabilities.",
+  "ideas": [
+    "A timing gadget mechanism that leverages instruction-level parallelism (ILP) within out-of-order execution to measure fine-grained timing differences, enabling high-resolution timing in restricted environments (such as JavaScript sandboxes) where traditional timers and thread-level parallelism are disabled.",
+    "A method for implementing fine-grained timers that functions without processor misspeculation, demonstrating that out-of-order execution performance optimizations can be exploited for side-channel attacks independently of transient execution vulnerabilities.",
+    "The construction of 'backwards-in-time' Spectre gadgets that utilize high-resolution timing to leak secrets before the processor discovers and recovers from a misspeculation event, thereby bypassing hardware countermeasures that trigger upon misspeculation discovery.",
+    "A technique for generating last-level cache (LLC) eviction sets in restricted software environments without requiring SharedArrayBuffer or thread-level parallelism, by utilizing ILP-based timing gadgets to identify cache conflicts."
+  ]
+}

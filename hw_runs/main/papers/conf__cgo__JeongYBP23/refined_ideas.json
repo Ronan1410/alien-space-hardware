@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A feature map pinning mechanism that temporarily stores intermediate data in scratchpad memory (SPM) to reduce off-chip data transfers without the computational overhead caused by layer fusion.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware-based approach (pinning in SPM) to solve a specific problem (off-chip data transfers) and clearly distinguishes its advantage over an existing alternative (layer fusion).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A model-level optimization methodology that jointly applies feature map pinning and layer fusion to minimize inference latency while operating under specific scratchpad memory capacity constraints.",
+      "rationale": "This is a Technical Mechanism (optimization methodology). It describes a joint optimization approach, which is a reusable contribution. However, it is rated medium because the specific logic or algorithm used to perform this joint optimization is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A model-level optimization methodology that jointly optimizes the application of feature map pinning and layer fusion to minimize inference latency subject to scratchpad memory capacity constraints."
+    },
+    {
+      "idea": "Automated scheduling and allocation schemes designed to generate optimized code for DNN accelerators by managing the lifecycle and placement of feature maps within scratchpad memory.",
+      "rationale": "This is a Weak contribution. It is a generic description of a compiler/scheduler's objective (managing memory lifecycle and placement) rather than a specific technical mechanism. It lacks the detail necessary to distinguish it from standard DNN accelerator memory management.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__JeongYBP23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes compiler-level optimization methods, specifically scheduling and allocation schemes, to manage scratchpad memory usage and data movement in DNN hardware accelerators.",
+    "title": "Pin or Fuse? Exploiting Scratchpad Memory to Reduce Off-Chip Data Transfer in DNN Accelerators",
+    "conference": "CGO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyuk-Jin Jeong",
+        "display_name": "Hyuk-Jin Jeong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:JiHwan Yeo",
+        "display_name": "JiHwan Yeo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cheongyo Bahk",
+        "display_name": "Cheongyo Bahk",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:JongHyun Park",
+        "display_name": "JongHyun Park",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

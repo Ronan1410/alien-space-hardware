@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "An early-exit mechanism optimized for tiny-scale convolutional neural networks (CNNs) that utilizes an intermediate classifier to terminate computation early if a prediction meets a sufficient confidence threshold, thereby reducing computational FLOPs and inference time.",
+      "rationale": "This is a Technical Mechanism, but it describes a standard early-exit approach (confidence-based thresholding) without specifying what the 'optimizations for tiny-scale CNNs' actually are. It is a generic description of an existing method rather than a specific, novel contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique to mitigate the 'network overthinking' phenomenon in early-exit architectures by leveraging the intermediate representations learned by the early-exit classifier to improve model performance.",
+      "rationale": "This is a Technical Mechanism targeting a specific, known issue in early-exit models ('network overthinking'). While it identifies the source of the solution (intermediate representations), it is rated medium because it is underspecified; it does not explain the concrete method of how these representations are leveraged to mitigate the phenomenon.",
+      "quality": "medium",
+      "revised_idea": "A technique to mitigate the 'network overthinking' phenomenon in early-exit architectures by leveraging the intermediate representations learned by the early-exit classifier to improve model performance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__GhanatheW23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing convolutional neural network architectures specifically for the physical constraints of tinyML edge devices, such as milliwatt-scale power consumption, KB-sized memory, and the reduction of FLOPs for efficient inference.",
+    "title": "T-RecX: Tiny-Resource Efficient Convolutional neural networks with early-eXit",
+    "conference": "CF",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nikhil Ghanathe",
+        "display_name": "Nikhil Ghanathe",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Steve Wilton",
+        "display_name": "Steve Wilton",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

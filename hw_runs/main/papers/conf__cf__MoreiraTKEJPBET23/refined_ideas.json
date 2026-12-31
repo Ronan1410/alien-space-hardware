@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A Hardware Trust Zone (HTZ) acting as a hardware-level enclave that confines clear-text data and restricts visibility exclusively to a designated trusted program running in non-privileged mode.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural construct (HTZ) with clearly defined functional properties (data confinement and visibility restriction) that distinguish it from a general research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory encryption architecture that positions the data encryption engine between the L1 and L2 caches to protect data as it moves from a secure hardware enclave to the rest of the memory hierarchy.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete architectural implementation (placing the encryption engine at the L1-L2 interface) to achieve a specific security goal (protecting data transit from an enclave).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Specialized memory extensions for the L1-cache located within a secure hardware enclave (HTZ) to facilitate the confinement and protection of clear-text data.",
+      "rationale": "This idea is a redundant restatement of an implementation detail of the HTZ described in the first idea. It does not provide a distinct technical method, nor is it sufficiently specified to be a standalone contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__MoreiraTKEJPBET23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a security architecture (FlexSEE) involving a Hardware Trust Zone (HTZ), specific placement of cryptographic hardware in the memory hierarchy (between L1 and L2 caches), and L1-cache memory extensions.",
+    "title": "FlexSEE: a Flexible Secure Execution Environment for protecting data-in-use",
+    "conference": "CF",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:José E. Moreira",
+        "display_name": "José E. Moreira",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jessica H. Tseng",
+        "display_name": "Jessica H. Tseng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Manoj Kumar 0006",
+        "display_name": "Manoj Kumar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Eknath Ekanadham",
+        "display_name": "Eknath Ekanadham",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Joefon Jann",
+        "display_name": "Joefon Jann",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Pratap Pattnaik",
+        "display_name": "Pratap Pattnaik",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Gianfranco Bilardi",
+        "display_name": "Gianfranco Bilardi",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:David Edelsohn",
+        "display_name": "David Edelsohn",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Henry M. Tufo",
+        "display_name": "Henry M. Tufo",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

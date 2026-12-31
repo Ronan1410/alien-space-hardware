@@ -1,0 +1,82 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for optimizing Graph Neural Network (GNN) execution through the use of kernels tailored to the specific density characteristics of individual subgraphs, rather than using full-graph or block-level sparsity formats.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific optimization approach (subgraph-density tailored kernels) and clearly distinguishes it from existing common methods (full-graph or block-level sparsity), making it a concrete and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic kernel selection mechanism that identifies and selects the optimal set of specialized kernels for a given input graph to balance the benefits of graph sparsity with hardware kernel execution efficiency.",
+      "rationale": "This is a Technical Mechanism. While it describes a necessary component of the system (the selector), it is underspecified as it does not explain the criteria, heuristic, or logic used to 'identify and select' the kernels, making it lean toward a statement of objective.",
+      "quality": "medium",
+      "revised_idea": "A dynamic kernel selection mechanism that maps the density characteristics of an input graph to a specific set of specialized kernels to optimize the trade-off between graph sparsity utilization and hardware execution efficiency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__0001SL0C0000G23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on GPU kernel optimization for Graph Neural Networks (GNNs), specifically targeting the efficiency of kernel execution by adapting to the sparsity and density characteristics of input data at a subgraph level.",
+    "title": "AdaptGear: Accelerating GNN Training via Adaptive Subgraph-Level Kernels on GPUs",
+    "conference": "CF",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yangjie Zhou 0001",
+        "display_name": "Yangjie Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yaoxu Song",
+        "display_name": "Yaoxu Song",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zihan Liu 0002",
+        "display_name": "Zihan Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weihao Cui",
+        "display_name": "Weihao Cui",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhendong Zhang 0004",
+        "display_name": "Zhendong Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Cong Guo 0003",
+        "display_name": "Cong Guo",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Li Li 0012",
+        "display_name": "Li Li",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 9
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
