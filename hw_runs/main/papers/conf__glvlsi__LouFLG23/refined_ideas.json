@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A time-domain compute-in-memory (TDCIM) macro designed for binary neural networks (BNNs) that processes multiply-and-accumulate (MAC), batch normalization, and binarization operations entirely in the time-domain to avoid digital domain post-processing.",
+      "rationale": "This is a strong technical mechanism (architecture). It specifies the component (TDCIM macro for BNNs) and the specific technical approach (performing MAC, BN, and binarization in the time-domain) to solve a specific problem (avoiding digital post-processing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware mapping mechanism within the TDCIM architecture that supports flexible kernel sizes to achieve 100% hardware utilization.",
+      "rationale": "This is a medium technical mechanism. While it identifies a mechanism (mapping for flexible kernel sizes), it is underspecified as it does not explain how the mapping is performed (e.g., through a specific scheduler or dataflow), and it includes a measured result (100% utilization) which is not part of the mechanism itself.",
+      "quality": "medium",
+      "revised_idea": "A hardware mapping mechanism within the TDCIM architecture that supports flexible kernel sizes."
+    },
+    {
+      "idea": "Custom-designed delay cells optimized for time-domain computing that provide adjustable trade-offs between energy efficiency, circuit area, and computational accuracy.",
+      "rationale": "This is a medium technical mechanism. It describes a circuit-level contribution (custom delay cells) with specific properties, but it lacks the identifiable technical approach for how those trade-offs are made adjustable (e.g., via a control voltage or digital interface).",
+      "quality": "medium",
+      "revised_idea": "Custom-designed delay cells optimized for time-domain computing that provide adjustable trade-offs between energy efficiency, circuit area, and computational accuracy."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__LouFLG23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a custom hardware architecture (TDCIM macro) and specific circuit components (custom delay cells) for accelerating neural networks, which falls under VLSI and hardware accelerator design.",
+    "title": "Scalable Time-Domain Compute-in-Memory BNN Engine with 2.06 POPS/W Energy Efficiency for Edge-AI Devices",
+    "conference": "GLVLSI",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jie Lou",
+        "display_name": "Jie Lou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Florian Freye",
+        "display_name": "Florian Freye",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Christian Lanius",
+        "display_name": "Christian Lanius",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tobias Gemmeke",
+        "display_name": "Tobias Gemmeke",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

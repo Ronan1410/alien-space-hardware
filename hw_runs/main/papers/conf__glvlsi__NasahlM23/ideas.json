@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware-based security mechanism (control-flow integrity) involving hardware modifications and encryption-based mitigation of fault-injection attacks on a secure element.",
+  "ideas": [
+    "An encryption-based control-flow integrity (CFI) mechanism that mitigates fault-induced control-flow hijacking by encrypting individual functions with unique encryption tweaks at load-time. The mechanism ensures that code can only be successfully decrypted at runtime if the specific, correct decryption tweak is active, leveraging existing hardware features to maintain low overhead.",
+    "A hardware-software co-design approach that automates the implementation of control-flow integrity by integrating an LLVM toolchain with hardware-modified secure elements to manage the application and coordination of per-function encryption tweaks."
+  ]
+}

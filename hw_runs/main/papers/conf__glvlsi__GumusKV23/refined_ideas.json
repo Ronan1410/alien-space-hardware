@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A capacitor-less digital leaky integrate-and-fire (LIF) neuron architecture that replaces traditional analog capacitive accumulation with digital logic to increase area efficiency and scalability for large-scale spiking neural networks.",
+      "rationale": "Technical Mechanism. This is a high-level architectural goal that is described with significantly more technical specificity in Idea 2. As a standalone statement, it is a generic objective rather than a specific mechanism, making it redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A digital implementation of LIF neuron dynamics utilizing a hardware chain consisting of a sampler circuit, multi-level comparator, 3-bit counter, and digital comparator to achieve robustness against noise and process, voltage, and temperature (PVT) variations.",
+      "rationale": "Technical Mechanism. This is a strong contribution because it specifies a concrete hardware structure (the exact sequence of circuits) used to achieve a specific technical goal (PVT robustness).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An integration mechanism for neuromorphic systems where digital LIF neurons are interfaced with charge-trap transistor (CTT) based compute-in-memory synaptic arrays to perform weight multiplication of incoming pulse signals.",
+      "rationale": "Technical Mechanism. The idea identifies a specific pairing of components (Digital LIF + CTT CIM), but the 'integration mechanism' itself is underspecified. It describes the system composition rather than the specific method of interfacing.",
+      "quality": "medium",
+      "revised_idea": "A neuromorphic system interface that integrates digital LIF neurons with charge-trap transistor (CTT) based compute-in-memory synaptic arrays to perform weight multiplication of incoming pulse signals."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__GumusKV23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific digital circuit design for a leaky integrate-and-fire (LIF) neuron implemented in 22nm FDSOI technology, involving VLSI design, compute-in-memory (CiM) integration, and physical area/voltage specifications.",
+    "title": "Digital LIF Neuron for CTT-Based Neuromorphic Systems",
+    "conference": "GLVLSI",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Okyanus T. Gumus",
+        "display_name": "Okyanus T. Gumus",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mousa Karimi",
+        "display_name": "Mousa Karimi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Boris Vaisband",
+        "display_name": "Boris Vaisband",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
