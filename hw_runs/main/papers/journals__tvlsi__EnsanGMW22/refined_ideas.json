@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "FPCAS (Floating Point Computation Arithmetic Solver): A pipelined floating-point arithmetic architecture designed for execution directly within RRAM crossbar arrays to minimize data movement.",
+      "rationale": "This is a technical mechanism (Type A). It defines a specific architecture (FPCAS), its structure (pipelined floating-point), its implementation medium (RRAM crossbar arrays), and its primary design objective (minimizing data movement).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Stuck-at Fault Mitigation Techniques: A set of error-management strategies—Shifting-at-the-output (SATO), Force to VDD (FTV), and Force to Ground (FTG)—that leverage fault-free RRAM cells within the array to bypass stuck-at-1 (SA1) failures by utilizing the high-resistance state (HRS) properties of the memory.",
+      "rationale": "This is a technical mechanism (Type A). It provides specific, named strategies (SATO, FTV, FTG) and clearly explains the underlying physical principle (utilizing HRS properties to bypass SA1 failures) used to achieve the objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fault-Tolerant Compute Mapping: An architectural approach that utilizes an additional clock cycle to perform arithmetic operations, enabling the hardware to navigate around detected memory-cell failures during the computational process.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific architectural method (adding a clock cycle to the computation process) used to achieve fault tolerance through a temporal/mapping approach.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__EnsanGMW22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific hardware architecture (FPCAS) for floating-point arithmetic using RRAM crossbars and proposes novel fault-tolerance mechanisms to address hardware-level stuck-at faults in these devices.",
+    "title": "Addressing Resiliency of In-Memory Floating Point Computation",
+    "conference": "TVLSI",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sina Sayyah Ensan",
+        "display_name": "Sina Sayyah Ensan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Swaroop Ghosh",
+        "display_name": "Swaroop Ghosh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seyedhamidreza Motaman",
+        "display_name": "Seyedhamidreza Motaman",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Derek Weast",
+        "display_name": "Derek Weast",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

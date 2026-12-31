@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A mapping strategy that executes depthwise convolutions on deep learning accelerators by translating them into channel-wise parallel matrix-vector multiplications, allowing the reuse of existing general matrix-vector multiplication (GEMM) hardware cores.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear, concrete architectural/algorithmic mapping technique (translating depthwise convolutions into channel-wise parallel GEMMs to reuse existing hardware). It is specific, understandable on its own, and represents the core technical contribution of the set.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical framework designed to guide pre-RTL hardware choices for mapping lightweight convolutional neural network operations onto deep learning accelerator architectures.",
+      "rationale": "Contribution Type: B (Analytical Contribution). This describes an analytical framework/model for pre-RTL design exploration. However, it lacks sufficient detail regarding the underlying modeling mechanism, equations, or specific analytical metrics to be rated strong. It sits at a medium level of specificity.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integrated hardware modules and software support designed to enable end-to-end execution of depthwise separable convolutions using reused GEMM acceleration hardware.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes the broader system implementation (hardware modules and software support) of the core mapping strategy defined in the first idea. It substantially overlaps with the first idea, which outlines the specific technical mechanism (channel-wise parallel matrix-vector multiplications for GEMM reuse). Per redundancy rules, since the first idea captures the distinct technical method more informatively, this redundant candidate is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__ManasiBDSBKS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on reusing general matrix-vector multiplication (GEMM) hardware cores in ASIC-based deep learning accelerators, developing pre-RTL analytical frameworks, and introducing new hardware modules and software support for executing depthwise separable convolutions.",
+    "title": "Reusing GEMM Hardware for Efficient Execution of Depthwise Separable Convolution on ASIC-Based DNN Accelerators",
+    "conference": "ASPDAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Susmita Dey Manasi",
+        "display_name": "Susmita Dey Manasi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Suvadeep Banerjee",
+        "display_name": "Suvadeep Banerjee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Abhijit Davare",
+        "display_name": "Abhijit Davare",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Anton A. Sorokin",
+        "display_name": "Anton A. Sorokin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Steven M. Burns",
+        "display_name": "Steven M. Burns",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Desmond Kirkpatrick",
+        "display_name": "Desmond Kirkpatrick",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Sachin S. Sapatnekar",
+        "display_name": "Sachin S. Sapatnekar",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-objective optimization formulation for FPGA hard block placement that specifically targets the simultaneous minimization of wirelength squared and bounding box size.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific objective function approach to a well-defined hardware placement problem, providing enough detail on the optimization targets to be actionable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of an evolutionary algorithm to the placement of hard-block intensive designs, such as systolic arrays, to reduce runtime and improve placement quality compared to simulated annealing and analytical placement.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It proposes a specific algorithmic shift (evolutionary vs. traditional methods) for a specific class of designs (hard-block intensive/systolic). While it mentions an improvement in results, the core contribution is the choice of the evolutionary framework itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A transfer learning mechanism for FPGA placement that leverages placement data from similar devices within the same hardware family to accelerate the optimization process for a target device.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a reusable methodology for using cross-device data to bootstrap optimization. It is sufficiently specific to be a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bootstrapping technique for hardware placement that utilizes placement solutions derived from a significantly smaller device to initialize and accelerate the optimization of a larger device.",
+      "rationale": "This is redundant with the previous idea (transfer learning). Both describe using historical/proxy data to initialize larger-scale optimization. Since the transfer learning idea is more general and encompasses this technique, this is marked weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__ZhangCK22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the physical design (placement and routing) of hard blocks on Xilinx UltraScale+ FPGAs, specifically for implementing systolic arrays.",
+    "title": "RapidLayout: Fast Hard Block Placement of FPGA-optimized Systolic Arrays Using Evolutionary Algorithm",
+    "conference": "TRETS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Niansong Zhang",
+        "display_name": "Niansong Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiang Chen 0007",
+        "display_name": "Xiang Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nachiket Kapre",
+        "display_name": "Nachiket Kapre",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

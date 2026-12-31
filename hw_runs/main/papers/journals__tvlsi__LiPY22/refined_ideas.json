@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An in-memory computing architecture that performs Number Theoretic Transform (NTT) computations within and near a 6T SRAM array.",
+      "rationale": "This identifies a specific technical mechanism (Category A). It describes the high-level hardware approach (in-memory computing for NTT) clearly enough to understand the scope and intent without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Specialized peripheral circuitry designed to enable efficient and high-speed modular arithmetic operations within an in-memory computing framework.",
+      "rationale": "This is a technical mechanism (Category A) but it is underspecified. It describes 'specialized circuitry' without indicating the technical approach (e.g., bit-serial, redundant representation, or look-up table based). It is a medium-quality component that supports the primary architecture.",
+      "quality": "medium",
+      "revised_idea": "Peripheral circuitry for in-memory computing that implements modular arithmetic, specifically optimized for high-speed operation within the memory peripheral logic."
+    },
+    {
+      "idea": "A data flow mapping strategy that organizes communication between NTT stages into a unique pattern to simplify routing among processing units (SRAM columns) and reduce energy and area overheads.",
+      "rationale": "This is a distinct technical mechanism (Category A) focused on data orchestration. It is a genuine, reusable contribution distinct from the compute hardware itself. It provides enough detail to distinguish it as a specific routing/mapping innovation.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__LiPY22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a hardware accelerator (MeNTT) utilizing in-memory computing (6T SRAM), specialized circuit peripherals for modular arithmetic, and an architectural data flow mapping strategy to optimize hardware performance.",
+    "title": "MeNTT: A Compact and Efficient Processing-in-Memory Number Theoretic Transform (NTT) Accelerator",
+    "conference": "TVLSI",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dai Li",
+        "display_name": "Dai Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Akhil Reddy Pakala",
+        "display_name": "Akhil Reddy Pakala",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaiyuan Yang 0001",
+        "display_name": "Kaiyuan Yang",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

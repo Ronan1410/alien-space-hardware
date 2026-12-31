@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A frequency-domain kernel-sharing technique (FS-Conv) that derives sharable complex weights for frequency-domain convolutions to reduce high memory access overhead caused by complex weight padding.",
+      "rationale": "This idea is redundant to the second idea. While it names the technique (FS-Conv), it describes the high-level goal and outcome rather than the specific technical mechanism used to achieve the weight sharing.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid padding approach leveraging the inherent periodic characteristic of Fast Fourier Transform (FFT) transformations to supply sharable complex weights across different blocks of complex input maps.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific method (hybrid padding) and the theoretical justification (FFT periodicity) to achieve a technical goal (sharable weights across blocks), providing enough detail to be understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A frequency-domain inference hardware accelerator (Yixin) designed to utilize sharable complex weights for accelerating convolutional neural networks and improving energy efficiency.",
+      "rationale": "This is a weak contribution because it is a generic statement of a system implementation. It describes the purpose of the accelerator but fails to specify any novel hardware architectural mechanisms, such as a specific dataflow, memory hierarchy, or compute unit design.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__LiuLW0LH23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specialized hardware accelerator ('Yixin') alongside a frequency-domain kernel-sharing technique for convolutional neural networks, directly targeting hardware architecture and memory access optimization for CNN acceleration.",
+    "title": "Accelerating Convolutional Neural Networks in Frequency Domain via Kernel-Sharing Approach",
+    "conference": "ASPDAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bosheng Liu",
+        "display_name": "Bosheng Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongyi Liang",
+        "display_name": "Hongyi Liang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jigang Wu",
+        "display_name": "Jigang Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaoming Chen 0003",
+        "display_name": "Xiaoming Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Peng Liu 0045",
+        "display_name": "Peng Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yinhe Han 0001",
+        "display_name": "Yinhe Han",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

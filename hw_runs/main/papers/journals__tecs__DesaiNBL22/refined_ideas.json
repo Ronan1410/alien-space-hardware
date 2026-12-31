@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Integration of an energy-harvesting power subsystem with an active LoRa communication module and an image sensing unit to enable maintenance-free, long-range remote visual monitoring.",
+      "rationale": "This is a system-level description of a research objective or a collection of existing components rather than a novel technical mechanism. It defines the goal but lacks the specific architectural novelty required for a contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation of a local machine-learning-based image filtering pipeline to perform on-device inference, which minimizes energy consumption by reducing the transmission of uninteresting image data over long-range wireless links.",
+      "rationale": "This is an A. TECHNICAL MECHANISM. It describes a specific strategy (ML-based filtering) to address a concrete hardware constraint (high energy cost of radio transmission). It is a standard architectural technique for edge sensing systems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level architectural integration of energy-constrained sensing and computation, enabling the redirection of saved communication energy toward increasing the frequency of image capture.",
+      "rationale": "This is an A. TECHNICAL MECHANISM describing an adaptive power-budgeting strategy. However, it significantly overlaps with the second idea regarding the redirection of saved energy. It is rated medium because it describes the policy layer of the system described in the previous idea.",
+      "quality": "medium",
+      "revised_idea": "A power management policy that dynamically reallocates energy budget savings—achieved via on-device filtering—to increase the sampling rate of an image sensing unit."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__DesaiNBL22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the development of a complete batteryless hardware platform integrating energy harvesting, image sensing, local ML-based processing, and long-range wireless communication.",
+    "title": "Camaroptera: A Long-range Image Sensor with Local Inference for Remote Sensing Applications",
+    "conference": "TECS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Harsh Desai",
+        "display_name": "Harsh Desai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Matteo Nardello",
+        "display_name": "Matteo Nardello",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Davide Brunelli",
+        "display_name": "Davide Brunelli",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Brandon Lucia",
+        "display_name": "Brandon Lucia",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

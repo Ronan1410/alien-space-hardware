@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A high-capacity nonblocking cache pipeline implemented using cuckoo hash tables in on-chip SRAM, enabling the tracking of thousands of outstanding memory misses without the need for large data arrays.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific architectural component (cuckoo hash table) utilized in a specific hardware structure (nonblocking cache) to solve a concrete problem (tracking memory misses) with a clear architectural advantage (avoidance of large data arrays). It is specific, actionable, and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory burst generation mechanism integrated into nonblocking caches that transforms irregular access requests into variable-length bursts to increase bandwidth utilization at the DRAM controller.",
+      "rationale": "This is a technical mechanism (Category A). It defines a functional unit (burst generator) and its interaction with the cache and memory controller. It provides sufficient detail to understand the intended optimization (bandwidth utilization via request transformation) and is distinct from the cuckoo-hashing lookup mechanism described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__AsiaticiI22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific architectural modifications to FPGA memory systems, specifically targeting nonblocking cache designs and DRAM controller bursts to improve performance for irregular memory access patterns.",
+    "title": "Request, Coalesce, Serve, and Forget: Miss-Optimized Memory Systems for Bandwidth-Bound Cache-Unfriendly Applications on FPGAs",
+    "conference": "TRETS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mikhail Asiatici",
+        "display_name": "Mikhail Asiatici",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Paolo Ienne",
+        "display_name": "Paolo Ienne",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

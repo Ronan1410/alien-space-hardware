@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An in-memory computing architecture for DNN inference that utilizes FeFETs as single non-volatile memory cells to perform multiply-accumulate (MAC) operations via bit-decomposition.",
+      "rationale": "Type: Technical Mechanism. The idea clearly identifies a specific hardware structure (FeFETs as single non-volatile memory cells) and a mechanism (bit-decomposition for MAC operations) for in-memory computing. It is specific, actionable, and represents a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mixed-signal PIM design that eliminates the requirement for digital-to-analog converters (DACs) by using a bit-decomposition approach, while limiting peripheral requirements to 3-bit analog-to-digital converters (ADCs).",
+      "rationale": "Type: Technical Mechanism. This idea describes a concrete architectural optimization (eliminating DACs through bit-decomposition and bounding ADC precision to 3 bits) in a mixed-signal processing-in-memory design. While related to the first idea, it highlights a distinct peripheral-level circuit optimization trade-off.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flexible hardware dataflow organization for DNN acceleration that supports varying workloads and precision configurations, specifically demonstrated for 8-bit activation and 4-bit weight precision as well as binary operations.",
+      "rationale": "Type: Technical Mechanism. The idea describes a flexible hardware dataflow organization for DNN acceleration supporting multiple precisions. However, it borders on being a broad architectural description rather than a fully specified mechanism, though it contains enough detail on precision modes to qualify as a medium technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A flexible hardware dataflow organization for DNN acceleration supporting variable precision configurations, including 8-bit activation with 4-bit weight precision and binary operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__SolimanLKMSKGW22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific PIM (processing-in-memory) hardware architecture using Ferroelectric FETs (FeFETs) and evaluates it using 22nm FDSOI technology, focusing on circuit-level optimizations like bit-decomposition and ADC requirements.",
+    "title": "FELIX: A Ferroelectric FET Based Low Power Mixed-Signal In-Memory Architecture for DNN Acceleration",
+    "conference": "TECS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Taha Soliman",
+        "display_name": "Taha Soliman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nellie Laleni",
+        "display_name": "Nellie Laleni",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tobias Kirchner",
+        "display_name": "Tobias Kirchner",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Franz Müller 0001",
+        "display_name": "Franz Müller",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ashish Shrivastava",
+        "display_name": "Ashish Shrivastava",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Thomas Kämpfe",
+        "display_name": "Thomas Kämpfe",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Andre Guntoro",
+        "display_name": "Andre Guntoro",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Norbert Wehn",
+        "display_name": "Norbert Wehn",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

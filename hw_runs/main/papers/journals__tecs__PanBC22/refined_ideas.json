@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Replacement of standard convolutional layers with binary block Walsh–Hadamard Transform (WHT) layers to reduce the number of trainable parameters in deep neural networks.",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific architectural modification to neural network layers. It is clear, actionable, and provides a distinct method for parameter reduction. It serves as the primary technical proposal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid denoising operation for WHT-domain coefficients that combines soft-thresholding with the tanh function, applied after the forward transform and before the inverse transform in neural network layers.",
+      "rationale": "Category: A (Technical Mechanism). This is a specific algorithmic operator. While it lacks explicit mathematical formulation (e.g., the exact hybrid function), it defines a clear, reusable architectural block that can be implemented.",
+      "quality": "medium",
+      "revised_idea": "A hybrid denoising operation for WHT-domain coefficients that applies a soft-thresholding function modulated by a tanh-based nonlinearity, inserted into the processing pipeline between the forward and inverse WHT layers."
+    },
+    {
+      "idea": "Implementation of 1D-WHT layers as substitutes for 1x1 convolutions, and 2D-WHT layers as substitutes for 3x3 convolutions and Squeeze-and-Excite blocks to enhance computational efficiency in embedded deployments.",
+      "rationale": "Category: C (Experimental Finding/Application). This idea is redundant with the first entry, as it simply details the specific deployment/substitution mapping of the previously proposed WHT mechanism. It describes an application strategy rather than a new core technique.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__PanBC22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on algorithmic optimizations for deep neural networks specifically designed to reduce parameter counts and improve execution speed and memory efficiency in resource-constrained embedded hardware environments, validated on an NVIDIA Jetson Nano.",
+    "title": "Block Walsh-Hadamard Transform-based Binary Layers in Deep Neural Networks",
+    "conference": "TECS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hongyi Pan",
+        "display_name": "Hongyi Pan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Diaa Badawi",
+        "display_name": "Diaa Badawi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:A. Enis Çetin",
+        "display_name": "A. Enis Çetin",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

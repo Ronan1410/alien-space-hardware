@@ -1,0 +1,98 @@
+{
+  "ratings": [
+    {
+      "idea": "A general, fine-grained structured weight pruning scheme designed to be applicable to any type of deep neural network layer while maintaining high accuracy and hardware inference performance.",
+      "rationale": "Weak. This describes a high-level research objective or a broad design goal rather than an identifiable technical mechanism. It lacks the 'how'—the specific constraints or pruning patterns that would make it a reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Compiler optimizations that enable the flexible application of different pruning schemes across various layers of a deep neural network to match hardware acceleration characteristics.",
+      "rationale": "Medium. This describes a functional requirement for a compiler but lacks the specifics of the optimization algorithm or the abstraction used to bridge the gap between arbitrary pruning schemes and hardware acceleration logic. It is a technical goal, but underspecified.",
+      "quality": "medium",
+      "revised_idea": "A compiler optimization framework that maps layer-specific pruning patterns to hardware-accelerator dataflows by matching pruning regularity and block constraints to physical execution unit requirements."
+    },
+    {
+      "idea": "Automated pruning scheme mapping methods (utilizing search-based and rule-based approaches) to determine the optimal pruning regularity and block size for each individual layer of a given deep neural network.",
+      "rationale": "Strong. This constitutes a technical mechanism (a design space exploration/mapping algorithm). It identifies the specific methodology (search-based and rule-based), the inputs (pruning regularity and block size), and the objective, distinguishing it as a reusable contribution to hardware-aware model optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__GongYZNLZCLRLTW22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on model compression, compiler optimizations, and automated pruning scheme mapping to achieve real-time deep neural network inference acceleration on mobile hardware devices.",
+    "title": "Automatic Mapping of the Best-Suited DNN Pruning Schemes for Real-Time Mobile Acceleration",
+    "conference": "TODAES",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yifan Gong 0004",
+        "display_name": "Yifan Gong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Geng Yuan",
+        "display_name": "Geng Yuan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zheng Zhan 0001",
+        "display_name": "Zheng Zhan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wei Niu 0002",
+        "display_name": "Wei Niu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhengang Li 0001",
+        "display_name": "Zhengang Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Pu Zhao 0001",
+        "display_name": "Pu Zhao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yuxuan Cai 0001",
+        "display_name": "Yuxuan Cai",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Sijia Liu 0001",
+        "display_name": "Sijia Liu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Bin Ren 0002",
+        "display_name": "Bin Ren",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xue Lin 0001",
+        "display_name": "Xue Lin",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Xulong Tang",
+        "display_name": "Xulong Tang",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 11
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

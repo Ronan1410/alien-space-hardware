@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper presents a hardware-software co-design approach for edge computer vision, introducing a specialized neural network operator (FuSeConv), an optimal hardware dataflow for systolic arrays (ST-OS), and a training methodology (NOS) to resolve hardware inefficiencies of standard depthwise-separable convolutions on massively parallel systolic arrays.",
+  "ideas": [
+    "Fully-Separable Convolutions (FuSeConv): A drop-in replacement operator for depthwise-separable convolutions that generalizes factorization along spatial and depth dimensions to generate a systolic computational pattern that maps efficiently to systolic arrays.",
+    "Spatial-Tiled Output Stationary (ST-OS): A hardware dataflow strategy for systolic arrays that maps independent convolutions to array rows to maximize resource utilization and data reuse with minimal VLSI overhead.",
+    "Neural Operator Scaffolding (NOS): A training methodology that utilizes knowledge distillation from standard depthwise-separable convolutions to bridge the accuracy gap in networks employing the FuSeConv operator, which can additionally be combined with Neural Architecture Search (NAS) to optimize latency-accuracy trade-offs."
+  ]
+}

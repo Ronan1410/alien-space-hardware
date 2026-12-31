@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A four-step end-to-end framework (DFSynthesizer) for synthesizing Spiking Neural Network machine learning programs onto tile-based neuromorphic hardware by analyzing workloads, partitioning them into hardware-compatible clusters, representing them via Synchronous Dataflow Graphs, and scheduling execution.",
+      "rationale": "This is an umbrella framework that summarizes the individual contributions described in the subsequent ideas. It is redundant and describes a high-level objective rather than a specific standalone mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A workload partitioning approach that divides Spiking Neural Network workloads into clustered segments sized to fit the crossbars of target neuromorphic hardware platforms.",
+      "rationale": "This is a technical mechanism. While the goal is clear (partitioning for crossbar fit), the specific algorithm or logic used to perform this partitioning is underspecified, making it incomplete as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A workload partitioning mechanism that segments Spiking Neural Network workloads into clusters sized to match the physical crossbar dimensions of the target neuromorphic hardware."
+    },
+    {
+      "idea": "A performance analysis method utilizing Synchronous Dataflow Graph semantics to evaluate clustered Spiking Neural Network programs against physical hardware constraints, including crossbar number and dimensions, tile buffer space, and tile communication bandwidth.",
+      "rationale": "This is a strong analytical contribution. It identifies a specific formal method (SDFG semantics) and applies it to a concrete set of hardware constraints, providing a reusable technical approach for performance evaluation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scheduling algorithm designed to execute clustered Spiking Neural Network programs on hardware crossbars while guaranteeing hardware performance under resource and latency limitations.",
+      "rationale": "This is a weak technical mechanism. It describes the intent and the constraints of the algorithm (scheduling for performance/latency) but fails to describe the actual mechanism or logic of the algorithm itself.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__SongCBDSK22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the synthesis, workload partitioning, and scheduling of Spiking Neural Networks onto tile-based neuromorphic hardware, explicitly connecting software program representations to physical hardware constraints such as crossbar dimensions, buffer spaces, and communication bandwidth.",
+    "title": "DFSynthesizer: Dataflow-based Synthesis of Spiking Neural Networks to Neuromorphic Hardware",
+    "conference": "TECS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shihao Song",
+        "display_name": "Shihao Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Harry Chong",
+        "display_name": "Harry Chong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Adarsha Balaji",
+        "display_name": "Adarsha Balaji",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Anup Das 0001",
+        "display_name": "Anup Das",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:James A. Shackleford",
+        "display_name": "James A. Shackleford",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Nagarajan Kandasamy",
+        "display_name": "Nagarajan Kandasamy",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

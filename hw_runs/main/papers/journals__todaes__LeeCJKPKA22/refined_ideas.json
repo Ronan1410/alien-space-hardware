@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A specialized vector hardware unit tailored for processing depth-wise convolutions, featuring multipliers, adder trees, and multi-banked buffers to meet high memory bandwidth requirements.",
+      "rationale": "Technical Mechanism. While the idea identifies a specific hardware structure (vector unit) and components (multipliers, adder trees, multi-banked buffers) for a specific task, it lacks the detailed technical mechanism or dataflow description that explains how these elements are uniquely configured to address the specific requirements of depth-wise convolutions.",
+      "quality": "medium",
+      "revised_idea": "A specialized vector hardware unit tailored for processing depth-wise convolutions, featuring multipliers, adder trees, and multi-banked buffers to meet high memory bandwidth requirements."
+    },
+    {
+      "idea": "A processing-near-memory architecture using tiny processing elements augmenting a unified buffer, designed to pipeline Squeeze-and-Excitation operations with subsequent convolutions and enable concurrent processing of depth-wise and standard convolutions.",
+      "rationale": "Technical Mechanism. This represents a strong contribution as it specifies a concrete architectural approach (processing-near-memory with augmented buffers and tiny PEs) and a clear, identifiable functional mechanism (pipelining SE operations and enabling concurrency between different convolution types).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__LeeCJKPKA22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware CNN acceleration architecture (MVP) that integrates matrix, vector, and processing-near-memory units alongside a baseline systolic array to handle both compute- and memory-intensive convolutions.",
+    "title": "MVP: An Efficient CNN Accelerator with Matrix, Vector, and Processing-Near-Memory Units",
+    "conference": "TODAES",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sunjung Lee",
+        "display_name": "Sunjung Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaewan Choi",
+        "display_name": "Jaewan Choi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wonkyung Jung",
+        "display_name": "Wonkyung Jung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Byeongho Kim",
+        "display_name": "Byeongho Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaehyun Park 0006",
+        "display_name": "Jaehyun Park",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hweesoo Kim",
+        "display_name": "Hweesoo Kim",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

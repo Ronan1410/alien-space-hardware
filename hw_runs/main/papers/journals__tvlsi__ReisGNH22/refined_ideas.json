@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified in-memory computing (IMC) hardware architecture that combines (Inv)SubBytes and (Inv)MixColumns transformation steps into a single circuit structure for both AES encryption and decryption.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). The idea specifies a concrete hardware architecture and circuit-level optimization for cryptographic processing within memory. It is specific, identifiable, and represents a reusable technical mechanism without being redundant. Rating: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid memory-array configuration utilizing a combination of random access memory (RAM) and content-addressable memory (CAM) arrays to achieve high-throughput parallel cryptographic processing within the memory fabric.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a concrete hybrid memory fabric structure combining RAM and CAM arrays for parallel processing. It is distinct from the first idea (which focuses on merging cryptographic operations), sufficiently specific, and represents a standalone architectural technique. Rating: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integration of an RISC-V core within the IMC fabric to provide programmability and operational flexibility for the hardware accelerator.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). While integrating a general-purpose core (RISC-V) into an accelerator fabric is a known architectural pattern, this specifies a concrete integration point for programmability. However, it lacks specific architectural details on how the RISC-V core interfaces with the IMC fabric. It borders on medium/weak, but provides an identifiable design choice. Let's evaluate as medium due to the lack of specific interface or control mechanism details.",
+      "quality": "medium",
+      "revised_idea": "Integration of an RISC-V core within the in-memory computing fabric to provide programmable control and operational flexibility for the hardware accelerator."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__ReisGNH22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a specialized hardware architecture (IMC fabric) for cryptographic operations, involving memory organization (RAM/CAM) and integration with a RISC-V processor.",
+    "title": "IMCRYPTO: An In-Memory Computing Fabric for AES Encryption and Decryption",
+    "conference": "TVLSI",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dayane Reis",
+        "display_name": "Dayane Reis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haoran Geng",
+        "display_name": "Haoran Geng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael T. Niemier",
+        "display_name": "Michael T. Niemier",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaobo Sharon Hu",
+        "display_name": "Xiaobo Sharon Hu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

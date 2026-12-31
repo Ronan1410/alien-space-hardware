@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Automated data-network co-optimization for semantic segmentation, which improves efficiency by simultaneously performing input data manipulation and network architecture slimming.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It describes a specific architectural optimization strategy (co-optimization of input manipulation and network architecture) that is concrete and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Spatial complexity-guided automated data slimming, a mechanism that adaptively downsamples or drops input images and modulates their contribution to the training loss based on the image's spatial complexity to reduce computational costs.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. It defines a specific algorithm/mechanism (spatial complexity-guided adaptive downsampling/loss modulation) that is distinct from the general co-optimization mentioned in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive network architecture slimming that adjusts the network to match the reduced dynamic range of object and context scales resulting from downsampled input data.",
+      "rationale": "This is a Category A (Technical Mechanism) contribution. However, it is functionally redundant with the 'network architecture slimming' component of the first idea and potentially conflates the mechanism described in the second idea. Because it describes the specific logic of the slimming mechanism (matching scale dynamic range), it overlaps significantly with the overall framework described in the first two points.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__LiCGCFWL22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes optimization techniques specifically aimed at reducing energy consumption and computational costs during both the training and inference of semantic segmentation models, targeting applications on resource-limited platforms.",
+    "title": "DANCE: DAta-Network Co-optimization for Efficient Segmentation Model Training and Inference",
+    "conference": "TODAES",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chaojian Li",
+        "display_name": "Chaojian Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wuyang Chen 0001",
+        "display_name": "Wuyang Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuchen Gu",
+        "display_name": "Yuchen Gu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tianlong Chen 0001",
+        "display_name": "Tianlong Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yonggan Fu",
+        "display_name": "Yonggan Fu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhangyang Wang",
+        "display_name": "Zhangyang Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yingyan (Celine) Lin",
+        "display_name": "Yingyan (Celine) Lin",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

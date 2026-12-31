@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An algorithm-hardware co-optimized framework utilizing general N:M sparsity patterns to accelerate Transformer models, combining a sparsity inheritance mechanism with inherited dynamic pruning (IDP) and a model compression scheme for deployment.",
+      "rationale": "This describes a concrete technical mechanism (A) for sparsity-aware acceleration. It specifies the key components (sparsity inheritance, IDP) sufficiently to define the contribution beyond a mere goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flexible hardware architecture (STA) featuring a computing engine that unifies sparse-dense and dense-dense matrix multiplications.",
+      "rationale": "This is a technical mechanism (A). It is well-defined, actionable, and represents a clear architectural contribution (a unified compute engine for varied data types).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scalable softmax module integrated within the hardware accelerator architecture designed to eliminate latency from intermediate off-chip data communication.",
+      "rationale": "This describes a technical mechanism (A). While it is a localized architectural improvement, it is specific enough to be considered a reusable design pattern for dataflow optimization in accelerators.",
+      "quality": "medium",
+      "revised_idea": "A scalable softmax hardware module integrated within an accelerator architecture, designed to perform local computation to eliminate the latency and bandwidth overhead of off-chip intermediate data communication."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__FangZW22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research directly involves hardware accelerator architecture design (STA) featuring a unified computing engine for matrix multiplications and a scalable softmax module to handle off-chip data communication latency.",
+    "title": "An Algorithm-Hardware Co-Optimized Framework for Accelerating N: M Sparse Transformers",
+    "conference": "TVLSI",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chao Fang 0005",
+        "display_name": "Chao Fang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aojun Zhou",
+        "display_name": "Aojun Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhongfeng Wang 0001",
+        "display_name": "Zhongfeng Wang",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-level instruction dispatch module and a multi-core hardware resource pool design that enables multi-tenant, runtime-programmable hardware isolation for CNN and RNN workloads on a single FPGA.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific architectural approach (a two-level instruction dispatch module and multi-core resource pool) to achieve multi-tenant runtime-programmable hardware isolation for neural network workloads. It is sufficiently specific, identifies a concrete hardware structure, and is distinct from the compilation and interface ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-stage static-dynamic compilation methodology that decouples hardware-dependent static configuration from lightweight runtime parameters, enabling rapid online reconfiguration with millisecond-level overhead.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete compilation methodology and workflow design that separates static configuration from runtime parameters. It provides enough methodological detail to be a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tiling-based instruction frame package design that serves as an interface for the two-stage compilation process, allowing for the flexible mapping of varied neural network tasks onto virtualized FPGA hardware resources.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it functions as an interface/format for the compilation process, it introduces a specific tiling-based instruction frame package design as a concrete artifact. However, it closely couples with the compilation methodology in idea 2. Still, it provides a distinct structural format for mapping tasks, but it is somewhat borderline; treating it as a medium due to slight overlap and reliance on the broader compilation framework, or strong if viewed as a discrete interface format. Given it specifies 'tiling-based instruction frame package design', it qualifies as a technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A tiling-based instruction frame package design functioning as an interface for mapping neural network tasks onto virtualized FPGA resources within a two-stage compilation framework."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__ZengDSLLGZGWY22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design of a virtualization framework for FPGA-based DNN accelerators, specifically involving hardware architecture modifications (multi-core resource pools, instruction dispatch modules) to enable multi-tenancy and hardware-level isolation.",
+    "title": "A Unified FPGA Virtualization Framework for General-Purpose Deep Neural Networks in the Cloud",
+    "conference": "TRETS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shulin Zeng",
+        "display_name": "Shulin Zeng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hanbo Sun",
+        "display_name": "Hanbo Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jun Liu 0117",
+        "display_name": "Jun Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shiyao Li",
+        "display_name": "Shiyao Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Guangjun Ge",
+        "display_name": "Guangjun Ge",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Kai Zhong 0007",
+        "display_name": "Kai Zhong",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kaiyuan Guo",
+        "display_name": "Kaiyuan Guo",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yu Wang 0002",
+        "display_name": "Yu Wang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Huazhong Yang",
+        "display_name": "Huazhong Yang",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

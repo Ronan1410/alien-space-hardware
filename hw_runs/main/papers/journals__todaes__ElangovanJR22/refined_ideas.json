@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for approximate blocked computation in multiply-accumulate (MAC) operations, where bits are grouped into blocks and precision reconfigurability is achieved by executing only a subset of the required block-wise computations to reduce hardware overhead compared to bit-serial architectures.",
+      "rationale": "This is a TECHNICAL MECHANISM (A). It defines a specific structural approach to MAC operations that departs from conventional bit-serial designs by introducing a block-based granularity for precision control. It is well-specified, actionable, and represents the core innovation of the proposed work.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for determining optimal approximation configurations for a given Deep Neural Network (DNN), mapping the network's precision requirements to the specific subset of block-wise computations performed by the hardware to balance energy, performance, and accuracy.",
+      "rationale": "This is a TECHNICAL MECHANISM/METHODOLOGY (A). While it leans toward an 'evaluation' procedure, it describes a specific mapping algorithm to configure the hardware mechanism defined in the first idea. It is distinct because it describes the control-logic/mapping level of the architecture, whereas the first idea describes the data-path level. It is a genuine contribution regarding hardware-software co-design.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__ElangovanJR22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a precision-reconfigurable DNN accelerator architecture and a specific hardware mechanism (approximate blocked computation) for multiply-accumulate operations.",
+    "title": "Ax-BxP: Approximate Blocked Computation for Precision-reconfigurable Deep Neural Network Acceleration",
+    "conference": "TODAES",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Reena Elangovan",
+        "display_name": "Reena Elangovan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shubham Jain 0004",
+        "display_name": "Shubham Jain",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Anand Raghunathan",
+        "display_name": "Anand Raghunathan",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

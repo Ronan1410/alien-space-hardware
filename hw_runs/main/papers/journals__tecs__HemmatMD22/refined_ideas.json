@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A class-aware neural network pruning framework that adapts to subsets of user-encountered output classes by removing both ineffectual and miseffectual neurons without requiring network retraining.",
+      "rationale": "This describes a technical mechanism for network optimization. While the terminology 'ineffectual' and 'miseffectual' is specific to the paper, the mechanism (class-aware pruning without retraining) is a distinct, reusable architectural approach to model compression.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A clustering algorithm that groups similar network classes based on neuron firing rates for each class to exploit similarities among user pruning requests.",
+      "rationale": "This is a technical algorithm (A) that enables the pruning framework. It is distinct from the pruning mechanism itself as it addresses the input-side organization of data to facilitate the pruning logic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight cache architecture designed to store and reuse information from previously pruned networks to minimize the timing overheads associated with personalized pruning.",
+      "rationale": "This is a technical mechanism (A) in the form of a hardware architecture. It provides a concrete solution to an implementation bottleneck (timing overhead) and is clearly defined as a hardware cache structure.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__HemmatMD22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a framework (CAP'NN) for personalized neural network inference involving model pruning, clustering based on neuron firing rates, and a lightweight cache architecture to minimize timing overheads, which relates to efficient neural network execution and resource management.",
+    "title": "CAP'NN: A Class-aware Framework for Personalized Neural Network Inference",
+    "conference": "TECS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Maede Hemmat",
+        "display_name": "Maede Hemmat",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joshua San Miguel",
+        "display_name": "Joshua San Miguel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Azadeh Davoodi",
+        "display_name": "Azadeh Davoodi",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

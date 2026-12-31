@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified signed integer value representation for binary and ternary values to enable consistent processing across ternary, binary, and mixed-precision neural networks.",
+      "rationale": "Type A (Technical Mechanism). The idea proposes a specific data representation to unify binary and ternary values for mixed-precision neural networks. However, it lacks enough structural detail regarding how the encoding or representation is mathematically or bit-level structured to be fully actionable, making it a complete yet underspecified technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A unified signed integer value representation for binary and ternary values using bit-level encoding schemes to enable consistent processing and arithmetic logic across ternary, binary, and mixed-precision neural networks."
+    },
+    {
+      "idea": "A bitwidth-last data storage format that separates the first and second bits of ternary values to eliminate sequential bit-extraction overhead in 32/64-bit integers.",
+      "rationale": "Type A (Technical Mechanism). This clearly defines a concrete data layout and storage format ('bitwidth-last') and specifies the exact problem it solves (eliminating sequential bit-extraction overhead in standard-size integers). It is self-contained, specific, and represents a reusable architectural/data organization contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bitwise dot product execution pipelines based on Gated-XOR optimized for ternary and binary computations on CPU and GPU platforms.",
+      "rationale": "Type A (Technical Mechanism). It introduces a specific logic-level optimization (Gated-XOR-based bitwise dot product pipelines) targeted at ternary and binary workloads. The core mechanism is identifiable and specific to hardware/software execution pipelines.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__ZhuDL22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimized neural network inference methods (ternary, binary, and mixed-precision) tailored for execution and data storage efficiency on CPU and GPU hardware platforms.",
+    "title": "TAB: Unified and Optimized Ternary, Binary, and Mixed-precision Neural Network Inference on the Edge",
+    "conference": "TECS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shien Zhu",
+        "display_name": "Shien Zhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Luan H. K. Duong",
+        "display_name": "Luan H. K. Duong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

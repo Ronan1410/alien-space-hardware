@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A force-calculation dataflow architecture for FPGAs that optimizes the reuse of calculated forces by utilizing each pairwise force twice, thereby reducing redundant arithmetic operations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong idea because it clearly specifies a concrete hardware dataflow optimization (exploiting symmetry to reuse pairwise forces twice) that directly reduces redundant arithmetic operations in FPGAs for N-body simulations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computational pipeline design that overlaps data transfers with force calculations to minimize latency, enabling the achievement of peak performance even for small problem instances.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a medium idea. While it identifies a technical mechanism (overlapping data transfers with computation in a pipeline), the description is slightly general regarding how the overlap is managed at the hardware/control logic level.",
+      "quality": "medium",
+      "revised_idea": "A computational pipeline design that overlaps data transfers with force calculations to minimize latency for small problem instances."
+    },
+    {
+      "idea": "A scalable interconnect strategy for N-body simulations that facilitates linear performance scaling across multiple interconnected FPGA devices.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / C (Experimental Finding). This is medium because it states an architectural objective and outcome (scalable interconnect for multi-FPGA linear scaling) but lacks specific details on the topology, routing, or switching mechanism used to achieve it.",
+      "quality": "medium",
+      "revised_idea": "A scalable multi-FPGA interconnect strategy for N-body simulations designed to achieve linear performance scaling across multiple devices."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__MenzelPK22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel FPGA architecture specifically designed to optimize N-body simulations, focusing on hardware-level dataflow and computation strategies to enhance strong scaling and power efficiency.",
+    "title": "The Strong Scaling Advantage of FPGAs in HPC for N-body Simulations",
+    "conference": "TRETS",
+    "venue_year": 2022,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Johannes Menzel",
+        "display_name": "Johannes Menzel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christian Plessl",
+        "display_name": "Christian Plessl",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tobias Kenter",
+        "display_name": "Tobias Kenter",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
