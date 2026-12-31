@@ -1,0 +1,65 @@
+{
+  "ratings": [
+    {
+      "idea": "A PMOS-based 8T (P-8T) SRAM Compute-In-Memory (CIM) architecture that utilizes charge-domain analog computing to provide variation-tolerant and linear multiply-accumulate (MAC) operations.",
+      "rationale": "This is a strong technical mechanism. It specifies the circuit topology (P-8T), the computing domain (charge-domain), and the specific technical goals (linearity and variation tolerance) for a CIM architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-cost digital-to-analog conversion (DAC) mechanism for 4-bit input activations that employs a bit-line (BL) charge-sharing technique.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific circuit technique (bit-line charge-sharing) to implement a specific hardware component (4-bit DAC) for a clear purpose.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analog multiplication unit (AMU) that utilizes 16 local arrays to simultaneously perform 16 multiplication operations between 4-bit input activations and 1-bit weights.",
+      "rationale": "This is a technical mechanism, but it is rated medium because the 'contribution' is primarily a structural configuration (16 arrays for parallelization) and a specification of precision. It describes what the unit does and its scale, but the underlying 'how' is less distinct than the other contributions.",
+      "quality": "medium",
+      "revised_idea": "An analog multiplication unit (AMU) architecture organized into 16 local arrays to enable parallel execution of multiply-accumulate operations between 4-bit input activations and 1-bit weights."
+    },
+    {
+      "idea": "A 4-bit coarse-fine flash ADC design that generates its reference voltages using AMU-based reference columns.",
+      "rationale": "This is a strong technical mechanism. It describes a specific ADC topology (coarse-fine flash) and a novel method for reference voltage generation (using AMU-based reference columns).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-aware simulation methodology used to optimize ADC bit-resolutions and the number of activated rows to minimize hardware costs while maintaining DNN accuracy.",
+      "rationale": "This is an experimental procedure. It describes a design-space exploration or optimization flow (varying parameters to find a trade-off) rather than a novel technical mechanism or analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__KimL022",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific SRAM-based Compute-In-Memory (CIM) architecture, detailing circuit-level mechanisms for analog multiplication, digital-to-analog conversion (DAC), and analog-to-digital conversion (ADC) within a 28nm CMOS implementation.",
+    "title": "A Charge Domain P-8T SRAM Compute-In-Memory with Low-Cost DAC/ADC Operation for 4-bit Input Processing",
+    "conference": "ISLPED",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Joonhyung Kim",
+        "display_name": "Joonhyung Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kyeongho Lee",
+        "display_name": "Kyeongho Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jongsun Park 0001",
+        "display_name": "Jongsun Park",
+        "position": 2
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

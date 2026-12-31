@@ -1,0 +1,134 @@
+{
+  "ratings": [
+    {
+      "idea": "A universal genomic mapping architecture that supports both sequence-to-graph (S2G) and sequence-to-sequence (S2S) mapping by treating S2S as a special case of S2G, allowing a single hardware design to handle both linear and graph-based reference genomes.",
+      "rationale": "Technical Mechanism. It describes a specific architectural methodology (unifying S2S and S2G by treating S2S as a subset of S2G) to achieve a functional objective, making it a clear and reusable design concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "MinSeed, a minimizer-based seeding accelerator specifically designed to identify candidate mapping locations within a genome graph.",
+      "rationale": "Technical Mechanism. The idea identifies a specific algorithmic approach (minimizer-based seeding) for a hardware accelerator, but it is underspecified because it lacks details regarding the hardware-level implementation, such as the specific dataflow, memory structure, or logic used to achieve acceleration.",
+      "quality": "medium",
+      "revised_idea": "A minimizer-based seeding accelerator designed to identify candidate mapping locations within a genome graph."
+    },
+    {
+      "idea": "BitAlign, a bitvector-based alignment accelerator designed to perform sequence-to-graph alignment between a genomic read and a subgraph identified during the seeding process.",
+      "rationale": "Technical Mechanism. The idea identifies a specific algorithm (bitvector-based alignment) for a specific task, but it does not explain the underlying hardware mechanism (e.g., systolic arrays, specialized bit manipulation units, or dataflow) that makes it an accelerator.",
+      "quality": "medium",
+      "revised_idea": "A bitvector-based alignment accelerator designed to perform sequence-to-graph alignment between a genomic read and a subgraph identified during the seeding process."
+    },
+    {
+      "idea": "The integration of high-bandwidth memory (HBM) into a genomic mapping accelerator to enable low-latency, highly-parallel memory access, specifically to alleviate the memory bottlenecks associated with sequence-to-graph mapping.",
+      "rationale": "Experimental Finding/Implementation Detail. This describes an engineering implementation choice (using HBM to solve a memory bottleneck) rather than a novel architectural mechanism, algorithm, or analytical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__CaliKLBKZFCKM0G22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes SeGraM, a specialized hardware accelerator for genomic mapping, and details an algorithm-hardware co-design including specific accelerator components (MinSeed and BitAlign) and the use of high-bandwidth memory (HBM).",
+    "title": "SeGraM: a universal hardware accelerator for genomic sequence-to-graph and sequence-to-sequence mapping",
+    "conference": "ISCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Damla Senol Cali",
+        "display_name": "Damla Senol Cali",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joël Lindegger",
+        "display_name": "Joël Lindegger",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zülal Bingöl",
+        "display_name": "Zülal Bingöl",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Gurpreet S. Kalsi",
+        "display_name": "Gurpreet S. Kalsi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ziyi Zuo",
+        "display_name": "Ziyi Zuo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Can Firtina",
+        "display_name": "Can Firtina",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Meryem Banu Cavlak",
+        "display_name": "Meryem Banu Cavlak",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Nika Mansouri-Ghiasi",
+        "display_name": "Nika Mansouri-Ghiasi",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Gagandeep Singh 0002",
+        "display_name": "Gagandeep Singh",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Nour Almadhoun",
+        "display_name": "Nour Almadhoun",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Mohammed Alser",
+        "display_name": "Mohammed Alser",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Sreenivas Subramoney",
+        "display_name": "Sreenivas Subramoney",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Can Alkan",
+        "display_name": "Can Alkan",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Saugata Ghose",
+        "display_name": "Saugata Ghose",
+        "position": 16
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 17
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

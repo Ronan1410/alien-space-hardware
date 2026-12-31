@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A Memory Access Parallel-Load Engine (MAPLE) integrated through the Network-on-Chip (NoC) that performs long-latency memory accesses asynchronously from the processor core, increasing memory-level parallelism (MLP) without requiring modifications to the processor tiles or the existing memory hierarchy.",
+      "rationale": "Technical Mechanism. This is a strong contribution as it specifies a concrete hardware architecture (MAPLE), the integration method (NoC), the functional operation (asynchronous long-latency access), and a specific architectural benefit (MLP increase without core modification).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-software co-design mechanism that employs automated compilation to offload indirect memory accesses to a dedicated hardware engine, thereby decoupling memory requests from the core's execution flow to prevent pipeline stalls.",
+      "rationale": "Technical Mechanism. This represents a genuine contribution regarding the offloading of indirect memory accesses. However, the 'automated compilation' aspect is underspecified, as it does not describe the technique used to identify or transform the accesses.",
+      "quality": "medium",
+      "revised_idea": "A hardware-software co-design mechanism that utilizes automated compilation to identify and offload indirect memory accesses to a dedicated hardware engine, decoupling memory requests from the core's execution flow to prevent pipeline stalls."
+    },
+    {
+      "idea": "An implementation of out-of-core latency-mitigation hardware that includes native virtual memory support, enabling the hardware engine to operate within a full SMP Linux system environment.",
+      "rationale": "Technical Mechanism/Implementation Detail. While virtual memory support is necessary for system integration, it is a standard implementation requirement for any hardware engine in a modern OS environment and does not constitute a novel architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__Orenes-VeraMB0A22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and RTL implementation of a hardware engine (MAPLE) integrated into a manycore SoC via the Network-on-Chip (NoC) to mitigate memory latency.",
+    "title": "Tiny but mighty: designing and realizing scalable latency tolerance for manycore SoCs",
+    "conference": "ISCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Marcelo Orenes-Vera",
+        "display_name": "Marcelo Orenes-Vera",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aninda Manocha",
+        "display_name": "Aninda Manocha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jonathan Balkind",
+        "display_name": "Jonathan Balkind",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Fei Gao 0016",
+        "display_name": "Fei Gao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Juan L. Aragón",
+        "display_name": "Juan L. Aragón",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David Wentzlaff",
+        "display_name": "David Wentzlaff",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Margaret Martonosi",
+        "display_name": "Margaret Martonosi",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

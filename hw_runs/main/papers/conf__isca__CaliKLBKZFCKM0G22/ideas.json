@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes SeGraM, a specialized hardware accelerator for genomic mapping, and details an algorithm-hardware co-design including specific accelerator components (MinSeed and BitAlign) and the use of high-bandwidth memory (HBM).",
+  "ideas": [
+    "A universal genomic mapping architecture that supports both sequence-to-graph (S2G) and sequence-to-sequence (S2S) mapping by treating S2S as a special case of S2G, allowing a single hardware design to handle both linear and graph-based reference genomes.",
+    "MinSeed, a minimizer-based seeding accelerator specifically designed to identify candidate mapping locations within a genome graph.",
+    "BitAlign, a bitvector-based alignment accelerator designed to perform sequence-to-graph alignment between a genomic read and a subgraph identified during the seeding process.",
+    "The integration of high-bandwidth memory (HBM) into a genomic mapping accelerator to enable low-latency, highly-parallel memory access, specifically to alleviate the memory bottlenecks associated with sequence-to-graph mapping."
+  ]
+}

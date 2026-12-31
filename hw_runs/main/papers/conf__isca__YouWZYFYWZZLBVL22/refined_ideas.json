@@ -1,0 +1,120 @@
+{
+  "ratings": [
+    {
+      "idea": "A predict-then-focus processing pipeline that employs segmentation to identify a region-of-interest (ROI) and subsequently performs gaze estimation only on that ROI to reduce redundant computation and data movement.",
+      "rationale": "This is a strong technical mechanism. It clearly defines a specific architectural pipeline (segmentation then ROI-based gaze estimation) and explains the objective (reducing computation and data movement).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware workload orchestration mechanism designed to coordinate the execution between a segmentation model and a subsequent gaze estimation model.",
+      "rationale": "This is weak. It is a generic statement of a design goal (coordinating two models) without describing the actual mechanism used to achieve that coordination. It is also largely redundant with the pipeline described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware optimization for depth-wise layers that leverages intra-channel reuse opportunities to improve computational efficiency.",
+      "rationale": "This is weak. It describes a general objective (leveraging reuse in depth-wise layers) but does not specify the actual hardware modification or algorithm used to achieve this reuse, making it a generic statement of intended improvement.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An input feature-wise partitioning technique used to reduce the memory requirements for stored activation data.",
+      "rationale": "This is a medium technical mechanism. It identifies a specific approach (feature-wise partitioning) and a clear goal (reducing activation memory), but it lacks the detail necessary to explain exactly how the partitioning is implemented to be considered strong.",
+      "quality": "medium",
+      "revised_idea": "An input feature-wise partitioning technique designed to reduce the memory footprint of stored activation data."
+    },
+    {
+      "idea": "A sequential-write-parallel-read input buffer architecture designed to alleviate bandwidth requirements for a global activation buffer.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware structure (sequential-write/parallel-read buffer) and its precise role in the memory hierarchy (reducing bandwidth pressure on the global activation buffer).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__YouWZYFYWZZLBVL22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a dedicated hardware accelerator co-designed with an algorithm, featuring specific architectural optimizations such as workload orchestration, intra-channel reuse for depth-wise layers, input feature-wise partitioning, and a specialized input buffer design.",
+    "title": "EyeCoD: eye tracking system acceleration via flatcam-based algorithm & accelerator co-design",
+    "conference": "ISCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haoran You",
+        "display_name": "Haoran You",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cheng Wan 0005",
+        "display_name": "Cheng Wan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yang Zhao 0013",
+        "display_name": "Yang Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhongzhi Yu",
+        "display_name": "Zhongzhi Yu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yonggan Fu",
+        "display_name": "Yonggan Fu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiayi Yuan 0001",
+        "display_name": "Jiayi Yuan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shang Wu 0003",
+        "display_name": "Shang Wu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shunyao Zhang",
+        "display_name": "Shunyao Zhang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yongan Zhang",
+        "display_name": "Yongan Zhang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Chaojian Li",
+        "display_name": "Chaojian Li",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Vivek Boominathan",
+        "display_name": "Vivek Boominathan",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Ashok Veeraraghavan",
+        "display_name": "Ashok Veeraraghavan",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Ziyun Li 0001",
+        "display_name": "Ziyun Li",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Yingyan (Celine) Lin",
+        "display_name": "Yingyan (Celine) Lin",
+        "position": 13
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

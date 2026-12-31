@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes a dedicated hardware accelerator co-designed with an algorithm, featuring specific architectural optimizations such as workload orchestration, intra-channel reuse for depth-wise layers, input feature-wise partitioning, and a specialized input buffer design.",
+  "ideas": [
+    "A predict-then-focus processing pipeline that employs segmentation to identify a region-of-interest (ROI) and subsequently performs gaze estimation only on that ROI to reduce redundant computation and data movement.",
+    "A hardware workload orchestration mechanism designed to coordinate the execution between a segmentation model and a subsequent gaze estimation model.",
+    "A hardware optimization for depth-wise layers that leverages intra-channel reuse opportunities to improve computational efficiency.",
+    "An input feature-wise partitioning technique used to reduce the memory requirements for stored activation data.",
+    "A sequential-write-parallel-read input buffer architecture designed to alleviate bandwidth requirements for a global activation buffer."
+  ]
+}

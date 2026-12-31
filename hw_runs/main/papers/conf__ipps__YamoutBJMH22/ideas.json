@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing algorithms for GPU architectures by specifically addressing hardware-level challenges such as massive parallelism, load balancing across parallel workers, and GPU memory resource pressure.",
+  "ideas": [
+    "A hybrid parallelism mechanism for tree traversal on GPUs that combines per-thread-block local stacks with a global worklist. This approach enables dynamic load balancing by allowing thread blocks to contribute sub-tree branches to the global worklist and acquire new tasks when their local traversal is complete.",
+    "A compact, self-contained graph representation using degree arrays to store intermediate states during parallel search tree traversal. This method is designed to minimize GPU memory pressure while ensuring that state data is portable enough to support dynamic load balancing between workers."
+  ]
+}

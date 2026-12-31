@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "Utilizing GPU acceleration to mitigate the computational overhead introduced by multiple double precision arithmetic (double-double, quad-double, and octo-double) in least squares linear system solvers.",
+      "rationale": "This is a research objective and motivation. It describes the goal of using GPU acceleration to solve a specific problem but does not provide a concrete technical mechanism, algorithm, or implementation method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Leveraging the high Compute to Global Memory Access (CGMA) ratios inherent in multiple double precision arithmetic to achieve teraflop-scale performance in blocked Householder QR decomposition on parallel hardware architectures.",
+      "rationale": "This represents a technical strategy or analytical observation that identifies a specific relationship between the high CGMA ratios of multiple double precision arithmetic and the suitability of blocked Householder QR decomposition. It is rated medium because the specific implementation mechanism used to exploit this ratio (e.g., specific tiling or dataflow) is not described.",
+      "quality": "medium",
+      "revised_idea": "Exploiting the high Compute to Global Memory Access (CGMA) ratios of multiple double precision arithmetic within blocked Householder QR decomposition to achieve high-performance execution on parallel hardware architectures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__Verschelde22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research investigates the performance of high-precision mathematical algorithms on GPU architectures, specifically analyzing how the relationship between arithmetic complexity and Compute to Global Memory Access (CGMA) ratios affects computational throughput.",
+    "title": "Least Squares on GPUs in Multiple Double Precision",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jan Verschelde",
+        "display_name": "Jan Verschelde",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

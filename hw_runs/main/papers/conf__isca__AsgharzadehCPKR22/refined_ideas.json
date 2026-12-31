@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A speculative, deadlock-free hardware implementation of atomic Read-Modify-Write (RMW) operations that eliminates the need for memory fences to preserve atomicity and consistency, thereby avoiding the performance cost of draining store buffers and stalling subsequent memory operations.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural approach (speculative, deadlock-free RMW implementation) and clearly states its technical purpose (eliminating memory fences/store buffer draining) and the problem it solves.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to enable store-to-load forwarding for atomic Read-Modify-Write (RMW) operations, allowing these instructions to utilize data from the store buffer rather than requiring full serialization.",
+      "rationale": "This idea is weak because it is a redundant restatement of a specific implementation detail of the broader mechanism described in the first idea. The store-to-load forwarding is the method by which the speculative RMW achieves its goal.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__AsgharzadehCPKR22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific architectural modification to the processor's handling of atomic operations, focusing on the hardware implementation of Read-Modify-Write (RMW) instructions and store buffer management.",
+    "title": "Free atomics: hardware atomic operations without fences",
+    "conference": "ISCA",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashkan Asgharzadeh",
+        "display_name": "Ashkan Asgharzadeh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Juan M. Cebrian",
+        "display_name": "Juan M. Cebrian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arthur Perais",
+        "display_name": "Arthur Perais",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Stefanos Kaxiras",
+        "display_name": "Stefanos Kaxiras",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Alberto Ros 0001",
+        "display_name": "Alberto Ros",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
