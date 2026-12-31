@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Jumping Log Quantization (JLQ), a quantization method that extends the representation range by introducing a coefficient 's' into the power-of-two exponents (2^{sx+i}), which skips specific values from the standard logarithmic quantization scale.",
+      "rationale": "Technical mechanism (algorithm). The idea provides a specific mathematical formulation (2^{sx+i}) that defines the quantization method, making it a concrete and identifiable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 'weight de-zero' optimization technique that replaces zero-valued weights with logarithmic weights, allowing them to be processed via single shift operations to reduce hardware resource requirements.",
+      "rationale": "Technical mechanism (optimization technique). It describes a specific method for weight representation and the corresponding hardware mechanism (single shift operations) used to achieve the optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized Processing Element (PE) for Multiply-And-Accumulate (MAC) operations that incorporates a modified barrel shifter designed to efficiently handle the non-standard, skipped values produced by the Jumping Log Quantization scheme.",
+      "rationale": "Technical mechanism (hardware architecture). While it identifies a specific component (modified barrel shifter) and its purpose, it is underspecified because it does not explain the actual nature of the modification required to handle the non-standard exponents.",
+      "quality": "medium",
+      "revised_idea": "A specialized Processing Element (PE) for Multiply-And-Accumulate (MAC) operations that incorporates a modified barrel shifter designed to efficiently handle the non-standard, skipped values produced by the Jumping Log Quantization scheme."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__JiangAL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware Processing Element (PE) and a modified barrel shifter architecture specifically designed to implement a novel quantization-based Multiply-And-Accumulate (MAC) operation for CNN acceleration.",
+    "title": "Jumping Shift: A Logarithmic Quantization Method for Low-Power CNN Acceleration",
+    "conference": "DATE",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Longxing Jiang",
+        "display_name": "Longxing Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David Aledo",
+        "display_name": "David Aledo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:René van Leuken 0001",
+        "display_name": "René van Leuken",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

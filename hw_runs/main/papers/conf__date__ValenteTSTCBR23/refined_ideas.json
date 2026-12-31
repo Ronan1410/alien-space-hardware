@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneous SoC architecture that integrates a 64-bit RISC-V host processor with an 8-core Programmable Multi-Core Accelerator (PMCA) to enable both full-fledged Linux-based computing and high-throughput parallel digital signal processing (DSP) or machine learning (ML) workloads.",
+      "rationale": "This is a Technical Mechanism. While it describes a concrete architecture, it is primarily a description of system composition (integrating X and Y) rather than a specific novel mechanism or optimization. It is underspecified regarding the actual integration logic or interconnect that makes the architecture a distinct contribution.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous SoC architecture that integrates a 64-bit RISC-V host processor with an 8-core Programmable Multi-Core Accelerator (PMCA) to support concurrent Linux-based OS execution and high-throughput parallel DSP or ML workloads."
+    },
+    {
+      "idea": "A lightweight, fully digital memory hierarchy that utilizes HyperRAM IoT DRAM to provide high memory capacity (up to 512 MB) for Linux-capable systems while avoiding the power and area overhead of the mixed-signal PHYs required by traditional LPDDR memories.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific technical approach (fully digital hierarchy using HyperRAM) to solve a concrete hardware problem (power/area overhead of mixed-signal PHYs) for a specific use case (Linux-capable IoT systems). The contribution is clear and distinguishable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A system-level offloading framework that leverages the OpenMP programming model to facilitate task execution and communication between a Linux-capable host processor and a programmable multi-core accelerator.",
+      "rationale": "This is a Technical Mechanism. However, it is underspecified. It mentions the use of OpenMP but does not explain the specific mechanism, runtime, or mapping technique used to facilitate the offloading. It reads more like a research objective than a detailed technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A system-level offloading framework that adapts the OpenMP programming model to manage task distribution and inter-processor communication between a Linux-capable host processor and a programmable multi-core accelerator."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ValenteTSTCBR23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the architecture and implementation of a heterogeneous System-on-Chip (SoC) featuring a RISC-V processor, a specialized multi-core accelerator, and a specific digital memory hierarchy.",
+    "title": "HULK-V: a Heterogeneous Ultra-low-power Linux capable RISC-V SoC",
+    "conference": "DATE",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Luca Valente",
+        "display_name": "Luca Valente",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yvan Tortorella",
+        "display_name": "Yvan Tortorella",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mattia Sinigaglia",
+        "display_name": "Mattia Sinigaglia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Giuseppe Tagliavini",
+        "display_name": "Giuseppe Tagliavini",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Alessandro Capotondi",
+        "display_name": "Alessandro Capotondi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Davide Rossi 0001",
+        "display_name": "Davide Rossi",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

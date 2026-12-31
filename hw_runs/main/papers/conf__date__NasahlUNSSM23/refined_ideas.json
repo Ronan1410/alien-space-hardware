@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A probabilistic FSM protection mechanism (SCFI) that utilizes a hardened next-state function to derive the next state by absorbing both execution history and the FSM's control signals. This mechanism is designed to detect control-flow deviations caused by faults in the state registers, the absorbed inputs, or the next-state function itself with zero detection latency.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly identifies the architecture (hardened next-state function), the specific inputs used (execution history and control signals), and the functional benefit (zero detection latency for specific fault types).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated synthesis tool for hardware security that integrates the SCFI protection mechanism into arbitrary, unprotected finite-state machines without requiring manual user interaction.",
+      "rationale": "This is a strong technical mechanism/design method (Type A). It describes a distinct contribution from the mechanism itself: an automation methodology that enables the scalable application of the SCFI mechanism to existing hardware designs.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__NasahlUNSSM23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on hardware security, specifically protecting Finite State Machines (FSMs) from fault injection attacks through circuit-level modifications (hardened next-state functions) and automated synthesis tools.",
+    "title": "SCFI: State Machine Control-Flow Hardening Against Fault Attacks",
+    "conference": "DATE",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pascal Nasahl",
+        "display_name": "Pascal Nasahl",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Martin Unterguggenberger",
+        "display_name": "Martin Unterguggenberger",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rishub Nagpal",
+        "display_name": "Rishub Nagpal",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Robert Schilling",
+        "display_name": "Robert Schilling",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:David Schrammel",
+        "display_name": "David Schrammel",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Stefan Mangard",
+        "display_name": "Stefan Mangard",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

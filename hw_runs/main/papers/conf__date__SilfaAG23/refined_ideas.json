@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A BNN compression mechanism that utilizes Huffman encoding and an indirection table to represent frequently occurring bit sequences of weights and inputs with fewer bits, reducing memory bandwidth requirements.",
+      "rationale": "This is a strong technical mechanism. It specifies the target (BNN weights/inputs), the method (Huffman encoding combined with an indirection table), and the goal (reducing memory bandwidth), making it a concrete and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A clustering-based sequence approximation scheme that identifies the most frequent bit sequences and replaces less common sequences with similar common ones to further reduce the number of unique sequences and improve compression ratios.",
+      "rationale": "This is a strong technical mechanism. It describes a distinct lossy compression technique (clustering-based approximation) and the specific logic used to achieve the result (replacing infrequent sequences with similar common ones).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based decoding and caching structure integrated into a mobile CPU to efficiently handle the decompression and retrieval of Huffman-encoded bit sequences during BNN evaluation.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it identifies the components (decoding and caching structure) and the context (mobile CPU for BNNs), it does not explain the architectural specifics of how the decoding or caching is implemented to be 'efficient'.",
+      "quality": "medium",
+      "revised_idea": "A hardware-based decoding and caching architecture integrated into a mobile CPU designed to accelerate the decompression and retrieval of Huffman-encoded bit sequences during BNN evaluation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__SilfaAG23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware extension to a mobile CPU (a dedicated cache and decoder structure) to reduce memory access overhead for Binary Neural Networks (BNNs).",
+    "title": "Exploiting Kernel Compression on BNNs",
+    "conference": "DATE",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Franyell Silfa",
+        "display_name": "Franyell Silfa",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:José-María Arnau",
+        "display_name": "José-María Arnau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
