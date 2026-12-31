@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on processor microarchitecture, specifically the organization and behavior of Translation Lookaside Buffers (TLBs) and their interaction with memory page sizes (superpages) and pipeline execution.",
+  "ideas": [
+    "A unified Level 2 (L2) TLB architecture that allows instruction and data mappings to compete for space within the same structure, which improves overall resource utilization and performance when utilizing code superpages.",
+    "A hardware TLB replacement mechanism that delays the eviction of a victim entry until all in-flight instructions mapped by that entry have retired, creating variable miss costs that can lead to performance regressions if superpage promotion is too aggressive.",
+    "A design constraint for L1 TLBs with separate structures for different page sizes, where the effectiveness of superpage promotion policies is dependent on the size of the L1 superpage structure to prevent increased L1 TLB misses and suboptimal L2 TLB utilization."
+  ]
+}

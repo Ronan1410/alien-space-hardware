@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for Automatic Test Pattern Generation (ATPG) that repurposes Boolean satisfiability (SAT) attacks on logic locking by modeling stuck-at faults as locked gates with secret keys. In this framework, the input pattern that allows the SAT tool to resolve the secret key is used as the test pattern to detect the modeled stuck-at fault.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific, identifiable method for repurposing an existing security technique (SAT-based logic locking attacks) into a testing tool by defining a clear mapping (stuck-at faults to locked gates).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-fault test pattern generation approach that maps a group of stuck-at faults to a locked circuit version containing multiple key bits. This allows a SAT-based tool to generate a collective test set for the group of faults, which can reduce conflicts and decrease overall test generation time compared to single-fault targeting.",
+      "rationale": "This idea is weak because it is a redundant restatement of an optimization of the first idea. While it describes a specific multi-fault implementation, it relies on the same underlying research contribution (mapping faults to logic locking) and is essentially an extension of the first mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ZhongG23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on Automatic Test Pattern Generation (ATPG), stuck-at fault coverage, and logic locking, which are core topics in VLSI testing and hardware security.",
+    "title": "A Comprehensive Test Pattern Generation Approach Exploiting the SAT Attack for Logic Locking",
+    "conference": "TC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yadi Zhong",
+        "display_name": "Yadi Zhong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ujjwal Guin",
+        "display_name": "Ujjwal Guin",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

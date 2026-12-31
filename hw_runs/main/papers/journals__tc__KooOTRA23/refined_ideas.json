@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Embedding data indexes directly into the Flash Translation Layer (FTL) on a per-page basis, allowing semantic knowledge of stored data to be maintained at the granularity of the flash memory page.",
+      "rationale": "This idea describes the same underlying architectural change as the second idea (embedding/piggybacking index metadata in the FTL). Since the second idea provides more specific details regarding the mechanism (piggybacking within entries) and the functional purpose (key determination during access), this idea is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Piggybacking index metadata within FTL entries to enable the determination of whether a specific page contains a given key during the standard page access request process.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete implementation method (piggybacking metadata within FTL entries) and a specific operational benefit (enabling key determination during the standard access request process), making it a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integrating index update operations into the flash page write sequence to hide the latency of index maintenance within the inherent delays of the page write operation.",
+      "rationale": "This is a strong technical mechanism focusing on performance optimization. It identifies a specific point of integration (the page write sequence) and a clear method for latency hiding (overlapping index maintenance with inherent flash write delays).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__KooOTRA23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a modification to the Flash Translation Layer (FTL) architecture within Solid-State Drives (SSDs) to integrate data indexing directly into the memory management layer.",
+    "title": "FLIXR: Embedding Index Into Flash Translation Layer in SSDs",
+    "conference": "TC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Gunjae Koo",
+        "display_name": "Gunjae Koo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yunho Oh",
+        "display_name": "Yunho Oh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hung-Wei Tseng 0001",
+        "display_name": "Hung-Wei Tseng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Won Woo Ro",
+        "display_name": "Won Woo Ro",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Murali Annavaram",
+        "display_name": "Murali Annavaram",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified Level 2 (L2) TLB architecture that allows instruction and data mappings to compete for space within the same structure, which improves overall resource utilization and performance when utilizing code superpages.",
+      "rationale": "This is a Technical Mechanism (A). It proposes a specific architectural structure (a unified L2 TLB with shared space for instruction and data mappings) that is clearly identifiable and distinguishable from general research topics.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware TLB replacement mechanism that delays the eviction of a victim entry until all in-flight instructions mapped by that entry have retired, creating variable miss costs that can lead to performance regressions if superpage promotion is too aggressive.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific, implementable hardware replacement policy (delayed eviction based on instruction retirement status) and its technical consequence.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design constraint for L1 TLBs with separate structures for different page sizes, where the effectiveness of superpage promotion policies is dependent on the size of the L1 superpage structure to prevent increased L1 TLB misses and suboptimal L2 TLB utilization.",
+      "rationale": "This is an Experimental Finding (C). While it describes a specific technical relationship/trade-off between L1 structure sizing and superpage promotion effectiveness, it describes a design rule or observation rather than a new architectural mechanism or algorithm.",
+      "quality": "medium",
+      "revised_idea": "In L1 TLBs with partitioned structures for different page sizes, the effectiveness of superpage promotion policies is constrained by the capacity of the superpage-specific structure; insufficient capacity leads to increased L1 TLB misses and suboptimal L2 TLB utilization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhouCDD23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on processor microarchitecture, specifically the organization and behavior of Translation Lookaside Buffers (TLBs) and their interaction with memory page sizes (superpages) and pipeline execution.",
+    "title": "The Impact of Page Size and Microarchitecture on Instruction Address Translation Overhead",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yufeng Zhou",
+        "display_name": "Yufeng Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alan L. Cox",
+        "display_name": "Alan L. Cox",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sandhya Dwarkadas",
+        "display_name": "Sandhya Dwarkadas",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaowan Dong",
+        "display_name": "Xiaowan Dong",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

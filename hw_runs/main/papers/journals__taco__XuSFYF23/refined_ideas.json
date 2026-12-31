@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel strategy that transforms feature maps into a specialized storage format to enable the skipping of zero-value computations during sparse convolution on GPUs.",
+      "rationale": "Technical Mechanism. The idea describes a method (parallel transformation to a specialized format) for enabling sparse convolution on GPUs, but the specific technical details of the transformation process and the format's structure are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A parallel strategy that transforms feature maps into a specialized storage format to enable the skipping of zero-value computations during sparse convolution on GPUs."
+    },
+    {
+      "idea": "A fused storage format that integrates the convolution operation with the subsequent pooling operation to improve execution efficiency by leveraging sparsity in the feature map.",
+      "rationale": "Technical Mechanism. The idea proposes a method for fusing convolution and pooling via a storage format to leverage sparsity, but the specific implementation of the format or the fusion mechanism is not sufficiently detailed.",
+      "quality": "medium",
+      "revised_idea": "A fused storage format that integrates the convolution operation with the subsequent pooling operation to improve execution efficiency by leveraging sparsity in the feature map."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__XuSFYF23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes specific data storage formats and parallel execution strategies designed to optimize the performance of sparse convolutional operations on GPU architectures by reducing redundant memory access and computations.",
+    "title": "Accelerating Convolutional Neural Network by Exploiting Sparsity on GPUs",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Weizhi Xu 0001",
+        "display_name": "Weizhi Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yintai Sun",
+        "display_name": "Yintai Sun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shengyu Fan",
+        "display_name": "Shengyu Fan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hui Yu 0010",
+        "display_name": "Hui Yu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xin Fu 0001",
+        "display_name": "Xin Fu",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

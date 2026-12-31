@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for recognizing black-box program functions by classifying specific hardware performance events, such as branch mis-predictions and instruction retirements, measured via a processor's hardware performance counters (HPC).",
+      "rationale": "Type A. The idea identifies a technical goal (function recognition) and specific input features (HPC events), but the central technical mechanism (the specific classification algorithm or feature extraction method) is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A methodology for recognizing black-box program functions through the classification of specific hardware performance counter (HPC) event profiles, such as branch mis-predictions and instruction retirements."
+    },
+    {
+      "idea": "A technique for detecting software vulnerabilities (CVEs) by analyzing the differences in hardware performance counter signatures between patched and unpatched versions of a compiled library.",
+      "rationale": "Type A. The idea defines a technique for vulnerability detection via signature comparison, but the specific analytical or mathematical mechanism used to perform the comparison is not sufficiently detailed.",
+      "quality": "medium",
+      "revised_idea": "A technique for detecting software vulnerabilities (CVEs) through the differential analysis of hardware performance counter signatures between patched and unpatched versions of a compiled library."
+    },
+    {
+      "idea": "A method for identifying cryptographic functions executing within a Trusted Execution Environment (TEE), such as ARM TrustZone, by leveraging hardware performance counter measurements taken from the non-secure world, even on platforms that perturb the performance monitoring unit during TEE execution.",
+      "rationale": "Type A. This is a strong contribution because it describes a specific technical method (leveraging non-secure world HPCs) to overcome a distinct hardware security constraint (PMU perturbation during TEE execution).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ShepherdSM23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research utilizes the Performance Monitoring Unit (PMU) and Hardware Performance Counters (HPC) of various processor architectures (x86, ARM, RISC-V) to perform function recognition and vulnerability detection, establishing a direct connection to hardware performance metrics and hardware-based security analysis.",
+    "title": "Investigating Black-Box Function Recognition Using Hardware Performance Counters",
+    "conference": "TC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Carlton Shepherd",
+        "display_name": "Carlton Shepherd",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Benjamin Semal",
+        "display_name": "Benjamin Semal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Konstantinos Markantonakis",
+        "display_name": "Konstantinos Markantonakis",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

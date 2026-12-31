@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A resource management mechanism using persistent and elastic blocks to mitigate thread slot and shared memory contention, enabling the co-location of kernels to exploit intra-SM parallelism between CUDA cores and Tensor cores.",
+      "rationale": "This is a technical mechanism (Type A) that clearly identifies the specific approach (persistent and elastic blocks) and the specific problem it addresses (thread slot and shared memory contention during kernel co-location).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A register allocation method designed to manage register contention when multiple kernels are co-located within a single GPU Streaming Multiprocessor (SM).",
+      "rationale": "This represents a technical mechanism (Type A) but is underspecified; it describes the goal and the context (register contention during kernel co-location) but does not explain the actual method or algorithm used to perform the allocation.",
+      "quality": "medium",
+      "revised_idea": "A register allocation method designed to manage register contention when multiple kernels are co-located within a single GPU Streaming Multiprocessor (SM)."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__ZhaoCCG23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses hardware resource management within a GPU's Streaming Multiprocessor (SM), specifically optimizing the utilization of CUDA cores, Tensor cores, shared memory, and registers.",
+    "title": "ISPA: Exploiting Intra-SM Parallelism in GPUs via Fine-Grained Resource Management",
+    "conference": "TC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Han Zhao 0005",
+        "display_name": "Han Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weihao Cui",
+        "display_name": "Weihao Cui",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

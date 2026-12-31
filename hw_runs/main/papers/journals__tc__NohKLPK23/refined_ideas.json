@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A DNN training accelerator architecture that supports multi-mode Block Floating Point (BFP) formats, enabling independent precision configuration for activation, weight, and gradient tensors.",
+      "rationale": "Technical Mechanism. This is a strong contribution as it describes a specific hardware architecture and a concrete technical capability (independent precision configuration for different tensor types within a multi-mode BFP framework).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic precision control mechanism designed to maximize hardware core utilization and maintain peak throughput by adjusting BFP precision levels across different neural network layers and training requirements.",
+      "rationale": "Technical Mechanism. While it describes a mechanism for optimization, it is underspecified because it does not explain the underlying logic, algorithm, or triggering criteria used to determine the appropriate precision levels for each layer.",
+      "quality": "medium",
+      "revised_idea": "A dynamic precision control mechanism designed to maximize hardware core utilization and maintain peak throughput by adjusting BFP precision levels across different neural network layers and training requirements."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__NohKLPK23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents FlexBlock, a custom neural processing unit (NPU) accelerator architecture designed for DNN training, focusing on hardware-level optimizations such as MAC throughput, core utilization, and multi-mode data representations.",
+    "title": "FlexBlock: A Flexible DNN Training Accelerator With Multi-Mode Block Floating Point Support",
+    "conference": "TC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Seock-Hwan Noh",
+        "display_name": "Seock-Hwan Noh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jahyun Koo 0002",
+        "display_name": "Jahyun Koo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seunghyun Lee",
+        "display_name": "Seunghyun Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jongse Park",
+        "display_name": "Jongse Park",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaeha Kung 0001",
+        "display_name": "Jaeha Kung",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

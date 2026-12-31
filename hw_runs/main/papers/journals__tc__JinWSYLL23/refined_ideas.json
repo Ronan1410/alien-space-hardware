@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Direct reading via ID swizzling: A mechanism that streamlines the translation from document identifiers to physical memory addresses by swizzling IDs into direct persistent memory references, thereby bypassing traditional indexing bottlenecks.",
+      "rationale": "This is a technical mechanism (Type A) that provides a specific, identifiable method (ID swizzling) to solve a concrete architectural problem (address translation bottlenecks) and is sufficiently explained to be understood without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Selective caching: A memory management strategy that minimizes data movement between DRAM and persistent memory by using a DRAM buffer to cache only frequently accessed data pages, while allowing other pages to be accessed directly from persistent memory.",
+      "rationale": "This represents a technical mechanism (Type A), but it is underspecified. It describes the high-level goal and the components (DRAM buffer and PM) but lacks the specific technical details or policies used to perform the 'selection' or how frequency is determined.",
+      "quality": "medium",
+      "revised_idea": "Selective caching: A memory management strategy that minimizes data movement between DRAM and persistent memory by using a DRAM buffer to cache only frequently accessed data pages, while allowing other pages to be accessed directly from persistent memory."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__JinWSYLL23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing data access patterns and memory management to exploit the specific architectural properties of byte-addressable persistent memory, specifically aiming to reduce data movement between memory hierarchies.",
+    "title": "PMLiteDB: Streamlining Access Paths for High-Performance Persistent Memory Document Database Systems",
+    "conference": "TC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuo Wei",
+        "display_name": "Shuo Wei",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yan Sha",
+        "display_name": "Yan Sha",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chencheng Ye 0001",
+        "display_name": "Chencheng Ye",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haikun Liu",
+        "display_name": "Haikun Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

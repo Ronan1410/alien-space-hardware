@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive shared memory-based sampling technique designed to optimize the graph sampling process during GNN training on GPUs.",
+      "rationale": "This is a Technical Mechanism. While it identifies the use of shared memory for sampling on GPUs, the term 'adaptive' is underspecified; the idea does not explain what is being adapted or the logic driving the adaptation, making it incomplete.",
+      "quality": "medium",
+      "revised_idea": "A graph sampling technique for GNN training on GPUs that utilizes shared memory and an adaptive mechanism to optimize the sampling process."
+    },
+    {
+      "idea": "A degree-guided thread block scheduling strategy for graph sampling that uses node degree information to mitigate workload imbalance across GPU cores.",
+      "rationale": "This is a Technical Mechanism. It is strong because it specifies the exact signal used (node degree), the mechanism applied (thread block scheduling), and the specific hardware problem it solves (workload imbalance on GPU cores).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An asynchronous pipeline-based scheduling method that decouples different GNN training stages into a pipeline to improve GPU resource utilization and overcome the bottlenecks of serial execution.",
+      "rationale": "This is a Technical Mechanism. It clearly identifies the approach (asynchronous pipelining), the architectural action (decoupling training stages), and the target objective (resource utilization), providing a standalone understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__WuSHJ23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing the execution of Graph Neural Network (GNN) training on GPUs by managing hardware-specific resources, including shared memory, thread block scheduling, and pipeline parallelism to address atomic operation overhead and resource utilization.",
+    "title": "TurboGNN: Improving the End-to-End Performance for Sampling-Based GNN Training on GPUs",
+    "conference": "TC",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wenchao Wu",
+        "display_name": "Wenchao Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xuanhua Shi",
+        "display_name": "Xuanhua Shi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ligang He",
+        "display_name": "Ligang He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
