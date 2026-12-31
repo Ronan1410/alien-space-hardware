@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A performance model for characterizing and predicting the overhead of data movement between CPU and GPU memory during Graph Neural Network (GNN) training.",
+      "rationale": "This is an analytical contribution. It is rated medium because while it identifies a specific target (CPU-GPU overhead in GNNs) and a clear purpose (characterization and prediction), it does not specify the nature of the model (e.g., whether it is a queuing model, a closed-form mathematical expression, or a cycle-accurate simulator), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "A graph data distribution algorithm that partitions and places graph data across multiple GPUs to minimize data loading latency, guided by a performance model of CPU-GPU data movement.",
+      "rationale": "This is a technical mechanism. It is rated strong because it identifies a concrete technical approach (partitioning and placement), a specific hardware target (multiple GPUs), a clear optimization objective (minimize loading latency), and the steering mechanism (the performance model).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A locality-aware neighbor sampling technique designed to reduce data movement overhead by improving data locality during the sampling process in GNN training.",
+      "rationale": "This is categorized as a technical mechanism, but it is rated weak because it is primarily a generic statement of intended improvement. 'Locality-aware' is a broad descriptor of a goal rather than a specific mechanism; the idea does not explain how the sampling process is modified to achieve this locality.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__SongJ22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing data movement and placement between CPU and GPU memory hierarchies to address performance bottlenecks in multi-GPU systems.",
+    "title": "Rethinking graph data placement for graph neural network training on multiple GPUs",
+    "conference": "ICS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shihui Song",
+        "display_name": "Shihui Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Peng Jiang 0004",
+        "display_name": "Peng Jiang",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

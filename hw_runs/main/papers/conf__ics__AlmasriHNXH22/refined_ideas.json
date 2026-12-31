@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-level parallelization strategy that employs both vertex-centric and edge-centric schemes for distributing work across GPU thread blocks, combined with intra-thread-block work partitioning to achieve fine-grained parallelism and mitigate load imbalance.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly identifies a multi-level approach (vertex-centric, edge-centric, and intra-block partitioning) and specifies the technical objectives (fine-grained parallelism and load imbalance mitigation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Binary encoding of induced sub-graphs as a mechanism to reduce the memory consumption required for k-clique counting.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific method (binary encoding of induced sub-graphs) applied to a specific problem (memory reduction in k-clique counting).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Sub-warp partitioning to improve the utilization of GPU execution resources during graph mining tasks.",
+      "rationale": "This is a weak idea because it is a redundant restatement of the 'intra-thread-block work partitioning' component described in the first idea. It provides a less informative description of a detail already contained within the first contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__AlmasriHNXH22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a graph mining algorithm specifically for GPU architectures, explicitly addressing hardware-specific constraints such as thread block distribution, warp-level execution resource utilization, and physical memory capacity.",
+    "title": "Parallel K-clique counting on GPUs",
+    "conference": "ICS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammad Almasri",
+        "display_name": "Mohammad Almasri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Izzat El Hajj",
+        "display_name": "Izzat El Hajj",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rakesh Nagi",
+        "display_name": "Rakesh Nagi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinjun Xiong",
+        "display_name": "Jinjun Xiong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wen-Mei W. Hwu",
+        "display_name": "Wen-Mei W. Hwu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Minimizing GPU memory accesses during dynamic programming alignment by utilizing warp shuffles to enable direct data exchange between threads within a warp.",
+      "rationale": "This is a strong technical mechanism (optimization technique). It identifies a specific method (warp shuffles for thread-level data exchange) to solve a clearly defined problem (memory access overhead in DP alignment).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Increasing alignment throughput on GPUs by employing half-precision arithmetic to leverage lower-precision hardware units.",
+      "rationale": "This is a medium technical mechanism. While it identifies a valid optimization technique (half-precision arithmetic), it is underspecified and generic, describing a common application of existing hardware features rather than a specific algorithmic or architectural adaptation.",
+      "quality": "medium",
+      "revised_idea": "Increasing alignment throughput on GPUs by employing half-precision arithmetic to leverage lower-precision hardware units."
+    },
+    {
+      "idea": "Utilizing a compiler framework to implement zero-cost abstractions through guaranteed partial evaluation, allowing high-level code to be transformed into optimized GPU kernels without runtime overhead.",
+      "rationale": "This is a strong technical mechanism (compiler optimization). It specifies a concrete method (guaranteed partial evaluation) to achieve a distinct technical goal (zero-cost abstractions for GPU kernels).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__MullerSMLH22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the execution of dynamic programming algorithms on GPUs by utilizing hardware-specific features such as warp shuffles, half-precision arithmetic, and compiler-driven partial evaluation to maximize throughput and minimize memory access.",
+    "title": "AnySeq/GPU: a novel approach for faster sequence alignment on GPUs",
+    "conference": "ICS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:André Müller",
+        "display_name": "André Müller",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bertil Schmidt",
+        "display_name": "Bertil Schmidt",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Richard Membarth",
+        "display_name": "Richard Membarth",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Roland Leißa",
+        "display_name": "Roland Leißa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sebastian Hack",
+        "display_name": "Sebastian Hack",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
