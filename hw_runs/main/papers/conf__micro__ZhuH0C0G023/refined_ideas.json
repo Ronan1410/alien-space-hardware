@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A sparse backpropagation mechanism that reduces memory footprint and latency by pruning the backward computation graph and performing sparse model updates.",
+      "rationale": "Technical mechanism (Type A). The idea describes a concrete algorithmic approach (pruning the backward computation graph and performing sparse updates) to achieve specific hardware-centric goals (reduced memory and latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compilation-first training approach where the complete training graph—encompassing forward, backward, and optimization steps—is derived at compile-time to eliminate runtime overhead and enable graph-level transformations.",
+      "rationale": "Technical mechanism/methodology (Type A). It describes a specific architectural approach to training (deriving the entire graph at compile-time) and identifies the direct technical benefits (eliminating runtime overhead and enabling transformations).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Training graph optimizations including operator reordering and backend switching to accelerate the execution of training workloads on edge hardware.",
+      "rationale": "Technical mechanism (Type A). While it names specific optimization techniques, it is underspecified as it does not explain the methodology or the logic used to perform the reordering or switching, making it a list of techniques rather than a complete mechanism.",
+      "quality": "medium",
+      "revised_idea": "Operator reordering and backend switching optimizations for accelerating the execution of training workloads on edge hardware."
+    },
+    {
+      "idea": "A cross-platform compilation pipeline that transforms models from multiple high-level frontends (PyTorch, TensorFlow, Jax) into binaries optimized for heterogeneous mobile hardware backends, specifically CPUs, GPUs, and DSPs.",
+      "rationale": "Technical mechanism (Type A). The idea describes a system's scope and objective but lacks the specific technical mechanism, algorithm, or novel transformation logic that differentiates this pipeline from existing compiler infrastructures.",
+      "quality": "medium",
+      "revised_idea": "A cross-platform compilation pipeline that transforms models from multiple high-level frontends into binaries optimized for heterogeneous mobile hardware backends."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZhuH0C0G023",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a compilation and execution engine specifically optimized for the physical resource constraints and hardware diversity of edge devices (CPUs, GPUs, DSPs), emphasizing memory saving and latency reduction for on-device training.",
+    "title": "PockEngine: Sparse and Efficient Fine-tuning in a Pocket",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ligeng Zhu",
+        "display_name": "Ligeng Zhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lanxiang Hu",
+        "display_name": "Lanxiang Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ji Lin 0002",
+        "display_name": "Ji Lin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wei-Ming Chen",
+        "display_name": "Wei-Ming Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wei-Chen Wang 0002",
+        "display_name": "Wei-Chen Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chuang Gan 0001",
+        "display_name": "Chuang Gan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Song Han 0003",
+        "display_name": "Song Han",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

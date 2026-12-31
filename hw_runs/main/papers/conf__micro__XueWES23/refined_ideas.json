@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Speculative tensor tiling (overbooking), a strategy that increases buffer utilization and data reuse by constructing larger tiles based on the statistical distribution of nonzero elements in sparse tensors rather than allocating for worst-case data occupancy.",
+      "rationale": "Technical mechanism. The idea describes a specific optimization technique for sparse tensor tiling that replaces worst-case allocation with a statistical distribution-based approach, providing a clear and identifiable technical method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-overhead hardware mechanism (Tailors) designed to tolerate data overflows caused by speculative tiling, ensuring correctness while maintaining high data reuse within the memory hierarchy.",
+      "rationale": "Technical mechanism. This is a distinct hardware contribution designed to address the specific correctness challenges (overflows) introduced by the speculative tiling strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A statistical method (Swiftiles) for tile size selection that optimizes buffer utilization by choosing sizes that typically fit within the available capacity but are permitted to occasionally overflow (overbook).",
+      "rationale": "Weak. This is a redundant restatement of the first idea. While it provides a name (Swiftiles), it does not provide additional technical depth beyond the mechanism already described in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__XueWES23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware mechanism ('Tailors') and a tiling strategy ('overbooking') to optimize buffer utilization and data reuse in sparse tensor algebra accelerators, directly addressing memory hierarchy and computer architecture.",
+    "title": "Tailors: Accelerating Sparse Tensor Algebra by Overbooking Buffer Capacity",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zi Yu Xue",
+        "display_name": "Zi Yu Xue",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yannan Nellie Wu",
+        "display_name": "Yannan Nellie Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Vivienne Sze",
+        "display_name": "Vivienne Sze",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

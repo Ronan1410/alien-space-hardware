@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified GPU memory and storage architecture that integrates GPU memory, host memory, and flash memory into a single unified memory space to scale memory capacity and enable transparent data migrations.",
+      "rationale": "This is a Technical Mechanism (Architecture). While it identifies the specific components being integrated (GPU, host, and flash memory), it is somewhat underspecified as it describes the high-level goal and structure without detailing the underlying addressing or management mechanism that enables the 'unified' space and 'transparent' migrations.",
+      "quality": "medium",
+      "revised_idea": "A GPU memory and storage architecture that integrates GPU memory, host memory, and flash memory into a single unified address space to enable transparent data migrations and scale available memory capacity."
+    },
+    {
+      "idea": "A compiler-driven data migration mechanism that characterizes the predictable tensor behaviors of deep learning workloads to schedule data transfers in advance, accounting for the available bandwidth of flash and host memory to hide migration overheads.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, identifiable approach (predictable tensor behavior characterization) and a concrete implementation method (compiler-driven scheduling) to solve a specific problem (migration overheads) while considering hardware constraints (bandwidth).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ZhangZXL023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a unified memory and storage architecture for GPUs that integrates multiple memory tiers (GPU, host, and flash memory) and introduces a hardware-software cooperative mechanism for data migration scheduling.",
+    "title": "G10: Enabling An Efficient Unified GPU Memory and Storage Architecture with Smart Tensor Migrations",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haoyang Zhang",
+        "display_name": "Haoyang Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yirui Eric Zhou",
+        "display_name": "Yirui Eric Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuqi Xue",
+        "display_name": "Yuqi Xue",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yiqi Liu",
+        "display_name": "Yiqi Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jian Huang 0006",
+        "display_name": "Jian Huang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

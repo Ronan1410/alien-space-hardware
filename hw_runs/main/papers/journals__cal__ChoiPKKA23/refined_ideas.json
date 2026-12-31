@@ -1,0 +1,51 @@
+{
+  "ratings": [
+    {
+      "idea": "A Processing-In-Memory (PIM) architecture for Transformer inference that partitions KV (key/value) matrices across multiple PIM devices to perform localized vector-matrix multiplications. By multiplying a shared embedding vector with local portions of the KV matrices within individual devices, the architecture reduces the need for inter-device communication and minimizes the energy and bandwidth overhead associated with moving large KV caches.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to handle the KV cache bottleneck in Transformers by partitioning data across PIM devices and performing localized computation. The mechanism is clearly defined and distinguishable from general PIM research.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__ChoiPKKA23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific Processing-In-Memory (PIM) architecture (AttAcc) designed to accelerate Transformer inference, involving hardware-level optimizations for memory bandwidth and energy efficiency.",
+    "title": "Unleashing the Potential of PIM: Accelerating Large Batched Inference of Transformer-Based Generative Models",
+    "conference": "CAL",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jaewan Choi",
+        "display_name": "Jaewan Choi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaehyun Park 0006",
+        "display_name": "Jaehyun Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kwanhee Kyung",
+        "display_name": "Kwanhee Kyung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 4
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

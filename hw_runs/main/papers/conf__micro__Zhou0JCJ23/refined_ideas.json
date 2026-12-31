@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A region-based persistence mechanism that partitions programs into recoverable regions and persists memory stores at the region granularity, reducing the energy overhead associated with just-in-time checkpointing.",
+      "rationale": "Technical Mechanism. This idea describes a specific architectural method (program partitioning and region-level granularity) that distinguishes itself from existing JIT checkpointing approaches.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An NVM-based 'persist buffer' acting as a redo buffer that captures cacheline writebacks during region execution to ensure failure-atomic updates and maintain main memory consistency across power failures.",
+      "rationale": "Technical Mechanism. This describes a concrete hardware structure (NVM-based redo buffer) and its specific operational logic (capturing cacheline writebacks) to solve the problem of atomicity.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual-buffering speculative execution scheme that allows a subsequent recoverable region to begin execution using a separate persist buffer while the previous region's buffered data is being moved to its final NVM locations, hiding persistence latency.",
+      "rationale": "Technical Mechanism. This provides a specific, identifiable architectural scheme (dual-buffering with speculative execution) used to address a particular performance bottleneck (persistence latency).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Zhou0JCJ23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a compiler/architecture co-design for energy harvesting systems, specifically focusing on volatile cache management, NVM-based redo buffers, and speculative execution mechanisms.",
+    "title": "SweepCache: Intermittence-Aware Cache on the Cheap",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuchen Zhou 0005",
+        "display_name": "Yuchen Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianping Zeng 0001",
+        "display_name": "Jianping Zeng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jungi Jeong",
+        "display_name": "Jungi Jeong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jongouk Choi",
+        "display_name": "Jongouk Choi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
