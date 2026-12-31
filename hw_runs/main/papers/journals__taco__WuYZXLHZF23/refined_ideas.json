@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A layerwise binary-quantization mechanism with a remapping process that reduces model size by converting 32-bit floating-point DNN weights into 1-bit signs on a per-layer basis.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific implementation for weight quantization and remapping, providing enough detail to understand the method's approach to reducing model size.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bucket-encoder used to mitigate accuracy loss from quantization by encoding multiple similar floating-point residuals (quantization errors) into shared integer bucket IDs.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific structural approach (a bucket-encoder) to solve a technical problem (quantization error) via a clear method (shared integer IDs for residuals).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A partially decompressing strategy for model inference that reduces active memory overhead by loading the model in its compressed state and dynamically decompressing only the required data for the current layer during execution.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific dataflow/memory management strategy. It clearly explains the mechanism of loading compressed data and performing layer-wise dynamic decompression.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WuYZXLHZF23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on reducing the memory footprint and runtime overhead for DNN inference on resource-constrained hardware (mobile and IoT devices), specifically proposing a memory management strategy (partial decompression) and data representation techniques to optimize hardware resource utilization.",
+    "title": "Smart-DNN+: A Memory-efficient Neural Networks Compression Framework for the Model Inference",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Donglei Wu",
+        "display_name": "Donglei Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weihao Yang",
+        "display_name": "Weihao Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiangyu Zou",
+        "display_name": "Xiangyu Zou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wen Xia",
+        "display_name": "Wen Xia",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shiyi Li",
+        "display_name": "Shiyi Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhenbo Hu",
+        "display_name": "Zhenbo Hu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Weizhe Zhang",
+        "display_name": "Weizhe Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Binxing Fang",
+        "display_name": "Binxing Fang",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

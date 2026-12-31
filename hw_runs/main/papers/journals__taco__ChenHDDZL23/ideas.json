@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing data structures specifically for Persistent Memory (PM) and employs a co-design of the index and memory allocator to leverage the physical characteristics of non-volatile memory architectures.",
+  "ideas": [
+    "A lock-free concurrent level hashing scheme that utilizes atomic primitives for search, insertion, update, and deletion operations to eliminate lock-based concurrency bottlenecks in persistent memory systems.",
+    "A non-blocking resizing mechanism for hashing indexes that utilizes background threads to handle capacity expansion without blocking concurrent access operations.",
+    "A PM-aware index and memory allocator co-design that holistically optimizes the interaction between the hashing structure and the underlying memory allocation to reduce query latency and improve throughput.",
+    "A volatile announcement array combined with a helping mechanism to coordinate lock-free insertions and maintain a strong consistency model in a concurrent environment."
+  ]
+}

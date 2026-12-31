@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A weight-sharing teacher model construction method that expands the number of channels of a target tiny neural network (TNN), allowing the TNN to be treated as a subnetwork of the teacher during training.",
+      "rationale": "This is a strong technical mechanism. It describes a specific design method (channel expansion) to achieve a concrete goal (treating the TNN as a subnetwork), providing enough detail to be understood independently of the paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of gradient surgery during the joint training of a TNN and its weight-sharing teacher to resolve gradient conflicts between the two models.",
+      "rationale": "This is a technical mechanism (optimization technique), but it is rated medium because it describes the 'use of' an existing technique (gradient surgery) rather than a novel mechanism, though its application to the specific TNN-teacher conflict is a valid technical detail.",
+      "quality": "medium",
+      "revised_idea": "An optimization technique for the joint training of a TNN and its weight-sharing teacher that employs gradient surgery to resolve gradient conflicts between the two models."
+    },
+    {
+      "idea": "An uncertainty-aware distillation mechanism designed to mitigate overfitting in the teacher model during the knowledge distillation process.",
+      "rationale": "This is rated weak because it is a generic statement of an intended improvement. It mentions a 'mechanism' but fails to specify how the uncertainty is measured or utilized, making it a research objective rather than a describable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__ZhangFWDYL23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research targets the deployment of tiny neural networks on edge devices with strict physical constraints (memory, computation, bandwidth, and power) and was published in MICRO, a premier computer architecture venue.",
+    "title": "NetDistiller: Empowering Tiny Deep Learning via In Situ Distillation",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shunyao Zhang",
+        "display_name": "Shunyao Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yonggan Fu",
+        "display_name": "Yonggan Fu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shang Wu 0003",
+        "display_name": "Shang Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jyotikrishna Dass",
+        "display_name": "Jyotikrishna Dass",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haoran You",
+        "display_name": "Haoran You",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yingyan (Celine) Lin",
+        "display_name": "Yingyan (Celine) Lin",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

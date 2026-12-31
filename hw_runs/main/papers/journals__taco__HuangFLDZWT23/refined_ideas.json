@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "idea": "A method to introduce smaller logical zones in Zoned Namespace (ZNS) SSDs by tweaking the zone-to-chip mapping, which aims to improve garbage collection efficiency for Log-Structured Merge (LSM) trees by reducing data migration.",
+      "rationale": "This is a technical mechanism that specifies a concrete architectural change (tweaking zone-to-chip mapping) to achieve a specific goal. It is sufficiently detailed to be understandable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A selective zone allocation policy that manages the use of small zones to prevent the write slowdowns and performance stalls typically associated with reduced parallelism in smaller-sized zones.",
+      "rationale": "This is a technical mechanism (an allocation policy), but it is underspecified. It describes the objective and the problem it solves, but not the actual logic or criteria used for the 'selective' allocation.",
+      "quality": "medium",
+      "revised_idea": "A selective zone allocation policy that manages the distribution of writes across small zones to mitigate write slowdowns and performance stalls caused by reduced parallelism."
+    },
+    {
+      "idea": "The SubZone Ring, a mechanism employing per-chip FIFO buffers to emulate the sequential writing style of large zones, thereby enhancing parallelism utilization in systems with smaller zone sizes.",
+      "rationale": "This is a strong technical mechanism. It provides a specific name and a concrete hardware implementation detail (per-chip FIFO buffers) to solve a clearly defined problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A concurrent read prefetcher designed to improve compaction efficiency by accessing data across multiple storage chips simultaneously.",
+      "rationale": "This is a technical mechanism, but it is relatively generic. While it specifies the target (compaction efficiency) and the method (multi-chip access), it lacks a unique architectural detail that distinguishes it from standard parallel prefetching.",
+      "quality": "medium",
+      "revised_idea": "A concurrent read prefetcher that improves compaction efficiency by parallelizing data access across multiple storage chips."
+    },
+    {
+      "idea": "A read scheduling mechanism that assigns the highest priority to query requests to mitigate the performance impact of background storage operations.",
+      "rationale": "This is a weak contribution as it describes a generic priority-based scheduling approach. Assigning higher priority to foreground queries over background tasks is a standard practice and does not represent a novel technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HuangFLDZWT23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the interaction between software data structures (LSM-trees) and the physical architecture of Zoned Namespace (ZNS) SSDs, specifically addressing zone-to-chip mapping, parallelism exploitation, and buffer management to optimize storage performance.",
+    "title": "SplitZNS: Towards an Efficient LSM-Tree on Zoned Namespace SSDs",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dong Huang",
+        "display_name": "Dong Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qiankun Liu",
+        "display_name": "Qiankun Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bo Ding 0002",
+        "display_name": "Bo Ding",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wei Zhao 0034",
+        "display_name": "Wei Zhao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xueliang Wei",
+        "display_name": "Xueliang Wei",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wei Tong 0001",
+        "display_name": "Wei Tong",
+        "position": 6
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

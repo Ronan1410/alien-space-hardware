@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A formal model of embedded real-time systems (ERTS) that represents tasks as a complex sequence of an arbitrary number of jobs and job segments, allowing for more detailed software modeling than traditional approaches.",
+      "rationale": "Analytical contribution. It introduces a specific structural representation of tasks (jobs and job segments). It is rated medium because 'complex sequence' is slightly vague, but the conceptual contribution to granularity is identifiable.",
+      "quality": "medium",
+      "revised_idea": "A formal model of embedded real-time systems (ERTS) that represents tasks as sequences of an arbitrary number of jobs and job segments to provide more granular software modeling than traditional task-based models."
+    },
+    {
+      "idea": "A task-to-core affinity allocation algorithm that incorporates fine-grained data sharing overheads (memory reads and writes to shared memory) to guarantee the schedulability of hard-real-time tasks.",
+      "rationale": "Technical mechanism. It describes a specific algorithm with a clear input (memory read/write overheads) and a well-defined objective (guaranteeing hard-real-time schedulability).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compositional Timed Automata (TA) modeling framework for ERTS that integrates task affinity, data sharing overheads, and scheduling algorithms, enabling formal verification to be performed on subsets of cores to mitigate state-space explosion.",
+      "rationale": "Analytical contribution. It defines a specific formal verification method (compositional TA) and explains the technical mechanism used to solve a specific problem (mitigating state-space explosion).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__FoughaliHZ23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the formal verification of software on multicore shared-memory hardware, specifically modeling how hardware-level constraints like concurrent data access and data sharing overheads affect real-time task scheduling and schedulability.",
+    "title": "Compositional verification of embedded real-time systems",
+    "conference": "JSA",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammed Foughali",
+        "display_name": "Mohammed Foughali",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pierre-Emmanuel Hladik",
+        "display_name": "Pierre-Emmanuel Hladik",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexander Züpke",
+        "display_name": "Alexander Züpke",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

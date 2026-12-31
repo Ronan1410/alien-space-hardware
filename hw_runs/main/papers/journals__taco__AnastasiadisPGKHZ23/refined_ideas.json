@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A model-based runtime autotuning mechanism that uses performance estimation to optimize linear algebra operations based on specific problem and data characteristics.",
+      "rationale": "Technical Mechanism. While it describes a concrete approach to optimization, it is underspecified as it does not describe the nature of the model or the estimation method, making it a bit generic.",
+      "quality": "medium",
+      "revised_idea": "A runtime autotuning mechanism for linear algebra operations that employs a performance estimation model to optimize execution based on problem and data characteristics."
+    },
+    {
+      "idea": "A device selection mechanism for BLAS routine invocations that determines the optimal subset of hardware devices to employ for a given operation, addressing a gap in traditional scheduler-based approaches.",
+      "rationale": "Technical Mechanism. This is a specific contribution that targets a particular domain (BLAS) and proposes a distinct method (optimal subset selection) to improve upon existing scheduling paradigms.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A coupled autotuning and task scheduling architecture for multi-GPU systems designed to minimize data transfer bottlenecks and optimize problem splitting across GPUs with distinct memories.",
+      "rationale": "Technical Mechanism. The idea describes a specific architectural coupling of two mechanisms (autotuning and scheduling) to solve a concrete hardware constraint (distinct GPU memories) and a specific performance bottleneck.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AnastasiadisPGKHZ23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a runtime framework for optimizing dense linear algebra on multi-GPU heterogeneous systems, specifically addressing hardware-level constraints such as data transfer bottlenecks, memory distribution across distinct GPUs, and device resource utilization.",
+    "title": "PARALiA: A Performance Aware Runtime for Auto-tuning Linear Algebra on Heterogeneous Systems",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Petros Anastasiadis",
+        "display_name": "Petros Anastasiadis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nikela Papadopoulou",
+        "display_name": "Nikela Papadopoulou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Georgios I. Goumas",
+        "display_name": "Georgios I. Goumas",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nectarios Koziris",
+        "display_name": "Nectarios Koziris",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dennis Hoppe",
+        "display_name": "Dennis Hoppe",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Li Zhong 0008",
+        "display_name": "Li Zhong",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

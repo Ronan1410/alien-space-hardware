@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A lock-free concurrent level hashing scheme that utilizes atomic primitives for search, insertion, update, and deletion operations to eliminate lock-based concurrency bottlenecks in persistent memory systems.",
+      "rationale": "This idea is primarily a research topic and an objective (eliminating bottlenecks) rather than a specific technical mechanism. The mention of using atomic primitives is a generic requirement for any lock-free algorithm and does not constitute a specific, identifiable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A non-blocking resizing mechanism for hashing indexes that utilizes background threads to handle capacity expansion without blocking concurrent access operations.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the use of background threads for resizing, it lacks the specific implementation details that would distinguish it from existing non-blocking resizing techniques in literature.",
+      "quality": "medium",
+      "revised_idea": "A non-blocking resizing mechanism for hashing indexes that utilizes background threads to handle capacity expansion without blocking concurrent access operations."
+    },
+    {
+      "idea": "A PM-aware index and memory allocator co-design that holistically optimizes the interaction between the hashing structure and the underlying memory allocation to reduce query latency and improve throughput.",
+      "rationale": "This represents a technical co-design (Type A), but it is an underspecified description of a contribution. It states that an optimization occurs but does not explain the technical method or the nature of the interaction between the index and the allocator.",
+      "quality": "medium",
+      "revised_idea": "A PM-aware index and memory allocator co-design that holistically optimizes the interaction between the hashing structure and the underlying memory allocation to reduce query latency and improve throughput."
+    },
+    {
+      "idea": "A volatile announcement array combined with a helping mechanism to coordinate lock-free insertions and maintain a strong consistency model in a concurrent environment.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific, identifiable structure (volatile announcement array) and a specific technique (helping mechanism) used to achieve a concrete technical goal (lock-free insertions and strong consistency).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenHDDZL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing data structures specifically for Persistent Memory (PM) and employs a co-design of the index and memory allocator to leverage the physical characteristics of non-volatile memory architectures.",
+    "title": "Lock-Free High-performance Hashing for Persistent Memory via PM-aware Holistic Optimization",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhangyu Chen",
+        "display_name": "Zhangyu Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yu Hua 0001",
+        "display_name": "Yu Hua",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luochangqi Ding",
+        "display_name": "Luochangqi Ding",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bo Ding 0002",
+        "display_name": "Bo Ding",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pengfei Zuo",
+        "display_name": "Pengfei Zuo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xue (Steve) Liu",
+        "display_name": "Xue (Steve) Liu",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

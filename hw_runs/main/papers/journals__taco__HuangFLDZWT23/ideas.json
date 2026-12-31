@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on the interaction between software data structures (LSM-trees) and the physical architecture of Zoned Namespace (ZNS) SSDs, specifically addressing zone-to-chip mapping, parallelism exploitation, and buffer management to optimize storage performance.",
+  "ideas": [
+    "A method to introduce smaller logical zones in Zoned Namespace (ZNS) SSDs by tweaking the zone-to-chip mapping, which aims to improve garbage collection efficiency for Log-Structured Merge (LSM) trees by reducing data migration.",
+    "A selective zone allocation policy that manages the use of small zones to prevent the write slowdowns and performance stalls typically associated with reduced parallelism in smaller-sized zones.",
+    "The SubZone Ring, a mechanism employing per-chip FIFO buffers to emulate the sequential writing style of large zones, thereby enhancing parallelism utilization in systems with smaller zone sizes.",
+    "A concurrent read prefetcher designed to improve compaction efficiency by accessing data across multiple storage chips simultaneously.",
+    "A read scheduling mechanism that assigns the highest priority to query requests to mitigate the performance impact of background storage operations."
+  ]
+}

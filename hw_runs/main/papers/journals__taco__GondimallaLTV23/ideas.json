@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hardware architecture and optimization algorithms specifically for FPGA-based CNN acceleration, focusing on memory bandwidth, on-chip memory capacity, and hardware pipeline throughput.",
+  "ideas": [
+    "A theoretical framework for achieving 'full reuse' in CNNs, defining the necessary conditions and identifying 'dependence closure' as the sufficient condition to minimize on-chip memory requirements while preventing intermediate data from spilling to off-chip memory.",
+    "A dynamic programming algorithm for optimal CNN partitioning that determines cross-layer tiles to minimize off-chip memory traffic at partition boundaries, given a fixed on-chip memory capacity.",
+    "A multi-chip pipelined architecture where CNN partitions are mapped to separate chips, allowing each partition's filters and dependence closure to remain resident on-chip as data flows through the pipeline.",
+    "Staggered Asynchronous Pipelines (STAPs), a throughput optimization technique that replicates bottleneck stages in a hardware pipeline and staggers mini-batches across these replicas to balance pipeline execution without altering the underlying data partitioning."
+  ]
+}

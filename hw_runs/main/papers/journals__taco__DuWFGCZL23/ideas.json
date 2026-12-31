@@ -1,0 +1,12 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on memory disaggregation and the optimization of memory architectures using one-sided RDMA to manage replicated state machines across asymmetric CPU and memory nodes.",
+  "ideas": [
+    "A state machine replication protocol that executes all operations using exclusively one-sided RDMA, eliminating the need for active computing resources (CPUs) on memory nodes in a disaggregated memory architecture.",
+    "A lightweight log replication mechanism that couples the replicated log and the state machine, using pointer updates for remote applying to avoid the overhead of dual-copying data.",
+    "A hitchhiked log state updating scheme that bundles log state management updates with other network operations to eliminate extra network round trips.",
+    "A linearizability guarantee mechanism that combines immediate remote applying of logs after replication with local locks at the coordinator to ensure consistency.",
+    "A commit-aware log cache designed to make data visible immediately after it has been committed, reducing access latency.",
+    "A commit point identification scheme for coordinator failure recovery that reduces the overhead of log consistency recovery by streamlining the identification of the last committed state."
+  ]
+}

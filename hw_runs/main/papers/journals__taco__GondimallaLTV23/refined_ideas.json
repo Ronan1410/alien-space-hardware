@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A theoretical framework for achieving 'full reuse' in CNNs, defining the necessary conditions and identifying 'dependence closure' as the sufficient condition to minimize on-chip memory requirements while preventing intermediate data from spilling to off-chip memory.",
+      "rationale": "This is an analytical contribution (Type B). It defines a specific theoretical construct ('dependence closure') and a framework for memory optimization in CNNs, providing a reusable technical basis for hardware design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic programming algorithm for optimal CNN partitioning that determines cross-layer tiles to minimize off-chip memory traffic at partition boundaries, given a fixed on-chip memory capacity.",
+      "rationale": "This is a technical mechanism (Type A). It specifies the algorithm type (dynamic programming), the design space (cross-layer tiles), and the optimization objective (minimizing off-chip traffic under capacity constraints), making it a concrete and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-chip pipelined architecture where CNN partitions are mapped to separate chips, allowing each partition's filters and dependence closure to remain resident on-chip as data flows through the pipeline.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific hardware architectural approach (multi-chip pipelining) and a mapping strategy to leverage the 'dependence closure' concept for memory efficiency.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Staggered Asynchronous Pipelines (STAPs), a throughput optimization technique that replicates bottleneck stages in a hardware pipeline and staggers mini-batches across these replicas to balance pipeline execution without altering the underlying data partitioning.",
+      "rationale": "This is a technical mechanism (Type A). It introduces a named optimization technique with a clear implementation method (replication of bottleneck stages and staggering of batches) and a specific goal (pipeline balancing).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__GondimallaLTV23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware architecture and optimization algorithms specifically for FPGA-based CNN acceleration, focusing on memory bandwidth, on-chip memory capacity, and hardware pipeline throughput.",
+    "title": "Occam: Optimal Data Reuse for Convolutional Neural Networks",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ashish Gondimalla",
+        "display_name": "Ashish Gondimalla",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianqiao Liu",
+        "display_name": "Jianqiao Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mithuna Thottethodi",
+        "display_name": "Mithuna Thottethodi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:T. N. Vijaykumar",
+        "display_name": "T. N. Vijaykumar",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

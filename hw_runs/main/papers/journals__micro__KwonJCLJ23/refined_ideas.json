@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Integration of Persistent Memory (PMEM) and GPUs into a shared cache-coherent domain using CXL Type 2, allowing the GPU to access disaggregated PMEM directly within its memory hierarchy without software intervention.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific architectural configuration. It specifies the components (PMEM, GPU), the method (CXL Type 2), and the resulting architectural state (shared cache-coherent domain).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation of computing and checkpointing logic within the CXL controller to enable active management of training data and data persistency near the memory interface.",
+      "rationale": "While this identifies a technical mechanism (Type A) by specifying the location and purpose of the logic, it is underspecified. It does not explain the actual implementation or nature of the 'computing and checkpointing logic' (e.g., whether it is a dedicated state machine, a micro-engine, or specific arithmetic units).",
+      "quality": "medium",
+      "revised_idea": "Implementation of computing and checkpointing logic within the CXL controller to enable active management of training data and data persistency near the memory interface."
+    },
+    {
+      "idea": "A relaxed checkpointing technique for recommendation models that reduces training overhead by relaxing the required updating sequence of model parameters and embeddings across training batches.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific optimization technique. It identifies the specific method used (relaxing the updating sequence of parameters and embeddings) and the target application (recommendation models).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__KwonJCLJ23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents architectural innovations involving Compute Express Link (CXL), memory disaggregation, the integration of persistent memory (PMEM) into the GPU memory hierarchy, and the implementation of logic within a CXL controller.",
+    "title": "Failure Tolerant Training With Persistent Memory Disaggregation Over CXL",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Miryeong Kwon",
+        "display_name": "Miryeong Kwon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Junhyeok Jang",
+        "display_name": "Junhyeok Jang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hanjin Choi",
+        "display_name": "Hanjin Choi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sangwon Lee 0014",
+        "display_name": "Sangwon Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Myoungsoo Jung",
+        "display_name": "Myoungsoo Jung",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

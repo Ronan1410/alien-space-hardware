@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical model partitioning approach for 3D-CNN inference designed to exploit the memory and cache hierarchies of many-core CPU architectures.",
+      "rationale": "This is a technical mechanism (design method). It identifies a specific problem (3D-CNN inference on many-core CPUs) and a specific solution strategy (hierarchical partitioning). However, it is rated medium because the specific logic or criteria used for the partitioning are not described, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical model partitioning method for 3D-CNN inference that aligns model segments with the memory and cache hierarchies of many-core CPU architectures to reduce data movement."
+    },
+    {
+      "idea": "NUMA-aware thread scheduling optimized for distributed inference workloads to improve performance on many-core CPU platforms with non-uniform memory access.",
+      "rationale": "This is a technical mechanism (scheduling optimization). While it targets a specific hardware constraint (NUMA) and workload (distributed inference), it does not explain the actual scheduling algorithm or the mechanism used to achieve the optimization.",
+      "quality": "medium",
+      "revised_idea": "A NUMA-aware thread scheduling mechanism optimized for distributed inference workloads to minimize cross-node memory access on many-core CPU platforms."
+    },
+    {
+      "idea": "An optimization technique for 3D-img2row convolution operations tailored to exploit the computational potential of ARM many-core processors.",
+      "rationale": "This is a technical mechanism (optimization technique). It focuses on a specific operation (3D-img2row) and hardware (ARM many-core). It is rated medium because the nature of the optimization (e.g., loop transformation, vectorization, or memory alignment) is not specified.",
+      "quality": "medium",
+      "revised_idea": "An optimization technique for 3D-img2row convolution operations designed to maximize computational throughput on ARM many-core processors."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JiangHHDCCL23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing deep learning inference by explicitly exploiting hardware-level architectural features, specifically the cache hierarchies and Non-Uniform Memory Access (NUMA) characteristics of ARM many-core CPUs.",
+    "title": "Hierarchical Model Parallelism for Optimizing Inference on Many-core Processor via Decoupled 3D-CNN Structure",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiazhi Jiang",
+        "display_name": "Jiazhi Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zijiang Huang",
+        "display_name": "Zijiang Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dan Huang 0001",
+        "display_name": "Dan Huang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiangsu Du",
+        "display_name": "Jiangsu Du",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lin Chen 0002",
+        "display_name": "Lin Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ziguang Chen",
+        "display_name": "Ziguang Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yutong Lu",
+        "display_name": "Yutong Lu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A communication mechanism that combines Forward Error Correction (FEC) at the source host with random packet spraying across multiple equal-cost paths in switches, enabling the destination to recover original data without retransmission as soon as a sufficient number of encoded packets arrive.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural combination (FEC + multi-path packet spraying), the placement of components (source host and switches), and the functional outcome (recovering data without retransmission). It is sufficiently specific and understandable without the source paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for dynamically adjusting the level of data redundancy in FEC-encoded network transmissions based on the real-time packet loss rate to mitigate the impact of bursty traffic on tail latency.",
+      "rationale": "This is a Technical Mechanism. While it describes a valid optimization technique (dynamic FEC redundancy based on loss rate), it is underspecified because it does not describe the specific control logic, algorithm, or mathematical approach used to perform the adjustment.",
+      "quality": "medium",
+      "revised_idea": "A method for dynamically adjusting the level of data redundancy in FEC-encoded network transmissions based on the real-time packet loss rate to mitigate the impact of bursty traffic on tail latency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__WangDHHX23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a networking mechanism involving source host encoding and switch-level packet spraying to optimize performance (tail latency and flow completion time) in edge datacenter interconnects.",
+    "title": "Reducing tail latency with coding-based packet spraying in edge datacenters",
+    "conference": "JSA",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jing Wang 0209",
+        "display_name": "Jing Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wei Ding",
+        "display_name": "Wei Ding",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Man He",
+        "display_name": "Man He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinbin Hu 0001",
+        "display_name": "Jinbin Hu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Neal Xiong 0001",
+        "display_name": "Neal Xiong",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

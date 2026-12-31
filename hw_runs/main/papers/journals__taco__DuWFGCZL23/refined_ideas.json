@@ -1,0 +1,91 @@
+{
+  "ratings": [
+    {
+      "idea": "A state machine replication protocol that executes all operations using exclusively one-sided RDMA, eliminating the need for active computing resources (CPUs) on memory nodes in a disaggregated memory architecture.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete architectural approach (exclusive one-sided RDMA) to solve a specific problem (CPU overhead on memory nodes) within a clear context (disaggregated memory).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight log replication mechanism that couples the replicated log and the state machine, using pointer updates for remote applying to avoid the overhead of dual-copying data.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the method (coupling log and state machine via pointer updates) and the specific technical benefit (eliminating dual-copying).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hitchhiked log state updating scheme that bundles log state management updates with other network operations to eliminate extra network round trips.",
+      "rationale": "This is a technical mechanism, but the description is somewhat generic as bundling (piggybacking) is a common optimization. It is rated medium because while the application is specific, the underlying method is a standard technique.",
+      "quality": "medium",
+      "revised_idea": "A log state updating scheme that bundles management updates with concurrent network operations to reduce the number of network round trips."
+    },
+    {
+      "idea": "A linearizability guarantee mechanism that combines immediate remote applying of logs after replication with local locks at the coordinator to ensure consistency.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete combination of two techniques (immediate remote apply and local coordinator locks) to achieve a specific theoretical property (linearizability).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A commit-aware log cache designed to make data visible immediately after it has been committed, reducing access latency.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the component and the intended outcome, but does not explain the internal mechanism that makes the cache 'commit-aware'.",
+      "quality": "medium",
+      "revised_idea": "A commit-aware log cache that exposes committed data to the system immediately upon commit to reduce access latency."
+    },
+    {
+      "idea": "A commit point identification scheme for coordinator failure recovery that reduces the overhead of log consistency recovery by streamlining the identification of the last committed state.",
+      "rationale": "This represents a technical mechanism, but it is underspecified. It describes the goal (streamlining identification of the last committed state) without explaining the actual logic or method used to perform the identification.",
+      "quality": "medium",
+      "revised_idea": "A scheme for identifying the last committed state during coordinator failure recovery to reduce the overhead of log consistency recovery."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__DuWFGCZL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory disaggregation and the optimization of memory architectures using one-sided RDMA to manage replicated state machines across asymmetric CPU and memory nodes.",
+    "title": "Fast One-Sided RDMA-Based State Machine Replication for Disaggregated Memory",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jingwen Du",
+        "display_name": "Jingwen Du",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fang Wang 0001",
+        "display_name": "Fang Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Changchen Gan",
+        "display_name": "Changchen Gan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuchao Cao",
+        "display_name": "Yuchao Cao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaomin Zou",
+        "display_name": "Xiaomin Zou",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Fan Li",
+        "display_name": "Fan Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

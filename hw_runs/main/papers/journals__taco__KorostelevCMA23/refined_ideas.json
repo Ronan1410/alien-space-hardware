@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A convolution algorithm that reduces cache footprint by loading each image element into the cache only once and maximizing its reuse, eliminating the redundant data copies or repeated reloads characteristic of the im2col approach.",
+      "rationale": "This idea describes the objective and the resulting property of the algorithm (reduced cache footprint and single-loading) rather than the specific technical mechanism (e.g., a specific tiling or scheduling logic) used to achieve it. Furthermore, it is redundant with the second idea, which provides the actual technical mechanism that enables these properties.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for computing convolution using GEMM (General Matrix Multiply) microkernels that generates the output image by scattering the computation results to their corresponding locations in the output buffer.",
+      "rationale": "This is a technical mechanism (Type A) that clearly identifies the approach: leveraging GEMM microkernels and employing a scattering write pattern to construct the output buffer, which distinguishes it from the standard im2col/gathering approach.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__KorostelevCMA23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a new convolution algorithm specifically designed to optimize the use of the CPU memory hierarchy, focusing on reducing L3 cache accesses and branch instructions.",
+    "title": "YaConv: Convolution with Low Cache Footprint",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ivan Korostelev",
+        "display_name": "Ivan Korostelev",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:João P. L. de Carvalho",
+        "display_name": "João P. L. de Carvalho",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:José E. Moreira",
+        "display_name": "José E. Moreira",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:José Nelson Amaral",
+        "display_name": "José Nelson Amaral",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

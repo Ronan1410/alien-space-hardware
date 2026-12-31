@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A lazy evaluation mechanism for GraphBLAS operations that enables runtime optimizations to improve data locality.",
+      "rationale": "This is a technical mechanism (optimization technique). It is rated medium because while it identifies a specific approach (lazy evaluation) for a specific domain (GraphBLAS) and goal (data locality), it does not explain how the mechanism actually implements the deferral or the runtime optimization.",
+      "quality": "medium",
+      "revised_idea": "A lazy evaluation mechanism for GraphBLAS operations that defers execution to allow for runtime optimizations that improve data locality."
+    },
+    {
+      "idea": "A dynamic data dependence analysis technique used to identify specific operations that can facilitate data reuse within the cache.",
+      "rationale": "This is a technical mechanism (analysis algorithm). It is rated medium because it is underspecified; it does not describe the nature of the dependence analysis or the criteria used to identify the operations facilitating reuse.",
+      "quality": "medium",
+      "revised_idea": "A dynamic data dependence analysis technique that identifies specific operation patterns to facilitate data reuse within the cache."
+    },
+    {
+      "idea": "A nonblocking execution model for multiple operations that enables dynamic parallelism within GraphBLAS workflows.",
+      "rationale": "This is a technical mechanism (execution model). It is rated medium because it describes the goal (dynamic parallelism) and the category of the solution (nonblocking model) but lacks the specific structural or scheduling details that define the model.",
+      "quality": "medium",
+      "revised_idea": "A nonblocking execution model for GraphBLAS operations that enables dynamic parallelism across multiple concurrent operations."
+    },
+    {
+      "idea": "An analytic performance model that automatically determines optimal runtime parameters to maximize the performance of nonblocking execution.",
+      "rationale": "This is an analytical contribution (mathematical model). It is rated medium because it defines the model's objective (optimizing parameters for nonblocking execution) but does not specify the underlying mathematical framework or the parameters being modeled.",
+      "quality": "medium",
+      "revised_idea": "An analytic performance model that automatically determines optimal runtime parameters to maximize the performance of nonblocking execution in GraphBLAS workflows."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MastorasAY23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on software execution models (nonblocking execution and lazy evaluation) specifically designed to optimize data locality and cache utilization, which are fundamental concerns in computer architecture and memory hierarchy performance.",
+    "title": "Design and Implementation for Nonblocking Execution in GraphBLAS: Tradeoffs and Performance",
+    "conference": "TACO",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aristeidis Mastoras",
+        "display_name": "Aristeidis Mastoras",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sotiris Anagnostidis",
+        "display_name": "Sotiris Anagnostidis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Albert-Jan Nicholas Yzelman",
+        "display_name": "Albert-Jan Nicholas Yzelman",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
