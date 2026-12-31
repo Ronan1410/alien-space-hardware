@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Conversion of 1.5D and 2.5D distributed-memory SpMM (Sparse Times Dense Matrix Multiplication) algorithms into algorithms for SDDMM (Sampled Dense Times Dense Matrix Multiplication) that maintain identical communication costs and input/output data layouts.",
+      "rationale": "This is a strong technical mechanism (algorithmic optimization). It specifies a concrete method of transforming one class of distributed-memory algorithms into another while satisfying specific constraints regarding communication and data layout.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication-eliding strategy for sequenced SDDMM and SpMM operations (FusedMM) that reduces data movement by reusing the replication of an input dense matrix across both kernels.",
+      "rationale": "This is a strong technical mechanism (optimization technique). It identifies a specific, identifiable method—reusing the replication of an input dense matrix—to achieve the goal of reducing data movement in fused operations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication-eliding strategy for FusedMM that reduces overall communication overhead by fusing local SDDMM and SpMM kernels into a single operation.",
+      "rationale": "This is a weak idea because it is a redundant restatement of Idea 2. It describes the same goal and context but lacks the specific technical mechanism (reusing input replication) provided in the stronger candidate.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__BharadwajBD22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on developing communication-minimizing distributed-memory parallel algorithms for sparse matrix kernels, specifically addressing data layouts and communication overhead on high-performance computing hardware (Cray XC40).",
+    "title": "Distributed-Memory Sparse Kernels for Machine Learning",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vivek Bharadwaj",
+        "display_name": "Vivek Bharadwaj",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aydin Buluç",
+        "display_name": "Aydin Buluç",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:James Demmel",
+        "display_name": "James Demmel",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

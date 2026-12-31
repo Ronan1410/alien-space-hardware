@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "GPU-accelerated implementation of a conservative, high-order accurate finite element discretization for the Landau collision operator using the CUDA and Kokkos programming models.",
+      "rationale": "This is classified as a technical mechanism (Type A) but is rated weak because it describes the implementation of an existing method using standard programming models rather than a novel technical mechanism or architectural optimization. It lacks the specific details of how the discretization is made conservative or high-order.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Mitigation of the $\\mathcal{O}(N^2)$ computational complexity inherent in the Landau form of the Fokker-Planck equation through the use of adaptive mesh refinement (AMR) and GPU hardware acceleration.",
+      "rationale": "This is classified as an experimental finding or objective (Type C) rather than a technical mechanism. It describes a goal (mitigating complexity) and a general strategy (AMR and GPUs) rather than a specific, novel technical contribution or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fully implicit time integration scheme for the Landau collision operator designed for parallel execution within high-performance computing frameworks like PETSc.",
+      "rationale": "This is an analytical contribution (Type B). It represents a genuine numerical technique, but it is rated medium because it is underspecified; it does not name the specific implicit scheme used or explain the specific mechanism that enables its parallel execution.",
+      "quality": "medium",
+      "revised_idea": "A fully implicit time integration scheme for the Landau collision operator designed for parallel execution within high-performance computing frameworks like PETSc."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__AdamsBKW22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes the implementation of high-complexity numerical methods (Landau collision operator) using GPU-specific programming models (CUDA and Kokkos) and hardware-aware strategies like adaptive mesh refinement to mitigate $\\mathcal{O}(N^2)$ computational costs.",
+    "title": "Landau collision operator in the CUDA programming model applied to thermal quench plasmas",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mark F. Adams",
+        "display_name": "Mark F. Adams",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dylan P. Brennan",
+        "display_name": "Dylan P. Brennan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Matthew G. Knepley",
+        "display_name": "Matthew G. Knepley",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peng Wang",
+        "display_name": "Peng Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

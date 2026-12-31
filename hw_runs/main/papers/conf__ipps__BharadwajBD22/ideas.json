@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on developing communication-minimizing distributed-memory parallel algorithms for sparse matrix kernels, specifically addressing data layouts and communication overhead on high-performance computing hardware (Cray XC40).",
+  "ideas": [
+    "Conversion of 1.5D and 2.5D distributed-memory SpMM (Sparse Times Dense Matrix Multiplication) algorithms into algorithms for SDDMM (Sampled Dense Times Dense Matrix Multiplication) that maintain identical communication costs and input/output data layouts.",
+    "A communication-eliding strategy for sequenced SDDMM and SpMM operations (FusedMM) that reduces data movement by reusing the replication of an input dense matrix across both kernels.",
+    "A communication-eliding strategy for FusedMM that reduces overall communication overhead by fusing local SDDMM and SpMM kernels into a single operation."
+  ]
+}

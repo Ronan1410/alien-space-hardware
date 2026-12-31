@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A framework mechanism for seamless data spilling to higher-level memory hierarchies (main memory and disk) to enable the execution of datasets that exceed the physical capacity of available GPU memory.",
+      "rationale": "Technical Mechanism. While it identifies the objective and the high-level concept of data spilling, it is underspecified because it does not explain the actual mechanism or algorithm used to achieve 'seamless' movement (e.g., a specific paging policy or management structure).",
+      "quality": "medium",
+      "revised_idea": "A framework mechanism for seamless data spilling to higher-level memory hierarchies (main memory and disk) to enable the execution of datasets that exceed the physical capacity of available GPU memory."
+    },
+    {
+      "idea": "A method for automatically inferring kernel data requirements and dependencies between subsequent kernel launches by using data access annotations on existing CUDA kernels.",
+      "rationale": "Technical Mechanism. This is a strong contribution because it identifies a specific problem (inferring kernel dependencies) and a concrete, identifiable technical approach (using data access annotations on existing CUDA kernels).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scheduling strategy for multi-GPU and multi-node environments that maximizes resource efficiency by overlapping kernel execution, data movement, and scheduling tasks.",
+      "rationale": "Technical Mechanism. Although it specifies which tasks are being overlapped, it is a medium-quality idea because it lacks the specific algorithmic logic or scheduling policy used to manage and orchestrate these overlaps.",
+      "quality": "medium",
+      "revised_idea": "A scheduling strategy for multi-GPU and multi-node environments that maximizes resource efficiency by overlapping kernel execution, data movement, and scheduling tasks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HeldensHWMN22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a programming framework designed to manage memory hierarchy (spilling to RAM/disk) and optimize workload distribution/scheduling across multiple GPUs and nodes, directly addressing physical hardware constraints like memory capacity and compute power.",
+    "title": "Lightning: Scaling the GPU Programming Model Beyond a Single GPU",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Stijn Heldens",
+        "display_name": "Stijn Heldens",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pieter Hijma",
+        "display_name": "Pieter Hijma",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ben van Werkhoven",
+        "display_name": "Ben van Werkhoven",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jason Maassen",
+        "display_name": "Jason Maassen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rob van Nieuwpoort",
+        "display_name": "Rob van Nieuwpoort",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

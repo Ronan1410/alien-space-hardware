@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic task allocation strategy based on data selection that determines task-to-GPU mapping to minimize data movement across the communication bus in multi-GPU systems.",
+      "rationale": "This is a strong technical mechanism. It identifies the specific approach (data selection), the specific mechanism (task-to-GPU mapping), and the technical objective (minimizing data movement across the bus), making it understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A custom data eviction policy designed for task-based runtime systems to manage limited local memory on hardware accelerators.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes what the contribution is (an eviction policy) but fails to explain the logic or specific criteria that define the 'custom' approach.",
+      "quality": "medium",
+      "revised_idea": "A custom data eviction policy designed for task-based runtime systems to manage limited local memory on hardware accelerators."
+    },
+    {
+      "idea": "An enhanced offline scheduler for single-GPU execution that incorporates load balancing and task stealing mechanisms to optimize task processing.",
+      "rationale": "This is a technical mechanism, but it is underspecified. The term 'enhanced' is a generic improvement statement, and the combination of 'offline' (typically static) and 'task stealing' (typically dynamic) is technically ambiguous without further detail on the implementation.",
+      "quality": "medium",
+      "revised_idea": "An enhanced offline scheduler for single-GPU execution that incorporates load balancing and task stealing mechanisms to optimize task processing."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GonthierMT22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing task scheduling to mitigate performance bottlenecks caused by physical hardware constraints, specifically limited GPU memory and the bandwidth of the communication bus between the CPU and GPUs.",
+    "title": "Memory-Aware Scheduling of Tasks Sharing Data on Multiple GPUs with Dynamic Runtime Systems",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Maxime Gonthier",
+        "display_name": "Maxime Gonthier",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Loris Marchal",
+        "display_name": "Loris Marchal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Samuel Thibault",
+        "display_name": "Samuel Thibault",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
