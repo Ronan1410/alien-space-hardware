@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "An optimal hardware implementation of the $O(n^3)$ dynamic programming algorithm for the Optimal Polygon Triangulation (OPT) problem, designed for the High Bandwidth Memory (HBM) model. The implementation utilizes a logic circuit of size $O(s^2)$ and achieves a time complexity of $O(\frac{n^{3}}{sp}+\frac{n^{3}}{s^{2}}+\frac{n^{3}}{s^{3}}l)$ by leveraging the model's burst-mode access and parallel element reading/writing capabilities.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware architecture for a well-defined problem (OPT) targeting a specific memory model (HBM), providing clear circuit complexity, time complexity, and the specific hardware mechanisms (burst-mode and parallel access) used to achieve these results.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A theoretical lower bound for solving the Optimal Polygon Triangulation problem in the High Bandwidth Memory model, establishing that any hardware algorithm using a logic circuit of size $O(s^2)$ requires at least $\\Omega(\frac{n^3}{sp} + \frac{n^3}{s^2})$ time.",
+      "rationale": "This is an Analytical Contribution. It provides a formal theoretical lower bound that defines the fundamental limits of solving the OPT problem under specific hardware resource constraints in the HBM model. It is specific, identifiable, and distinct from the implementation in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__NakanoP22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research develops a hardware algorithm specifically optimized for a theoretical High Bandwidth Memory (HBM) model, considering hardware-specific constraints such as logic circuit size, memory latency, parallel element access, and burst-mode access patterns.",
+    "title": "Optimal Triangulation on the High Bandwidth Memory Model",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Koji Nakano",
+        "display_name": "Koji Nakano",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Victor Poupet",
+        "display_name": "Victor Poupet",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache-oblivious algorithm for sparse matrix-sparse matrix multiplication (SpGEMM) that achieves optimal worst-case I/O complexity ($O(N^2/(BM))$ read-I/Os and $O(N^2/B)$ write-I/Os), and can be further optimized to $O(N^2/(BM))$ write-I/Os when the output does not need to be stored.",
+      "rationale": "This is a strong technical mechanism (an algorithm). It identifies a specific method (cache-oblivious SpGEMM) and provides detailed, quantifiable theoretical performance bounds (I/O complexity), making the contribution clear and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An I/O-efficient algorithmic solution for the sparse 2- vs 3-diameter problem on sparse directed graphs, achieved by applying the cache-oblivious sparse matrix multiplication technique.",
+      "rationale": "This represents a technical mechanism (an algorithmic application), but it is underspecified. While it identifies the problem and the tool used, it does not explain the specific mechanism or reduction that enables the application of SpGEMM to the graph diameter problem, making the contribution incomplete without the source paper.",
+      "quality": "medium",
+      "revised_idea": "An I/O-efficient algorithmic solution for the sparse 2- vs 3-diameter problem on sparse directed graphs, achieved by applying the cache-oblivious sparse matrix multiplication technique."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__GleinigBH22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing algorithms for sparse matrix-sparse matrix multiplication by minimizing I/O complexity and data movement across the memory hierarchy, which is a fundamental concern for hardware performance.",
+    "title": "I/O-Optimal Cache-Oblivious Sparse Matrix-Sparse Matrix Multiplication",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Niels Gleinig",
+        "display_name": "Niels Gleinig",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maciej Besta",
+        "display_name": "Maciej Besta",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Torsten Hoefler",
+        "display_name": "Torsten Hoefler",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

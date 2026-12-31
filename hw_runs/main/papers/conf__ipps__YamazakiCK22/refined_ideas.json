@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-precision implementation of the $s$-step Conjugate Gradient algorithm that utilizes higher precision during critical parts of the iteration to improve convergence rates and mitigate numerical instability.",
+      "rationale": "This is a technical mechanism. While it describes a clear approach (mixed-precision), it is rated medium because it is underspecified; it does not define which 'critical parts' of the $s$-step CG algorithm require higher precision, making the contribution slightly vague.",
+      "quality": "medium",
+      "revised_idea": "A mixed-precision implementation of the $s$-step Conjugate Gradient algorithm that selectively employs higher precision for numerically sensitive operations within the iteration to improve convergence rates and mitigate instability."
+    },
+    {
+      "idea": "The integration of a residual replacement strategy within $s$-step Conjugate Gradient iterations to improve the attainable accuracy of the solution in finite precision environments.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete technique (residual replacement) and its application to a specific algorithm ($s$-step CG) to address a well-defined problem (attainable accuracy in finite precision).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__YamazakiCK22",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes algorithmic optimizations (mixed precision and residual replacement) specifically designed to improve the performance, stability, and communication efficiency of the s-step Conjugate Gradient algorithm when implemented on GPU-based supercomputing architectures.",
+    "title": "Mixed Precision $s$-step Conjugate Gradient with Residual Replacement on GPUs",
+    "conference": "IPPS",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ichitaro Yamazaki",
+        "display_name": "Ichitaro Yamazaki",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Erin Carson",
+        "display_name": "Erin Carson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brian Michael Kelley",
+        "display_name": "Brian Michael Kelley",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
