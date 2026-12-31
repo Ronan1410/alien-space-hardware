@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a new DRAM operation and a modified memory controller architecture to optimize DRAM refresh latency and mitigate RowHammer effects, focusing on memory technology and architecture.",
+  "ideas": [
+    "A method for parallelizing DRAM operations called Hidden Row Activation (HiRA), which allows a row to be refreshed concurrently with the access or refresh of another row within the same bank without modifying off-the-shelf DRAM chips. This is achieved by identifying pairs of rows in the same bank that are connected to different charge restoration circuitry, allowing simultaneous activation without data loss.",
+    "A memory controller scheduling mechanism (HiRA-MC) that modifies the request scheduler to overlap refresh operations with memory accesses or other refresh operations whenever a compatible row pair (as identified by HiRA) is available."
+  ]
+}

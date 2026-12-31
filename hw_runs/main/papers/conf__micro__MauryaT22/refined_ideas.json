@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A microarchitecture for qubit control that reduces memory bandwidth requirements by compressing read-only waveforms at compile time and performing runtime decompression before streaming the data to Digital-to-Analog Converters (DACs).",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a complete, specific architectural dataflow (compile-time compression to runtime decompression to DAC streaming) and identifies the specific technical objective (reducing memory bandwidth) within a clear context (qubit control).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of a hardware-efficient Discrete Cosine Transform (DCT) as the core mechanism for a runtime decompression engine to increase effective waveform memory bandwidth.",
+      "rationale": "This idea is redundant. It describes the specific implementation detail (the DCT-based engine) of the runtime decompression mechanism already established in the first idea. The first idea is the more informative and comprehensive contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive compression scheme designed to reduce the power consumption of the hardware decompression engine in cryogenic CMOS ASIC controllers.",
+      "rationale": "This is a weak contribution because it functions as a research objective or motivation rather than a technical mechanism. It states the goal (reducing power consumption) and the context (cryogenic CMOS), but fails to explain the mechanism of how the compression is 'adaptive'.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__MauryaT22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific microarchitecture (COMPAQT) involving on-chip memory management, a hardware decompression engine, and an adaptive compression scheme for ASIC and RFSoC qubit control hardware.",
+    "title": "COMPAQT: Compressed Waveform Memory Architecture for Scalable Qubit Control",
+    "conference": "MICRO",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Satvik Maurya",
+        "display_name": "Satvik Maurya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Swamit S. Tannu",
+        "display_name": "Swamit S. Tannu",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

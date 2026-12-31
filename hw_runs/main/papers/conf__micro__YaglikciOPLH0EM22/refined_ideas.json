@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for parallelizing DRAM operations called Hidden Row Activation (HiRA), which allows a row to be refreshed concurrently with the access or refresh of another row within the same bank without modifying off-the-shelf DRAM chips. This is achieved by identifying pairs of rows in the same bank that are connected to different charge restoration circuitry, allowing simultaneous activation without data loss.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific hardware property (different charge restoration circuitry) and provides a clear, standalone method to exploit it for a specific goal (parallel DRAM operations) without requiring hardware modifications.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory controller scheduling mechanism (HiRA-MC) that modifies the request scheduler to overlap refresh operations with memory accesses or other refresh operations whenever a compatible row pair (as identified by HiRA) is available.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It states that the scheduler is 'modified' to overlap operations based on row pairs, but it does not describe the actual scheduling logic, priority rules, or timing constraints used to achieve this overlap, making it a medium-quality contribution.",
+      "quality": "medium",
+      "revised_idea": "A memory controller scheduling mechanism (HiRA-MC) that enables the overlapping of DRAM refresh operations with memory accesses or other refreshes by scheduling requests specifically when compatible row pairs, as identified by the HiRA method, are available."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__YaglikciOPLH0EM22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new DRAM operation and a modified memory controller architecture to optimize DRAM refresh latency and mitigate RowHammer effects, focusing on memory technology and architecture.",
+    "title": "HiRA: Hidden Row Activation for Reducing Refresh Latency of Off-the-Shelf DRAM Chips",
+    "conference": "MICRO",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lois Orosa 0001",
+        "display_name": "Lois Orosa",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Oguz Ergin",
+        "display_name": "Oguz Ergin",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

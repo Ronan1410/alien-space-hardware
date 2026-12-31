@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based memory protection mechanism that tags heap-associated pointers with metadata indices and enforces tag propagation during common pointer operations to mitigate heap overflow and use-after-free vulnerabilities.",
+      "rationale": "This is a strong technical mechanism. It specifies the exact method (tagging pointers with metadata indices), the operational requirement (tag propagation), and the target problem (heap overflow/use-after-free), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A decoupled, configurable hardware coprocessor architecture designed to perform validation of heap buffer accesses independently from the main processor core.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural approach (a decoupled, configurable coprocessor) to isolate a specific function (heap buffer validation) from the main core, which is a clear structural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An asynchronous validation design for hardware security monitors intended to reduce the performance overhead typically associated with synchronous access validation.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While 'asynchronous validation' is a concrete design choice, the description focuses more on the intention (reducing overhead) than the actual implementation details of how the asynchrony is managed.",
+      "quality": "medium",
+      "revised_idea": "A hardware security monitor design utilizing asynchronous validation to decouple the access verification process from the processor's critical execution path, reducing synchronous performance overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__vlsid__DeG22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-assisted security scheme involving a configurable coprocessor architecture, hardware-based tag propagation, and an asynchronous validation design for a RISC-V SoC.",
+    "title": "HeapSafe: Securing Unprotected Heaps in RISC-V",
+    "conference": "VLSID",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Asmit De",
+        "display_name": "Asmit De",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Swaroop Ghosh",
+        "display_name": "Swaroop Ghosh",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
