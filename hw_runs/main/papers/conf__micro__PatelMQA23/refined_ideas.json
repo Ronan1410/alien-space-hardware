@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A near-memory accelerated software-defined far memory (SFM) architecture that exploits the 'coldness' of data during swap-in and swap-out operations to perform compression and decompression tasks.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware architecture (near-memory accelerated SFM) and a concrete method for triggering compression/decompression based on data access patterns ('coldness') during swap operations. It is specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism that leverages DRAM refresh cycles to seamlessly switch memory access control between the CPU and a near-memory accelerator.",
+      "rationale": "This is a Technical Mechanism. It proposes a concrete implementation detail (using DRAM refresh cycles) to solve the specific problem of access control arbitration between a host CPU and a near-memory accelerator.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique to mitigate memory interference caused by SFM swap operations by parallelizing near-memory accelerator accesses with DRAM row refreshes.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization technique to reduce memory interference by scheduling accelerator accesses to overlap with DRAM refresh periods. Although it also mentions refresh cycles like the second idea, the technical goal (interference mitigation via parallelization) is distinct from access control switching.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__PatelMQA23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes XFM, a near-memory accelerated architecture for software-defined far memory. It proposes specific hardware-level mechanisms, including the use of near-memory accelerators, the manipulation of DRAM refresh cycles for access control, and the parallelization of accelerator tasks with row refreshes to mitigate memory interference.",
+    "title": "XFM: Accelerated Software-Defined Far Memory",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Neel Patel",
+        "display_name": "Neel Patel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amin Mamandipoor",
+        "display_name": "Amin Mamandipoor",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Derrick Quinn",
+        "display_name": "Derrick Quinn",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mohammad Alian",
+        "display_name": "Mohammad Alian",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

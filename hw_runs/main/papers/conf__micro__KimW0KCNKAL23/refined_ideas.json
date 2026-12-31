@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A chip-wise physical-to-DRAM address randomization scheme that uses a boot-time key to scramble rows within individual chips. This mechanism is designed to distribute Row Hammer victim errors across multiple Chipkill codewords to prevent error bursts from exceeding ECC correction capabilities.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware approach (boot-time key-based scrambling) and a clear technical objective (distributing errors across Chipkill codewords) that is sufficiently detailed to be understood and implemented independently.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Row Hammer diagnosis and correction method that utilizes error profiles from on-die ECC (OECC) scrubbing to identify victim rows. This approach leverages observed error characteristics to detect Row Hammer-induced errors and employs Chipkill to perform the subsequent correction.",
+      "rationale": "This is a Technical Mechanism. It outlines a specific diagnostic flow (OECC scrubbing profiles for victim identification) and a correction path (Chipkill), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KimW0KCNKAL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel hardware-level mechanism (Cube) for DRAM address randomization and error-profile-based diagnosis to mitigate Row Hammer vulnerabilities, directly involving memory architecture and fault tolerance.",
+    "title": "How to Kill the Second Bird with One ECC: The Pursuit of Row Hammer Resilient DRAM",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Jaemin Kim",
+        "display_name": "Michael Jaemin Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Minbok Wi",
+        "display_name": "Minbok Wi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jaehyun Park 0006",
+        "display_name": "Jaehyun Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Seoyoung Ko",
+        "display_name": "Seoyoung Ko",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaeyoung Choi",
+        "display_name": "Jaeyoung Choi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hwayong Nam",
+        "display_name": "Hwayong Nam",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Eojin Lee 0001",
+        "display_name": "Eojin Lee",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

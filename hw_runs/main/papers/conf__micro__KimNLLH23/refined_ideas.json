@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A data flow transformation that interleaves input and weight gradient computations into a single fused operation, reducing redundant accesses to the shared output gradient during the backward pass.",
+      "rationale": "This is a strong technical mechanism. It describes a specific dataflow optimization (interleaving/fusion) and identifies the exact hardware efficiency gain (reducing redundant accesses to a specific shared tensor).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A selection algorithm that determines the optimal tile access order for interleaved gradient computations based on tensor dimensions to maximize data locality in on-chip scratchpad memory.",
+      "rationale": "This is a strong technical mechanism. It describes a specific algorithmic contribution (tile access ordering) with a clear input (tensor dimensions) and a clear goal (maximizing scratchpad locality).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A partitioning and mapping scheme for gradient computations designed to optimize data reuse across both single-core and multi-core NPU architectures.",
+      "rationale": "This is a medium technical mechanism. While it describes a genuine contribution type (partitioning and mapping), it is underspecified. It states the objective (optimize data reuse) but does not explain the method or logic used to achieve that partitioning.",
+      "quality": "medium",
+      "revised_idea": "A partitioning and mapping scheme for gradient computations that optimizes data reuse across single-core and multi-core NPU architectures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KimNLLH23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing NPU (Neural Processing Unit) architectures by improving data flow, on-chip scratchpad memory (SPM) utilization, and multi-core partitioning/mapping strategies during DNN training.",
+    "title": "Improving Data Reuse in NPU On-chip Memory with Interleaved Gradient Order for DNN Training",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jungwoo Kim 0002",
+        "display_name": "Jungwoo Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seonjin Na",
+        "display_name": "Seonjin Na",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sanghyeon Lee",
+        "display_name": "Sanghyeon Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sunho Lee 0003",
+        "display_name": "Sunho Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaehyuk Huh 0001",
+        "display_name": "Jaehyuk Huh",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

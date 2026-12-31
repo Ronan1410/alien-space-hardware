@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A bucket-based accumulation unit that utilizes multiple small accumulators organized by exponent ranges to perform accumulation in the fixed-point domain, thereby reducing the power consumption associated with operand alignment and floating-point format conversion.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly defines the architecture (exponent-range-organized buckets), the specific domain of operation (fixed-point), and the technical benefit (reducing alignment and conversion overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An inter-bucket carry propagation mechanism that allows overflow from one bucket to be transmitted to an adjacent bucket, reducing the frequency of operations required by the main floating-point adder.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific, identifiable circuit/logic mechanism (inter-bucket carry propagation) and explains its specific purpose in reducing the workload of the main adder.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An out-of-bound-aware, adaptive, and circular bucket accumulator designed to minimize the hardware overhead inherent in implementing a bucket-based accumulation architecture.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific architectural approach (adaptive and circular structure) to address a specific hardware constraint (overhead/out-of-bounds management).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A shared floating-point accumulator (FP-Acc) architecture that shares a single addition unit across several Multiply-Accumulate (MAC) engines to reduce area overhead by exploiting low hardware activity.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware-sharing architecture and the specific mechanism (sharing an addition unit across MAC engines) used to achieve the optimization (area reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__LoL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a novel hardware architecture (a processing engine) for deep neural networks, focusing on circuit-level optimizations such as specialized accumulator structures, carry propagation mechanisms, and shared arithmetic units to improve area and energy efficiency.",
+    "title": "Bucket Getter: A Bucket-based Processing Engine for Low-bit Block Floating Point (BFP) DNNs",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yun-Chen Lo",
+        "display_name": "Yun-Chen Lo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ren-Shuo Liu",
+        "display_name": "Ren-Shuo Liu",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

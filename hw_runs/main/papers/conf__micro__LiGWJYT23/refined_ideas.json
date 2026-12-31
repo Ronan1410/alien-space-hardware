@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "An \"in-PTE\" directory mechanism used to reduce the total number of page table invalidations required to maintain translation coherence during page migrations in multi-GPU systems.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific structural modification (an 'in-PTE' directory) to address a concrete problem (translation coherence during page migration in multi-GPU systems). The approach is identifiable and sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for batching multiple page table invalidation requests to exploit spatial locality, thereby reducing the latency overhead associated with maintaining translation coherence in multi-GPU environments.",
+      "rationale": "This is a Technical Mechanism. While it describes a concrete optimization (batching based on spatial locality), the term 'technique for batching' is somewhat generic. It lacks detail on the specific implementation (e.g., the triggering logic or the buffering mechanism) to be rated strong, but it is a reusable technical approach.",
+      "quality": "medium",
+      "revised_idea": "A mechanism to batch multiple page table invalidation requests by exploiting spatial locality to reduce the latency overhead of maintaining translation coherence in multi-GPU systems."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__LiGWJYT23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on memory architecture and address translation mechanisms (TLB misses, page table invalidations) specifically designed for multi-GPU hardware systems.",
+    "title": "IDYLL: Enhancing Page Translation in Multi-GPUs via Light Weight PTE Invalidations",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bingyao Li 0001",
+        "display_name": "Bingyao Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yanan Guo 0002",
+        "display_name": "Yanan Guo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yueqi Wang 0007",
+        "display_name": "Yueqi Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jun Yang 0002",
+        "display_name": "Jun Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xulong Tang",
+        "display_name": "Xulong Tang",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

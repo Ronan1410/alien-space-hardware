@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism to increase address translation reach by repurposing L2 cache blocks to store clusters of Translation Lookaside Buffer (TLB) entries, creating a high-capacity, low-latency backup for the last-level TLB.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific hardware structure (repurposing L2 blocks to store TLB clusters). It is sufficiently specific and understandable as a standalone architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A page table walk (PTW) cost predictor that identifies addresses that are costly to translate based on the frequency and latency of their associated page table walks, ensuring that repurposed cache space is used only for entries that provide the most significant performance benefit.",
+      "rationale": "This is a technical mechanism (Type A) in the form of an optimization algorithm. It defines the specific metrics used for prediction (frequency and latency of PTWs), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A TLB-aware cache replacement policy that prioritizes the retention of TLB entries in the cache hierarchy by monitoring translation pressure (such as the last-level TLB miss rate) and the specific reuse characteristics of those entries.",
+      "rationale": "This is a technical mechanism (Type A) describing a cache management algorithm. It identifies the specific control signals/metrics (translation pressure and reuse characteristics) required for the policy, distinguishing it from a general research objective.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KanellopoulosNB23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new processor microarchitecture mechanism (Victima) involving the repurposing of L2 cache resources to optimize TLB (Translation Lookaside Buffer) performance and reduce page table walk overhead.",
+    "title": "Victima: Drastically Increasing Address Translation Reach by Leveraging Underutilized Cache Resources",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hong Chul Nam",
+        "display_name": "Hong Chul Nam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Rakesh Kumar 0003",
+        "display_name": "Rakesh Kumar",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Davide B. Bartolini",
+        "display_name": "Davide B. Bartolini",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

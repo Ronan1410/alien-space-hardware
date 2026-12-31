@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a new hardware architecture for tensor cores to support unstructured sparsity, specifically introducing a new data displacement mechanism (SUDS) and a scheduling strategy for systolic pipelines.",
+  "ideas": [
+    "Single-step uni-directional displacement (SUDS), a hardware mechanism that addresses load imbalance in tensor cores by allowing a filter element's multiplication to occur either in its original position or be displaced to a vacant multiply-accumulate (MAC) unit in the adjacent row below, while performing the accumulation in the original row to preserve output stationarity.",
+    "An optimal work assignment algorithm designed to manage the mapping and distribution of computations specifically for the single-step uni-directional displacement (SUDS) mechanism.",
+    "An offline systolic scheduling technique that groups sparse filters with similar, statically-known execution times (determined by their number of non-zero elements) to minimize the occurrence of bubbles in a tensor core's systolic pipeline."
+  ]
+}

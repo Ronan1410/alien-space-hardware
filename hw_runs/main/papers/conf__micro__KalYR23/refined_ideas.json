@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An asynchronous execution scheme for near-bank processing-in-memory (PIM) that replaces synchronous all-bank computation with single-bank compute commands and allows each processing unit to operate on multiple DRAM columns. This mechanism enables the memory controller to overlap computation in one bank with activation and precharge operations in others, mitigating throughput degradation caused by row-open timing constraints such as tFAW.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural change (single-bank compute commands vs. synchronous all-bank), a hardware capability (processing units on multiple columns), and the specific hardware constraint it addresses (tFAW and bank timing overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A modified matrix-vector multiplication method for PIM that replaces the traditional inner-product approach—which requires data broadcasting and simultaneous computation across all processing units—with a method that permits asynchronous data transfer and independent execution across processing units.",
+      "rationale": "This is a strong technical mechanism/algorithm (Type A). It provides a clear contrast between the traditional approach (broadcasting/simultaneous computation) and the proposed approach (asynchronous transfer/independent execution), making the contribution identifiable and specific to PIM dataflow.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KalYR23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new asynchronous execution architecture for near-bank processing-in-memory (PIM) and modifies matrix-vector multiplication to optimize DRAM bank-level parallelism and timing constraints.",
+    "title": "AESPA: Asynchronous Execution Scheme to Exploit Bank-Level Parallelism of Processing-in-Memory",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hongju Kal",
+        "display_name": "Hongju Kal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chanyoung Yoo",
+        "display_name": "Chanyoung Yoo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Won Woo Ro",
+        "display_name": "Won Woo Ro",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

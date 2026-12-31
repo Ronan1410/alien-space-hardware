@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific hardware accelerator architecture for Sparse Matrix-Matrix Multiplication (SpGEMM) and introduces new hardware-centric mechanisms like pseudo-tiling and Runtime Operand Descriptors to optimize data movement and memory access.",
+  "ideas": [
+    "Hardware-based pseudo-tiling: A mechanism that performs logical tiling on an existing compressed matrix without the need to generate and store separate compression formats for each individual tile, reducing the memory overhead associated with software-based tiling.",
+    "Runtime Operand Descriptor: A mechanism that uses descriptors to identify and point to effectual column-row pairs within a pseudo-tile, allowing the hardware accelerator to skip ineffectual memory accesses during computation.",
+    "Hierarchical pseudo-tiling: An optimization strategy that employs super-tiling to combine multiple pseudo-tiles and sub-tiling to further partition a pseudo-tile to improve the efficiency of the tiling process."
+  ]
+}

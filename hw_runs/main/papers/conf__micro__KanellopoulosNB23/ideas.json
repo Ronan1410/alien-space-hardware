@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a new processor microarchitecture mechanism (Victima) involving the repurposing of L2 cache resources to optimize TLB (Translation Lookaside Buffer) performance and reduce page table walk overhead.",
+  "ideas": [
+    "A mechanism to increase address translation reach by repurposing L2 cache blocks to store clusters of Translation Lookaside Buffer (TLB) entries, creating a high-capacity, low-latency backup for the last-level TLB.",
+    "A page table walk (PTW) cost predictor that identifies addresses that are costly to translate based on the frequency and latency of their associated page table walks, ensuring that repurposed cache space is used only for entries that provide the most significant performance benefit.",
+    "A TLB-aware cache replacement policy that prioritizes the retention of TLB entries in the cache hierarchy by monitoring translation pressure (such as the last-level TLB miss rate) and the specific reuse characteristics of those entries."
+  ]
+}

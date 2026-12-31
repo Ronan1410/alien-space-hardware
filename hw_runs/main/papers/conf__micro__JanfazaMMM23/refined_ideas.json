@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A gradient prediction mechanism that uses a small auxiliary neural network to predict gradients for various layers of a deep neural network, bypassing the sequential dependency of standard backpropagation.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific approach (auxiliary neural network) to solve a well-known problem in DNN training (the sequential nature of backpropagation) and is sufficiently specific to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tensor reorganization method designed to make the prediction of a large number of gradients computationally feasible for the prediction network.",
+      "rationale": "This is a technical mechanism (optimization technique). However, it is rated medium because it describes the goal (making prediction feasible) rather than the specific method of reorganization used to achieve that feasibility.",
+      "quality": "medium",
+      "revised_idea": "A tensor reorganization method that optimizes the layout of gradient data to reduce the computational overhead required for an auxiliary network to predict a large number of gradients."
+    },
+    {
+      "idea": "An adaptive scheduling strategy that alternates between using actual backpropagated gradients and predicted gradients, dynamically adjusting the usage to balance training accuracy and system performance.",
+      "rationale": "This is a strong technical mechanism. It describes a specific algorithmic strategy (adaptive scheduling/alternation) to manage a clear trade-off between accuracy and performance, making it a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware extension for DNN accelerators that integrates the gradient prediction logic to reduce off-chip memory access and lower energy consumption during training.",
+      "rationale": "This is a technical mechanism (hardware architecture). It is rated medium because 'hardware extension' and 'integrates logic' are somewhat generic; it describes the intended benefit (memory/energy reduction) more than the specific architectural structure of the extension.",
+      "quality": "medium",
+      "revised_idea": "A hardware architecture extension for DNN accelerators that incorporates dedicated gradient prediction logic to minimize off-chip memory traffic and reduce energy consumption during the training process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__JanfazaMMM23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware extension for DNN accelerators and focuses on reducing off-chip memory access and improving energy efficiency, which are core computer architecture concerns. It was published in MICRO, a premier computer architecture venue.",
+    "title": "ADA-GP: Accelerating DNN Training By Adaptive Gradient Prediction",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vahid Janfaza",
+        "display_name": "Vahid Janfaza",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shantanu Mandal",
+        "display_name": "Shantanu Mandal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Farabi Mahmud",
+        "display_name": "Farabi Mahmud",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Abdullah Muzahid",
+        "display_name": "Abdullah Muzahid",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

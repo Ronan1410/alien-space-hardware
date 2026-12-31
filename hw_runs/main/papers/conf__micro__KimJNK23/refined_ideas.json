@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Hardware-based pseudo-tiling: A mechanism that performs logical tiling on an existing compressed matrix without the need to generate and store separate compression formats for each individual tile, reducing the memory overhead associated with software-based tiling.",
+      "rationale": "Type A: Technical Mechanism. This describes a specific hardware mechanism (logical tiling on existing formats) and clearly identifies its technical advantage (reduction of memory overhead compared to software-based methods).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Runtime Operand Descriptor: A mechanism that uses descriptors to identify and point to effectual column-row pairs within a pseudo-tile, allowing the hardware accelerator to skip ineffectual memory accesses during computation.",
+      "rationale": "Type A: Technical Mechanism. It defines a specific hardware structure (Runtime Operand Descriptor) and explains its technical function (identifying effectual pairs to skip unnecessary memory accesses).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hierarchical pseudo-tiling: An optimization strategy that employs super-tiling to combine multiple pseudo-tiles and sub-tiling to further partition a pseudo-tile to improve the efficiency of the tiling process.",
+      "rationale": "Type A: Technical Mechanism. While it identifies a specific hierarchical approach (super-tiling and sub-tiling), the description is somewhat underspecified regarding the implementation logic and uses a generic phrase for the intended improvement.",
+      "quality": "medium",
+      "revised_idea": "Hierarchical pseudo-tiling: A multi-level tiling strategy that employs super-tiling to aggregate multiple pseudo-tiles and sub-tiling to partition pseudo-tiles into smaller units, optimizing the granularity of the tiling process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__KimJNK23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware accelerator architecture for Sparse Matrix-Matrix Multiplication (SpGEMM) and introduces new hardware-centric mechanisms like pseudo-tiling and Runtime Operand Descriptors to optimize data movement and memory access.",
+    "title": "HARP: Hardware-Based Pseudo-Tiling for Sparse Matrix Multiplication Accelerator",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinkwon Kim",
+        "display_name": "Jinkwon Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Myeongjae Jang",
+        "display_name": "Myeongjae Jang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haejin Nam",
+        "display_name": "Haejin Nam",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Soontae Kim",
+        "display_name": "Soontae Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

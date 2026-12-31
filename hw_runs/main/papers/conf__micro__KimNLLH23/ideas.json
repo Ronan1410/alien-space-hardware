@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing NPU (Neural Processing Unit) architectures by improving data flow, on-chip scratchpad memory (SPM) utilization, and multi-core partitioning/mapping strategies during DNN training.",
+  "ideas": [
+    "A data flow transformation that interleaves input and weight gradient computations into a single fused operation, reducing redundant accesses to the shared output gradient during the backward pass.",
+    "A selection algorithm that determines the optimal tile access order for interleaved gradient computations based on tensor dimensions to maximize data locality in on-chip scratchpad memory.",
+    "A partitioning and mapping scheme for gradient computations designed to optimize data reuse across both single-core and multi-core NPU architectures."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a novel hardware-level mechanism (Cube) for DRAM address randomization and error-profile-based diagnosis to mitigate Row Hammer vulnerabilities, directly involving memory architecture and fault tolerance.",
+  "ideas": [
+    "A chip-wise physical-to-DRAM address randomization scheme that uses a boot-time key to scramble rows within individual chips. This mechanism is designed to distribute Row Hammer victim errors across multiple Chipkill codewords to prevent error bursts from exceeding ECC correction capabilities.",
+    "A Row Hammer diagnosis and correction method that utilizes error profiles from on-die ECC (OECC) scrubbing to identify victim rows. This approach leverages observed error characteristics to detect Row Hammer-induced errors and employs Chipkill to perform the subsequent correction."
+  ]
+}

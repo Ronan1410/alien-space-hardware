@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Single-step uni-directional displacement (SUDS), a hardware mechanism that addresses load imbalance in tensor cores by allowing a filter element's multiplication to occur either in its original position or be displaced to a vacant multiply-accumulate (MAC) unit in the adjacent row below, while performing the accumulation in the original row to preserve output stationarity.",
+      "rationale": "Technical mechanism (A). The idea provides a specific hardware structure (SUDS), explains its operational logic (displacing MAC operations to adjacent rows while accumulating in the original row), and identifies its specific purpose (addressing load imbalance and preserving output stationarity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimal work assignment algorithm designed to manage the mapping and distribution of computations specifically for the single-step uni-directional displacement (SUDS) mechanism.",
+      "rationale": "Technical mechanism (A). While it identifies a contribution (a mapping algorithm), it is underspecified because it lacks the technical details or methodology (such as the heuristic, mathematical model, or logic used) that would make the algorithm a standalone, reusable contribution.",
+      "quality": "medium",
+      "revised_idea": "A work assignment algorithm for the mapping and distribution of computations to optimize workload management for the single-step uni-directional displacement (SUDS) mechanism."
+    },
+    {
+      "idea": "An offline systolic scheduling technique that groups sparse filters with similar, statically-known execution times (determined by their number of non-zero elements) to minimize the occurrence of bubbles in a tensor core's systolic pipeline.",
+      "rationale": "Technical mechanism (A). The idea describes a specific optimization technique (offline systolic scheduling) using a clear, identifiable method (grouping sparse filters based on non-zero element counts) to achieve a defined architectural goal (minimizing systolic pipeline bubbles).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GondimallaTV23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware architecture for tensor cores to support unstructured sparsity, specifically introducing a new data displacement mechanism (SUDS) and a scheduling strategy for systolic pipelines.",
+    "title": "Eureka: Efficient Tensor Cores for One-sided Unstructured Sparsity in DNN Inference",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashish Gondimalla",
+        "display_name": "Ashish Gondimalla",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mithuna Thottethodi",
+        "display_name": "Mithuna Thottethodi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:T. N. Vijaykumar",
+        "display_name": "T. N. Vijaykumar",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

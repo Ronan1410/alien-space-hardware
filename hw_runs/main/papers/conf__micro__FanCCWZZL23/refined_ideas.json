@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A many-core architecture that implements vector instruction extensions by reconfiguring SRAM-based data caches into distinct memory and computing components, where the computing part is tightly coupled with the core pipeline to enable the parallel execution of scalar RISC-V instructions and multi-cycle vector instructions.",
+      "rationale": "This is a Strong Technical Mechanism. It describes a specific, non-trivial hardware architectural change (reconfiguring SRAM caches into compute units) and specifies the integration (tightly coupled with the pipeline) and the functional goal (parallel scalar/vector execution).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A DNN execution framework for multi-DNN parallel inference that maps models onto a many-core architecture using a combination of intra-layer and inter-layer pipelining to optimize throughput and resource utilization.",
+      "rationale": "This is a Medium Technical Mechanism. While it identifies the approach (intra- and inter-layer pipelining for mapping), it is underspecified regarding the actual mapping algorithm or the specific logic used to determine how models are partitioned. It describes a strategy rather than a detailed mechanism.",
+      "quality": "medium",
+      "revised_idea": "A DNN execution framework for multi-DNN parallel inference that optimizes throughput and resource utilization by mapping models onto a many-core architecture using a combined intra-layer and inter-layer pipelining strategy."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__FanCCWZZL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new many-core processor architecture that integrates SRAM-based computing-in-memory (CiM) within the data caches to provide vector processing capabilities, along with a hardware-aware model mapping framework.",
+    "title": "MAICC : A Lightweight Many-core Architecture with In-Cache Computing for Multi-DNN Parallel Inference",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Renhao Fan",
+        "display_name": "Renhao Fan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yikai Cui",
+        "display_name": "Yikai Cui",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qilin Chen",
+        "display_name": "Qilin Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mingyu Wang 0003",
+        "display_name": "Mingyu Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Youhui Zhang 0001",
+        "display_name": "Youhui Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weimin Zheng",
+        "display_name": "Weimin Zheng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zhaolin Li",
+        "display_name": "Zhaolin Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

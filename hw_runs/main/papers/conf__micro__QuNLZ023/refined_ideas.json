@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Low-rank graph embedding representation using Tensor-train (TT) decomposition to exploit graph homophily, allowing nodes with similar neighborhoods to share feature representations and reducing the overall memory footprint of the embedding matrix.",
+      "rationale": "This is a technical mechanism (Type A). It specifies a concrete method (TT decomposition) and a specific application (graph embeddings) to achieve a clear goal (memory reduction) by leveraging a known property (homophily). It is sufficiently detailed to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive microbatching and scheduling mechanism that divides training minibatches into smaller microbatches based on on-chip memory capacity, with a specific composition and ordering designed to maximize data reuse and minimize redundant computations.",
+      "rationale": "This is a technical mechanism (Type A). While it describes a concrete approach to scheduling and batching based on hardware constraints, the phrase 'specific composition and ordering' is underspecified, leaving the actual logic of the ordering mechanism ambiguous.",
+      "quality": "medium",
+      "revised_idea": "An adaptive microbatching and scheduling mechanism that maximizes data reuse and minimizes redundant computations by dividing training minibatches into microbatches with a composition and ordering tailored to available on-chip memory capacity."
+    },
+    {
+      "idea": "A unified computational algorithm that jointly handles Tensor-train (TT) decompression during forward propagation and TT gradient derivation during backward propagation to reduce the computational overhead introduced by low-rank representations.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific algorithmic contribution (unifying decompression and gradient derivation for TT) to solve a specific problem (overhead of low-rank representations). It is distinct from the representation idea as it focuses on the computation/execution flow.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__QuNLZ023",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design of a hardware accelerator (TT-GNN) including specialized dataflow, on-chip memory management, and hardware-software co-design for Graph Neural Network training.",
+    "title": "TT-GNN: Efficient On-Chip Graph Neural Network Training via Embedding Reformation and Hardware Optimization",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zheng Qu 0002",
+        "display_name": "Zheng Qu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dimin Niu",
+        "display_name": "Dimin Niu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuangchen Li",
+        "display_name": "Shuangchen Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hongzhong Zheng",
+        "display_name": "Hongzhong Zheng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

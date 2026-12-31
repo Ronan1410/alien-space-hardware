@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "An algorithm-hardware co-design approach that leverages FPGA reconfigurability to implement adaptive quantization in the ciphertext domain, allowing the data bit-width of different DNN layers to be adjusted to reduce communication overhead in two-party computation (2PC).",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the co-design approach, the specific mechanism (adaptive quantization in the ciphertext domain), the hardware lever (FPGA reconfigurability), and the target objective (reducing 2PC communication overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized 2PC-ReLU method for privacy-preserving DNN inference designed to replace the use of Yao's Garbled Circuits (GC) for calculating the Rectified Linear Unit activation function.",
+      "rationale": "This is a technical mechanism. It identifies a specific replacement for a known bottleneck (replacing GC for ReLU in 2PC). It is rated medium because it describes the 'what' and the 'why', but does not explain the 'how' (the underlying mechanism of the replacement), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A specialized 2PC-ReLU method for privacy-preserving DNN inference that replaces Yao's Garbled Circuits (GC) to calculate the Rectified Linear Unit activation function with reduced overhead."
+    },
+    {
+      "idea": "A set of FPGA-based hardware building blocks for two-party computing, comprising dedicated modules for linear operators, non-linear operators, and a specialized Oblivious Transfer (OT) module for secure data exchange.",
+      "rationale": "This is a technical mechanism (a hardware library/framework). It is rated medium because while it lists the components, it lacks detail on the 'specialization' of the OT module or the specific architecture of the blocks that would make them a reusable research contribution beyond a standard implementation.",
+      "quality": "medium",
+      "revised_idea": "A library of FPGA-based hardware building blocks for two-party computation, featuring dedicated modules for linear and non-linear operators and a specialized Oblivious Transfer (OT) module for secure data exchange."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__LuoXPWDMWDX23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware-software co-design framework implemented on FPGAs, featuring specialized hardware building blocks (linear/non-linear operators and an OT module) to accelerate privacy-preserving DNN inference.",
+    "title": "AQ2PNN: Enabling Two-party Privacy-Preserving Deep Neural Network Inference with Adaptive Quantization",
+    "conference": "MICRO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yukui Luo",
+        "display_name": "Yukui Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nuo Xu 0013",
+        "display_name": "Nuo Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hongwu Peng",
+        "display_name": "Hongwu Peng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chenghong Wang",
+        "display_name": "Chenghong Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shijin Duan",
+        "display_name": "Shijin Duan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kaleel Mahmood",
+        "display_name": "Kaleel Mahmood",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wujie Wen",
+        "display_name": "Wujie Wen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiaolin Xu 0001",
+        "display_name": "Xiaolin Xu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
