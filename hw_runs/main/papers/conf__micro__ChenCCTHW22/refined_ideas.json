@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneous pipeline architecture for FPGA-based graph accelerators that utilizes lightweight, specialized pipelines instead of monolithic designs to improve resource efficiency and scale with the bandwidth of multi-channel High-Bandwidth Memory (HBM).",
+      "rationale": "This is a broad architectural objective. It is redundant because the specific technical implementation of these 'specialized pipelines' is detailed in the second idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Memory-access-optimized pipeline designs tailored to workload locality: 'Little pipelines' designed for burst memory access to handle dense, high-locality graph partitions, and 'Big pipelines' designed to tolerate the high latency of random memory access in sparse, low-locality partitions.",
+      "rationale": "Technical Mechanism. This provides a specific, identifiable hardware design (Little vs. Big pipelines) and explains the technical rationale (burst access for dense/high-locality vs. latency tolerance for sparse/low-locality).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A graph-aware task scheduling method that maps graph partitions to specific pipeline types based on their locality characteristics to optimize the hardware pipeline combination and balance workloads.",
+      "rationale": "Technical Mechanism. While it describes a reusable scheduling approach, it is underspecified as it does not explain the actual algorithm or criteria used to determine the mapping beyond the broad mention of 'locality characteristics'.",
+      "quality": "medium",
+      "revised_idea": "A task scheduling method for graph accelerators that maps graph partitions to specific hardware pipeline types based on their memory locality characteristics to optimize resource utilization and balance workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ChenCCTHW22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a specialized FPGA architecture, including heterogeneous pipeline structures, memory access optimizations (burst vs. latency-tolerant), and hardware-software task scheduling to improve HBM utilization.",
+    "title": "ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines",
+    "conference": "MICRO",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xinyu Chen 0001",
+        "display_name": "Xinyu Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yao Chen 0008",
+        "display_name": "Yao Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Feng Cheng",
+        "display_name": "Feng Cheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hongshi Tan",
+        "display_name": "Hongshi Tan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bingsheng He",
+        "display_name": "Bingsheng He",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weng-Fai Wong",
+        "display_name": "Weng-Fai Wong",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

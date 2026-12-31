@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes the design of a specialized FPGA architecture, including heterogeneous pipeline structures, memory access optimizations (burst vs. latency-tolerant), and hardware-software task scheduling to improve HBM utilization.",
+  "ideas": [
+    "A heterogeneous pipeline architecture for FPGA-based graph accelerators that utilizes lightweight, specialized pipelines instead of monolithic designs to improve resource efficiency and scale with the bandwidth of multi-channel High-Bandwidth Memory (HBM).",
+    "Memory-access-optimized pipeline designs tailored to workload locality: 'Little pipelines' designed for burst memory access to handle dense, high-locality graph partitions, and 'Big pipelines' designed to tolerate the high latency of random memory access in sparse, low-locality partitions.",
+    "A graph-aware task scheduling method that maps graph partitions to specific pipeline types based on their locality characteristics to optimize the hardware pipeline combination and balance workloads."
+  ]
+}

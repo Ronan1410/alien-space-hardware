@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a new CPU core C-state architecture involving hardware-level mechanisms such as medium-grained power-gating, cache management via voltage scaling, and clock generator (ADPLL) optimization.",
+  "ideas": [
+    "A deep CPU core idle-state architecture that utilizes distributed, medium-grained power-gates to allow core power-off while retaining the architectural context in a power-ungated domain, thereby eliminating context save/restore latency.",
+    "A cache management mechanism for deep idle states that avoids L1/L2 flush latencies by keeping cache contents power-ungated and maintaining a small ungated control logic for cache coherence traffic, while using a low-voltage sleep mode to reduce leakage in the ungated domain.",
+    "A clocking strategy that maintains an active and locked all-digital phase-locked loop (ADPLL) during deep idle states to eliminate the microsecond-scale wake-up latency associated with clock stabilization."
+  ]
+}

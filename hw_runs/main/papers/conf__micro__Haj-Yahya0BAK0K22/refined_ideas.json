@@ -1,0 +1,98 @@
+{
+  "ratings": [
+    {
+      "idea": "A deep CPU core idle-state architecture that utilizes distributed, medium-grained power-gates to allow core power-off while retaining the architectural context in a power-ungated domain, thereby eliminating context save/restore latency.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific hardware architecture (distributed, medium-grained power-gates) to solve a concrete problem (context save/restore latency) and explains the mechanism (power-ungated domain for context).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache management mechanism for deep idle states that avoids L1/L2 flush latencies by keeping cache contents power-ungated and maintaining a small ungated control logic for cache coherence traffic, while using a low-voltage sleep mode to reduce leakage in the ungated domain.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific problem (flush latencies) and describes a concrete hardware solution involving ungated cache contents, coherence control logic, and a low-voltage sleep mode.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A clocking strategy that maintains an active and locked all-digital phase-locked loop (ADPLL) during deep idle states to eliminate the microsecond-scale wake-up latency associated with clock stabilization.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete implementation detail (maintaining a locked ADPLL) to achieve a specific performance goal (eliminating clock stabilization latency).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Haj-Yahya0BAK0K22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new CPU core C-state architecture involving hardware-level mechanisms such as medium-grained power-gating, cache management via voltage scaling, and clock generator (ADPLL) optimization.",
+    "title": "AgileWatts: An Energy-Efficient CPU Core Idle-State Architecture for Latency-Sensitive Server Applications",
+    "conference": "MICRO",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jawad Haj-Yahya",
+        "display_name": "Jawad Haj-Yahya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haris Volos 0001",
+        "display_name": "Haris Volos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Davide B. Bartolini",
+        "display_name": "Davide B. Bartolini",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Georgia Antoniou",
+        "display_name": "Georgia Antoniou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhe Wang 0023",
+        "display_name": "Zhe Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Kleovoulos Kalaitzidis",
+        "display_name": "Kleovoulos Kalaitzidis",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tom Rollet",
+        "display_name": "Tom Rollet",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zhirui Chen",
+        "display_name": "Zhirui Chen",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Ye Geng",
+        "display_name": "Ye Geng",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Yiannakis Sazeides",
+        "display_name": "Yiannakis Sazeides",
+        "position": 11
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

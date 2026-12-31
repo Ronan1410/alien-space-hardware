@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based agile power management unit (APMU) that rapidly detects when all CPU cores enter a shallow core C-state to trigger system-level power savings control flow.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific hardware component (APMU) and the specific logic/trigger condition (detection of all cores in shallow C-states) used to initiate a system-level action.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An IO Standby Mode (IOSM) that places IO interfaces (including PCIe, DMI, UPI, and DRAM) into shallow low-power modes to ensure nanosecond-scale transition latency.",
+      "rationale": "This is a Technical Mechanism (A). It defines a specific architectural state (IOSM) and specifies exactly which interfaces are targeted and the mechanism (shallow low-power modes) used to achieve a specific latency goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A CLM Retention (CLMR) mode that reduces the voltage of the CLM domain—comprising the Cache-and-home-agent, Last-level-cache, and Mesh network-on-chip—to its retention level to reduce power consumption.",
+      "rationale": "This is a Technical Mechanism (A). It is highly specific about the domain being modulated (Cache, LLC, Mesh), the action taken (voltage reduction to retention level), and the mode name (CLMR).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to maintain active system Phase-Locked Loops (PLLs) during deep package C-states to avoid PLL re-locking overhead and enable nanosecond-scale exit latency.",
+      "rationale": "This is a Technical Mechanism (A). It describes a concrete architectural strategy (maintaining active PLLs) to solve a specific problem (re-locking overhead) during a specific condition (deep package C-states).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Antoniou0BRSH22",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new package C-state architecture (AgilePkgC) involving the design of a hardware power management unit, specific low-power modes for IO and cache/mesh domains, and PLL management strategies to reduce transition latency.",
+    "title": "AgilePkgC: An Agile System Idle State Architecture for Energy Proportional Datacenter Servers",
+    "conference": "MICRO",
+    "venue_year": 2022,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Georgia Antoniou",
+        "display_name": "Georgia Antoniou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haris Volos 0001",
+        "display_name": "Haris Volos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Davide B. Bartolini",
+        "display_name": "Davide B. Bartolini",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tom Rollet",
+        "display_name": "Tom Rollet",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yiannakis Sazeides",
+        "display_name": "Yiannakis Sazeides",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jawad Haj-Yahya",
+        "display_name": "Jawad Haj-Yahya",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

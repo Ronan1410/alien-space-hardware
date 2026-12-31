@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hardware/software co-design to modify GPU architecture, specifically adding a hardware controller and re-purposing on-chip memory structures (L1, shared memory, register files) to extend cache capacity.",
+  "ideas": [
+    "A mechanism to extend the GPU Last Level Cache (LLC) capacity by re-purposing the on-chip memories—including the register file, shared memory, and L1 cache—of idle GPU cores.",
+    "A dual-mode execution model for GPU cores that allows them to switch between a conventional compute mode for executing application threads and a cache mode for providing auxiliary cache capacity.",
+    "A hardware controller for GPU memory systems that dynamically routes LLC requests to either the standard hardware-managed LLC or an extended LLC managed by a software helper kernel running on cores in cache mode."
+  ]
+}

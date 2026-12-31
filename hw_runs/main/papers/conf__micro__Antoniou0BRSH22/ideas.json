@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a new package C-state architecture (AgilePkgC) involving the design of a hardware power management unit, specific low-power modes for IO and cache/mesh domains, and PLL management strategies to reduce transition latency.",
+  "ideas": [
+    "A hardware-based agile power management unit (APMU) that rapidly detects when all CPU cores enter a shallow core C-state to trigger system-level power savings control flow.",
+    "An IO Standby Mode (IOSM) that places IO interfaces (including PCIe, DMI, UPI, and DRAM) into shallow low-power modes to ensure nanosecond-scale transition latency.",
+    "A CLM Retention (CLMR) mode that reduces the voltage of the CLM domain—comprising the Cache-and-home-agent, Last-level-cache, and Mesh network-on-chip—to its retention level to reduce power consumption.",
+    "A mechanism to maintain active system Phase-Locked Loops (PLLs) during deep package C-states to avoid PLL re-locking overhead and enable nanosecond-scale exit latency."
+  ]
+}
