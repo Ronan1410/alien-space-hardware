@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific hardware architecture and circuit-level implementation (charge sharing) for ReRAM-based in-memory computing accelerators targeting Binary Neural Networks.",
+  "ideas": [
+    "A first-layer BNN architecture that handles multi-bit inputs by decomposing k-bit input images into k binary images, processing them through separate fully binary convolution layers, and aggregating the results via an accumulation layer with fixed weights (2^-1, ..., 2^-k).",
+    "A method to reduce computational operations and energy consumption in BNN first-layers by truncating 8-bit RGB pixel codes to their 4 most significant bits (MSB) prior to processing.",
+    "A circuit-level implementation of weighted accumulation for ReRAM-based in-memory computing (IMC) that utilizes successive charge sharing operations to combine the outputs of binary convolution layers."
+  ]
+}

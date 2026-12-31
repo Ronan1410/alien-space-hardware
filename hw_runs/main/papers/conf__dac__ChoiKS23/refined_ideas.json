@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of timing vulnerabilities in the hardware implementation of AVX masked load/store instructions on x86 processors.",
+      "rationale": "Experimental Finding. This is a statement of a research result or objective (the act of identifying a vulnerability) rather than a reusable technical mechanism, analytical framework, or specific detailed finding.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A timing side-channel attack mechanism utilizing variations in AVX instruction execution to bypass Address Space Layout Randomization (ASLR) across User and Kernel spaces, including within isolated environments like SGX enclaves.",
+      "rationale": "Technical Mechanism. The idea describes a concrete mechanism for bypassing ASLR using AVX timing variations. However, it is rated medium because it does not specify the nature of the AVX execution variations (e.g., whether they stem from power-state transitions, port contention, or execution latency), making it underspecified for a 'strong' rating.",
+      "quality": "medium",
+      "revised_idea": "A timing side-channel attack mechanism that bypasses Address Space Layout Randomization (ASLR) across User, Kernel, and SGX enclave environments by exploiting timing variations in the execution of AVX instructions."
+    },
+    {
+      "idea": "A methodology for inferring user behavior and peripheral events (e.g., Bluetooth events and mouse movements) by exploiting timing side-channels inherent in AVX instruction implementations.",
+      "rationale": "Technical Mechanism. This describes a specific methodology for event inference. Like the previous idea, it is rated medium because the underlying hardware mechanism causing the timing side-channel is not detailed, leaving the technical implementation underspecified.",
+      "quality": "medium",
+      "revised_idea": "A methodology for inferring user behavior and peripheral events, such as Bluetooth and mouse activity, by measuring timing side-channels inherent in the hardware implementation of AVX instructions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChoiKS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research identifies a hardware-level vulnerability in the implementation of AVX masked load/store instructions on x86 processors and leverages timing side-channels—a physical characteristic of processor architecture—to bypass security mechanisms.",
+    "title": "AVX Timing Side-Channel Attacks against Address Space Layout Randomization",
+    "conference": "DAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunwoo Choi",
+        "display_name": "Hyunwoo Choi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Suryeon Kim",
+        "display_name": "Suryeon Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seungwon Shin 0001",
+        "display_name": "Seungwon Shin",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

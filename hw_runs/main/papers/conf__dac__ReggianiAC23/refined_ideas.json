@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A non-uniform piecewise interpolation mechanism for approximating complex activation functions, designed to support multiple data formats and improve approximation accuracy over uniform methods.",
+      "rationale": "This is primarily a high-level description of the research objective and a broad approach. It lacks a specific technical mechanism and is largely redundant as the concrete implementation is described in the subsequent idea regarding the address decoding unit.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An address decoding unit that employs binary-tree comparison to enable the use of non-uniform segment boundaries and floating-point number formats during interpolation.",
+      "rationale": "Technical Mechanism. This is a strong contribution because it specifies a concrete hardware structure (binary-tree comparison) within a specific component (address decoding unit) to solve a defined problem (non-uniform boundaries and floating-point support).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An SGD-based optimization algorithm with heuristics designed to find the optimal interpolation function parameters that minimize the mean squared error.",
+      "rationale": "Technical Mechanism. While it identifies a specific algorithmic approach (SGD) for a clear goal (minimizing MSE for interpolation parameters), it is underspecified because the 'heuristics' are not described, making it difficult to implement without the original paper.",
+      "quality": "medium",
+      "revised_idea": "An SGD-based optimization algorithm incorporating heuristics to determine the optimal interpolation function parameters for minimizing mean squared error."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ReggianiAC23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a hardware accelerator (Flex-SFU) for activation functions, detailing specific architectural components such as an address decoding unit using binary-tree comparison and analyzing area and power overhead relative to a vector processing unit.",
+    "title": "Flex-SFU: Accelerating DNN Activation Functions by Non-Uniform Piecewise Approximation",
+    "conference": "DAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Enrico Reggiani",
+        "display_name": "Enrico Reggiani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Renzo Andri",
+        "display_name": "Renzo Andri",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lukas Cavigelli",
+        "display_name": "Lukas Cavigelli",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

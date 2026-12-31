@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A bi-level gradual continuous sparsification mechanism for mixed-precision quantization that applies sparsification to both the bit values of quantized weights and the selection process for layer-wise precision. This approach enables fully-differentiable training without requiring gradient approximation, thereby improving the stability of the convergence process during bit-level precision searching.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific, identifiable algorithm (bi-level gradual continuous sparsification) and explains its precise application (weight values and selection process) and its technical advantage (differentiability without approximation), making it a strong, standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A budget-aware regularization technique for total model size that enables the dynamic growth and pruning of individual layer precisions. This mechanism allows the training process to automatically adjust the bit-width distribution across the network to reach a mixed-precision configuration that fits a predefined memory or size budget.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific optimization method (budget-aware regularization) and its function (dynamic growth/pruning of layer precisions to meet memory constraints). It is distinct from the first idea, which focuses on the differentiability of the sparsification itself, rather than the global budget constraint.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__XiaoYDKDZ23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on mixed-precision quantization for deep neural networks, which directly impacts the memory footprint and computational efficiency of hardware implementations. The goal of optimizing efficiency-accuracy tradeoffs and adhering to a model size budget are key constraints in hardware deployment.",
+    "title": "CSQ: Growing Mixed-Precision Quantization Scheme with Bi-level Continuous Sparsification",
+    "conference": "DAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lirui Xiao",
+        "display_name": "Lirui Xiao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Huanrui Yang",
+        "display_name": "Huanrui Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhen Dong 0003",
+        "display_name": "Zhen Dong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kurt Keutzer",
+        "display_name": "Kurt Keutzer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Li Du",
+        "display_name": "Li Du",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shanghang Zhang",
+        "display_name": "Shanghang Zhang",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An in-SRAM (in-cache) computing architecture for the Number Theoretic Transform (NTT) designed to mitigate data dependencies and the high cost of division operations in lattice-based cryptography.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural approach (in-SRAM computing) for a specific target (NTT). However, it is rated medium because it describes the goal (mitigating dependencies/division) rather than the specific structural mechanism used to achieve that mitigation within the SRAM.",
+      "quality": "medium",
+      "revised_idea": "An in-SRAM computing architecture for the Number Theoretic Transform (NTT) that integrates computational logic within the cache to mitigate data dependencies and the hardware overhead of division operations."
+    },
+    {
+      "idea": "An optimized bit-parallel modular multiplication mechanism tailored to improve the efficiency of NTT-based polynomial multiplication.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a generic statement of intended improvement. It does not specify what the 'optimization' is (e.g., a specific algorithm, a new carry-save structure, or a specific bit-level interleaving), making it a research objective rather than a reusable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of costless shift operations into the NTT computational flow to reduce hardware overhead and improve throughput.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware optimization (using costless/hard-wired shifts) within a specific context (NTT flow). It is rated medium because while the technique is identifiable, the specific point of integration in the NTT flow is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A hardware optimization for Number Theoretic Transform (NTT) computational flows that employs costless (hard-wired) shift operations to reduce logic overhead and increase throughput."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhangIS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a hardware-algorithm methodology for accelerating the Number Theoretic Transform (NTT) using in-SRAM (in-cache) computing, bit-parallel modular multiplication, and hardware-efficient shift operations, which falls directly under computer architecture and hardware accelerators.",
+    "title": "BP-NTT: Fast and Compact in-SRAM Number Theoretic Transform with Bit-Parallel Modular Multiplication",
+    "conference": "DAC",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jingyao Zhang 0002",
+        "display_name": "Jingyao Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Elaheh Sadredini",
+        "display_name": "Elaheh Sadredini",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

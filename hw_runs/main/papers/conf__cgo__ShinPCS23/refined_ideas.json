@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A model graph transformation mechanism that creates inter-node parallelism between a GPU and PIM-enabled DRAM to distribute computations across heterogeneous processing elements.",
+      "rationale": "This is a technical mechanism (A) that targets a specific architectural challenge (GPU-PIM heterogeneity). It is rated medium because while the objective and high-level approach (graph transformation) are clear, the specific rules or logic of the transformation are not described.",
+      "quality": "medium",
+      "revised_idea": "A model graph transformation mechanism that enables the distribution of computations across heterogeneous processing elements by creating inter-node parallelism between a GPU and PIM-enabled DRAM."
+    },
+    {
+      "idea": "A scheduling optimization technique that explores task-parallel and data-parallel execution scenarios to determine the optimal execution configuration for PIM hardware.",
+      "rationale": "This is a technical mechanism (A). It is rated medium because the description focuses more on the objective (determining optimal configuration) and the search space (task vs data parallelism) than on the actual scheduling algorithm or heuristic used to achieve the optimization.",
+      "quality": "medium",
+      "revised_idea": "A scheduling optimization technique that determines the optimal execution configuration for PIM hardware by analyzing the trade-offs between task-parallel and data-parallel execution scenarios."
+    },
+    {
+      "idea": "A specialized code-generating back-end and execution engine designed to map high-level model operations to the physical constraints and specialized MAC logic of DRAM-PIM hardware.",
+      "rationale": "This is a strong technical mechanism (A). It defines a concrete architectural contribution (back-end and execution engine) with a clear, specific purpose: mapping high-level operations to the specific physical and logical constraints (MAC logic) of PIM hardware.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__ShinPCS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a compiler and runtime (PIMFlow) specifically designed to optimize CNN execution on Processing-in-Memory (PIM) DRAM hardware, addressing hardware-specific constraints like specialized MAC logic and GPU-PIM memory hierarchies.",
+    "title": "PIMFlow: Compiler and Runtime Support for CNN Models on Processing-in-Memory DRAM",
+    "conference": "CGO",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yongwon Shin 0001",
+        "display_name": "Yongwon Shin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Juseong Park",
+        "display_name": "Juseong Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sungjun Cho",
+        "display_name": "Sungjun Cho",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hyojin Sung",
+        "display_name": "Hyojin Sung",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A first-layer BNN architecture that handles multi-bit inputs by decomposing k-bit input images into k binary images, processing them through separate fully binary convolution layers, and aggregating the results via an accumulation layer with fixed weights (2^-1, ..., 2^-k).",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to multi-bit BNN inputs with a clear dataflow (decomposition, parallel binary convolution, and weighted aggregation) that is understandable and reusable without the source paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method to reduce computational operations and energy consumption in BNN first-layers by truncating 8-bit RGB pixel codes to their 4 most significant bits (MSB) prior to processing.",
+      "rationale": "This is a Weak contribution. Bit-truncation (quantization) is a standard technique in hardware design and neural network optimization. This is a specific parameter choice (8-bit to 4-bit) rather than a novel technical mechanism or method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A circuit-level implementation of weighted accumulation for ReRAM-based in-memory computing (IMC) that utilizes successive charge sharing operations to combine the outputs of binary convolution layers.",
+      "rationale": "This is a Technical Mechanism. It provides a specific circuit-level technique (successive charge sharing) to implement weighted accumulation within a ReRAM IMC context, distinguishing it from generic IMC designs.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__EzzadeenMTNGBAQP23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture and circuit-level implementation (charge sharing) for ReRAM-based in-memory computing accelerators targeting Binary Neural Networks.",
+    "title": "Binary ReRAM-based BNN first-layer implementation",
+    "conference": "DATE",
+    "venue_year": 2023,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mona Ezzadeen",
+        "display_name": "Mona Ezzadeen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Atreya Majumdar",
+        "display_name": "Atreya Majumdar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sigrid Thomas",
+        "display_name": "Sigrid Thomas",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jean-Philippe Noël",
+        "display_name": "Jean-Philippe Noël",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bastien Giraud",
+        "display_name": "Bastien Giraud",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Marc Bocquet",
+        "display_name": "Marc Bocquet",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:François Andrieu",
+        "display_name": "François Andrieu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Damien Querlioz",
+        "display_name": "Damien Querlioz",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Jean-Michel Portal",
+        "display_name": "Jean-Michel Portal",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
