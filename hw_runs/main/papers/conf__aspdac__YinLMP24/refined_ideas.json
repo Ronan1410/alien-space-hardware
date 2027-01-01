@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A uniform quantization scheme for Spiking Neural Networks (SNNs) that shares a single quantization scaling factor between weights and membrane potentials, enabling multiplier-less computation during deployment.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, identifiable technical approach (sharing a single scaling factor across different data types) and explains the hardware benefit it enables (multiplier-less computation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-reduction technique for Spiking Neural Networks (SNNs) that quantizes memory-intensive membrane potentials to an extremely low precision (e.g., 2-bit) to minimize the overall memory footprint.",
+      "rationale": "This is a Weak contribution. Quantizing values to low precision to reduce memory footprint is a generic optimization goal and a common practice in neural network compression. It does not describe a novel mechanism or a specific method of quantization, but rather a parameter choice (2-bit).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__YinLMP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a quantization scheme specifically designed to improve hardware cost efficiency and reduce computation energy by eliminating the need for multipliers and minimizing the memory footprint of spiking neural networks.",
+    "title": "MINT: Multiplier-less INTeger Quantization for Energy Efficient Spiking Neural Networks",
+    "conference": "ASPDAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ruokai Yin",
+        "display_name": "Ruokai Yin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuhang Li 0001",
+        "display_name": "Yuhang Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Abhishek Moitra",
+        "display_name": "Abhishek Moitra",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Priyadarshini Panda",
+        "display_name": "Priyadarshini Panda",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

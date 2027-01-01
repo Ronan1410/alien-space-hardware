@@ -1,0 +1,46 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism to bound the number of retries in speculative execution of atomic regions to a single attempt by transitioning to an ordered cacheline locking mode upon the first conflict. This technique uses the set of addresses accessed during an initial speculative execution to perform non-speculative, ordered cacheline locking during the subsequent re-execution, provided the atomic region accesses the same set of addresses.",
+      "rationale": "This is a technical mechanism (Type A) that provides a concrete architectural optimization. It clearly identifies the problem (retry overhead in speculative execution), the trigger (the first conflict), the specific technique (transitioning to ordered cacheline locking), and the method of implementation (using the address set from the initial attempt). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__Gomez-Hernandez24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware-level architectural mechanism (cacheline locking) to optimize the performance and retry behavior of Hardware Transactional Memory (HTM) and speculative execution of atomic regions.",
+    "title": "Bounding Speculative Execution of Atomic Regions to a Single Retry",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Eduardo José Gómez-Hernández",
+        "display_name": "Eduardo José Gómez-Hernández",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Juan M. Cebrian",
+        "display_name": "Juan M. Cebrian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Stefanos Kaxiras",
+        "display_name": "Stefanos Kaxiras",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alberto Ros 0001",
+        "display_name": "Alberto Ros",
+        "position": 3
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a heterogeneous hardware architecture combining Neural Processing Units (NPUs) and Processing-in-Memory (PIM) devices, including specific architectural modifications (dual row buffers) to enable concurrent hardware operation.",
+  "ideas": [
+    "A PIM bank architecture equipped with dual row buffers to enable the simultaneous management of standard memory read/write operations and PIM commands, overcoming the 'blocked' mode limitation in existing PIMs to allow concurrent NPU and PIM activity.",
+    "A runtime sub-batch interleaving technique that leverages batch parallelism to pipeline independent sub-batches within a heterogeneous NPU-PIM system, enabling the concurrent execution of compute-intensive matrix-matrix multiplications (GEMM) and bandwidth-intensive matrix-vector multiplications (GEMV)."
+  ]
+}

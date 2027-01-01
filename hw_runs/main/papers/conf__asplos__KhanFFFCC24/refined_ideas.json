@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical compilation framework for heterogeneous compute-in-memory (CIM) and compute-near-memory (CNM) architectures that utilizes tiered abstractions to provide a generalized programming model across diverse hardware implementations.",
+      "rationale": "Technical Mechanism. The idea describes a compiler framework specifically targeted at hybrid CIM/CNM architectures. It is rated medium because it is underspecified; it mentions 'tiered abstractions' without defining what these tiers are or how they specifically facilitate the mapping to CIM/CNM hardware.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical compilation framework that utilizes tiered abstractions to map a generalized programming model onto heterogeneous compute-in-memory (CIM) and compute-near-memory (CNM) architectures."
+    },
+    {
+      "idea": "A progressive lowering optimization pipeline that applies transformations at multiple levels of abstraction to enable both device-agnostic and device-aware code generation for non-von Neumann systems.",
+      "rationale": "Technical Mechanism. This describes the lowering process (the 'how') of the compilation framework mentioned in the first idea. Since it describes the same underlying mechanism for the same purpose but with less specificity regarding the hardware target ('non-von Neumann' vs 'CIM/CNM'), it is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__KhanFFFCC24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a compiler infrastructure (CINM) specifically designed to manage the complexities, heterogeneity, and optimization requirements of specialized non-von Neumann hardware paradigms, namely compute-in-memory (CIM) and compute-near-memory (CNM).",
+    "title": "CINM (Cinnamon): A Compilation Infrastructure for Heterogeneous Compute In-Memory and Compute Near-Memory Paradigms",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Asif Ali Khan",
+        "display_name": "Asif Ali Khan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hamid Farzaneh",
+        "display_name": "Hamid Farzaneh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Karl F. A. Friebel",
+        "display_name": "Karl F. A. Friebel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Clément Fournier",
+        "display_name": "Clément Fournier",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lorenzo Chelini",
+        "display_name": "Lorenzo Chelini",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jerónimo Castrillón",
+        "display_name": "Jerónimo Castrillón",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

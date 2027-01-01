@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A fused floating-point arithmetic operator (FD2) that evaluates the expression ab + cd with a single final rounding step to improve numerical accuracy and reduce computational cost compared to sequences of traditional operations.",
+      "rationale": "This is a Technical Mechanism. It describes a specific fused operator for a specific mathematical expression. However, it is rated medium because it describes the functional goal (single rounding step) rather than the internal hardware mechanism or architectural approach used to achieve that fusion, leaving it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A fused floating-point arithmetic operator (FD2) that evaluates the expression ab + cd using a single final rounding step to reduce rounding errors and computational overhead compared to sequences of discrete multiply and add operations."
+    },
+    {
+      "idea": "A fused floating-point arithmetic operator (FD2A) that evaluates the expression ab + cd + e with a single final rounding step to improve numerical accuracy and reduce computational cost compared to sequences of traditional operations.",
+      "rationale": "This is a redundant variation of the FD2 operator. Adding a single additive operand (e) to the expression does not represent a genuinely distinct technical mechanism from the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__HubrechtJM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes new fused arithmetic instructions (FD2 and FD2A) for floating-point arithmetic, which directly relates to the design of Floating Point Units (FPUs) and Instruction Set Architecture (ISA).",
+    "title": "Useful applications of correctly-rounded operators of the form ab + cd + e",
+    "conference": "ARITH",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tom Hubrecht",
+        "display_name": "Tom Hubrecht",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Claude-Pierre Jeannerod",
+        "display_name": "Claude-Pierre Jeannerod",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jean-Michel Muller",
+        "display_name": "Jean-Michel Muller",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

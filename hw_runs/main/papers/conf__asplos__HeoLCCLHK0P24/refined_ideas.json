@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A PIM bank architecture equipped with dual row buffers to enable the simultaneous management of standard memory read/write operations and PIM commands, overcoming the 'blocked' mode limitation in existing PIMs to allow concurrent NPU and PIM activity.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific hardware modification (dual row buffers) to solve a well-defined problem (blocked mode in PIMs) to achieve a specific goal (concurrent NPU/PIM activity). The mechanism is clear and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime sub-batch interleaving technique that leverages batch parallelism to pipeline independent sub-batches within a heterogeneous NPU-PIM system, enabling the concurrent execution of compute-intensive matrix-matrix multiplications (GEMM) and bandwidth-intensive matrix-vector multiplications (GEMV).",
+      "rationale": "This is a Technical Mechanism. It describes a specific scheduling/optimization technique (sub-batch interleaving) and explains how it leverages batch parallelism to pipeline workloads. It is distinct from the hardware architecture idea and provides a clear method for achieving concurrency between different operation types.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HeoLCCLHK0P24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a heterogeneous hardware architecture combining Neural Processing Units (NPUs) and Processing-in-Memory (PIM) devices, including specific architectural modifications (dual row buffers) to enable concurrent hardware operation.",
+    "title": "NeuPIMs: NPU-PIM Heterogeneous Acceleration for Batched LLM Inferencing",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guseul Heo",
+        "display_name": "Guseul Heo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sangyeop Lee",
+        "display_name": "Sangyeop Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jaehong Cho",
+        "display_name": "Jaehong Cho",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hyunmin Choi",
+        "display_name": "Hyunmin Choi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sanghyeon Lee",
+        "display_name": "Sanghyeon Lee",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hyungkyu Ham",
+        "display_name": "Hyungkyu Ham",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Gwangsun Kim",
+        "display_name": "Gwangsun Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Divya Mahajan 0001",
+        "display_name": "Divya Mahajan",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Jongse Park",
+        "display_name": "Jongse Park",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

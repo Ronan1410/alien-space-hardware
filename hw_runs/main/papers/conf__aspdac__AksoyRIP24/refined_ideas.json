@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "LEIGER, an EDA tool designed to automatically generate multiplierless constant multiplication architectures for ASIC platforms, optimized for low complexity and high-speed performance.",
+      "rationale": "This is a technical mechanism (EDA tool). However, the description is somewhat high-level, focusing on the goal (low complexity, high speed) rather than the specific automation mechanism or algorithm used to generate the architectures.",
+      "quality": "medium",
+      "revised_idea": "LEIGER, an EDA tool that automates the generation of multiplierless constant multiplication architectures for ASIC platforms to achieve low hardware complexity and high-speed performance."
+    },
+    {
+      "idea": "A shift-add architecture for large constant multiplication that utilizes 3-input Carry-Save Adders (CSAs) and employs an optimization algorithm to minimize the total number of CSAs required.",
+      "rationale": "This is a strong technical mechanism. It specifies the hardware structure (shift-add using 3-input CSAs) and the specific technical objective of the accompanying algorithm (minimizing the number of CSAs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid design architecture for constant multiplication that integrates both 2-input and 3-input operations at different stages of the computation to optimize hardware performance.",
+      "rationale": "This is a technical mechanism. It describes a specific architectural approach (hybrid 2-input/3-input operations). It is rated medium because it lacks detail on the criteria used to determine which operations are placed at which stages.",
+      "quality": "medium",
+      "revised_idea": "A hybrid constant multiplication architecture that integrates a mix of 2-input and 3-input operations across different computation stages to optimize the trade-off between hardware area and performance."
+    },
+    {
+      "idea": "A design architecture for implementing constant multiplications using compressor trees to facilitate efficient hardware realization.",
+      "rationale": "This is a weak contribution. Using compressor trees for multiplication is a standard technique in VLSI design. Without a specific novel topology or optimization method, this is a generic statement of a research topic rather than a unique contribution. It is also largely redundant with the CSA-based approach in Idea 2.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__AksoyRIP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents an EDA tool for designing specific circuit architectures (multiplierless constant multipliers) targeting ASIC platforms, focusing on arithmetic structures like Carry-Save Adders (CSAs) and compressor trees.",
+    "title": "Multiplierless Design of High-Speed Very Large Constant Multiplications",
+    "conference": "ASPDAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Levent Aksoy",
+        "display_name": "Levent Aksoy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Debapriya Basu Roy",
+        "display_name": "Debapriya Basu Roy",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Malik Imran",
+        "display_name": "Malik Imran",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Samuel Nascimento Pagliarini",
+        "display_name": "Samuel Nascimento Pagliarini",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

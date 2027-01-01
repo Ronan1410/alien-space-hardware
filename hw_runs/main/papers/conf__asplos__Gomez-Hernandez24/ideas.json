@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hardware-level architectural mechanism (cacheline locking) to optimize the performance and retry behavior of Hardware Transactional Memory (HTM) and speculative execution of atomic regions.",
+  "ideas": [
+    "A mechanism to bound the number of retries in speculative execution of atomic regions to a single attempt by transitioning to an ordered cacheline locking mode upon the first conflict. This technique uses the set of addresses accessed during an initial speculative execution to perform non-speculative, ordered cacheline locking during the subsequent re-execution, provided the atomic region accesses the same set of addresses."
+  ]
+}

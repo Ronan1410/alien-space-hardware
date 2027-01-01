@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for scaling memory freshness guarantees by using trusted smart memory as the root of trust for storing version numbers, connected via a secure CXL IDE (Integrity and Data Encryption) network, thereby eliminating the need for unscalable Merkle trees.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural approach (trusted smart memory as root of trust), a specific interconnect (CXL IDE), and a clear problem it solves (Merkle tree scalability).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of version confidentiality to implement 'stealth versions,' a technique that reduces the storage overhead of version numbers by half.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it names the technique ('stealth versions') and the property it leverages ('version confidentiality'), it does not explain the mechanism by which confidentiality leads to reduced storage overhead.",
+      "quality": "medium",
+      "revised_idea": "A technique called 'stealth versions' that leverages version confidentiality to reduce the storage overhead associated with version numbers."
+    },
+    {
+      "idea": "A version number compression technique that exploits version locality at page granularity to reduce the memory footprint required for maintaining freshness metadata.",
+      "rationale": "This is a strong technical mechanism. It specifies the method (compression), the technical insight being exploited (version locality at page granularity), and the target metric (memory footprint of freshness metadata).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__DongRN24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a memory architecture using CXL and Processing-In-Memory (PIM) to implement security mechanisms (freshness guarantees) for tera-scale memory systems, directly involving memory architectures and hardware security.",
+    "title": "Toleo: Scaling Freshness to Tera-scale Memory Using CXL and PIM",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Juechu Dong",
+        "display_name": "Juechu Dong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jonah Rosenblum",
+        "display_name": "Jonah Rosenblum",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Satish Narayanasamy",
+        "display_name": "Satish Narayanasamy",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

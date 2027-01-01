@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic erase latency adjustment mechanism for NAND flash that predicts the minimum required erase time based on the number of fail bits encountered during the operation to improve cell endurance and reduce I/O delays.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific control loop (fail bit count $\rightarrow$ erase time prediction $\rightarrow$ latency adjustment) and its intended hardware benefits (endurance and I/O delay), making it a clear and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-phase erase process that employs an initial short-duration erase pulse to collect the fail bit data necessary to accurately predict the near-optimal erase latency for the target cells.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware timing/sequencing method (a two-phase process with a short initial pulse) to enable the sensing of fail bits. While it supports the first idea, the sensing mechanism itself is a distinct technical contribution from the prediction logic.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ChoKCSMK024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new erase scheme for NAND flash memory to improve SSD lifetime and performance, which directly concerns memory technologies and memory architectures.",
+    "title": "AERO: Adaptive Erase Operation for Improving Lifetime and Performance of Modern NAND Flash-Based SSDs",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sungjun Cho",
+        "display_name": "Sungjun Cho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Beomjun Kim",
+        "display_name": "Beomjun Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyunuk Cho",
+        "display_name": "Hyunuk Cho",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gyeongseob Seo",
+        "display_name": "Gyeongseob Seo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Myungsuk Kim",
+        "display_name": "Myungsuk Kim",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jisung Park 0001",
+        "display_name": "Jisung Park",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

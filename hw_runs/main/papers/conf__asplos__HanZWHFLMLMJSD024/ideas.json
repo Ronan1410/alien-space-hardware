@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes architectural modifications to Trusted Execution Environments (TEEs) for both CPUs and NPUs, specifically addressing memory granularity, on-chip metadata management, and hardware-level Message Authentication Code (MAC) handling to optimize secure collaborative computing.",
+  "ideas": [
+    "A mechanism to virtually support tensor granularity within a CPU TEE by detecting and maintaining tensor structures on-chip to eliminate off-chip metadata access typically required by cacheline-granularity TEEs.",
+    "A tensor-granularity Message Authentication Code (MAC) management system for NPUs that employs predictive execution to eliminate off-chip MAC storage and access while preventing computational stalls.",
+    "A unified granularity framework across heterogeneous secure enclaves (CPU and NPU) that enables direct secure data transfer, removing the requirement for data to transit through non-secure regions and eliminating subsequent re-encryption and scheduling overhead."
+  ]
+}

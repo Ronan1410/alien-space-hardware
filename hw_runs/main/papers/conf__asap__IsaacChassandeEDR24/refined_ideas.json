@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A region-aware cache architecture for outer-product Sparse Matrix-Vector Multiplication (SpMV) that employs differentiated storage strategies: blocked storage for dense matrix regions (such as dense bands) and fine-grained storage for sparse regions.",
+      "rationale": "Technical Mechanism: This is a strong contribution because it identifies a specific workload (outer-product SpMV), a specific architectural approach (region-aware cache), and a concrete method (differentiated storage strategies using blocked and fine-grained modes).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An in-cache reduction mechanism that performs local computation within the cache to reduce main memory traffic during the execution of sparse matrix kernels.",
+      "rationale": "Technical Mechanism: While this describes a valid hardware optimization, it is underspecified. It describes the goal (reducing traffic) and the general location (in-cache), but lacks details on the specific hardware structure or the logic used to perform the reduction.",
+      "quality": "medium",
+      "revised_idea": "An in-cache reduction mechanism that performs local computation within the cache to reduce main memory traffic during the execution of sparse matrix kernels."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asap__IsaacChassandeEDR24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes SpDCache, a specialized cache architecture for accelerating sparse matrix kernels, involving specific memory storage strategies and the integration of computation (reductions) within the cache hardware.",
+    "title": "SpDCache: Region-Based Reduction Cache for Outer-Product Sparse Matrix Kernels",
+    "conference": "ASAP",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Valentin Isaac-Chassande",
+        "display_name": "Valentin Isaac-Chassande",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Adrian Evans",
+        "display_name": "Adrian Evans",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yves Durand",
+        "display_name": "Yves Durand",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Frédéric Rousseau 0001",
+        "display_name": "Frédéric Rousseau",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

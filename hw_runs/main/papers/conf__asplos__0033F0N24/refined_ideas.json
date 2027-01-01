@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A graph reduction mechanism based on simulated annealing that distills a large combinatorial optimization graph into a smaller representation while preserving the original energy landscape parameters, thereby reducing the number of qubits and the circuit depth required for the Quantum Approximate Optimization Algorithm (QAOA) to mitigate hardware noise.",
+      "rationale": "This is a technical mechanism (Algorithm). It identifies a specific method (simulated annealing for graph reduction) and the specific property being preserved (energy landscape parameters) to achieve a clear hardware-related goal (reducing qubits and circuit depth).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-stage variational optimization strategy that first searches for optimal parameters on a noise-reduced distilled graph and subsequently transfers those parameters to the original full-scale graph to serve as a starting point for final parameter refinement.",
+      "rationale": "This is a technical mechanism (Optimization Strategy). It describes a distinct algorithmic workflow involving parameter transfer between a distilled graph and a full-scale graph, which is a reusable method for improving variational optimization convergence.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0033F0N24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses physical hardware constraints of quantum computers—specifically noise sensitivity and qubit limitations—by reducing quantum circuit size through graph distillation, and it was published in ASPLOS, a systems and architecture venue.",
+    "title": "Red-QAOA: Efficient Variational Optimization through Circuit Reduction",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Meng Wang 0033",
+        "display_name": "Meng Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bo Fang 0002",
+        "display_name": "Bo Fang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ang Li 0006",
+        "display_name": "Ang Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

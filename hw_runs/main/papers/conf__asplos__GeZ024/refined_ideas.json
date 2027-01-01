@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A non-blocking automata processing model that enables the parallel execution of multiple symbols from an input stream, moving beyond serial 'one-symbol-at-a-time' processing to improve GPU thread utilization.",
+      "rationale": "This is a strong technical mechanism (Type A) that describes a specific architectural/algorithmic paradigm (non-blocking) to achieve a clear objective (parallel symbol execution).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation prefetching mechanism that facilitates the simultaneous processing of multiple input symbols to increase parallelism and GPU occupancy.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified compared to the other ideas. It does not explain the logic of the prefetching (e.g., what is being prefetched or the trigger for prefetching), making it a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "A computation prefetching mechanism that facilitates the simultaneous processing of multiple input symbols to increase parallelism and GPU occupancy."
+    },
+    {
+      "idea": "A memoization strategy for automata workloads that utilizes a lookup table to store and reuse results of redundant computations caused by repeated symbols.",
+      "rationale": "This is a strong technical mechanism (Type A) that identifies a specific method (lookup table memoization) and a specific trigger (repeated symbols) for optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation privatization technique that preserves the mapping between execution threads and automata states to improve data locality.",
+      "rationale": "This is a strong technical mechanism (Type A) that provides a specific implementation detail (preserving thread-to-state mapping) to achieve a technical goal (data locality).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GeZ024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an algorithmic execution model and specific optimization techniques (prefetching, memoization, and privatization) specifically designed to mitigate hardware-level bottlenecks in GPUs, such as thread underutilization and poor data locality.",
+    "title": "ngAP: Non-blocking Large-scale Automata Processing on GPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tianao Ge",
+        "display_name": "Tianao Ge",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tong Zhang",
+        "display_name": "Tong Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hongyuan Liu 0002",
+        "display_name": "Hongyuan Liu",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
