@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A Bidirectional Block Floating Point (BBFP) data format designed to reduce quantization error in Large Language Models by decreasing the probability that the maximum value in a block is selected as the shared exponent, thereby preserving the precision of small and moderate values.",
+      "rationale": "Technical Mechanism: This is a strong contribution as it defines a specific data format (BBFP) and clearly identifies the technical mechanism (modifying the shared exponent selection probability) used to achieve the stated objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware accelerator architecture (BBAL) optimized for BBFP-based quantization, featuring a processing element array and a cost-effective nonlinear computation unit.",
+      "rationale": "Technical Mechanism: While this identifies a specific architecture (BBAL) and its components, it is underspecified because it does not explain the technical mechanism (e.g., a specific dataflow, scheduling policy, or circuit-level optimization) that enables the architecture to be optimized for the BBFP format.",
+      "quality": "medium",
+      "revised_idea": "A hardware accelerator architecture (BBAL) optimized for BBFP-based quantization, featuring a processing element array and a cost-effective nonlinear computation unit."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__HanCWLWZXYJ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a hardware accelerator (BBAL) consisting of a processing element array and a nonlinear computation unit, which are core architectural components for computing tasks.",
+    "title": "BBAL: A Bidirectional Block Floating Point-Based Quantisation Accelerator for Large Language Models",
+    "conference": "DAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaomeng Han",
+        "display_name": "Xiaomeng Han",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuan Cheng",
+        "display_name": "Yuan Cheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jing Wang 0113",
+        "display_name": "Jing Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Junyang Lu",
+        "display_name": "Junyang Lu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hui Wang 0166",
+        "display_name": "Hui Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:X. x. Zhang",
+        "display_name": "X. x. Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ning Xu 0009",
+        "display_name": "Ning Xu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dawei Yang",
+        "display_name": "Dawei Yang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zhe Jiang 0004",
+        "display_name": "Zhe Jiang",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A tile-grouping mechanism for 3D Gaussian Splatting rendering that aggregates small tiles into larger groups during the sorting stage to reduce the computational overhead of redundant sorting operations.",
+      "rationale": "This is a technical mechanism (optimization technique) that identifies a specific problem (redundant sorting overhead) and proposes a concrete method (aggregating small tiles into larger groups) to solve it within a specific context (3D Gaussian Splatting sorting).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bitmask-based identification method that assigns a bitmask to each Gaussian to identify its relevant small tiles, enabling efficient fine-grained rasterization while leveraging the sorted results from larger tile groups.",
+      "rationale": "This is a technical mechanism (data structure/algorithm) that describes a specific approach (bitmask assignment per Gaussian) to solve a specific task (identifying relevant tiles for rasterization). It is distinct from the first idea, which focuses on the sorting stage, whereas this focuses on the rasterization mapping stage.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__JoP25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a hardware accelerator (GS-TG) specifically for 3D Gaussian Splatting, introducing architectural mechanisms like tile grouping and bitmasking to optimize the trade-off between sorting redundancy and rasterization efficiency.",
+    "title": "GS-TG: 3D Gaussian Splatting Accelerator with Tile Grouping for Reducing Redundant Sorting while Preserving Rasterization Efficiency",
+    "conference": "DAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Joongho Jo",
+        "display_name": "Joongho Jo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jongsun Park 0001",
+        "display_name": "Jongsun Park",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

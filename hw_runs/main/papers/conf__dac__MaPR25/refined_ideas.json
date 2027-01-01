@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An INT8 quantization approach for neural network training that utilizes the layer-by-layer execution strategy of the Forward-Forward algorithm to stabilize gradient quantization.",
+      "rationale": "This is a technical mechanism (A) that specifies the quantization precision (INT8), the target algorithm (Forward-Forward), and the specific implementation method (layer-by-layer execution) used to address a technical challenge (gradient quantization instability).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 'look-ahead' scheme designed to mitigate the inherent accuracy limitations of the Forward-Forward algorithm during the training process.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. While it identifies a 'look-ahead' approach, it does not explain the mechanism of the look-ahead (e.g., what data or parameters are being predicted/buffered), making it difficult to understand as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A 'look-ahead' scheme designed to mitigate the inherent accuracy limitations of the Forward-Forward algorithm during the training process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__MaPR25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing training algorithms (quantization and the Forward-Forward algorithm) specifically to mitigate the physical constraints of edge hardware, such as memory footprint, energy consumption, and latency, with experimental validation on an embedded platform (NVIDIA Jetson Orin Nano).",
+    "title": "FF-INT8: Efficient Forward-Forward DNN Training on Edge Devices with INT8 Precision",
+    "conference": "DAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jingxiao Ma",
+        "display_name": "Jingxiao Ma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Priyadarshini Panda",
+        "display_name": "Priyadarshini Panda",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sherief Reda",
+        "display_name": "Sherief Reda",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

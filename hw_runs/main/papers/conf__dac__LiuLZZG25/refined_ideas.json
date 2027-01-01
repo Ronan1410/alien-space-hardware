@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Semantic-based token recall for KV cache compression. This mechanism groups tokens into semantic clusters to enable the retrieval of previously compressed or evicted tokens based on their semantic relevance to the current context, rather than using fixed textual positions.",
+      "rationale": "This is a Technical Mechanism. It describes a specific approach (semantic clustering) to solve a concrete problem (KV cache compression/recall) and distinguishes it from the baseline (fixed textual positions).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A system-level framework for efficient KV cache management that integrates specialized algorithms for semantic clustering, token selection, indexing, and caching to optimize memory usage and improve inference performance in long-context workloads.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a high-level system description that lacks specificity. It lists components (clustering, selection, indexing) without explaining the mechanisms and is largely redundant with the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiuLZZG25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a system-level optimization for managing the Key-Value (KV) cache in LLMs, specifically addressing memory cost, latency, and decoding throughput. This directly impacts how memory resources are utilized and accessed during large-scale model inference.",
+    "title": "ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression",
+    "conference": "DAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guangda Liu",
+        "display_name": "Guangda Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chengwei Li",
+        "display_name": "Chengwei Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jieru Zhao",
+        "display_name": "Jieru Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chenqi Zhang 0002",
+        "display_name": "Chenqi Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

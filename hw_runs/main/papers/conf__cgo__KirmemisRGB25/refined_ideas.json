@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A formal extension of the OpenQASM quantum assembly language (wQasm) that introduces specialized instructions to support the distinct architectural capabilities of FPQA-based quantum hardware.",
+      "rationale": "This is a Technical Mechanism (ISA extension). It is a genuine contribution as it extends a known standard for a specific hardware target, but it is rated medium because the specific nature of the 'specialized instructions' is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A formal extension of the OpenQASM quantum assembly language (wQasm) that introduces specialized instructions tailored to the specific architectural capabilities of FPQA-based quantum hardware."
+    },
+    {
+      "idea": "An extensible compiler optimization framework (wOptimizer) that implements architecture-specific optimization passes to improve execution quality on FPQA platforms.",
+      "rationale": "This is a Technical Mechanism, but it is too generic. It describes the existence of a framework and the goal of optimization without specifying any actual optimization techniques or algorithms used. It reads as a tool description rather than a reusable research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated verification mechanism (wChecker) that performs equivalence checking to ensure the functional consistency between original quantum code and its retargeted version.",
+      "rationale": "This is a Technical Mechanism (Verification). It identifies a specific problem (equivalence checking for retargeted quantum code), but it is rated medium because the underlying method for performing the check (e.g., symbolic execution, SAT, etc.) is not specified.",
+      "quality": "medium",
+      "revised_idea": "An automated verification mechanism (wChecker) that performs equivalence checking to ensure functional consistency between original quantum code and its retargeted version for FPQA hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__KirmemisRGB25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a compiler framework designed to optimize and retarget quantum code specifically for the physical constraints and unique instruction sets of emerging hardware architectures like trapped ions and neutral atoms (FPQAs).",
+    "title": "Weaver: A Retargetable Compiler Framework for FPQA Quantum Architectures",
+    "conference": "CGO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Oguzcan Kirmemis",
+        "display_name": "Oguzcan Kirmemis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Francisco Romão",
+        "display_name": "Francisco Romão",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Emmanouil Giortamis",
+        "display_name": "Emmanouil Giortamis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pramod Bhatotia",
+        "display_name": "Pramod Bhatotia",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

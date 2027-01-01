@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes the design of a hardware accelerator (GS-TG) specifically for 3D Gaussian Splatting, introducing architectural mechanisms like tile grouping and bitmasking to optimize the trade-off between sorting redundancy and rasterization efficiency.",
+  "ideas": [
+    "A tile-grouping mechanism for 3D Gaussian Splatting rendering that aggregates small tiles into larger groups during the sorting stage to reduce the computational overhead of redundant sorting operations.",
+    "A bitmask-based identification method that assigns a bitmask to each Gaussian to identify its relevant small tiles, enabling efficient fine-grained rasterization while leveraging the sorted results from larger tile groups."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Leveraging Arm Memory Tagging Extension (MTE) within a WebAssembly toolchain to provide spatial and temporal memory safety for both stack and heap allocations, while simultaneously improving sandboxing performance.",
+      "rationale": "Technical Mechanism. The idea identifies a specific hardware feature (Arm MTE) and its application within a specific system (WebAssembly toolchain) to achieve a technical goal. It is rated medium because the 'how' of the toolchain integration—such as the tag assignment strategy or how it replaces existing software checks to improve performance—is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A WebAssembly toolchain implementation that utilizes Arm Memory Tagging Extension (MTE) to enforce spatial and temporal memory safety for stack and heap allocations, thereby replacing software-based sandboxing checks to improve performance."
+    },
+    {
+      "idea": "Utilizing Arm Pointer Authentication (PAC) to prevent the reuse of leaked pointers across different WebAssembly instances, thereby enhancing the security of the sandboxing mechanism.",
+      "rationale": "Technical Mechanism. The idea proposes using Arm PAC for a specific security objective (cross-instance pointer isolation). It is rated medium because it specifies the hardware primitive and the target vulnerability but does not detail the mechanism for managing authentication keys or signatures across distinct instances.",
+      "quality": "medium",
+      "revised_idea": "A security mechanism for WebAssembly sandboxing that employs Arm Pointer Authentication (PAC) to prevent the reuse of leaked pointers across different instances by ensuring pointer authenticity at instance boundaries."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__0004SS0EB25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research involves a compiler and runtime toolchain that explicitly leverages specific processor architectural features (Arm MTE and PAC) to implement security and memory safety mechanisms.",
+    "title": "Cage: Hardware-Accelerated Safe WebAssembly",
+    "conference": "CGO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Martin Fink 0004",
+        "display_name": "Martin Fink",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dimitrios Stavrakakis",
+        "display_name": "Dimitrios Stavrakakis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dennis Sprokholt",
+        "display_name": "Dennis Sprokholt",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Soham Chakraborty 0001",
+        "display_name": "Soham Chakraborty",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jan-Erik Ekberg",
+        "display_name": "Jan-Erik Ekberg",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Pramod Bhatotia",
+        "display_name": "Pramod Bhatotia",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
