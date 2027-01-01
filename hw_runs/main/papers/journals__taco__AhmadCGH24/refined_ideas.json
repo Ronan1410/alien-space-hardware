@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Hierarchical tensor data layout transformation: A method that unfolds multidimensional tensors into 2D matrix formats to enable the execution of sparse tensor computations (SpTM) using existing high-performance sparse-matrix-dense-matrix multiplication (SpMM) kernels on GPUs.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific algorithmic method (unfolding multidimensional tensors into 2D matrix formats) to leverage existing SpMM kernels for sparse tensor computations. It is well-defined, actionable, and represents a reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Property-based heuristic kernel selection: A decision tree classifier approach that automatically selects the optimal sparse tensor contraction kernel—either custom SpMM implementations or cuSPARSE library functions—based on precomputed structural properties of the input sparse tensor to maximize hardware utilization.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea proposes a concrete technique (a decision tree classifier using precomputed structural properties) to route sparse tensor operations to the most efficient kernel. It is distinct from the layout transformation, specific, and constitutes a strong software/hardware co-design or algorithmic contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__AhmadCGH24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing sparse tensor computations specifically for GPU architectures by manipulating data layouts and selecting kernel implementations to improve hardware execution efficiency.",
+    "title": "Exploring Data Layout for Sparse Tensor Times Dense Matrix on GPUs",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Khalid Ahmad",
+        "display_name": "Khalid Ahmad",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cris Cecka",
+        "display_name": "Cris Cecka",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael Garland",
+        "display_name": "Michael Garland",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mary W. Hall",
+        "display_name": "Mary W. Hall",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

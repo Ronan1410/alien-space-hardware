@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a pruning methodology specifically designed to optimize hardware utilization on GPUs by aligning sparsity patterns with the memory hierarchy (global memory and registers) and specialized hardware units (sparse tensor cores).",
+  "ideas": [
+    "A tile-wise sparsity pattern that enforces structured sparsity at the tile level to align with tiled General Matrix Multiplication (GEMM) execution while permitting irregular pruning at the global scale to preserve model accuracy.",
+    "A hierarchical 'tile-vector-wise' (TVW) sparsity pattern that combines tile-wise sparsity at the global memory level with a fine-grained 2:4 structured sparsity pattern at the register level within a sparse tensor core to enable multi-level hardware acceleration."
+  ]
+}

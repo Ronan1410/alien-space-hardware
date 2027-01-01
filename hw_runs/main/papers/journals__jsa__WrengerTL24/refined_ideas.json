@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware performance evaluation methodology utilizing dual memory consistency models (conventional ARM weak memory ordering and x86 Total Store Ordering) present on the same Apple M1 processor architecture to quantify synchronization and performance overheads.",
+      "rationale": "This is an experimental procedure/methodology. It describes a specific technique for isolating synchronization costs by leveraging a unique hardware property (dual consistency models on one chip). While it is a reusable approach for that specific architecture, it is not a general technical mechanism or a broad analytical framework, placing it in the medium category.",
+      "quality": "medium",
+      "revised_idea": "A methodology for quantifying synchronization and performance overheads by leveraging the simultaneous presence of different memory consistency models (ARM weak ordering and x86 TSO) on a single processor architecture to isolate consistency-related costs."
+    },
+    {
+      "idea": "An empirical assessment of synchronization overheads associated with specific atomic instructions provided by the ARMv8.3 specification under multi-threading workloads.",
+      "rationale": "This is a weak contribution as it describes a standard empirical measurement (an assessment of overheads). It lacks a novel mechanism, a new analytical model, or a unique methodology, serving instead as a report of measured results for existing instructions.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__WrengerTL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly analyzes and benchmarks physical hardware memory consistency models (ARM weak memory ordering and x86-style Total Store Ordering) on the Apple M1 processor architecture.",
+    "title": "Analyzing the memory ordering models of the Apple M1",
+    "conference": "JSA",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lars Wrenger",
+        "display_name": "Lars Wrenger",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dominik Töllner",
+        "display_name": "Dominik Töllner",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniel Lohmann",
+        "display_name": "Daniel Lohmann",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

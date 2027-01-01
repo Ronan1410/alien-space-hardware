@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents the design of a novel hardware accelerator architecture (DeMM) for matrix multiplication, focusing on decoupling memory from compute units to handle relaxed structured sparsity.",
+  "ideas": [
+    "Decoupled accelerator architecture for matrix multiplication that separates memory units from multiply-add units to support relaxed structured sparsity patterns (e.g., N:128 or N:256).",
+    "Memory-compute interface design employing a memory block with 1 write port and N read ports, where N corresponds to the number of non-zero elements per row to enable row-wise product-first multiplication.",
+    "Reconfigurable hardware control mechanism that adapts the multiplication engine to handle varying dense and sparse matrix patterns."
+  ]
+}

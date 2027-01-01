@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Load-Reduced Destructive Activation (LRDA): A mechanism that promotes data into an in-DRAM cache by performing a destructive activation, which decouples the time-consuming data restoration phase from the initial activation phase to reduce latency.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific hardware/circuit-level mechanism (destructive activation to decouple data restoration and reduce initial activation latency) that is clearly identifiable, distinct, and understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Delayed Cycle-Stealing Restoration (DCSR): A technique that hides data restoration latency by deferring the restoration of original data to the DRAM arrays until the bank is idle, leveraging bank-level parallelism to minimize the overhead of data movement.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a complementary concrete mechanism (deferring data restoration until the bank is idle) that works alongside LRDA. It provides sufficient technical specificity regarding how latency is hidden using bank-level parallelism and is not redundant, as it addresses a distinct phase of the operation (restoration vs. initial activation/promotion).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__DuQCK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes specific architectural mechanisms (LRDA and DCSR) to modify DRAM activation and restoration processes for improved latency and energy efficiency.",
+    "title": "FASA-DRAM: Reducing DRAM Latency with Destructive Activation and Delayed Restoration",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Haitao Du",
+        "display_name": "Haitao Du",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuhan Qin",
+        "display_name": "Yuhan Qin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Song Chen 0001",
+        "display_name": "Song Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yi Kang",
+        "display_name": "Yi Kang",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A wear-aware zone allocator that dynamically maps data with varying access frequencies (hotness) to zones with corresponding lifetimes to balance erasure counts across different zones.",
+      "rationale": "Classified as A (Technical Mechanism). This is a well-defined algorithmic approach to wear leveling in SSDs by correlating data access frequency with zone lifetimes. It is specific, understandable on its own, and represents a genuine technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A partial-erase-based zone-reset method designed to extend SSD lifetime by avoiding unnecessary erase operations on unused blocks within a zone.",
+      "rationale": "Classified as A (Technical Mechanism). It introduces a distinct technical method (partial-erase zone-reset) to optimize lifetime by avoiding redundant erase cycles. It is sufficiently specific and constitutes a standalone research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A wear-aware block allocator that manages the distribution of erasure counts across individual blocks within a single zone to mitigate intra-zone wear imbalance caused by partial erasure operations.",
+      "rationale": "Classified as A (Technical Mechanism). This addresses a specific sub-problem (intra-zone wear imbalance) resulting from the partial-erase mechanism mentioned in the previous idea. Although closely related, it introduces a distinct block-level allocation policy to complement the zone-level mechanisms, making it a valid, non-redundant contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LongHSLTGLZJ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing the management and wear-leveling mechanisms of Zoned Namespaces (ZNS) SSDs, which is a core aspect of memory and storage architecture.",
+    "title": "WA-Zone: Wear-Aware Zone Management Optimization for LSM-Tree on ZNS SSDs",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Linbo Long",
+        "display_name": "Linbo Long",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuiyong He",
+        "display_name": "Shuiyong He",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingcheng Shen",
+        "display_name": "Jingcheng Shen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Renping Liu 0002",
+        "display_name": "Renping Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhenhua Tan",
+        "display_name": "Zhenhua Tan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Congming Gao",
+        "display_name": "Congming Gao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Duo Liu 0002",
+        "display_name": "Duo Liu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kan Zhong",
+        "display_name": "Kan Zhong",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yi Jiang",
+        "display_name": "Yi Jiang",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

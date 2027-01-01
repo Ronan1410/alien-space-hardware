@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific hardware acceleration technique ('Mixture-of-Rookies') integrated into a DNN accelerator to predict and skip unnecessary neuron computations, directly impacting architectural design and energy/area efficiency.",
+  "ideas": [
+    "A hybrid zero-output predictor for DNN accelerators that skips neuron computations by predicting ReLU activation outputs using two components: a binarized-to-full-precision dot product correlator and a cluster-based zero-output predictor.",
+    "A neuron clustering scheme for DNN accelerators based on the analysis of vector angles, utilizing the relationship between the cosine of the angle between vectors and the sign of their dot product to predict whether neurons will produce zero outputs simultaneously."
+  ]
+}

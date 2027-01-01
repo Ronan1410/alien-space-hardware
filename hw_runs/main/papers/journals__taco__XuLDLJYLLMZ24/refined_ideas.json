@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "An ADC-crossbar decoupled architecture that utilizes a many-to-many mapping structure to treat ADCs within a tile as a shared resource pool, allowing a single crossbar array to parallelize analog-to-digital conversion by harvesting multiple ADCs.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architecture (ADC-crossbar decoupled), a specific structural approach (many-to-many mapping), and explains the functional benefit (treating ADCs as a shared pool to parallelize conversion).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-tile matrix mapping (MTMM) scheme designed to enhance data parallelism and improve ADC utilization across multiple hardware tiles.",
+      "rationale": "This is a technical mechanism (a mapping scheme), but it is underspecified. While it names the scheme (MTMM), it does not explain the underlying technical method or how the 'matrix mapping' is implemented to achieve the stated goals, making it difficult to understand as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A multi-tile matrix mapping (MTMM) scheme for enhancing data parallelism and ADC utilization across multiple hardware tiles."
+    },
+    {
+      "idea": "A bus-based interconnection network designed for fine-grained data dispatching that enables the multicasting of input vectors among multiple tiles to minimize data redundancy and network congestion.",
+      "rationale": "This is a strong technical mechanism. It identifies the hardware structure (bus-based interconnection network), the specific implementation method (fine-grained data dispatching via multicasting), and the technical objective (minimizing redundancy and congestion).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__XuLDLJYLLMZ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the hardware architecture of ReRAM-based Processing-In-Memory (PIM) accelerators, specifically addressing ADC resource utilization, crossbar-ADC decoupling, and interconnection networks.",
+    "title": "ReHarvest: An ADC Resource-Harvesting Crossbar Architecture for ReRAM-Based DNN Accelerators",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiahong Xu",
+        "display_name": "Jiahong Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haikun Liu",
+        "display_name": "Haikun Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhuohui Duan",
+        "display_name": "Zhuohui Duan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaokang Yang 0004",
+        "display_name": "Xiaokang Yang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Huize Li",
+        "display_name": "Huize Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Cong Liu 0028",
+        "display_name": "Cong Liu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Fubing Mao",
+        "display_name": "Fubing Mao",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yu Zhang 0027",
+        "display_name": "Yu Zhang",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

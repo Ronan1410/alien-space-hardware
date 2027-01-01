@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A decentralized task-to-thread mapping architecture that utilizes individual allocation queues for each thread in a multi-core processor to minimize resource contention typically caused by global queues.",
+      "rationale": "This describes a clear, reusable architectural mechanism (Category A) for reducing contention. It identifies a specific hardware structure (individual queues) and the problem it addresses.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-phase task scheduling framework comprising an allocation phase and a dispatching phase designed to improve the predictability of application response times in parallel programming models.",
+      "rationale": "This describes a high-level scheduling framework (Category A/B). While the phases are named, the description lacks the specific logic or mechanism that defines the phases, making it somewhat vague as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A two-phase task scheduling framework for parallel systems that bifurcates scheduling into a static allocation phase and a dynamic dispatching phase to isolate resource contention and improve response-time predictability."
+    },
+    {
+      "idea": "A heuristic-based allocation mechanism for Directed Acyclic Graph (DAG) task-parts that assigns sibling and child tasks to specific thread allocation queues to enhance system predictability.",
+      "rationale": "This is a specific technical mechanism (Category A) detailing a heuristic for mapping DAG structures to hardware resources. It provides sufficient detail to be considered a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heuristic-based dispatching mechanism that selects task-parts from a thread's local allocation queue when the thread is idle, reducing the pessimism associated with basic analytical temporal conditions.",
+      "rationale": "This is a specific dispatching algorithm (Category A). It addresses a known analytical problem (pessimism in timing analysis) via a concrete hardware/software selection rule. It is distinct from the allocation mechanism in the previous point.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__SamadiRPCQ24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on task-to-thread mapping for multi-core processors to improve time-predictability and reduce contention, which directly relates to hardware performance and the scheduling of parallel workloads on multi-core architectures.",
+    "title": "Time-predictable task-to-thread mapping in multi-core processors",
+    "conference": "JSA",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammad Samadi Gharajeh",
+        "display_name": "Mohammad Samadi Gharajeh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sara Royuela",
+        "display_name": "Sara Royuela",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luís Miguel Pinho",
+        "display_name": "Luís Miguel Pinho",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tiago Carvalho 0001",
+        "display_name": "Tiago Carvalho",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Eduardo Quiñones",
+        "display_name": "Eduardo Quiñones",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

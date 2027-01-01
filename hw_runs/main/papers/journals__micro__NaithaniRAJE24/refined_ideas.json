@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Decoupled Vector Runahead (DVR) is a lightweight, speculative, in-order hardware subthread mechanism that executes alongside the main processor thread to prefetch data for indirect memory access patterns.",
+      "rationale": "This idea introduces a specific technical mechanism (A. TECHNICAL MECHANISM) - a speculative in-order hardware subthread for indirect memory access prefetching. It clearly identifies the core approach, the architecture context, and its functional role, making it a strong standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The DVR mechanism dynamically infers loop bounds at runtime and identifies striding loads to facilitate the speculative vectorization of instructions within an indirect memory-access chain, thereby increasing memory-level parallelism.",
+      "rationale": "This describes specific algorithmic/architectural behaviors of the DVR mechanism (runtime loop bound inference and striding load identification for speculative vectorization). While it expands on the first idea, it provides distinct functional mechanisms (dynamic loop bound inference and striding load identification) that justify its classification as a technical mechanism. However, to avoid partial redundancy and treat the system holistically, it complements the first idea. It is strong enough in technical specificity to stand as its own detailed mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__NaithaniRAJE24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a hardware-level architectural mechanism (Decoupled Vector Runahead) implemented as an on-demand, speculative, in-order subthread within a processor core to improve memory access efficiency.",
+    "title": "Decoupled Vector Runahead for Prefetching Nested Memory-Access Chains",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ajeya Naithani",
+        "display_name": "Ajeya Naithani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaime Roelandts",
+        "display_name": "Jaime Roelandts",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sam Ainsworth 0001",
+        "display_name": "Sam Ainsworth",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Timothy M. Jones 0001",
+        "display_name": "Timothy M. Jones",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

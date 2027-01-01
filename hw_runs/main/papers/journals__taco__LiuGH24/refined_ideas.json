@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive event grouping approach for cross-platform hardware performance counter (PMC) multiplexing that automatically generates event groups based on the number of available PMCs detected on arbitrary target processors.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, identifiable method for handling PMC multiplexing by dynamically adapting event groups to the detected hardware capacity, making it reusable across different processor architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scheduling mechanism for hardware performance monitoring counters designed to bypass the scheduling limitations and pitfalls of the Linux perf_event subsystem in order to improve metrics' sampling ratios during workload characterization.",
+      "rationale": "This is a Technical Mechanism. While it identifies a clear objective and target (bypassing Linux perf_event to improve sampling), it is underspecified because it does not explain the actual mechanism used to achieve this bypass.",
+      "quality": "medium",
+      "revised_idea": "A scheduling mechanism for hardware performance monitoring counters that improves metrics' sampling ratios during workload characterization by bypassing the scheduling limitations of the Linux perf_event subsystem."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiuGH24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper deals with cross-platform microarchitecture performance measurement, hardware performance monitoring counters (PMCs), and event grouping strategies within the context of OS profiling subsystems (such as Linux perf_event), which directly connects software profiling tools to processor hardware constraints.",
+    "title": "Efficient Cross-platform Multiplexing of Hardware Performance Counters via Adaptive Grouping",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Tong-Yu Liu",
+        "display_name": "Tong-Yu Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianmei Guo",
+        "display_name": "Jianmei Guo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bo Huang 0002",
+        "display_name": "Bo Huang",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

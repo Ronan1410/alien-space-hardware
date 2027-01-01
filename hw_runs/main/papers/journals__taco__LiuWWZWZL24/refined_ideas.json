@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A segmented labeling scheme for object reuse time prediction that allows learned admission policies to be decoupled from specific cache sizes, enabling adaptation to varying cache capacities without requiring precise temporal predictions.",
+      "rationale": "This is a strong technical mechanism. It defines a specific abstraction (segmented labeling) that solves a known problem (cache size dependency in learned policies) and outlines the mechanism of action (decoupling through relative temporal prediction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized predictor architecture that masks model inference latency by overlapping the prediction computation with the data-fetching process for missed objects.",
+      "rationale": "This is a strong technical mechanism. It describes a specific microarchitectural strategy (hiding latency via overlap/pipelining) to address a concrete performance bottleneck in learned cache policies.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A training optimization methodology for learned admission policies that utilizes sampled traces and the aggressive reuse of computation to improve training efficiency.",
+      "rationale": "This is a medium contribution. It identifies a clear technical approach (sampled traces and computation reuse) but lacks detail on the specific method of 'aggressive reuse of computation' to elevate it to a fully specified technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A training optimization methodology for learned admission policies that improves efficiency by utilizing sampled trace data and reducing redundant computations during the training of admission policy weights."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiuWWZWZL24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a cache admission policy that explicitly aims to optimize hardware-related metrics such as SSD lifetime and cache hit rates by managing how data is placed in storage.",
+    "title": "SLAP: Segmented Reuse-Time-Label Based Admission Policy for Content Delivery Network Caching",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ke Liu 0014",
+        "display_name": "Ke Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kan Wu",
+        "display_name": "Kan Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hua Wang 0008",
+        "display_name": "Hua Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ke Zhou 0001",
+        "display_name": "Ke Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Peng Wang 0222",
+        "display_name": "Peng Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ji Zhang 0010",
+        "display_name": "Ji Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Cong Li",
+        "display_name": "Cong Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

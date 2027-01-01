@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Parallel Merkle Tree Traversal (PMTT): A parallelized traversal method designed to adapt serial hash-based signature schemes (specifically the Leighton-Micali Signature) to exploit the computing power of parallel architectures such as GPUs with over 10,000 cores.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific method (PMTT) to adapt a specific serial algorithm (LMS) for a specific hardware target (GPU). It is rated medium because while the objective and target are clear, the actual mechanism of how the traversal is parallelized is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A parallelized Merkle Tree traversal method (PMTT) designed to adapt serial hash-based signature schemes, such as the Leighton-Micali Signature, for execution on massively parallel GPU architectures."
+    },
+    {
+      "idea": "Algorithmic and Data Parallelism Variants for Merkle Tree Traversal: Implementation variants tailored to different parallelism scenarios, where algorithmic parallelism optimizes the execution efficiency of a single task, and data parallelism targets the full utilization of GPU performance.",
+      "rationale": "This is a Technical Mechanism, but it consists of generic statements of intended improvement ('optimizes execution efficiency', 'targets full utilization'). It does not describe a specific new mechanism, but rather common categories of parallelism applied to the previous idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "CPU-GPU Collaborative Processing Solution: A cooperative execution strategy for traversal algorithms specifically designed to reduce communication overhead between the CPU and GPU processors.",
+      "rationale": "This is a Technical Mechanism, but it is phrased as a research objective or a broad goal. It lacks any detail regarding the actual strategy or mechanism used to achieve the reduction in communication overhead.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WangDKCW24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper maps post-quantum cryptography algorithms (hash-based signatures like LMS and XMSS) onto massively parallel GPU architectures and a CPU-GPU collaborative processing solution, directly addressing parallel traversal mechanisms, data/algorithmic parallelism, and inter-processor communication overhead.",
+    "title": "An Example of Parallel Merkle Tree Traversal: Post-Quantum Leighton-Micali Signature on the GPU",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ziheng Wang 0002",
+        "display_name": "Ziheng Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaoshe Dong",
+        "display_name": "Xiaoshe Dong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yan Kang 0005",
+        "display_name": "Yan Kang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Heng Chen 0002",
+        "display_name": "Heng Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Qiang Wang 0062",
+        "display_name": "Qiang Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

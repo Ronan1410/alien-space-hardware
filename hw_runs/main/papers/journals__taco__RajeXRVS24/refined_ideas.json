@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An integrated constraint-based code generation approach for sparse tensor network contractions that unifies the optimization of sparse tensor layout mode orders, loop fusion to reduce intermediate tensors, and the interdependencies between loop order, mode order, and contraction order.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a specific constraint-based code generation approach that unifies multiple optimization dimensions (layout mode orders, loop fusion, and contraction order) for sparse tensor networks. It is sufficiently specific, identifies a clear technical scope, and is understandable as a standalone mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A constraint system formulation solved via the Z3 SMT solver to determine fused loop structures and tensor mode layouts across an entire binary contraction tree, which is subsequently lowered to compiler intermediate representation for executable code generation.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea is closely related to the first one, detailing the specific implementation mechanism (a Z3 SMT solver-based constraint system applied to binary contraction trees and lowered to IR). However, it represents a distinct and concrete algorithmic realization of the constraint-based approach described in the first idea, and provides enough specific detail (SMT solver, binary contraction tree, IR lowering) to stand as a valid technical mechanism without substantial redundancy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__RajeXRVS24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler optimizations, code generation, and constraint-based scheduling for sparse tensor contractions, which directly impacts execution efficiency on underlying computing hardware.",
+    "title": "CoNST: Code Generator for Sparse Tensor Networks",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Saurabh Raje",
+        "display_name": "Saurabh Raje",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yufan Xu 0001",
+        "display_name": "Yufan Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Atanas Rountev",
+        "display_name": "Atanas Rountev",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Edward F. Valeev",
+        "display_name": "Edward F. Valeev",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:P. Sadayappan",
+        "display_name": "P. Sadayappan",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

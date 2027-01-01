@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for manipulating instruction encoding fields (specifically ModR/M and SIB bytes) within JavaScript JIT code generation to induce the creation of instruction gadgets that do not rely on constants.",
+      "rationale": "This describes a concrete technical mechanism (a JIT code generation strategy) to achieve a specific security-relevant outcome. It is identifiable, distinct, and provides enough detail regarding the specific bytes manipulated (ModR/M and SIB) to qualify as a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "JiuJITsu: A security-enhanced register allocation scheme designed to prevent harmful register assignments during the JIT code generation phase in order to block the automated creation of instruction gadgets.",
+      "rationale": "This describes a technical mechanism (a register allocation scheme). However, compared to the first idea, it is less specific about the 'how'—it identifies the objective (blocking gadgets) and the phase (JIT), but does not provide the mechanism for how the register allocator achieves this security property. It is a valid technical contribution but lacks sufficient detail to be 'strong'.",
+      "quality": "medium",
+      "revised_idea": "JiuJITsu: A register allocation policy for JIT compilers that restricts valid register assignments to non-gadget-producing combinations, thereby preventing the JIT engine from inadvertently creating executable instruction gadgets during code generation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__JiangCGZWY24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper deals with low-level JIT (Just-In-Time) code generation, processor instruction encoding details (ModR/M and SIB bytes), and register allocation schemes to mitigate hardware-level code-reuse security vulnerabilities.",
+    "title": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhang Jiang",
+        "display_name": "Zhang Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ying Chen 0034",
+        "display_name": "Ying Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaoli Gong",
+        "display_name": "Xiaoli Gong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jin Zhang 0003",
+        "display_name": "Jin Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wenwen Wang 0001",
+        "display_name": "Wenwen Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Pen-Chung Yew",
+        "display_name": "Pen-Chung Yew",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

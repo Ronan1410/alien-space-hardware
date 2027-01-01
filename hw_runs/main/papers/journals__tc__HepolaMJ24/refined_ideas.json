@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual instruction-set architecture (Dual-IS) that implements both Transport Triggered Architecture (TTA) and RISC-V instruction sets using shared datapath resources managed by a lightweight microcode unit. This allows the processor to switch between the high-parallelism TTA and the high-code-density RISC-V modes to reduce instruction stream energy consumption.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the architecture (Dual-IS), the specific ISAs involved (TTA and RISC-V), the implementation detail (shared datapath managed by a microcode unit), and the objective (energy reduction via mode switching).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated compilation method that uses static code analysis and a microarchitectural model to independently target code for different instruction sets, optimizing the distribution of computations between high-parallelism and high-density instruction modes.",
+      "rationale": "This is a technical mechanism (design method), but it is rated medium because the specific logic or heuristic used for 'optimizing the distribution' is underspecified. It describes the tools used (static analysis and microarchitectural model) but not the unique algorithm that enables the optimization.",
+      "quality": "medium",
+      "revised_idea": "An automated compilation method that employs static code analysis and a microarchitectural model to partition and target code for different instruction sets, optimizing the distribution of computations between high-parallelism (TTA) and high-density (RISC-V) modes."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__HepolaMJ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research introduces a new processor architecture (Dual-IS) that integrates two different instruction sets (TTA and RISC-V) using a shared datapath and a microcode unit to optimize energy efficiency and code density.",
+    "title": "Energy-Efficient Exposed Datapath Architecture With a RISC-V Instruction Set Mode",
+    "conference": "TC",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kari Hepola",
+        "display_name": "Kari Hepola",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joonas Multanen",
+        "display_name": "Joonas Multanen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pekka Jääskeläinen",
+        "display_name": "Pekka Jääskeläinen",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

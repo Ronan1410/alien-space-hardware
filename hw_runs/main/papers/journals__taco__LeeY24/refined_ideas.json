@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A reconfigurable data path controller for systolic array architectures that supports input-stationary, weight-stationary, and output-stationary dataflows on the same processing elements to adapt to varying deep neural network models.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete hardware component (reconfigurable data path controller) and its exact functionality (supporting three specific dataflows on the same PEs) to solve a specific problem (adaptation to varying DNN models).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A coarse-grain systolic array decomposition technique that splits a large array into multiple smaller sub-arrays, coupled with a data arbiter and interconnection network to map irregular tiny tensors and reduce resource fragmentation.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural approach (coarse-grain decomposition into sub-arrays) and the supporting hardware (data arbiter and interconnection network) to address a specific technical challenge (resource fragmentation from tiny tensors).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory access reordering mechanism that overlaps memory load and execution stages to hide memory latency when processing tiny deep neural network tensors.",
+      "rationale": "This is a technical mechanism, but it is rated medium because 'memory access reordering mechanism' is somewhat underspecified. While the goal (overlapping load and execution) is clear, the specific method of reordering is not detailed enough to be fully standalone.",
+      "quality": "medium",
+      "revised_idea": "A memory access reordering mechanism that hides memory latency by overlapping memory load and execution stages during the processing of tiny deep neural network tensors."
+    },
+    {
+      "idea": "An instruction encoding scheme that conveys predefined, host-searched dataflow configurations to direct the hardware systolic array to dynamically switch dataflows across layers.",
+      "rationale": "This is a strong technical mechanism. It describes a specific implementation for the control plane (instruction encoding scheme) and how it leverages host-searched configurations to enable a specific hardware behavior (dynamic dataflow switching).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LeeY24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a reconfigurable systolic array hardware architecture, data path controller, data arbiter, and instruction encoding scheme to accelerate deep neural networks.",
+    "title": "ReSA: Reconfigurable Systolic Array for Multiple Tiny DNN Tensors",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ching-Jui Lee",
+        "display_name": "Ching-Jui Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tsung Tai Yeh",
+        "display_name": "Tsung Tai Yeh",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

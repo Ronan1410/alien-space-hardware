@@ -1,0 +1,43 @@
+{
+  "ratings": [
+    {
+      "idea": "Diskless container migration to minimize disk utilization by transferring the application state directly between hosts without intermediate storage.",
+      "rationale": "This describes a technical mechanism (direct data streaming for migration). However, it is slightly underspecified regarding the specific coordination mechanism required to manage state consistency, leading to a medium rating.",
+      "quality": "medium",
+      "revised_idea": "A diskless container migration mechanism that performs state transfer by streaming application memory and process state directly between source and destination hosts, bypassing intermediate persistent storage."
+    },
+    {
+      "idea": "Iterative memory migration using a combination of pre-copy and post-copy techniques to reduce application downtime (freeze time) during the transfer of memory-intensive workloads.",
+      "rationale": "This describes a technical mechanism for resource management. It is a well-defined architectural approach to handle memory-intensive state transfer, making it a strong, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Transparent migration of containers with established TCP connections using external network namespaces, allowing network persistence for clients during the transition between physical hosts.",
+      "rationale": "This is a technical mechanism utilizing existing OS-level virtualization features (network namespaces) to solve the problem of persistent connectivity. It is specific, actionable, and represents a clear contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__Guitart24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on live migration of containers in HPC clouds, which involves operating system mechanisms (Checkpoint/Restore), networking (TCP connection persistence), and system performance optimization (minimizing downtime and disk I/O), all of which are closely tied to the underlying hardware resource management and network performance.",
+    "title": "Practicable live container migrations in high performance computing clouds: Diskless, iterative, and connection-persistent",
+    "conference": "JSA",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jordi Guitart",
+        "display_name": "Jordi Guitart",
+        "position": 0
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

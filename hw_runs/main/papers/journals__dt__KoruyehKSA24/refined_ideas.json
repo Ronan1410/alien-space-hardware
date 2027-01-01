@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "SpectreRSB: A side-channel attack mechanism that exploits the Return Stack Buffer (RSB) to enable speculative execution attacks, distinct from traditional branch predictor unit (BPU) based attacks.",
+      "rationale": "Classified as A (Technical Mechanism). It defines a specific architectural side-channel attack vector targeting the Return Stack Buffer distinctly from standard BPU attacks. It is a concrete, identifiable vulnerability mechanism, though it describes an attack vector rather than a defensive architecture, it is sufficiently specific and detailed to qualify as a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "RSB Refilling Mitigation: A defense strategy for processor architectures that involves explicitly refilling the Return Stack Buffer to prevent data exfiltration across protection boundaries, specifically targeting vulnerabilities found in Intel Skylake and newer microarchitectures.",
+      "rationale": "Classified as A (Technical Mechanism). It proposes a specific hardware/microarchitectural defense strategy (explicitly refilling the RSB) to counter the aforementioned side-channel vulnerability across protection domains. It is distinct from the attack mechanism, sufficiently specific, and represents a complete mitigation technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__dt__KoruyehKSA24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper identifies and analyzes a vulnerability in the Return Stack Buffer (RSB) hardware component, which is a structural element of modern microprocessors used for branch prediction.",
+    "title": "Spectre Returns! Speculation Attacks Using the Return Stack Buffer",
+    "conference": "DT",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Esmaeil Mohammadian Koruyeh",
+        "display_name": "Esmaeil Mohammadian Koruyeh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Khaled N. Khasawneh",
+        "display_name": "Khaled N. Khasawneh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chengyu Song",
+        "display_name": "Chengyu Song",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nael B. Abu-Ghazaleh",
+        "display_name": "Nael B. Abu-Ghazaleh",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

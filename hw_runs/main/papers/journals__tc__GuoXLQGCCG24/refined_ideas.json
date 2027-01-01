@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A tile-wise sparsity pattern that enforces structured sparsity at the tile level to align with tiled General Matrix Multiplication (GEMM) execution while permitting irregular pruning at the global scale to preserve model accuracy.",
+      "rationale": "This is a Technical Mechanism. It describes a specific sparsity organization that balances hardware alignment (tile-level structure) with model performance (global irregular pruning), providing a clear and reusable method for pruning weights in GEMM-based accelerators.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical 'tile-vector-wise' (TVW) sparsity pattern that combines tile-wise sparsity at the global memory level with a fine-grained 2:4 structured sparsity pattern at the register level within a sparse tensor core to enable multi-level hardware acceleration.",
+      "rationale": "This is a Technical Mechanism. It specifies a hierarchical approach to sparsity that targets different levels of the memory/compute hierarchy (global memory vs. registers), which is a concrete and identifiable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__GuoXLQGCCG24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a pruning methodology specifically designed to optimize hardware utilization on GPUs by aligning sparsity patterns with the memory hierarchy (global memory and registers) and specialized hardware units (sparse tensor cores).",
+    "title": "Accelerating Sparse DNNs Based on Tiled GEMM",
+    "conference": "TC",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Cong Guo 0003",
+        "display_name": "Cong Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fengchen Xue",
+        "display_name": "Fengchen Xue",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuxian Qiu",
+        "display_name": "Yuxian Qiu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yue Guan 0003",
+        "display_name": "Yue Guan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weihao Cui",
+        "display_name": "Weihao Cui",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

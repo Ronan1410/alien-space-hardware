@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A hot-aware concurrency control policy that utilizes Optimistic Concurrency Control (OCC) for low-conflict scenarios and transitions to a timestamp-ordered OCC (TOCC) strategy based on fair locking during high-contention workloads to minimize transaction retries and cross-node communication overhead.",
+      "rationale": "This idea represents a concrete technical mechanism (Contribution Type A) combining OCC and timestamp-ordered OCC with a dynamic transition based on contention levels. It is specific, understandable on its own, and provides a clear architectural approach to reducing retries and overhead.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An RDMA-friendly timestamp service designed to optimize timestamp management within disaggregated memory environments.",
+      "rationale": "This is classified as a technical mechanism (Contribution Type A) at a high level, but it is underspecified. It names the component (RDMA-friendly timestamp service) and the target environment (disaggregated memory), but lacks sufficient detail on the actual underlying method or algorithm used to achieve the optimization, making it incomplete.",
+      "quality": "medium",
+      "revised_idea": "An RDMA-friendly timestamp service that optimizes timestamp management within disaggregated memory environments by leveraging RDMA primitives to reduce synchronization overhead."
+    },
+    {
+      "idea": "An RDMA-optimized Remote Procedure Call (RPC) framework designed to improve the bandwidth utilization of RDMA-enabled networks.",
+      "rationale": "Similar to the previous idea, this describes a technical mechanism (Contribution Type A) but remains too high-level and generic. It states the objective (improving bandwidth utilization) and context (RDMA-enabled networks) without specifying the core architectural or algorithmic technique used inside the RPC framework to achieve this.",
+      "quality": "medium",
+      "revised_idea": "An RDMA-optimized Remote Procedure Call (RPC) framework that improves bandwidth utilization in RDMA-enabled networks through specialized message handling and buffer management."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LuZSWLWYWW24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research optimizes distributed transaction systems specifically for disaggregated memory architectures and RDMA-enabled networks, focusing on how software mechanisms can mitigate latency and communication overhead inherent in these hardware configurations.",
+    "title": "Scythe: A Low-latency RDMA-enabled Distributed Transaction System for Disaggregated Memory",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kai Lu 0002",
+        "display_name": "Kai Lu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Siqi Zhao",
+        "display_name": "Siqi Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haikang Shan",
+        "display_name": "Haikang Shan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qiang Wei",
+        "display_name": "Qiang Wei",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Guokuan Li",
+        "display_name": "Guokuan Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiguang Wan 0001",
+        "display_name": "Jiguang Wan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ting Yao 0001",
+        "display_name": "Ting Yao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Huatao Wu",
+        "display_name": "Huatao Wu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Daohui Wang",
+        "display_name": "Daohui Wang",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

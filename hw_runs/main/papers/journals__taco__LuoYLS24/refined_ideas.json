@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A critical data backup (CDB) mechanism for hybrid storage that buffers two copies of critical data in high-performance memory, subsequently migrating one copy to the low-performance memory layer in a stripe to mitigate write amplification caused by differing access granularities.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architecture (dual-copy buffering followed by striped migration) and explicitly states the technical problem it addresses (write amplification from access granularity mismatch).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid memory configuration strategy (CDB Pro) that utilizes pseudo-single-level-cell (pSLC) techniques to convert a portion of slow-speed flash memory into a high-performance tier, facilitating full data updates before eviction to improve overall performance and reduce eviction overheads.",
+      "rationale": "This is a Technical Mechanism. It describes a specific way to configure hybrid memory using pSLC to enable a particular operational advantage (full data updates before eviction), making it a distinct contribution from the backup mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data classification and placement policy that categorizes data based on life cycles and segregates them into distinct memory blocks, thereby increasing block-level garbage collection/eviction efficiency in hybrid storage devices.",
+      "rationale": "This is a Technical Mechanism. It defines a specific algorithm/policy (life-cycle-based categorization and segregation) and its direct benefit to hardware management (GC/eviction efficiency).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LuoYLS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific architectural mechanisms for managing memory reliability, endurance, and data placement within hybrid flash-based storage systems (composed of high-speed and low-speed flash memory).",
+    "title": "Critical Data Backup with Hybrid Flash-Based Consumer Devices",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Longfei Luo",
+        "display_name": "Longfei Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dingcui Yu",
+        "display_name": "Dingcui Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yina Lv",
+        "display_name": "Yina Lv",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Liang Shi 0001",
+        "display_name": "Liang Shi",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

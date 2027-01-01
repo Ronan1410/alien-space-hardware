@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Decoupled accelerator architecture for matrix multiplication that separates memory units from multiply-add units to support relaxed structured sparsity patterns (e.g., N:128 or N:256).",
+      "rationale": "Technical Mechanism. It describes a specific architectural organization (decoupling memory and compute) targeted at a specific technical challenge (relaxed structured sparsity patterns).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Memory-compute interface design employing a memory block with 1 write port and N read ports, where N corresponds to the number of non-zero elements per row to enable row-wise product-first multiplication.",
+      "rationale": "Technical Mechanism. It provides a concrete hardware structure (specific port configuration) and explains how it enables a specific computational dataflow (row-wise product-first).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Reconfigurable hardware control mechanism that adapts the multiplication engine to handle varying dense and sparse matrix patterns.",
+      "rationale": "Weak. This is a generic statement of a research objective or functional capability; it does not explain the underlying technical mechanism or how the adaptation is achieved.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__PeltekisTND24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design of a novel hardware accelerator architecture (DeMM) for matrix multiplication, focusing on decoupling memory from compute units to handle relaxed structured sparsity.",
+    "title": "DeMM: A Decoupled Matrix Multiplication Engine Supporting Relaxed Structured Sparsity",
+    "conference": "CAL",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Christodoulos Peltekis",
+        "display_name": "Christodoulos Peltekis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vasileios Titopoulos",
+        "display_name": "Vasileios Titopoulos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chrysostomos Nicopoulos",
+        "display_name": "Chrysostomos Nicopoulos",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Giorgos Dimitrakopoulos",
+        "display_name": "Giorgos Dimitrakopoulos",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

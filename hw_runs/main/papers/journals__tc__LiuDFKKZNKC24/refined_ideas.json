@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid software-hardware architecture that partitions B-Tree operations between a host CPU (managing mutations such as put, update, and delete) and an FPGA-based SmartNIC (offloading read-heavy operations like scan and get) to support large-scale in-memory data stores.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural partitioning strategy (CPU for mutations, FPGA for reads) applied to a specific data structure (B-Tree) to solve a concrete problem (large-scale in-memory data stores).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to mitigate PCIe communication bottlenecks in hardware accelerators by employing request parallelism via out-of-order execution and specialized caching.",
+      "rationale": "This is a Technical Mechanism. While it identifies the approach (OOO execution and caching), it is slightly underspecified regarding the nature of the 'specialized caching,' making it less concrete than a strong contribution.",
+      "quality": "medium",
+      "revised_idea": "A hardware mechanism to mitigate PCIe communication bottlenecks in accelerators by implementing request parallelism through out-of-order execution and specialized request caching."
+    },
+    {
+      "idea": "A synchronization and consistency framework that uses wait-free read operations and fast CPU-FPGA communication to provide linearizability for all operations across the hybrid system.",
+      "rationale": "This is a Technical Mechanism. It specifies the technical means (wait-free reads and a communication path) used to achieve a specific formal property (linearizability) in a hybrid hardware/software system.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LiuDFKKZNKC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware/software co-design using an FPGA-based SmartNIC, specifically addressing hardware-centric challenges like PCIe bus latency, out-of-order execution in accelerators, and hardware-level caching.",
+    "title": "Honeycomb: Ordered Key-Value Store Acceleration on an FPGA-Based SmartNIC",
+    "conference": "TC",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Junyi Liu",
+        "display_name": "Junyi Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aleksandar Dragojevic",
+        "display_name": "Aleksandar Dragojevic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shane T. Fleming",
+        "display_name": "Shane T. Fleming",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Antonios Katsarakis",
+        "display_name": "Antonios Katsarakis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dario Korolija",
+        "display_name": "Dario Korolija",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Igor Zablotchi",
+        "display_name": "Igor Zablotchi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ho-Cheung Ng",
+        "display_name": "Ho-Cheung Ng",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Anuj Kalia",
+        "display_name": "Anuj Kalia",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Miguel Castro 0001",
+        "display_name": "Miguel Castro",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

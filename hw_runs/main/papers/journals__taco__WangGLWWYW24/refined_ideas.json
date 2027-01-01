@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A global page-based memory space management mechanism that enables fine-grained data access and addresses the granularity mismatch between RDMA and CXL interconnects.",
+      "rationale": "Classified as A (Technical Mechanism). It proposes a specific architectural/management mechanism (global page-based memory space management) to address a concrete hardware/interconnect challenge (granularity mismatch between RDMA and CXL). It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication mechanism designed to mitigate communication blocking issues within a hybrid RDMA and CXL memory disaggregation architecture.",
+      "rationale": "Classified as A (Technical Mechanism). However, it is quite vague ('a communication mechanism designed to mitigate communication blocking') compared to the first idea. It lacks enough specifics on *how* it mitigates blocking to be cleanly distinguished from a broad research objective, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A communication mechanism designed to mitigate communication blocking issues within a hybrid RDMA and CXL memory disaggregation architecture."
+    },
+    {
+      "idea": "A hot-page identification and swapping strategy that reduces RDMA communication overhead by optimizing data placement between memory tiers.",
+      "rationale": "Classified as A (Technical Mechanism). It describes a clear, reusable systems-level hardware/software strategy (hot-page identification and swapping) for multi-tiered memory optimization. While high-level, it outlines a concrete algorithmic mechanism with a clear purpose and identifiable approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An RDMA-optimized Remote Procedure Call (RPC) framework designed to accelerate data transfers in disaggregated memory systems.",
+      "rationale": "Classified as A (Technical Mechanism). This describes an RDMA-optimized RPC framework. However, 'framework designed to accelerate' is generic and borders on a research topic or objective unless specific architectural details of the RPC design are mentioned. It is too broad and underspecified as a standalone hardware/systems contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WangGLWWYW24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on computer architecture, specifically memory disaggregation, and the use of high-speed interconnects like CXL (Compute Express Link) and RDMA (Remote Direct Memory Access) for memory management.",
+    "title": "Rcmp: Reconstructing RDMA-Based Memory Disaggregation via CXL",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhonghua Wang 0001",
+        "display_name": "Zhonghua Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yixing Guo",
+        "display_name": "Yixing Guo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kai Lu 0002",
+        "display_name": "Kai Lu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiguang Wan 0001",
+        "display_name": "Jiguang Wan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Daohui Wang",
+        "display_name": "Daohui Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ting Yao 0001",
+        "display_name": "Ting Yao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Huatao Wu",
+        "display_name": "Huatao Wu",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

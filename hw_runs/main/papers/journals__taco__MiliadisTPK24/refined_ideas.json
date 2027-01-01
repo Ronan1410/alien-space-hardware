@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "An intra-FPGA virtualization layer designed to multiplex FPGA interfaces and hardware resources across multiple independent tenants (virtual FPGAs).",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural layer for resource multiplexing, which is a clear and reusable contribution for multi-tenant FPGA systems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compact network-on-chip (NoC) architecture used to provide efficient interconnectivity between virtual FPGAs (vFPGAs) and external interfaces while optimizing resource utilization.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. While 'compact NoC' implies a design goal, it lacks enough technical detail (e.g., topology, routing strategy) to be considered a strong, complete contribution.",
+      "quality": "medium",
+      "revised_idea": "A compact FPGA-based Network-on-Chip (NoC) architecture designed to interconnect virtual FPGA tenants and external interfaces, utilizing resource-optimized routing paths to minimize area overhead."
+    },
+    {
+      "idea": "Dedicated Memory Management Units (MMUs) implemented within the FPGA to provide virtual memory capabilities, enabling address space isolation and memory protection between tenants.",
+      "rationale": "This is a Technical Mechanism. Implementing MMUs in FPGA fabric is a distinct and well-defined hardware structure that directly addresses the research problem of isolation in virtualized hardware.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-software supported memory segmentation scheme designed to effectively allocate FPGA address space and enhance isolation while maintaining the efficacy of memory transactions.",
+      "rationale": "This is redundant with the MMU-based idea. Both describe methods for achieving memory isolation; the MMU is a more concrete hardware mechanism, making this proposal a weaker, more abstract restatement.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MiliadisTPK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes specific architectural components and mechanisms—including a network-on-chip, Memory Management Units (MMUs), and a virtualization layer—to enable multi-tenancy and resource sharing on FPGA hardware.",
+    "title": "Architectural Support for Sharing, Isolating and Virtualizing FPGA Resources",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Panagiotis Miliadis",
+        "display_name": "Panagiotis Miliadis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dimitris Theodoropoulos 0001",
+        "display_name": "Dimitris Theodoropoulos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dionisios N. Pnevmatikatos",
+        "display_name": "Dionisios N. Pnevmatikatos",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nectarios Koziris",
+        "display_name": "Nectarios Koziris",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

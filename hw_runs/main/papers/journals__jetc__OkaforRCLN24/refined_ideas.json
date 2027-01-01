@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneous storage-compute architecture that fuses in-storage NAND flash acceleration with near-storage FPGA acceleration to minimize memory transfer overheads.",
+      "rationale": "This is a Technical Mechanism (Architecture), but it is rated medium because it describes the high-level composition and objective of the system without identifying the specific technical mechanism (e.g., a specific interconnect, controller logic, or communication protocol) that enables the 'fusion' of the components.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous storage-compute architecture that fuses in-storage NAND flash acceleration with near-storage FPGA acceleration to minimize memory transfer overheads."
+    },
+    {
+      "idea": "A resource-aware CNN mapping strategy that partitions neural network layers into sub-layers to facilitate concurrent processing across NAND flash and FPGA-based storage compute resources.",
+      "rationale": "This is a Strong Technical Mechanism (Mapping Strategy). It identifies a specific, actionable method—partitioning layers into sub-layers—to achieve a technical objective (concurrency across heterogeneous resources).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized dataflow implementation for FPGA-equipped SSDs that utilizes local DRAM and in-memory storage compute to exploit intra-layer parallelism within convolutional neural networks.",
+      "rationale": "This is a Strong Technical Mechanism (Dataflow). It specifies a clear implementation approach (utilizing local DRAM and in-memory compute) to target a specific type of parallelism (intra-layer parallelism).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__OkaforRCLN24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a custom heterogeneous hardware architecture utilizing near-storage FPGA accelerators and in-storage NAND flash compute to optimize CNN workloads.",
+    "title": "Fusing In-storage and Near-storage Acceleration of Convolutional Neural Networks",
+    "conference": "JETC",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ikenna Okafor",
+        "display_name": "Ikenna Okafor",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Akshay Krishna Ramanathan",
+        "display_name": "Akshay Krishna Ramanathan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nagadastagiri Challapalle",
+        "display_name": "Nagadastagiri Challapalle",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zheyu Li",
+        "display_name": "Zheyu Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Narayanan Vijaykrishnan",
+        "display_name": "Narayanan Vijaykrishnan",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

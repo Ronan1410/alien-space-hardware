@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid zero-output predictor for DNN accelerators that skips neuron computations by predicting ReLU activation outputs using two components: a binarized-to-full-precision dot product correlator and a cluster-based zero-output predictor.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architectural approach (hybrid zero-output prediction) and identifies the unique components (binarized-to-full-precision correlator and cluster-based predictor) required to implement the optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A neuron clustering scheme for DNN accelerators based on the analysis of vector angles, utilizing the relationship between the cosine of the angle between vectors and the sign of their dot product to predict whether neurons will produce zero outputs simultaneously.",
+      "rationale": "This is a medium technical contribution. It describes the analytical basis (vector angle/cosine relationship) for the clustering mechanism used by the hybrid predictor in the first idea. It is distinct enough to be a contribution, but it serves as the underlying analytical foundation for the hardware mechanism described in the first idea, creating slight redundancy in the context of the overall system.",
+      "quality": "medium",
+      "revised_idea": "A neuron clustering scheme for DNN accelerators that groups neurons by analyzing vector angles; it utilizes the mathematical relationship between the cosine of the angle between weight vectors and the sign of their dot product to determine the probability of simultaneous zero-output activation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__mam__PintoARCG24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware acceleration technique ('Mixture-of-Rookies') integrated into a DNN accelerator to predict and skip unnecessary neuron computations, directly impacting architectural design and energy/area efficiency.",
+    "title": "Mixture-of-Rookies: Saving DNN computations by predicting ReLU outputs",
+    "conference": "MAM",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dennis Pinto",
+        "display_name": "Dennis Pinto",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:José-María Arnau",
+        "display_name": "José-María Arnau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Marc Riera",
+        "display_name": "Marc Riera",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:José-Lorenzo Cruz",
+        "display_name": "José-Lorenzo Cruz",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

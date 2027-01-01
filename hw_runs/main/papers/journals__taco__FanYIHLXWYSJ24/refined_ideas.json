@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "Redesigned transaction processing procedures that coordinate QoS enforcement with the internal parallel components of SSDs to mitigate performance degradation caused by workload interference.",
+      "rationale": "This is classified as a technical mechanism (Category A). It identifies a specific architectural interaction (QoS enforcement with internal parallelism) to solve a concrete problem (workload interference). It is specific enough to be distinct from a broad goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "QoS-oriented transaction translation and scheduling mechanisms that incorporate parallelism-aware features to maintain high throughput while meeting fairness and latency constraints in shared storage environments.",
+      "rationale": "This is classified as a technical mechanism (Category A). However, it is largely redundant with the first idea. Since the first idea is more concisely focused on the interaction with SSD internals, this version is marked weak due to overlap.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A transaction processing approach designed to minimize the frequency of Garbage Collection (GC) operations and reduce the performance impact of GC on concurrent workloads.",
+      "rationale": "This is classified as a technical mechanism (Category A). It is a 'medium' rating because it describes the objective ('minimize GC frequency') without describing the specific technique or algorithm used to achieve that goal, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A transaction processing approach that employs selective data placement or request throttling to minimize Garbage Collection (GC) frequency and isolate concurrent workloads from GC-induced latency spikes."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__FanYIHLXWYSJ24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a transaction processing framework designed to manage the interplay between software-level Quality of Service (QoS) requirements and the internal parallel hardware architecture of Solid State Drives (SSDs).",
+    "title": "QoS-pro: A QoS-enhanced Transaction Processing Framework for Shared SSDs",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hao Fan 0006",
+        "display_name": "Hao Fan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yiliang Ye",
+        "display_name": "Yiliang Ye",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shadi Ibrahim",
+        "display_name": "Shadi Ibrahim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhuo Huang",
+        "display_name": "Zhuo Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xingru Li",
+        "display_name": "Xingru Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weibin Xue",
+        "display_name": "Weibin Xue",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Song Wu 0001",
+        "display_name": "Song Wu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Chen Yu 0003",
+        "display_name": "Chen Yu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xuanhua Shi",
+        "display_name": "Xuanhua Shi",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

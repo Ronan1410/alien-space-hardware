@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An autoencoder-based anomaly detection mechanism for embedded systems that uses packet reconstruction error to identify malicious traffic, enabling the detection of both known and unknown/novel attacks.",
+      "rationale": "This is a Technical Mechanism (Type A), but it is rated weak because it describes a generic application of a well-known machine learning pattern (using autoencoder reconstruction error for anomaly detection). It lacks any specific technical innovation, hardware-specific adaptation, or unique algorithmic modification that would make it a distinct research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architecture optimization methodology for neural-based IDS that tunes model parameters specifically to balance high detection accuracy with the low-latency inference requirements of resource-constrained embedded platforms.",
+      "rationale": "This is a Technical Mechanism/Methodology (Type A), but it is rated weak because it is a generic statement of a research objective. 'Tuning parameters to balance accuracy and latency' is a standard optimization goal in embedded ML and does not describe a specific, identifiable method or algorithm to achieve that balance.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A model interpretability technique that performs root-cause analysis of detected network intrusions by systematically analyzing the reconstruction error produced by the autoencoder, providing explainability for the anomaly detection process.",
+      "rationale": "This is a Technical Mechanism (Type A). It is rated medium because it proposes a specific functional approach (using the error vector for root-cause analysis) rather than just detection. However, it is underspecified as it does not explain the 'systematic analysis' method used to derive the root cause from the reconstruction error.",
+      "quality": "medium",
+      "revised_idea": "A model interpretability technique for anomaly detection that performs root-cause analysis of network intrusions by systematically analyzing the reconstruction error produced by an autoencoder to provide explainability for the detection process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__BorgioliAPB24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on implementing an anomaly-based intrusion detection system (IDS) directly on a real-world embedded platform, specifically optimizing architectural parameters to meet hardware-level constraints such as inference time and communication interface performance.",
+    "title": "A convolutional autoencoder architecture for robust network intrusion detection in embedded systems",
+    "conference": "JSA",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Niccolò Borgioli",
+        "display_name": "Niccolò Borgioli",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Federico Aromolo",
+        "display_name": "Federico Aromolo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Linh T. X. Phan",
+        "display_name": "Linh T. X. Phan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Giorgio C. Buttazzo",
+        "display_name": "Giorgio C. Buttazzo",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

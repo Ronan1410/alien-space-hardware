@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "idea": "A server-side motion vector and residual extraction mechanism that identifies and packages motion vectors and residuals from high-resolution video frames as supplementary 'add-ons' to assist client-side reconstruction.",
+      "rationale": "Classified as a TECHNICAL MECHANISM. The idea describes a concrete extraction and packaging mechanism for video processing, but it lacks sufficient architectural or algorithmic specificity regarding how the extraction and packaging are actually performed. Therefore, it is rated medium.",
+      "quality": "medium",
+      "revised_idea": "A server-side motion vector and residual extraction mechanism that identifies and packages motion vectors and residuals from high-resolution video frames as supplementary add-ons to assist client-side reconstruction."
+    },
+    {
+      "idea": "An auto-encoder-based compression mechanism that down-samples residuals to minimize bitstream transmission costs between the server and client while maintaining residual quality.",
+      "rationale": "Classified as a TECHNICAL MECHANISM. It specifies an auto-encoder-based compression method with a clear objective (down-sampling residuals to reduce transmission cost while preserving quality). It provides enough technical intent to be a recognizable optimization approach, making it strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A client-side reconstruction algorithm that utilizes pre-calculated motion vectors and residuals to reconstruct high-resolution frames, allowing the system to skip specific portions of deep neural network (DNN) computations.",
+      "rationale": "Classified as a TECHNICAL MECHANISM. It details a specific algorithmic workflow (using motion vectors and residuals to reconstruct frames and bypass portions of DNN execution), representing a concrete, reusable computational optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized client-side hardware architecture designed to implement the reconstruction algorithm, providing accelerated execution for video super-resolution with minimal hardware overhead.",
+      "rationale": "Classified as a TECHNICAL MECHANISM. However, this is too generic, merely stating that a hardware architecture exists to implement the aforementioned algorithm without providing any specific microarchitectural details, dataflow, or circuit techniques. Thus, it is weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An environmental condition-aware allocation system that utilizes a linear programming (LP) model to simulate environmental variables and optimally assign video frames to different processing mechanisms to maximize performance.",
+      "rationale": "Classified as an ANALYTICAL CONTRIBUTION / TECHNICAL MECHANISM. It proposes a concrete linear programming model used for environmental-aware frame allocation across processing mechanisms. The use of an LP model for optimization gives it enough analytical substance to be strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SongYSHJJL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific client-side hardware architecture (E2SR+) designed to accelerate video super-resolution and explicitly addresses hardware overhead and performance improvements relative to existing accelerators.",
+    "title": "Environmental Condition Aware Super-Resolution Acceleration Framework in Server-Client Hierarchies",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zhuoran Song",
+        "display_name": "Zhuoran Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhongkai Yu",
+        "display_name": "Zhongkai Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinkai Song",
+        "display_name": "Xinkai Song",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yifan Hao 0001",
+        "display_name": "Yifan Hao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Li Jiang 0002",
+        "display_name": "Li Jiang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Naifeng Jing",
+        "display_name": "Naifeng Jing",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiaoyao Liang",
+        "display_name": "Xiaoyao Liang",
+        "position": 6
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

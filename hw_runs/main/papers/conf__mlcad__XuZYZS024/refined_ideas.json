@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "An LLM-driven program repair framework that automates the conversion of regular C/C++ code into HLS-compatible counterparts while minimizing manual developer repair effort.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it defines the framework's goal, it lacks the specific technical approach or method used by the LLM to perform the repair (e.g., iterative error-feedback or specific prompting strategies).",
+      "quality": "medium",
+      "revised_idea": "An LLM-driven program repair framework that automates the conversion of regular C/C++ code into HLS-compatible counterparts."
+    },
+    {
+      "idea": "A Retrieval-Augmented Generation (RAG) paradigm integrated into code generation to mitigate LLM hallucinations and guide models toward hardware/software-compatible syntax and compilation correctness.",
+      "rationale": "This identifies a specific technical mechanism (Type A), but it is incomplete. It does not specify what information is being retrieved (e.g., documentation, golden code, or compiler logs) or how the RAG is integrated into the generation process.",
+      "quality": "medium",
+      "revised_idea": "A Retrieval-Augmented Generation (RAG) paradigm integrated into hardware code generation to guide models toward hardware/software-compatible syntax and compilation correctness."
+    },
+    {
+      "idea": "A static bit-width optimization program driven by Large Language Models to automatically identify and assign optimized bit widths for variables in hardware designs.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It describes the task but lacks the underlying logic or method the LLM uses to perform the optimization (e.g., through dataflow analysis or range estimation).",
+      "quality": "medium",
+      "revised_idea": "An LLM-driven static bit-width optimization program that automatically identifies and assigns optimized bit widths for variables in hardware designs."
+    },
+    {
+      "idea": "LLM-driven HLS optimization strategies that automatically add and tune pragmas in HLS-C code for circuit-level performance optimization.",
+      "rationale": "This describes a technical mechanism (Type A), but the 'strategy' is not sufficiently detailed. It does not explain the specific search, tuning, or iterative mechanism used by the LLM to optimize the pragmas.",
+      "quality": "medium",
+      "revised_idea": "LLM-driven HLS optimization strategies for the automatic addition and tuning of pragmas in HLS-C code to optimize circuit-level performance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__mlcad__XuZYZS024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on High-Level Synthesis (HLS), which is a critical methodology in hardware design and electronic design automation (EDA) used to convert C/C++ programs into hardware-compatible descriptions (HLS-C) for FPGA and ASIC implementation.",
+    "title": "Automated C/C++ Program Repair for High-Level Synthesis via Large Language Models",
+    "conference": "MLCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kangwei Xu",
+        "display_name": "Kangwei Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Grace Li Zhang",
+        "display_name": "Grace Li Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xunzhao Yin",
+        "display_name": "Xunzhao Yin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cheng Zhuo",
+        "display_name": "Cheng Zhuo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ulf Schlichtmann",
+        "display_name": "Ulf Schlichtmann",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Bing Li 0005",
+        "display_name": "Bing Li",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

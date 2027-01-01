@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on hardware/software co-design using an FPGA-based SmartNIC, specifically addressing hardware-centric challenges like PCIe bus latency, out-of-order execution in accelerators, and hardware-level caching.",
+  "ideas": [
+    "A hybrid software-hardware architecture that partitions B-Tree operations between a host CPU (managing mutations such as put, update, and delete) and an FPGA-based SmartNIC (offloading read-heavy operations like scan and get) to support large-scale in-memory data stores.",
+    "A mechanism to mitigate PCIe communication bottlenecks in hardware accelerators by employing request parallelism via out-of-order execution and specialized caching.",
+    "A synchronization and consistency framework that uses wait-free read operations and fast CPU-FPGA communication to provide linearizability for all operations across the hybrid system."
+  ]
+}

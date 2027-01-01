@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A specialized sparse matrix-matrix multiplication algorithm (SpGEMM-upper) designed to accelerate iterative calculations in algebraic multigrid libraries on graphics processing units.",
+      "rationale": "Technical Mechanism. It identifies a specific algorithm for a targeted application and hardware. However, it is rated medium because it describes the existence and goal of the algorithm without explaining the actual mechanism or optimization that makes it 'specialized'.",
+      "quality": "medium",
+      "revised_idea": "A specialized sparse matrix-matrix multiplication algorithm (SpGEMM-upper) optimized for the specific data access patterns of iterative calculations within algebraic multigrid libraries on GPUs."
+    },
+    {
+      "idea": "Machine learning-based predictive models for selecting the optimal sparse matrix-matrix multiplication and sparse matrix-vector multiplication algorithms based on the characteristics of specific sparse matrices during algebraic multigrid execution.",
+      "rationale": "Technical Mechanism. It proposes a specific method (ML-based selection) to solve the kernel selection problem. It is rated medium because it lacks specificity regarding the model architecture or the specific matrix characteristics used as features.",
+      "quality": "medium",
+      "revised_idea": "A machine learning-based predictive model that selects the optimal SpGEMM and SpMV algorithms by analyzing the structural characteristics of sparse matrices during the execution of algebraic multigrid solvers."
+    },
+    {
+      "idea": "An adaptive sparse matrix computation framework for algebraic multigrid that integrates predictive selection models and customized algorithms to improve performance on GPU hardware.",
+      "rationale": "Technical Mechanism. This idea is redundant as it is a high-level framework that merely aggregates the two previous contributions (the customized algorithm and the predictive model).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WangCWGJ24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing sparse matrix computations (SpGEMM and SpMV) for Algebraic Multigrid specifically targeted at and evaluated on GPU hardware architectures (Tesla V100 and RTX 3090).",
+    "title": "Optimization of Sparse Matrix Computation for Algebraic Multigrid on GPUs",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yizhuo Wang 0001",
+        "display_name": "Yizhuo Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fangli Chang",
+        "display_name": "Fangli Chang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bingxin Wei",
+        "display_name": "Bingxin Wei",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jianhua Gao 0001",
+        "display_name": "Jianhua Gao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weixing Ji",
+        "display_name": "Weixing Ji",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a new DRAM architecture and memory controller substrate to modify physical data transfer and row activation granularities in computer memory systems.",
+  "ideas": [
+    "Sectored DRAM architecture: A memory substrate that enables fine-grained DRAM access by tailoring data transfer sizes and row activation at the granularity of individual words (e.g., 64 bits) rather than fixed-size cache blocks.",
+    "Word-based DRAM row activation: A technique that reduces energy consumption by activating only specific mats—physically isolated portions of a DRAM row—that contain the predicted words to be accessed, rather than activating an entire DRAM row.",
+    "Dynamic memory transfer sizing: A mechanism within the memory controller that predicts which words of a cache block will be accessed and dynamically tailors the amount of data transferred across the memory channel to match only those required words.",
+    "Predictive fine-grained memory access: A control logic implementation that utilizes word-level access prediction to optimize DRAM energy efficiency and bandwidth utilization for workloads characterized by poor spatial locality."
+  ]
+}

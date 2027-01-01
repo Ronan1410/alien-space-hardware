@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "CPU-GPU cooperative computing framework that leverages host CPU Advanced Matrix Extensions (AMX) capabilities alongside discrete GPUs to accommodate large language models and intermediate outputs entirely within host memory.",
+      "rationale": "This describes a technical mechanism—a co-processor orchestration strategy—designed to mitigate memory constraints by utilizing specific CPU hardware features (AMX) to handle portions of a workload. It is a concrete system-level design approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive model partitioning policy that assigns specific transformer layers to either the CPU or the GPU based on memory capacity requirements and arithmetic intensity, thereby reducing data transfer bottlenecks across the PCIe interface.",
+      "rationale": "This is a technical mechanism (a heuristic-based scheduling/partitioning policy). While it complements the first idea, it describes a distinct control-plane logic for mapping operations, whereas the first idea focuses on the hardware-level integration of AMX. It is distinct and actionable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__KimYWYK24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates computer architecture utilization (Intel Advanced Matrix Extensions on Sapphire Rapids CPUs) and CPU-GPU cooperative computing to mitigate hardware communication bottlenecks (PCIe interface) during large language model inference.",
+    "title": "Exploiting Intel Advanced Matrix Extensions (AMX) for Large Language Model Inference",
+    "conference": "CAL",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hyungyo Kim",
+        "display_name": "Hyungyo Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gaohan Ye",
+        "display_name": "Gaohan Ye",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nachuan Wang",
+        "display_name": "Nachuan Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Amir Yazdanbakhsh",
+        "display_name": "Amir Yazdanbakhsh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

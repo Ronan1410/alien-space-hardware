@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "Sectored DRAM architecture: A memory substrate that enables fine-grained DRAM access by tailoring data transfer sizes and row activation at the granularity of individual words (e.g., 64 bits) rather than fixed-size cache blocks.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This idea proposes a specific architectural modification to DRAM to enable word-granularity access and row activation. It is a concrete technical mechanism, clearly explained, and distinguishes itself as the overarching architecture for the subsequent ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Word-based DRAM row activation: A technique that reduces energy consumption by activating only specific mats—physically isolated portions of a DRAM row—that contain the predicted words to be accessed, rather than activating an entire DRAM row.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a specific circuit/architectural technique detailing how row activation is restricted to specific mats. However, it is fundamentally an implementation detail of the 'Sectored DRAM architecture' described in the first idea, and represents significant redundancy regarding the core mechanism of sub-row/word activation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic memory transfer sizing: A mechanism within the memory controller that predicts which words of a cache block will be accessed and dynamically tailors the amount of data transferred across the memory channel to match only those required words.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes the memory controller side of the fine-grained access mechanism (predicting and sizing channel transfers). Like the previous idea, it describes a tightly coupled subsystem of the primary sectored DRAM and fine-grained access concept, rendering it largely redundant with the system-level architecture introduced in idea 1.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Predictive fine-grained memory access: A control logic implementation that utilizes word-level access prediction to optimize DRAM energy efficiency and bandwidth utilization for workloads characterized by poor spatial locality.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes the control logic for word-level prediction. It overlaps heavily with the mechanisms described in the preceding ideas (predicting words, tailoring transfers, and activating mats), making it a redundant restatement of the overall predictive fine-grained access framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__OlgunBJTBYHEM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new DRAM architecture and memory controller substrate to modify physical data transfer and row activation granularities in computer memory systems.",
+    "title": "Sectored DRAM: A Practical Energy-Efficient and High-Performance Fine-Grained DRAM Architecture",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Geraldo F. Oliveira",
+        "display_name": "Geraldo F. Oliveira",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yahya Can Tugrul",
+        "display_name": "Yahya Can Tugrul",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hasan Hassan",
+        "display_name": "Hasan Hassan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Oguz Ergin",
+        "display_name": "Oguz Ergin",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

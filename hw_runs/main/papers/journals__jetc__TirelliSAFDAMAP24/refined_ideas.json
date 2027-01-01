@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A satisfiability (SAT)-based modulo scheduling formulation for mapping compute-intensive loops onto Coarse-Grain Reconfigurable Arrays, using a Data Flow Graph and architectural information to generate Boolean statements for valid mapping generation.",
+      "rationale": "This describes a concrete technical mechanism (a specific scheduling formulation). It is actionable, identifies the inputs (DFG, architectural data), and the output (Boolean constraints for SAT solving). It represents the core technical contribution of the set.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The Kernel Mobility Schedule (KMS), an ad hoc scheduling mechanism used in conjunction with architectural data to establish valid execution schedules and minimize iteration intervals during compilation.",
+      "rationale": "This is a redundant mechanism to the first idea. It describes an 'ad hoc' scheduling approach for the same target (CGRA) and goal (minimizing iteration intervals). Since the SAT-based approach is more specific and robust, this is marked weak as it is a less rigorous alternative for the same problem space.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-agnostic analysis framework utilizing compiler-level metrics to prune architectural design spaces while retaining Pareto-optimal configurations for synthesizable coarse-grain reconfigurable hardware.",
+      "rationale": "This is an analytical contribution. It provides a reusable framework (design space pruning) that is distinct from the scheduling mechanism. It explains the approach (compiler-level metrics) and the objective (Pareto-optimal configuration retention).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jetc__TirelliSAFDAMAP24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on compiler-level mapping, modulo scheduling, and software-to-hardware compilation flows for Coarse-Grain Reconfigurable Arrays (CGRAs), connecting software compilation techniques directly to hardware architecture design space exploration and performance metrics.",
+    "title": "SAT-Based Exact Modulo Scheduling Mapping for Resource-Constrained CGRAs",
+    "conference": "JETC",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Cristian Tirelli",
+        "display_name": "Cristian Tirelli",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Juan Sapriza",
+        "display_name": "Juan Sapriza",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rubén Rodríguez Álvarez",
+        "display_name": "Rubén Rodríguez Álvarez",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lorenzo Ferretti",
+        "display_name": "Lorenzo Ferretti",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Benoît W. Denkinger",
+        "display_name": "Benoît W. Denkinger",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Giovanni Ansaloni",
+        "display_name": "Giovanni Ansaloni",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:José Miranda 0001",
+        "display_name": "José Miranda",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:David Atienza 0001",
+        "display_name": "David Atienza",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Laura Pozzi 0001",
+        "display_name": "Laura Pozzi",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

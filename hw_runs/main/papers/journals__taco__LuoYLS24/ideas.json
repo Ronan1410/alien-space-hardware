@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents specific architectural mechanisms for managing memory reliability, endurance, and data placement within hybrid flash-based storage systems (composed of high-speed and low-speed flash memory).",
+  "ideas": [
+    "A critical data backup (CDB) mechanism for hybrid storage that buffers two copies of critical data in high-performance memory, subsequently migrating one copy to the low-performance memory layer in a stripe to mitigate write amplification caused by differing access granularities.",
+    "A hybrid memory configuration strategy (CDB Pro) that utilizes pseudo-single-level-cell (pSLC) techniques to convert a portion of slow-speed flash memory into a high-performance tier, facilitating full data updates before eviction to improve overall performance and reduce eviction overheads.",
+    "A data classification and placement policy that categorizes data based on life cycles and segregates them into distinct memory blocks, thereby increasing block-level garbage collection/eviction efficiency in hybrid storage devices."
+  ]
+}

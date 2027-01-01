@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A delta prefetching mechanism that improves cache coverage and accuracy by training memory access deltas based on the access histories of both Program Counters (PCs) and memory pages, specifically for individual PCs and individual memory pages.",
+      "rationale": "This describes a concrete technical mechanism (a hybrid PC/page-based delta prefetcher). It is identifiable, distinct, and reusable. It specifies the input parameters (PC, page) and the objective (delta training), meeting the criteria for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic prefetch issuing mechanism that utilizes real-time L1D accuracy and micro-architectural state information—specifically L1D hit/miss status and Prefetch Queue (PQ) occupancy—to adjust the issuance of prefetch requests.",
+      "rationale": "This describes a concrete technical mechanism for adaptive control. It identifies specific hardware inputs (PQ occupancy, L1D status) and the control action (adjusting issuance), which constitutes a reusable architecture-level optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__CuiCCY24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware prefetching mechanism for L1D caches, directly addressing processor and memory architecture to reduce memory access latency.",
+    "title": "Hyperion: A Highly Effective Page and PC Based Delta Prefetcher",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yujie Cui",
+        "display_name": "Yujie Cui",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wei Chen 0168",
+        "display_name": "Wei Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xu Cheng 0001",
+        "display_name": "Xu Cheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiangfang Yi",
+        "display_name": "Jiangfang Yi",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

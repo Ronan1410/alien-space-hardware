@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Causality-based in-line deduplication that utilizes a B-tree structure to record memory-copy operations, allowing for fine-grained deduplication that leverages the byte-addressable nature of non-volatile memory (NVM).",
+      "rationale": "This is a Technical Mechanism. It proposes a specific methodology (causality-based tracking via a B-tree of copy operations) to achieve a specific goal (fine-grained deduplication in NVM), providing sufficient detail to be understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A B-tree optimization for deduplication metadata that groups memory-copy records targeting the same memory page into a single node to improve data locality and accelerate lookup performance.",
+      "rationale": "This is a Technical Mechanism. It describes a specific structural optimization (grouping records by memory page within nodes) to improve performance, which is a distinct technical contribution from the general use of a B-tree.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory management mechanism for deduplication tracking that exploits the spatial locality of memory accesses to identify and prune outdated memory-copy records, reducing the overall memory consumption of the B-tree.",
+      "rationale": "This is a Technical Mechanism. It defines a specific pruning strategy based on spatial locality to manage metadata overhead, representing a distinct mechanism for resource management within the proposed system.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LiuJYLJZ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing storage systems by exploiting the specific architectural feature of byte-addressability in non-volatile memory (NVM) technologies.",
+    "title": "I/O Causality Based In-Line Data Deduplication for Non-Volatile Memory Enabled Storage Systems",
+    "conference": "TC",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Haikun Liu",
+        "display_name": "Haikun Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaozhong Jin",
+        "display_name": "Xiaozhong Jin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chencheng Ye 0001",
+        "display_name": "Chencheng Ye",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yu Zhang 0027",
+        "display_name": "Yu Zhang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

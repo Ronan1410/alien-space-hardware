@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid CNN accelerator architecture that partitions layers between dedicated single-engine single-layer (SESL) engines and single-engine multiple-layer (SEML) engines. This hybrid approach is designed to capture both intra-layer and inter-layer heterogeneity to balance specialized optimization with resource scalability.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural strategy (layer partitioning between SESL and SEML engines) and provides a clear technical justification (handling intra- and inter-layer heterogeneity). It is specific and understandable as a standalone design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Fused Inverted Residual Bottleneck (FIRB) module, which is a fine-grained and memory-light architectural building block for single-engine single-layer (SESL) accelerators, designed to reduce memory and energy consumption compared to traditional pipelining.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific hardware building block (FIRB) and its purpose, it is rated medium because it does not explain the actual mechanism of the 'fusion' or how the structure achieves the memory/energy reduction, leaving it underspecified as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A Fused Inverted Residual Bottleneck (FIRB) module for single-engine single-layer (SESL) accelerators that reduces memory and energy consumption by implementing a fine-grained, memory-light architectural structure as an alternative to traditional pipelining."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__QararyahAT24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator architecture (FiBHA) and a specific architectural building block (FIRB) for CNNs, with implementation and evaluation on FPGAs.",
+    "title": "An Efficient Hybrid Deep Learning Accelerator for Compact and Heterogeneous CNNs",
+    "conference": "TACO",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Fareed Qararyah",
+        "display_name": "Fareed Qararyah",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Muhammad Waqar Azhar",
+        "display_name": "Muhammad Waqar Azhar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pedro Trancoso",
+        "display_name": "Pedro Trancoso",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

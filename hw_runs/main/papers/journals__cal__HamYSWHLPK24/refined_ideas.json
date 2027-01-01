@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An event-driven simulation mechanism for NPU computation that leverages the deterministic latency of processing tensor tiles from SRAM to reduce simulation overhead compared to full cycle-by-cycle modeling.",
+      "rationale": "This is a technical mechanism (A). It proposes a specific optimization technique (event-driven simulation using deterministic latency) to solve a concrete problem (simulation overhead in NPU modeling). It is specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cycle-level modeling of the Network-on-Chip (NoC) and DRAM to accurately capture resource contention and performance interference in multi-tenant scenarios where multiple hardware cores execute different workloads simultaneously.",
+      "rationale": "This describes an experimental procedure (D). It is a standard simulation configuration (cycle-level modeling) used for evaluation. It does not propose a novel architectural or algorithmic technique, but rather defines the scope of the simulation environment.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A simulation methodology that preserves the functional and timing dependencies between compute operations and tile-based Direct Memory Access (DMA) transfers to ensure accurate modeling of data movement and execution flow.",
+      "rationale": "This is a technical methodology (A). It describes a specific logic for preserving dependencies in hardware simulation. While closely related to the first idea, it focuses on the dependency-tracking mechanism rather than the performance optimization mechanism, offering a distinct (though related) technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A simulation methodology that enforces functional and timing synchronization between compute kernels and asynchronous DMA tile transfers to maintain data consistency in hardware modeling."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__HamYSWHLPK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the development of a cycle-level simulator for Neural Processing Units (NPUs), specifically targeting architectural components like multi-core systems, Network-on-Chips (NoCs), and DRAM to model hardware contention and multi-tenancy.",
+    "title": "ONNXim: A Fast, Cycle-Level Multi-Core NPU Simulator",
+    "conference": "CAL",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hyungkyu Ham",
+        "display_name": "Hyungkyu Ham",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wonhyuk Yang",
+        "display_name": "Wonhyuk Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunseon Shin",
+        "display_name": "Yunseon Shin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Okkyun Woo",
+        "display_name": "Okkyun Woo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Guseul Heo",
+        "display_name": "Guseul Heo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sangyeop Lee",
+        "display_name": "Sangyeop Lee",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jongse Park",
+        "display_name": "Jongse Park",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Gwangsun Kim",
+        "display_name": "Gwangsun Kim",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
