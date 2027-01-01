@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A near-data processing architecture that offloads distance calculation and comparison for approximate nearest neighbor search to processing units integrated at the memory rank level.",
+      "rationale": "Technical Mechanism. While it specifies the architectural placement (memory rank level) and the target workload (ANN distance calculation), it is relatively broad and lacks detail on the specific hardware implementation or interface of the processing units.",
+      "quality": "medium",
+      "revised_idea": "A near-data processing architecture for approximate nearest neighbor search that integrates distance calculation and comparison logic directly at the memory rank level to reduce data movement."
+    },
+    {
+      "idea": "A hybrid early termination strategy that uses partially fetched data—specifically subsets of dimensions or partial bits of elements—to estimate a lower bound of the distance to a query, allowing the system to cancel unnecessary memory accesses and computations if the bound exceeds a threshold.",
+      "rationale": "Technical Mechanism. This is a strong contribution as it clearly defines the technical approach (using partial dimensions/bits for lower bound estimation) and the specific mechanism for performance gain (canceling memory accesses).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Data layout optimizations for near-memory processing designed to handle irregular execution flows caused by early termination, specifically optimizing data organization within single memory accesses and across multiple memory ranks.",
+      "rationale": "Technical Mechanism. It identifies a specific problem (irregular flows due to early termination) and the scope of the solution (single access and rank-level organization), but it fails to describe the actual method or logic used to optimize the layout.",
+      "quality": "medium",
+      "revised_idea": "Data layout optimizations for near-memory processing that reorganize data across memory ranks and within individual memory accesses to mitigate the irregular execution flows caused by early termination."
+    },
+    {
+      "idea": "A coordination mechanism between near-data processing units and a host processor that partitions tasks such that the near-data units handle intensive distance computations while the host manages higher-level index traversal and result sorting.",
+      "rationale": "Technical Mechanism. This is a weak contribution because it describes a generic task-partitioning objective (offloading compute-heavy tasks to accelerators and control-heavy tasks to the host) rather than a novel coordination protocol or specific hardware mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiJTZ025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-software co-design involving near-data processing (NDP) architectures at the memory rank level, specialized memory data layouts, and hardware-host coordination mechanisms.",
+    "title": "ANSMET: Approximate Nearest Neighbor Search with Near-Memory Processing and Hybrid Early Termination",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yiwei Li 0004",
+        "display_name": "Yiwei Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuxin Jin",
+        "display_name": "Yuxin Jin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Boyu Tian",
+        "display_name": "Boyu Tian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Huanchen Zhang",
+        "display_name": "Huanchen Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mingyu Gao 0001",
+        "display_name": "Mingyu Gao",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

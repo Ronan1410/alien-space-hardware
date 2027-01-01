@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a mixed-signal Processing-in-Memory (PIM) architecture using RRAM (SLC and MLC), involving specific circuit reconfigurability and hardware-software co-optimization for weight mapping.",
+  "ideas": [
+    "A mixed-signal PIM architecture that partitions workloads between digital PIM for high-precision and write-intensive operations and analog PIM for high-parallelism, low-precision computations.",
+    "A reconfigurable analog PIM module capable of switching between single-level cell (SLC) and multi-level cell (MLC) RRAM operations, allowing the hardware to trade off accuracy and efficiency by allocating critical weights to SLC and less critical weights to MLC.",
+    "A gradient redistribution algorithm that utilizes Singular Value Decomposition (SVD) to decompose and truncate matrices based on importance, followed by fine-tuning to concentrate weight significance into a small subset (5-10%), thereby minimizing the reliance on high-precision SLC RRAM resources."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of a microarchitectural behavior in Intel Xeon CPUs where DMA-written cache lines residing in Direct Cache Access (DCA) ways migrate to inclusive LLC ways upon access by CPU cores, resulting in contention with non-I/O cache lines.",
+      "rationale": "This is an experimental finding (Category C) that describes a specific, reusable technical relationship. It is rated medium because, while highly specific and technical, it describes an observed microarchitectural behavior rather than a proposed technical mechanism or an analytical model.",
+      "quality": "medium",
+      "revised_idea": "The microarchitectural behavior in Intel Xeon CPUs where DMA-written cache lines in Direct Cache Access (DCA) ways migrate to inclusive LLC ways upon access by CPU cores, causing contention with non-I/O cache lines."
+    },
+    {
+      "idea": "Identification of resource contention within DCA-designated LLC ways between high-bandwidth storage-I/O devices, which derive minimal benefit from DCA, and latency-sensitive network-I/O devices.",
+      "rationale": "This is an experimental finding (Category C). It is rated weak because it is a secondary observation that describes a specific workload manifestation of the broader contention phenomenon identified in Idea 1, making it redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime LLC management framework that utilizes hardware-specific control mechanisms (including undocumented hardware knobs) to alleviate contention in both DCA and inclusive LLC ways among diverse co-running I/O and CPU workloads.",
+      "rationale": "This is a technical mechanism (Category A). It is rated medium because the central technical approach is underspecified; it does not explain how the hardware knobs are specifically manipulated or what the management logic entails.",
+      "quality": "medium",
+      "revised_idea": "A runtime LLC management framework that utilizes hardware-specific control mechanisms (including undocumented hardware knobs) to alleviate contention in both DCA and inclusive LLC ways among diverse co-running I/O and CPU workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ParkL0YPSJK25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the microarchitecture of the Last-Level Cache (LLC) and Direct Cache Access (DCA) mechanisms within Intel Xeon server CPUs to manage DMA transfers and cache contention.",
+    "title": "A4: Microarchitecture-Aware LLC Management for Datacenter Servers with Emerging I/O Devices",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haneul Park",
+        "display_name": "Haneul Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaqi Lou",
+        "display_name": "Jiaqi Lou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sangjin Lee 0003",
+        "display_name": "Sangjin Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yifan Yuan",
+        "display_name": "Yifan Yuan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:KyoungSoo Park",
+        "display_name": "KyoungSoo Park",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yongseok Son",
+        "display_name": "Yongseok Son",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ipoom Jeong",
+        "display_name": "Ipoom Jeong",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

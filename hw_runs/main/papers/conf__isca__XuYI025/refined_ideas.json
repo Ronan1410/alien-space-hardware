@@ -1,0 +1,70 @@
+{
+  "ratings": [
+    {
+      "idea": "Token-Time Bundle (TTB) data representation: A mechanism that bundles spiking data for a set of tokens over multiple time points, creating a container to optimize the management and processing of spatiotemporal workloads.",
+      "rationale": "This is a strong technical mechanism (Type A). It defines a specific, novel data representation (TTB) and explains its structural logic (bundling tokens across multiple time points) to address a specific workload type.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Heterogeneous workload routing via a stratifier: A hardware mechanism that routes high-density spiking activation workloads to a dense core array and low-density workloads to a sparse core array to optimize processing based on spatiotemporal sparsity levels.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific hardware structure (a stratifier), its operational logic (density-based routing), and its specific implementation target (dense vs. sparse core arrays).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bundle Sparsity-Aware (BSA) training: A training pipeline designed to enhance both overall and structured sparsity at the Token-Time Bundle (TTB) level to facilitate more efficient hardware execution.",
+      "rationale": "This is a medium contribution (Type A). While it identifies the target (TTB-level sparsity) and the context (a training pipeline), it is underspecified because it does not describe the actual technical method or mechanism used to induce that sparsity (e.g., a specific loss function, regularization, or optimization algorithm).",
+      "quality": "medium",
+      "revised_idea": "Bundle Sparsity-Aware (BSA) training: A training pipeline designed to enhance both overall and structured sparsity at the Token-Time Bundle (TTB) level to facilitate more efficient hardware execution."
+    },
+    {
+      "idea": "Error-Constrained TTB Pruning (ECP): A pruning technique for spiking attention layers that trims activities in spiking queries, keys, and values both before and after the computation of attention maps while maintaining a well-defined error bound.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific algorithm (ECP) with identifiable components (pre- and post-computation pruning of Q, K, and V) and a defined constraint (error bounds).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Reconfigurable TTB spiking attention core: A specialized hardware architecture that computes spiking attention maps by executing simplified 'AND' and 'Accumulate' operations optimized for Token-Time Bundle data structures.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific architecture and identifies the exact arithmetic operations ('AND' and 'Accumulate') used to process the TTB data structure.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__XuYI025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a dedicated hardware accelerator architecture (Bishop) and a hardware-software co-design framework, including heterogeneous core arrays and specialized computing units for spiking transformers.",
+    "title": "Bishop: Sparsified Bundling Spiking Transformers on Heterogeneous Cores with Error-constrained Pruning",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Boxun Xu",
+        "display_name": "Boxun Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuxuan Yin",
+        "display_name": "Yuxuan Yin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vikram Iyer",
+        "display_name": "Vikram Iyer",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peng Li 0001",
+        "display_name": "Peng Li",
+        "position": 3
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

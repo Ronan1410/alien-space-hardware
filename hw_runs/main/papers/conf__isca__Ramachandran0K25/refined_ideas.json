@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An algorithm-architecture co-design technique that utilizes weight pruning to enable outlier-aware quantization; the method prunes less significant weights to redistribute the available bit budget toward representing high-magnitude outliers at higher precision.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a specific, identifiable co-design method that uses weight pruning as a mechanism to redistribute bit budgets for outlier-aware quantization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware accelerator architecture comprising multi-precision integer (INT) processing elements designed to handle the varying precision requirements of mixed-precision quantization in foundational models.",
+      "rationale": "Type A (Technical Mechanism). While the idea identifies a specific hardware component (multi-precision PEs), it is underspecified because it does not explain the underlying mechanism (e.g., bit-slicing, sub-word parallelism, or bit-serial computation) used to achieve multi-precision support.",
+      "quality": "medium",
+      "revised_idea": "A hardware accelerator architecture comprising multi-precision integer (INT) processing elements designed to handle the varying precision requirements of mixed-precision quantization in foundational models."
+    },
+    {
+      "idea": "A Network-on-Chip (NoC) architecture designed to manage the complexity and data movement of high-precision outliers, specifically supporting scenarios where outlier weights do not exhibit spatial locality.",
+      "rationale": "Type A (Technical Mechanism). The idea provides a specific technical approach (NoC design) targeting a clearly defined architectural challenge (non-spatial locality of high-precision outliers).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__Ramachandran0K25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes an algorithm-architecture co-design for a hardware accelerator, including specific hardware components such as multi-precision integer processing elements and a custom Network-on-Chip (NoC).",
+    "title": "MicroScopiQ: Accelerating Foundational Models through Outlier-Aware Microscaling Quantization",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Akshat Ramachandran",
+        "display_name": "Akshat Ramachandran",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Souvik Kundu 0009",
+        "display_name": "Souvik Kundu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tushar Krishna",
+        "display_name": "Tushar Krishna",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

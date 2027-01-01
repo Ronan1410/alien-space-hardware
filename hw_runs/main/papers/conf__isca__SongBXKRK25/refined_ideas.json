@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-signal PIM architecture that partitions workloads between digital PIM for high-precision and write-intensive operations and analog PIM for high-parallelism, low-precision computations.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to PIM by partitioning workloads based on precision and write-intensity requirements, providing a clear and identifiable hardware strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reconfigurable analog PIM module capable of switching between single-level cell (SLC) and multi-level cell (MLC) RRAM operations, allowing the hardware to trade off accuracy and efficiency by allocating critical weights to SLC and less critical weights to MLC.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific hardware capability (SLC/MLC switching) and a corresponding mapping strategy for weights to manage the accuracy-efficiency trade-off.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A gradient redistribution algorithm that utilizes Singular Value Decomposition (SVD) to decompose and truncate matrices based on importance, followed by fine-tuning to concentrate weight significance into a small subset (5-10%), thereby minimizing the reliance on high-precision SLC RRAM resources.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete algorithmic flow (SVD -> truncation -> fine-tuning) with a specific goal of reducing the requirement for expensive hardware resources (SLC RRAM).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__SongBXKRK25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a mixed-signal Processing-in-Memory (PIM) architecture using RRAM (SLC and MLC), involving specific circuit reconfigurability and hardware-software co-optimization for weight mapping.",
+    "title": "Hybrid SLC-MLC RRAM Mixed-Signal Processing-in-Memory Architecture for Transformer Acceleration via Gradient Redistribution",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chang Eun Song",
+        "display_name": "Chang Eun Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Priyansh Bhatnagar",
+        "display_name": "Priyansh Bhatnagar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zihan Xia 0002",
+        "display_name": "Zihan Xia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mingu Kang",
+        "display_name": "Mingu Kang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

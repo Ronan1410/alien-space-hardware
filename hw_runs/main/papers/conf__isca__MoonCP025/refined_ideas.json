@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Heterogeneous GPU-NPU hybrid architecture for LLM inference stage partitioning: A system design that partitions LLM inference tasks by assigning the compute-intensive prefill stage to GPUs and the memory-intensive decode stage to lightweight NPUs to mitigate computational imbalance.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (heterogeneous GPU-NPU) and a concrete partitioning strategy (prefill to GPU, decode to NPU) to solve a specific problem (computational imbalance).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bandwidth-matched lightweight NPU design: A hardware design approach where NPUs are provisioned with only the computing resources necessary to saturate the available memory bandwidth, specifically optimizing for the memory-bound nature of the LLM decode stage.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware design methodology (bandwidth-matching compute resources to memory bandwidth) tailored to a specific workload characteristic (memory-bound decode stage).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fine-grained Key-Value (KV) transmission via kernel scheduling: A mechanism that immediately offloads partial Key-Value (KV) activations from the GPU to the NPU during the inference process to reduce the memory footprint of the KV cache on the GPU.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific method (kernel-scheduled offloading of partial KV activations) to address a specific hardware constraint (GPU memory footprint).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Stage-wise pipelining scheduler for heterogeneous hardware: A scheduling strategy that dynamically assigns queued inference requests to available (idle) hardware components to minimize processing stalls and improve system throughput.",
+      "rationale": "This is a medium technical mechanism (Type A). While it identifies a specific type of scheduler (stage-wise pipelining), the description of the mechanism (assigning requests to idle components) is somewhat generic and lacks the specific technical detail of how the pipelining or stage-management is implemented to achieve the stated benefits.",
+      "quality": "medium",
+      "revised_idea": "Stage-wise pipelining scheduler for heterogeneous hardware: A scheduling strategy that dynamically assigns queued inference requests to available (idle) hardware components to minimize processing stalls and improve system throughput."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__MoonCP025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a heterogeneous hardware architecture (GPU-NPU hybrid), a specific NPU design principle based on memory bandwidth utilization, and hardware-aware scheduling and memory offloading mechanisms.",
+    "title": "Hybe: GPU-NPU Hybrid System for Efficient LLM Inference with Million-Token Context Window",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seungjae Moon",
+        "display_name": "Seungjae Moon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Junseo Cha",
+        "display_name": "Junseo Cha",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyunjun Park",
+        "display_name": "Hyunjun Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

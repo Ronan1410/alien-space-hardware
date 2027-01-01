@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A direct low-bit integer ray tracing accelerator architecture that executes bounding volume hierarchy (BVH) traversal and box intersection tests natively on low-bit quantized nodes without decompressing them back to 32-bit floating-point format, eliminating floating-point arithmetic hardware overheads.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware architecture (accelerator), identifies the central technical approach (native execution on quantized nodes to avoid decompression), specifies the operations (BVH traversal and box intersection), and states the hardware benefit (eliminating FP arithmetic overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-level quantization technique for bounding volume hierarchy (BVH) trees that compresses 32-bit floating-point bounding boxes into low-bit integer representations to cut memory traffic and storage footprint while mitigating precision degradation.",
+      "rationale": "While this describes a genuine technical mechanism (a quantization technique), it is a redundant restatement of the data representation component of the architecture described in the first idea. The quantization is the method used to enable the architecture; because they overlap substantially in target and application, the first idea is the more informative and complete contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__HuangYY25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents AQB8, a specialized hardware accelerator for ray tracing that implements area-efficient integer arithmetic units to perform bounding volume hierarchy (BVH) traversal directly on quantized data.",
+    "title": "AQB8: Energy-Efficient Ray Tracing Accelerator through Multi-Level Quantization",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yen-Chieh Huang",
+        "display_name": "Yen-Chieh Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chen-Pin Yang",
+        "display_name": "Chen-Pin Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tsung Tai Yeh",
+        "display_name": "Tsung Tai Yeh",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.8-flash",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

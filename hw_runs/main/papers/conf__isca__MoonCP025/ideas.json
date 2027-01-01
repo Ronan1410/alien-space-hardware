@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a heterogeneous hardware architecture (GPU-NPU hybrid), a specific NPU design principle based on memory bandwidth utilization, and hardware-aware scheduling and memory offloading mechanisms.",
+  "ideas": [
+    "Heterogeneous GPU-NPU hybrid architecture for LLM inference stage partitioning: A system design that partitions LLM inference tasks by assigning the compute-intensive prefill stage to GPUs and the memory-intensive decode stage to lightweight NPUs to mitigate computational imbalance.",
+    "Bandwidth-matched lightweight NPU design: A hardware design approach where NPUs are provisioned with only the computing resources necessary to saturate the available memory bandwidth, specifically optimizing for the memory-bound nature of the LLM decode stage.",
+    "Fine-grained Key-Value (KV) transmission via kernel scheduling: A mechanism that immediately offloads partial Key-Value (KV) activations from the GPU to the NPU during the inference process to reduce the memory footprint of the KV cache on the GPU.",
+    "Stage-wise pipelining scheduler for heterogeneous hardware: A scheduling strategy that dynamically assigns queued inference requests to available (idle) hardware components to minimize processing stalls and improve system throughput."
+  ]
+}

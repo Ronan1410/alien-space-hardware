@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a dedicated hardware accelerator architecture (Bishop) and a hardware-software co-design framework, including heterogeneous core arrays and specialized computing units for spiking transformers.",
+  "ideas": [
+    "Token-Time Bundle (TTB) data representation: A mechanism that bundles spiking data for a set of tokens over multiple time points, creating a container to optimize the management and processing of spatiotemporal workloads.",
+    "Heterogeneous workload routing via a stratifier: A hardware mechanism that routes high-density spiking activation workloads to a dense core array and low-density workloads to a sparse core array to optimize processing based on spatiotemporal sparsity levels.",
+    "Bundle Sparsity-Aware (BSA) training: A training pipeline designed to enhance both overall and structured sparsity at the Token-Time Bundle (TTB) level to facilitate more efficient hardware execution.",
+    "Error-Constrained TTB Pruning (ECP): A pruning technique for spiking attention layers that trims activities in spiking queries, keys, and values both before and after the computation of attention maps while maintaining a well-defined error bound.",
+    "Reconfigurable TTB spiking attention core: A specialized hardware architecture that computes spiking attention maps by executing simplified 'AND' and 'Accumulate' operations optimized for Token-Time Bundle data structures."
+  ]
+}

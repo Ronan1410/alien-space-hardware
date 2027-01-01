@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on the microarchitecture of the Last-Level Cache (LLC) and Direct Cache Access (DCA) mechanisms within Intel Xeon server CPUs to manage DMA transfers and cache contention.",
+  "ideas": [
+    "Identification of a microarchitectural behavior in Intel Xeon CPUs where DMA-written cache lines residing in Direct Cache Access (DCA) ways migrate to inclusive LLC ways upon access by CPU cores, resulting in contention with non-I/O cache lines.",
+    "Identification of resource contention within DCA-designated LLC ways between high-bandwidth storage-I/O devices, which derive minimal benefit from DCA, and latency-sensitive network-I/O devices.",
+    "A runtime LLC management framework that utilizes hardware-specific control mechanisms (including undocumented hardware knobs) to alleviate contention in both DCA and inclusive LLC ways among diverse co-running I/O and CPU workloads."
+  ]
+}

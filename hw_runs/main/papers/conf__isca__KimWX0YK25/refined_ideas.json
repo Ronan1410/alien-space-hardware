@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A single-GPU LLM inference acceleration framework (LIA) that uses cooperative CPU-GPU computation by leveraging CPU Advanced Matrix Extensions (AMX) matrix multiplication capabilities to offload computation and reduce PCIe transfer bottlenecks.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific framework (LIA), a concrete technical approach (cooperative CPU-GPU computation), and the specific hardware feature being leveraged (CPU AMX) to solve a clearly defined problem (PCIe bottlenecks).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-offloading policy that integrates Compute Express Link (CXL) memory with standard DDR memory to expand available capacity and enhance system throughput and batch size for memory-intensive tasks.",
+      "rationale": "This represents a technical mechanism (a memory-offloading policy), but it is underspecified. While it identifies the hardware components (CXL and DDR), it does not describe the actual logic, algorithm, or decision-making criteria that constitute the 'policy' itself.",
+      "quality": "medium",
+      "revised_idea": "A memory-offloading policy that integrates Compute Express Link (CXL) memory with standard DDR memory to expand available capacity and enhance system throughput and batch size for memory-intensive tasks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__KimWX0YK25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on computer architecture and hardware acceleration for LLM inference, specifically utilizing CPU Advanced Matrix Extensions (AMX) and Compute Express Link (CXL) memory offloading in a cooperative CPU-GPU architecture.",
+    "title": "LIA: A Single-GPU LLM Inference Acceleration with Cooperative AMX-Enabled CPU-GPU Computation and CXL Offloading",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyungyo Kim",
+        "display_name": "Hyungyo Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nachuan Wang",
+        "display_name": "Nachuan Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qirong Xia",
+        "display_name": "Qirong Xia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinghan Huang 0001",
+        "display_name": "Jinghan Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Amir Yazdanbakhsh",
+        "display_name": "Amir Yazdanbakhsh",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

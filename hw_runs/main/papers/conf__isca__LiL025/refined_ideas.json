@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid static-dynamic tiling framework for sparse accelerators that combines offline scheduling with runtime adjustments to balance design complexity and adaptivity to data sparsity.",
+      "rationale": "Weak. This is a high-level research objective and a summary of the entire system's approach. It functions as an umbrella for the specific mechanisms described in the other ideas rather than being a standalone technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A static offline scheduling mechanism that employs lightweight sampling to identify optimal initial tiling parameters, including tile size, shape, dimension iteration order, and buffer allocation policies.",
+      "rationale": "Strong. This is a technical mechanism (A) that identifies a specific method (lightweight sampling) and a clear set of parameters being optimized, making it a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime management mechanism for tiling metadata that optimizes storage and access across both off-chip memory and on-chip buffers.",
+      "rationale": "Medium. While this is a technical mechanism (A), it is underspecified. It describes the goal (optimizing storage and access) but does not explain the underlying technique or algorithm used to achieve that optimization.",
+      "quality": "medium",
+      "revised_idea": "A runtime management mechanism for tiling metadata that optimizes storage and access across both off-chip memory and on-chip buffers."
+    },
+    {
+      "idea": "A dynamic tile-shape tuning technique that adjusts tile dimensions during execution to maintain high buffer utilization when encountering highly variable local data sparsity patterns.",
+      "rationale": "Strong. This is a technical mechanism (A) that specifies a concrete technique (dynamic tile-shape tuning), a clear trigger (variable local data sparsity), and a specific objective (maintaining buffer utilization).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiL025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing hardware accelerators for sparse tensor computations through tiling strategies, specifically addressing on-chip buffer utilization and memory management.",
+    "title": "HYTE: Flexible Tiling for Sparse Accelerators via Hybrid Static-Dynamic Approaches",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xintong Li",
+        "display_name": "Xintong Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhiyao Li",
+        "display_name": "Zhiyao Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mingyu Gao 0001",
+        "display_name": "Mingyu Gao",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

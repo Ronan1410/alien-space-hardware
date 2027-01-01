@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A 2D general matrix multiplication (GeMM) algorithm that decomposes collective communication operations into multiple partial collectives to enable the overlapping of communication with computation, thereby hiding communication latency.",
+      "rationale": "Type A (Technical Mechanism). This is a strong contribution as it identifies a specific algorithmic technique (decomposing collective communication into partial collectives) to solve a known hardware/system bottleneck (communication latency) via overlap.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated tuning framework for Large Language Model (LLM) training that employs analytical cost models to optimize 2D tensor parallelism configurations, specifically determining the optimal dataflow, mesh shape, and communication granularity.",
+      "rationale": "Type A/B (Technical Mechanism/Analytical Contribution). The idea is strong because it specifies the technical mechanism (analytical cost models) and the exact parameters the framework optimizes (dataflow, mesh shape, and communication granularity) to solve a specific problem (2D tensor parallelism tuning).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__NamGT25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing 2D Tensor Parallelism for distributed DNN training on hardware clusters (specifically TPUv4), targeting the reduction of communication latency and the overlap of communication with computation, which are central concerns in computer architecture and interconnect performance.",
+    "title": "MeshSlice: Efficient 2D Tensor Parallelism for Distributed DNN Training",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyoungwook Nam",
+        "display_name": "Hyoungwook Nam",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gerasimos Gerogiannis",
+        "display_name": "Gerasimos Gerogiannis",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
