@@ -1,0 +1,102 @@
+{
+  "ratings": [
+    {
+      "idea": "NPU Vector Runahead (NVR) is a hardware prefetching mechanism that implements decoupled, speculative runahead execution as a lightweight hardware sub-thread alongside the NPU. It is designed to mitigate cache misses caused by irregular memory access patterns in sparse deep neural networks without requiring compiler or algorithmic modifications.",
+      "rationale": "This is a strong technical mechanism contribution. It identifies a specific hardware structure (NVR), defines its implementation method (decoupled, speculative runahead as a lightweight hardware sub-thread), and specifies the technical problem it addresses (cache misses in sparse DNNs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory hierarchy optimization for NPUs that combines a small, dedicated local cache with a runahead prefetching mechanism, which can provide higher performance scaling for sparse workloads than increasing the size of larger, general-purpose L2 caches.",
+      "rationale": "This is a medium contribution. While it describes a technical architecture (combining a local cache with runahead prefetching), the idea is primarily framed as an experimental finding or comparison ('which can provide higher performance scaling... than... L2 caches') rather than a pure description of a technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "An NPU memory hierarchy optimization that combines a small, dedicated local cache with a runahead prefetching mechanism to improve performance scaling for sparse workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WangZWDCGXMHYGWYJ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware-based prefetching mechanism (NVR) for Neural Processing Units (NPUs) and investigates micro-architectural cache configurations to improve performance in sparse workloads.",
+    "title": "NVR: Vector Runahead on NPUs for Sparse Memory Access",
+    "conference": "DAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hui Wang 0166",
+        "display_name": "Hui Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhengpeng Zhao",
+        "display_name": "Zhengpeng Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jing Wang 0113",
+        "display_name": "Jing Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yushu Du",
+        "display_name": "Yushu Du",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuan Cheng",
+        "display_name": "Yuan Cheng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Bing Guo",
+        "display_name": "Bing Guo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:He Xiao",
+        "display_name": "He Xiao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Chenhao Ma 0006",
+        "display_name": "Chenhao Ma",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiaomeng Han",
+        "display_name": "Xiaomeng Han",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Dean You",
+        "display_name": "Dean You",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Jiapeng Guan",
+        "display_name": "Jiapeng Guan",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Ran Wei",
+        "display_name": "Ran Wei",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Dawei Yang",
+        "display_name": "Dawei Yang",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Zhe Jiang 0004",
+        "display_name": "Zhe Jiang",
+        "position": 13
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

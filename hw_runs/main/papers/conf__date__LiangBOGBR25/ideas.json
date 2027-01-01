@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research describes the design of a hardware-based Transaction Monitoring Unit (TMU) for the AXI4 interconnect protocol, focusing on architectural variants for area/latency trade-offs and implementation in a specific semiconductor technology (GF12).",
+  "ideas": [
+    "A drop-in Transaction Monitoring Unit (TMU) for AXI4 subordinate endpoints that detects protocol violations or transaction timeouts and triggers system recovery by resetting the affected subordinates.",
+    "A resource-optimized monitoring architecture (Tiny-Counter) that employs a single counter per outstanding transaction to minimize area overhead in constrained systems.",
+    "A high-granularity monitoring architecture (Full-Counter) that uses multiple counters to track distinct transaction stages, enabling reduced detection latency and the generation of detailed error logs for bottleneck analysis.",
+    "An area-optimization technique for transaction monitors using prescaler steps to reduce the hardware footprint of counters without losing monitoring functionality."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive activation offloading mechanism that migrates intermediate tensors (activations) from GPU memory to high-capacity NVMe SSDs to reduce peak GPU memory usage during the training of large-scale models.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. While it identifies the target (activations) and the destination (NVMe), the term 'adaptive' is a label that does not explain the underlying logic, criteria, or algorithm that makes the mechanism adaptive.",
+      "quality": "medium",
+      "revised_idea": "An adaptive activation offloading mechanism that migrates intermediate tensors (activations) from GPU memory to high-capacity NVMe SSDs to reduce peak GPU memory usage during the training of large-scale models."
+    },
+    {
+      "idea": "A technique for overlapping SSD data transfers with GPU computation to hide I/O latency, enabling memory offloading without significant degradation in training throughput.",
+      "rationale": "This is a weak contribution because it describes a generic optimization technique (overlapping I/O with computation) to achieve a standard objective (hiding latency) without specifying a novel or identifiable mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of tensor deduplication and forwarding to enhance offloading efficiency by reducing the total volume of data transferred between the GPU and the NVMe SSD.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific, identifiable method (tensor deduplication and forwarding) and explains its technical purpose (reducing data transfer volume) clearly and specifically.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WuPZHMHLH25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing memory hierarchy utilization by implementing a framework to offload tensors from GPU memory to NVMe SSDs, directly addressing hardware memory capacity constraints and I/O performance.",
+    "title": "SSDTrain: An Activation Offloading Framework to SSDs for Faster Large Language Model Training",
+    "conference": "DAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kun Wu 0002",
+        "display_name": "Kun Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jeongmin Brian Park",
+        "display_name": "Jeongmin Brian Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaofan Zhang 0001",
+        "display_name": "Xiaofan Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mert Hidayetoglu",
+        "display_name": "Mert Hidayetoglu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Vikram S. Mailthody",
+        "display_name": "Vikram S. Mailthody",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sitao Huang",
+        "display_name": "Sitao Huang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Steven S. Lumetta",
+        "display_name": "Steven S. Lumetta",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Wen-Mei W. Hwu",
+        "display_name": "Wen-Mei W. Hwu",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

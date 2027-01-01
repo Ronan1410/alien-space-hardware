@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "The use of a bare-metal execution environment to eliminate operating system overhead, thereby maximizing the available memory capacity for model weights and key-value caches on resource-constrained embedded devices.",
+      "rationale": "This describes a system-level configuration choice (bare-metal execution) rather than a novel technical mechanism. Eliminating an OS to save memory is a standard practice in embedded systems and does not constitute a reusable research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A customized hardware dataflow architecture incorporating an operator fusion pipeline designed to maximize memory bandwidth utilization during model weight transfers.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware architectural feature (operator fusion pipeline) and a clear objective (maximizing memory bandwidth), providing a reusable conceptual contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized data arrangement format designed to optimize the efficiency of data transactions between memory and the hardware accelerator.",
+      "rationale": "This represents a genuine technical contribution (a data layout/format), but it is underspecified. It fails to describe the specific nature of the arrangement, making it a medium-quality idea that requires more detail to be fully actionable.",
+      "quality": "medium",
+      "revised_idea": "A specialized memory data layout format designed to optimize the efficiency of data transactions between memory and a hardware accelerator."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__LiLSZZZ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design of a hardware accelerator for FPGAs, specifically addressing memory bandwidth optimization, dataflow architecture, and memory transaction efficiency for large language model inference.",
+    "title": "Pushing up to the Limit of Memory Bandwidth and Capacity Utilization for Efficient LLM Decoding on Embedded FPGA",
+    "conference": "DATE",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jindong Li 0001",
+        "display_name": "Jindong Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tenglong Li",
+        "display_name": "Tenglong Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guobin Shen",
+        "display_name": "Guobin Shen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dongcheng Zhao",
+        "display_name": "Dongcheng Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Qian Zhang 0080",
+        "display_name": "Qian Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yi Zeng 0001",
+        "display_name": "Yi Zeng",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

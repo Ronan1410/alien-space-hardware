@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing memory hierarchy utilization by implementing a framework to offload tensors from GPU memory to NVMe SSDs, directly addressing hardware memory capacity constraints and I/O performance.",
+  "ideas": [
+    "An adaptive activation offloading mechanism that migrates intermediate tensors (activations) from GPU memory to high-capacity NVMe SSDs to reduce peak GPU memory usage during the training of large-scale models.",
+    "A technique for overlapping SSD data transfers with GPU computation to hide I/O latency, enabling memory offloading without significant degradation in training throughput.",
+    "The application of tensor deduplication and forwarding to enhance offloading efficiency by reducing the total volume of data transferred between the GPU and the NVMe SSD."
+  ]
+}

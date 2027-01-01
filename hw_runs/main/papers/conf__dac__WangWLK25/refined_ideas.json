@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed training framework that integrates active neural network pruning with adaptive sparse gradient compression to minimize the communication overhead of gradient aggregation.",
+      "rationale": "This is a high-level description of a research objective or a system-level framework. It lacks a specific, identifiable technical mechanism, acting instead as a summary of the components (pruning and compression) rather than explaining how they are uniquely implemented. It is also redundant as it encompasses the specific ideas listed later.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for maintaining global knowledge of gradient sparsity across all distributed training workers, enabling lightweight and accuracy-preserving gradient compression communication.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific method (maintaining global knowledge of gradient sparsity) and explains its purpose (enabling lightweight and accuracy-preserving compression), making it a standalone and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparse gradient compression scheme designed for compatibility with the standard AllReduce collective communication primitive to improve training throughput in bandwidth-limited distributed environments.",
+      "rationale": "This is a medium contribution. While it identifies a clear design goal and a specific constraint (compatibility with AllReduce), it does not explain the underlying technical mechanism or method used to achieve that compatibility, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A sparse gradient compression scheme designed for compatibility with the standard AllReduce collective communication primitive to improve training throughput in bandwidth-limited distributed environments."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WangWLK25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing collective communication (specifically the AllReduce primitive) to mitigate the bandwidth-constrained bottleneck in distributed deep learning training systems.",
+    "title": "PacTrain: Pruning and Adaptive Sparse Gradient Compression for Efficient Collective Communication in Distributed Deep Learning",
+    "conference": "DAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yisu Wang",
+        "display_name": "Yisu Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ruilong Wu",
+        "display_name": "Ruilong Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinjiao Li",
+        "display_name": "Xinjiao Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dirk Kutscher",
+        "display_name": "Dirk Kutscher",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
