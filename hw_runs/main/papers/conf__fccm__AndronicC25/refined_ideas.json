@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-aware assembly mechanism that constructs neurons with high fan-in by composing them from smaller, lower-input units, mitigating the exponential scaling of LUT resource utilization associated with increasing input width.",
+      "rationale": "Technical Mechanism (A). The idea identifies a specific, identifiable structural approach (composing high fan-in neurons from smaller units) to solve a concrete hardware resource problem (exponential LUT scaling).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of skip-connections across entire LUT-based neural network structures to improve gradient flow, addressing accuracy degradation in hardware-mapped LUT inference models.",
+      "rationale": "Technical Mechanism (A). While it identifies a specific technique (skip-connections) applied to a specific domain (LUT-based NNs), it is underspecified because it does not explain the technical implementation or the specific architectural adaptations required to map these connections onto the LUT fabric.",
+      "quality": "medium",
+      "revised_idea": "Integration of skip-connections into LUT-based neural network architectures to improve gradient flow and mitigate accuracy degradation during hardware-mapped inference."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__AndronicC25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the implementation of neural networks on FPGAs, specifically optimizing the mapping of neurons to lookup tables (LUTs) to manage hardware resource scaling and area-delay product.",
+    "title": "NeuraLUT-Assemble: Hardware-Aware Assembling of Sub-Neural Networks for Efficient LUT Inference",
+    "conference": "FCCM",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Marta Andronic",
+        "display_name": "Marta Andronic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

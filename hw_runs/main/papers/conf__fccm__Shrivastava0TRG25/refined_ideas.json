@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for isolating FPGA routing algorithm inefficiencies from architectural limitations by constructing constrained routing problems. By providing nets with specific, limited routing resources that guarantee a legal solution, the search space is reduced, allowing researchers to determine if routing failures are caused by the algorithm's logic or the underlying hardware architecture.",
+      "rationale": "This is an analytical contribution providing a reusable methodology for debugging and analyzing FPGA routing. The technical approach (constructing constrained problems with guaranteed solutions) is clearly identified and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An algorithmic approach to FPGA routing that improves upon the standard greedy paradigm of routing individual connections. The mechanism focuses on constructing more efficient route trees to minimize the total number of nodes used, which in turn reduces the overall routed wirelength and the total number of routed connections.",
+      "rationale": "This is a technical mechanism (algorithm). While it identifies the core strategy (route-tree construction vs. greedy individual routing), it is underspecified regarding the actual mechanism of how these trees are constructed more efficiently than existing methods, making it medium rather than strong.",
+      "quality": "medium",
+      "revised_idea": "An FPGA routing algorithm that replaces the greedy paradigm of routing individual connections with a route-tree construction mechanism designed to minimize total node usage, thereby reducing overall routed wirelength and the number of routed connections."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__Shrivastava0TRG25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses FPGA routing, which is a critical component of FPGA physical design and architecture optimization, focusing on improving routing efficiency and understanding the interplay between architecture and algorithms.",
+    "title": "Guaranteed Yet Hard to Find: Uncovering FPGA Routing Convergence Paradox",
+    "conference": "FCCM",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shashwat Shrivastava",
+        "display_name": "Shashwat Shrivastava",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stefan Nikolic 0001",
+        "display_name": "Stefan Nikolic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sun Tanaka",
+        "display_name": "Sun Tanaka",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chirag Ravishankar",
+        "display_name": "Chirag Ravishankar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dinesh Gaitonde",
+        "display_name": "Dinesh Gaitonde",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mirjana Stojilovic",
+        "display_name": "Mirjana Stojilovic",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

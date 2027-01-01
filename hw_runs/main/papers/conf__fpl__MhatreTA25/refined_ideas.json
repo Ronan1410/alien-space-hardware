@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory management strategy for AI Engine-ML (AIE-ML) architectures that utilizes custom buffer placement to maximize on-chip memory utilization and reduce memory stalls during GEMM operations.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific goal (reducing stalls/maximizing utilization) and a method (custom buffer placement) for a specific architecture. However, the term 'custom buffer placement' is underspecified; it describes the what but not the how, making it incomplete as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A memory management strategy for AI Engine-ML (AIE-ML) architectures that reduces memory stalls and maximizes on-chip memory utilization during GEMM operations through optimized buffer placement."
+    },
+    {
+      "idea": "A spatial mapping technique using staggered kernel placement across an AIE-ML array to minimize routing congestion and improve compute throughput for matrix-matrix multiplication.",
+      "rationale": "This is a Technical Mechanism. It provides a specific, identifiable approach ('staggered kernel placement') to solve a well-defined hardware problem (routing congestion) on a specific architecture (AIE-ML) for a specific workload (matrix-matrix multiplication).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__MhatreTA25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents architectural optimizations for a specific hardware accelerator (AMD Versal AIE-ML), focusing on memory buffer placement and spatial kernel scheduling to mitigate hardware-level bottlenecks like routing congestion and memory stalls.",
+    "title": "GAMA: High-Performance GEMM Acceleration on AMD Versal ML-Optimized AI Engines",
+    "conference": "FPL",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kaustubh Manohar",
+        "display_name": "Kaustubh Manohar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Endri Taka",
+        "display_name": "Endri Taka",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aman Arora 0001",
+        "display_name": "Aman Arora",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
