@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory architecture for multi-chiplet NUMA systems that partitions a small fraction of each local memory node's capacity to serve as a hardware-managed DRAM cache, which attracts the active working set to the local node to reduce remote memory access overhead.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware architecture (partitioned DRAM cache) applied to a specific system context (multi-chiplet NUMA) with a clear structural approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-driven data migration mechanism that utilizes a local DRAM cache to track data usage and determines whether to migrate data to a shared flat address space upon its eviction from the cache based on its usage history.",
+      "rationale": "This is a strong technical mechanism. While it complements the first idea, it describes a distinct technical method: the control logic and migration policy (using eviction and usage history to drive data movement) rather than the physical partitioning of the memory.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__MallyaGS25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel hardware memory system (MEMPLEX) specifically designed for multi-chiplet NUMA architectures, focusing on DRAM cache organization and hardware-managed data migration.",
+    "title": "MEMPLEX: A Memory System with Replication and Migration of Data for Multi-Chiplet NUMA Architectures",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Neethu Bal Mallya",
+        "display_name": "Neethu Bal Mallya",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bhavishya Goel",
+        "display_name": "Bhavishya Goel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ioannis Sourdis",
+        "display_name": "Ioannis Sourdis",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

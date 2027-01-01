@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes an algorithm specifically designed to optimize data locality and cache reuse on CPUs, utilizing system-specific hardware specifications and AVX-512 vector instructions to improve performance.",
+  "ideas": [
+    "A two-level hierarchical reordering mechanism for sparse general matrix-matrix multiplication (SpGEMM) that divides intermediate products into discrete, cache-friendly chunks to maximize data locality and ensure the accumulator remains cache-efficient.",
+    "A system-aware optimization method that computes the optimal number of data chunks by minimizing the storage cost of necessary data structures, based on a combination of input matrix characteristics and target hardware specifications.",
+    "A hybrid accumulation strategy for sparse matrix operations that dynamically selects an accumulation method for each chunk based on an input threshold, enabling the use of different techniques such as AVX-512 vectorized bitonic sorting or classical dense accumulation."
+  ]
+}

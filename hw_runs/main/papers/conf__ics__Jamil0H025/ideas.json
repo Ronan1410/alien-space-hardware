@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing Log-Structured Merge (LSM) tree-based storage systems. While implemented in software (RocksDB), the mechanisms address fundamental storage system challenges such as write amplification, storage space efficiency, and the management of memory and write-ahead logging, which are critical to high-performance storage architecture and hardware-software interaction.",
+  "ideas": [
+    "An inline deduplication mechanism integrated into the flush process that identifies and removes duplicate data during the transition from memory to persistent storage.",
+    "An offline deduplication method that repurposes Write-Ahead Logs (WAL) to identify duplicates, intended to minimize redundant write operations.",
+    "An elastic execution framework that dynamically balances the workload between inline and offline deduplication based on real-time memory pressure and workload intensity.",
+    "A dynamic granularity management technique designed to reduce the storage and computational overhead associated with maintaining deduplication metadata."
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "A regrowth-after-partitioning algorithm designed to map Graph Convolutional Network (GCN) computations onto Adiabatic Quantum-Flux-Parametron (AQFP) hardware to enable hardware parallelism during the aggregation stage.",
+      "rationale": "This is a strong technical mechanism (Algorithm). It identifies a specific, named algorithm ('regrowth-after-partitioning') and explains its specific purpose (mapping GCN to AQFP for parallelism in the aggregation stage).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized dual-architecture hardware design utilizing AQFP devices, featuring distinct architectural structures tailored separately for the combination and aggregation stages of GCN processing.",
+      "rationale": "This is a medium technical mechanism (Architecture). While it identifies a specific design approach (dual-architecture for specific GCN stages), it lacks the specific technical details of how the architectures are distinguished (e.g., specific dataflow, logic, or interconnect differences), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A dual-architecture AQFP hardware design that utilizes distinct architectural structures optimized for the separate computational requirements of the combination and aggregation stages of GCN processing."
+    },
+    {
+      "idea": "An AQFP buffer design that leverages the intrinsic randomized behavior of superconducting devices to facilitate the representation of multi-bit intermediate results and manage the bit-width of the combination step output.",
+      "rationale": "This is a strong technical mechanism (Circuit/Design). It identifies a specific physical property (intrinsic randomized behavior of superconducting devices) and explains how it is used to solve a concrete hardware problem (multi-bit representation and bit-width management).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An AQFP logic-aware hybrid quantization method for binarized GCNs, which aligns the software-level quantization of the model with the physical logic constraints of the AQFP hardware implementation.",
+      "rationale": "This is a strong technical mechanism (Optimization/Method). It defines a specific method ('logic-aware hybrid quantization') and explains the technical mechanism of aligning software quantization with hardware logic constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LiPSZXYWCD25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes specific hardware architectures and circuit-level modifications (buffer design) using Adiabatic Quantum-Flux-Parametron (AQFP) superconducting devices to accelerate Graph Convolutional Networks.",
+    "title": "Graph Convolutional Network Acceleration Using Adiabatic Superconductor Josephson Devices",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhengang Li 0001",
+        "display_name": "Zhengang Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongwu Peng",
+        "display_name": "Hongwu Peng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xuan Shen 0001",
+        "display_name": "Xuan Shen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Masoud Zabihi",
+        "display_name": "Masoud Zabihi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xi Xie",
+        "display_name": "Xi Xie",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Geng Yuan",
+        "display_name": "Geng Yuan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yanzhi Wang 0001",
+        "display_name": "Yanzhi Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Olivia Chen",
+        "display_name": "Olivia Chen",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

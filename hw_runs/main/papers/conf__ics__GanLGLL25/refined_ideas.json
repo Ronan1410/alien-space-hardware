@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchy-aware graph partitioning mechanism that aligns graph partitions with the physical communication topology of a supercomputer to minimize inter-node communication costs.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific goal (minimizing inter-node costs) and a specific approach (aligning partitions with physical topology). However, it is rated medium because it describes the objective of the mechanism rather than the specific algorithm or logic used to achieve that alignment.",
+      "quality": "medium",
+      "revised_idea": "A hierarchy-aware graph partitioning mechanism that minimizes inter-node communication costs by aligning logical graph partitions with the physical communication topology of a supercomputer."
+    },
+    {
+      "idea": "A message aggregation technique that clusters scattered messages with hub vertices based on the physical organization of computing nodes to optimize data movement.",
+      "rationale": "This is a technical mechanism (Type A). It proposes a specific method (clustering scattered messages with hub vertices) to optimize data movement. It is rated medium because the specific logic or criteria for the clustering process are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A message aggregation technique that optimizes data movement by clustering scattered messages intended for hub vertices according to the physical organization of computing nodes."
+    },
+    {
+      "idea": "A hierarchical communication strategy that groups and exchanges messages according to defined hardware communication domains to reduce cross-domain overhead.",
+      "rationale": "This is a technical mechanism (Type A), but it is weak because it is redundant. It describes a general communication strategy that is essentially the combined outcome of the partitioning and aggregation mechanisms described in the previous two ideas, without providing a distinct new method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__GanLGLL25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a graph partitioning engine specifically designed to optimize communication by leveraging the physical hierarchical communication topology and node organization of a supercomputer.",
+    "title": "YH-Light: Yielding Hierarchy-aware Partitioner for Large-scale Graph Processing",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xinbiao Gan",
+        "display_name": "Xinbiao Gan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tiejun Li",
+        "display_name": "Tiejun Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chunye Gong",
+        "display_name": "Chunye Gong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jie Liu 0002",
+        "display_name": "Jie Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kai Lu 0001",
+        "display_name": "Kai Lu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

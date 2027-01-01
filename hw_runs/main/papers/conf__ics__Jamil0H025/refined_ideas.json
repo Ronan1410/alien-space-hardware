@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "An inline deduplication mechanism integrated into the flush process that identifies and removes duplicate data during the transition from memory to persistent storage.",
+      "rationale": "This is a technical mechanism with a clearly identified architectural placement (the flush process) and a specific function. It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An offline deduplication method that repurposes Write-Ahead Logs (WAL) to identify duplicates, intended to minimize redundant write operations.",
+      "rationale": "This is a technical mechanism that specifies a concrete method (repurposing WALs) to achieve deduplication. It is specific and distinguishable from the inline approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An elastic execution framework that dynamically balances the workload between inline and offline deduplication based on real-time memory pressure and workload intensity.",
+      "rationale": "This is a technical mechanism describing a control framework. It identifies the specific inputs (memory pressure, workload intensity) and the specific action (balancing inline vs offline), making it a strong, identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic granularity management technique designed to reduce the storage and computational overhead associated with maintaining deduplication metadata.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the goal and the target (metadata granularity), it does not explain how the granularity is managed or the logic used to trigger changes.",
+      "quality": "medium",
+      "revised_idea": "A dynamic granularity management technique that adjusts the size of deduplication units to reduce the storage and computational overhead of metadata maintenance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__Jamil0H025",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing Log-Structured Merge (LSM) tree-based storage systems. While implemented in software (RocksDB), the mechanisms address fundamental storage system challenges such as write amplification, storage space efficiency, and the management of memory and write-ahead logging, which are critical to high-performance storage architecture and hardware-software interaction.",
+    "title": "DEDUPKV: A Space-Efficient and High-Performance Key-Value Store via Fine-Grained Deduplication",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Safdar Jamil",
+        "display_name": "Safdar Jamil",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Awais Khan 0002",
+        "display_name": "Awais Khan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xubin He",
+        "display_name": "Xubin He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Youngjae Kim 0001",
+        "display_name": "Youngjae Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

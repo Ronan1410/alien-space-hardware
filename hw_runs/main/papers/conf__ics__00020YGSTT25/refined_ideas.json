@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A circuit partitioning strategy designed to reduce the frequency of compression and decompression operations during state-vector simulation.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the method (circuit partitioning) and the goal (reducing compression frequency), it does not explain the criteria or logic used for partitioning, making it difficult to distinguish from a general research objective.",
+      "quality": "medium",
+      "revised_idea": "A circuit partitioning strategy to reduce the frequency of compression and decompression operations during state-vector simulation."
+    },
+    {
+      "idea": "A processing pipeline that integrates lossy compression with data movement to conceal the computational overhead of the compression process.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific architectural approach (integrating compression with data movement via a pipeline) to achieve a specific hardware optimization (latency/overhead concealment).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A GPU-based lossy compression mechanism incorporating point-wise error control to maintain simulation fidelity while reducing memory footprint.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the platform (GPU), the technique (lossy compression), and the precise control mechanism (point-wise error control), providing enough detail to be understood as a distinct contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-level memory management system designed to ensure stable and efficient execution when handling unpredictable memory requirements in GPU-accelerated simulations.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. The term 'two-level memory management' is too broad (it could refer to cache hierarchy, virtual memory, or buffer management) and the specific logic for handling unpredictability is not described.",
+      "quality": "medium",
+      "revised_idea": "A two-level memory management system for handling unpredictable memory requirements in GPU-accelerated simulations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__00020YGSTT25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on overcoming physical memory constraints of GPUs for quantum circuit simulation by optimizing data movement, memory management, and implementing hardware-specific compression pipelines.",
+    "title": "BMQSim: Overcoming Memory Constraints in Quantum Circuit Simulation with a High-Fidelity Compression Framework",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Boyuan Zhang 0002",
+        "display_name": "Boyuan Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bo Fang 0002",
+        "display_name": "Bo Fang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fanjiang Ye",
+        "display_name": "Fanjiang Ye",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luanzheng Guo",
+        "display_name": "Luanzheng Guo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Fengguang Song",
+        "display_name": "Fengguang Song",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Nathan R. Tallent",
+        "display_name": "Nathan R. Tallent",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dingwen Tao",
+        "display_name": "Dingwen Tao",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

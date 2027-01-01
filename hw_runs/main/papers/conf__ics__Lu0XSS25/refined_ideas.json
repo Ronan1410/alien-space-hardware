@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A concurrency-aware compilation scheme that generates multiple code variants for tensor programs, where each variant is specifically optimized for different GPU resource availability scenarios.",
+      "rationale": "This is a Technical Mechanism. It describes a specific compilation approach (multi-variant generation) for a specific domain (tensor programs on GPUs). However, it is rated medium because it does not specify the actual optimization parameters or the logic used to define 'resource availability scenarios,' making it slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A concurrency-aware compilation scheme for tensor programs that generates a set of code variants, each optimized for a distinct GPU resource availability scenario to maintain performance under varying concurrent workloads."
+    },
+    {
+      "idea": "A runtime selection mechanism that dynamically chooses the optimal pre-compiled code variant based on the real-time characteristics of the concurrent workload and available hardware resources.",
+      "rationale": "This is a Technical Mechanism. It describes the runtime dispatcher component of the system. It is rated medium because it describes the goal of the selection (optimal variant based on real-time state) but lacks the specific decision-making algorithm or the metrics used for 'real-time characteristics'.",
+      "quality": "medium",
+      "revised_idea": "A runtime selection mechanism that dynamically maps real-time GPU resource availability and concurrent workload characteristics to the most efficient pre-compiled code variant."
+    },
+    {
+      "idea": "An optimal-code-sharing strategy designed to reduce the computational overhead of multi-variant compilation by identifying and leveraging commonalities across different resource-specific code configurations.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific problem (compilation overhead of multiple variants) and a solution (code sharing). It is rated medium because it does not explain the method for identifying 'commonalities' (e.g., common sub-expression elimination, template matching, or graph analysis).",
+      "quality": "medium",
+      "revised_idea": "A code-sharing strategy for multi-variant compilation that identifies and leverages common code segments across different resource-specific configurations to reduce the computational overhead of the compilation process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__Lu0XSS25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a compilation scheme specifically designed to optimize the execution of concurrent tasks by accounting for GPU resource constraints and hardware performance characteristics.",
+    "title": "ConCo: Optimizing Compilation of Concurrent Tensor Programs on Shared GPU",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiamin Lu",
+        "display_name": "Jiamin Lu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jingwei Sun 0001",
+        "display_name": "Jingwei Sun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunlong Xu",
+        "display_name": "Yunlong Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peng Sun",
+        "display_name": "Peng Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Guangzhong Sun",
+        "display_name": "Guangzhong Sun",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

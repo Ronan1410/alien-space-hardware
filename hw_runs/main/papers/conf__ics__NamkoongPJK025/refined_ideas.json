@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A model partitioning method based on dominator analysis that divides a target neural network into submodels to reduce the search space for finding optimal schedules.",
+      "rationale": "Technical Mechanism: The idea identifies a specific algorithmic approach (dominator analysis) for a concrete problem (NN model partitioning) and explicitly states the technical objective (reducing search space for schedules).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A topology-aware scheduling mechanism using Mixed Integer Linear Programming (MILP) to determine the optimal placement of submodels on multiple GPUs, specifically balancing model parallelism and data transfer parallelism based on the system's physical interconnects.",
+      "rationale": "Technical Mechanism: This is a specific optimization technique (MILP) applied to a hardware-aware problem (topology-aware GPU scheduling) with clear, identifiable constraints and objectives.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A ready queue-based executor for managing the merging and execution of schedules across multi-GPU systems to facilitate the parallel processing of partitioned neural network submodels.",
+      "rationale": "Technical Mechanism: Although it describes a functional component, the central approach (a ready queue) is a generic implementation pattern, and the specific mechanism used to 'merge' schedules is not sufficiently explained to provide a strong, standalone technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A ready queue-based executor for managing the merging and execution of schedules across multi-GPU systems to facilitate the parallel processing of partitioned neural network submodels."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__NamkoongPJK025",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the mapping and scheduling of deep neural network models onto multi-GPU hardware by explicitly considering the system topology and data transfer parallelism to reduce inference latency.",
+    "title": "SortingHat: System Topology-aware Scheduling of Deep Neural Network Models on Multi-GPU Systems",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seok Namkoong",
+        "display_name": "Seok Namkoong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Taehyeong Park 0001",
+        "display_name": "Taehyeong Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kiung Jung",
+        "display_name": "Kiung Jung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jin Young Kim",
+        "display_name": "Jin Young Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yongjun Park 0001",
+        "display_name": "Yongjun Park",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-level hierarchical reordering mechanism for sparse general matrix-matrix multiplication (SpGEMM) that divides intermediate products into discrete, cache-friendly chunks to maximize data locality and ensure the accumulator remains cache-efficient.",
+      "rationale": "This is a Technical Mechanism. It defines a specific, identifiable architectural approach (two-level hierarchical reordering) for a specific problem (SpGEMM) and explains the underlying principle (chunking for cache efficiency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A system-aware optimization method that computes the optimal number of data chunks by minimizing the storage cost of necessary data structures, based on a combination of input matrix characteristics and target hardware specifications.",
+      "rationale": "This is an Analytical Contribution/Technical Mechanism. It describes a specific optimization method with a clear objective function (minimizing storage cost) and specific input parameters (matrix characteristics and hardware specs), making it a reusable technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid accumulation strategy for sparse matrix operations that dynamically selects an accumulation method for each chunk based on an input threshold, enabling the use of different techniques such as AVX-512 vectorized bitonic sorting or classical dense accumulation.",
+      "rationale": "This is a Technical Mechanism. It describes a specific algorithmic strategy (hybrid accumulation) and a concrete control mechanism (input threshold) to switch between identifiable implementation techniques.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__Wolfson-PouLP25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an algorithm specifically designed to optimize data locality and cache reuse on CPUs, utilizing system-specific hardware specifications and AVX-512 vector instructions to improve performance.",
+    "title": "MAGNUS: Generating Data Locality to Accelerate Sparse Matrix-Matrix Multiplication on CPUs",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jordi Wolfson-Pou",
+        "display_name": "Jordi Wolfson-Pou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jan Laukemann",
+        "display_name": "Jan Laukemann",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fabrizio Petrini",
+        "display_name": "Fabrizio Petrini",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A joint device-network load balancing (DNLB) mechanism that coordinates device-side flow optimization with network-side switch configuration to mitigate hash collisions and alleviate congestion in RDMA over Converged Ethernet (RoCE) networks.",
+      "rationale": "Technical Mechanism. The idea describes a concrete architectural mechanism (DNLB) that identifies the central approach (joint coordination of device-side and network-side components), the specific problem addressed (hash collisions and congestion), and the application context (RoCE).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for achieving uniform traffic distribution across multiple network paths in RoCE-based environments by managing UDP source port numbers, enabling effective load balancing without requiring hardware modifications.",
+      "rationale": "Weak. This idea is a redundant restatement of the implementation detail for the 'device-side flow optimization' mentioned in the first idea. The management of UDP source ports is the specific method used to achieve the broader DNLB mechanism described in the first candidate.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LiXHQBYLCW25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing communication efficiency in RDMA over Converged Ethernet (RoCE) networks by coordinating device-side flow management with network-side switch configurations, directly addressing hardware-related constraints like hash collisions and network congestion.",
+    "title": "CTCCL: Cost-Efficient Joint Device-Network Load Balancing for LLM Training in RoCE-based Intelligent Computing Network",
+    "conference": "ICS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhuotong Li",
+        "display_name": "Zhuotong Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Liang Xu",
+        "display_name": "Liang Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ziqi Huang",
+        "display_name": "Ziqi Huang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shuyun Qian",
+        "display_name": "Shuyun Qian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hongwei Bu",
+        "display_name": "Hongwei Bu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ming Yang 0033",
+        "display_name": "Ming Yang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mengyun Luan",
+        "display_name": "Mengyun Luan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Weiguo Chen",
+        "display_name": "Weiguo Chen",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xu Wen",
+        "display_name": "Xu Wen",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
