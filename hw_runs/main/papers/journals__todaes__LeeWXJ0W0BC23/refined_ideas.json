@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-branch execution kernel designed for video object detection that enables the system to operate at different points along the accuracy, energy, and latency axes.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies a multi-branch kernel as the mechanism, it does not explain how the branching is implemented (e.g., through varying bit-widths, model pruning, or distinct architectural paths), which is necessary for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A multi-branch execution kernel for video object detection that provides multiple execution paths to enable configurable trade-offs between accuracy, energy, and latency."
+    },
+    {
+      "idea": "A lightweight runtime scheduler that dynamically selects the optimal execution branch from a multi-branch kernel to satisfy specific user-defined requirements for accuracy, energy efficiency, and latency.",
+      "rationale": "This is a technical mechanism (Type A) describing a control algorithm. However, it is underspecified because the specific logic or heuristic used to achieve 'lightweight' selection is not described, making it difficult to distinguish from a generic scheduling objective.",
+      "quality": "medium",
+      "revised_idea": "A lightweight runtime scheduler that dynamically selects an execution branch from a multi-branch kernel based on user-defined accuracy, energy, and latency requirements."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__LeeWXJ0W0BC23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing system performance (latency and energy) on embedded systems-on-chips (SoCs) through a runtime scheduler and execution kernels designed to manage the trade-offs between accuracy and physical hardware constraints.",
+    "title": "Virtuoso: Energy- and Latency-aware Streamlining of Streaming Videos on Systems-on-Chips",
+    "conference": "TODAES",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jayoung Lee",
+        "display_name": "Jayoung Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pengcheng Wang 0001",
+        "display_name": "Pengcheng Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ran Xu 0003",
+        "display_name": "Ran Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sarthak Jain",
+        "display_name": "Sarthak Jain",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Venkat R. Dasari",
+        "display_name": "Venkat R. Dasari",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Noah Weston",
+        "display_name": "Noah Weston",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yin Li 0003",
+        "display_name": "Yin Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Saurabh Bagchi",
+        "display_name": "Saurabh Bagchi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Somali Chaterji",
+        "display_name": "Somali Chaterji",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

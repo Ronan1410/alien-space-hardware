@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hardware-software co-design specifically for heterogeneous MPSoCs, involving the implementation of scratchpad memory in programmable logic and the management of the last-level cache and DMA scheduling to mitigate memory contention.",
+  "ideas": [
+    "A hardware-level isolation mechanism using a scratchpad memory (SPM) with dedicated interfaces implemented within the programmable logic (PL) of an MPSoC to prevent contention in the main memory.",
+    "A software-level isolation approach employing a hypervisor to implement cache-coloring, which prevents conflicts between different criticality domains in a shared last-level (L2) cache.",
+    "The 'Lazy Load' CPU-DMA co-scheduling policy, designed to manage the movement of tasks between main memory and scratchpad memory via a DMA engine to mitigate main memory interference.",
+    "A specialized response time analysis methodology derived to evaluate the schedulability of tasks under a CPU-DMA co-scheduling regime."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A three-stage symbolic detection methodology for identifying hardware Trojans triggered by don't care transitions in Finite-state Machines (FSMs) without the need for a golden design. The method involves exploring reachable states, performing approximate analysis to identify don't care transitions and behavioral discrepancies, and executing targeted state-space exploration from those transitions to uncover the Trojan payload.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, multi-stage algorithmic approach to a well-defined problem (Trojan detection in FSMs) with a clear technical workflow that is understandable without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pruning technique based on FSM state reachability designed to improve the efficiency of hardware Trojan detection during state-space exploration.",
+      "rationale": "This is a Technical Mechanism, but it is redundant. The first stage of the methodology described in the first idea already involves exploring reachable states to identify Trojans. This idea is a sub-component or a generic application of reachability analysis rather than a distinct standalone contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid hardware analysis methodology that combines RTL and gate-level representations to balance detection soundness and computational efficiency. This approach uses gate-level analysis to ensure the detection of transitions introduced during synthesis, while utilizing RTL-level analysis to accelerate the exploration of Trojan payloads.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural trade-off (RTL vs. gate-level) and provides a concrete strategy for combining them to achieve both soundness and efficiency, making it a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__DaiY23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware security (hardware Trojan detection) within digital circuit designs, specifically targeting Finite-state Machines (FSMs) at both the register-transfer level (RTL) and the gate-level netlist.",
+    "title": "A Symbolic Approach to Detecting Hardware Trojans Triggered by Don't Care Transitions",
+    "conference": "TODAES",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ruochen Dai",
+        "display_name": "Ruochen Dai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tuba Yavuz",
+        "display_name": "Tuba Yavuz",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

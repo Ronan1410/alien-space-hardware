@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A checkpointing-based backpropagation scheme for memory-constrained embedded systems that stores only a selected subset of layer outputs in SRAM, recomputing the discarded outputs from the nearest preceding checkpoint during the backward pass to reduce memory footprint.",
+      "rationale": "This is a technical mechanism (an architectural scheme) that clearly identifies the specific method (selective subset storage and recomputation) and the objective (reducing memory footprint).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic checkpoint management strategy that optimally plans and replaces which checkpoints are held in SRAM at different phases of the backpropagation process to minimize the overhead caused by recomputation.",
+      "rationale": "This is a technical mechanism (an optimization strategy), but it is underspecified because it describes the goal (optimal planning and replacement) rather than the specific algorithm or logic used to achieve it.",
+      "quality": "medium",
+      "revised_idea": "A dynamic checkpoint management strategy for planning and replacing which checkpoints are held in SRAM during different phases of backpropagation to minimize recomputation overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__KhanPS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an algorithmic optimization for the backpropagation process specifically designed to address the physical memory (SRAM) and energy constraints of microcontroller units (MCUs).",
+    "title": "DaCapo: An On-Device Learning Scheme for Memory-Constrained Embedded Systems",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Osama Khan",
+        "display_name": "Osama Khan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gwanjong Park",
+        "display_name": "Gwanjong Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Euiseong Seo",
+        "display_name": "Euiseong Seo",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

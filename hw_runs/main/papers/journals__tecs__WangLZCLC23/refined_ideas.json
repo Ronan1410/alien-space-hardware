@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An integrated memory hierarchy that incorporates Solid State Drives (SSDs) via the Compute Express Link (CXL) protocol to provide efficient access to large-scale embedding tables.",
+      "rationale": "Type A (Technical Mechanism). While the target application (embedding tables) and the interface (CXL) are specified, the idea is underspecified because it does not describe the actual mechanism (e.g., tiering logic, data movement policies, or controller architecture) used to integrate the SSDs into the hierarchy.",
+      "quality": "medium",
+      "revised_idea": "An integrated memory hierarchy that incorporates Solid State Drives (SSDs) via the Compute Express Link (CXL) protocol to provide efficient access to large-scale embedding tables."
+    },
+    {
+      "idea": "A specialized caching and prefetching mechanism tailored to the specific data access patterns and irregular memory access characteristics of Deep Learning Recommendation Model (DLRM) workloads.",
+      "rationale": "Type A (Technical Mechanism). This is a research objective or a general statement of intent. It identifies a problem (irregular access in DLRM) and a solution category (caching/prefetching) but fails to describe the specific technical approach or the logic of the mechanism itself.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A customized mapping scheme and inference kernel for the SparseLengthSum (SLS) operation that optimizes performance by leveraging multi-level parallelism and data locality within query batches.",
+      "rationale": "Type A (Technical Mechanism). This is a strong contribution as it identifies a specific operation (SLS), a clear implementation method (mapping scheme and inference kernel), and the technical principles used to optimize it (multi-level parallelism and data locality).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__WangLZCLC23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel memory hierarchy design using CXL to integrate SSDs, alongside specialized caching, prefetching, and mapping mechanisms for hardware acceleration of recommendation inference workloads.",
+    "title": "EMS-i: An Efficient Memory System Design with Specialized Caching Mechanism for Recommendation Inference",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yitu Wang",
+        "display_name": "Yitu Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shiyu Li 0001",
+        "display_name": "Shiyu Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qilin Zheng",
+        "display_name": "Qilin Zheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andrew Chang",
+        "display_name": "Andrew Chang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Li 0001",
+        "display_name": "Hai Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

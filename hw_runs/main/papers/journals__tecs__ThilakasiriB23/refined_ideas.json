@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Data management strategies for implementing preemption in phased execution models, which define how local memory content for a preempted task is handled to preserve the execution semantics of separating resource access from computation.",
+      "rationale": "This is a Technical Mechanism (A). It addresses a specific challenge—preserving execution semantics during preemption in phased execution models via local memory management. It is rated medium because while the goal and context are clear, 'strategies' is underspecified; it does not describe the actual mechanism (e.g., context saving, shadowing, or buffering) used to achieve the result.",
+      "quality": "medium",
+      "revised_idea": "A data management mechanism for handling local memory content during preemption in phased execution models to preserve the semantic separation of resource access from computation."
+    },
+    {
+      "idea": "Heuristics for generating time-triggered schedules specifically for task sets utilizing preemptive phased execution models.",
+      "rationale": "This is a Technical Mechanism (A). However, it is rated weak because it is a generic statement of a research objective. Simply stating that 'heuristics' are used to generate 'schedules' for a specific model does not provide an identifiable technical approach or a reusable method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A schedulability-aware preemption heuristic that selectively allows preemption only when it provides a measurable benefit to the overall system schedulability, thereby reducing unnecessary preemption overhead.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific decision logic (selective preemption based on schedulability benefit) to optimize overhead. It is rated medium because it lacks the specific metric or analytical method used to determine the 'measurable benefit,' leaving the implementation underspecified.",
+      "quality": "medium",
+      "revised_idea": "A preemption heuristic that reduces system overhead by selectively permitting preemption only when a measurable improvement to overall system schedulability is identified."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__ThilakasiriB23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on scheduling and data management for multi-core systems, specifically addressing the constraints of local memory and contention in commercial off-the-shelf (COTS) hardware using phased execution models (e.g., PREM).",
+    "title": "Methods to Realize Preemption in Phased Execution Models",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Thilanka Thilakasiri",
+        "display_name": "Thilanka Thilakasiri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Matthias Becker 0004",
+        "display_name": "Matthias Becker",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

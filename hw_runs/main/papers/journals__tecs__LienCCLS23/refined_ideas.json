@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A directory-based logical partitioning mechanism for IMR-based HDDs that groups data from the same directory into fixed-sized zones to leverage spatial locality and reduce disk seek time during updates.",
+      "rationale": "This is a technical mechanism (A) that provides a clear, specific approach (directory-based partitioning into fixed-sized zones) to solve a specific hardware problem (seek time in IMR HDDs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A temperature-aware data placement and update strategy for IMR HDDs that assigns cold data to bottom tracks and employs out-of-place updates to eliminate the Read-Modify-Write (RMW) overhead required when updating interlaced tracks.",
+      "rationale": "This is a technical mechanism (A) that identifies a specific strategy (temperature-aware placement and out-of-place updates) to address a specific hardware overhead (RMW in interlaced tracks).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__LienCCLS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a file-system-level data management scheme specifically designed to mitigate the physical write constraints (Read-Modify-Write overhead) and seek time associated with Interlaced Magnetic Recording (IMR) hard-disk drive architecture.",
+    "title": "FSIMR: File-system-aware Data Management for Interlaced Magnetic Recording",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yi-Han Lien",
+        "display_name": "Yi-Han Lien",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yen-Ting Chen",
+        "display_name": "Yen-Ting Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuan-Hao Chang 0001",
+        "display_name": "Yuan-Hao Chang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yu-Pei Liang",
+        "display_name": "Yu-Pei Liang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wei-Kuan Shih",
+        "display_name": "Wei-Kuan Shih",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

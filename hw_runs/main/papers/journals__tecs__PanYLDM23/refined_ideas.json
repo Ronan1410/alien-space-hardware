@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A bit-serial accelerator architecture that utilizes a prediction-based bit-level early termination technique. This mechanism identifies and stops computations that are expected to result in negative outputs—which would be zeroed by a subsequent ReLU activation layer—to reduce bit-level computation overhead.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the hardware architecture (bit-serial accelerator), the specific optimization technique (prediction-based bit-level early termination), the logical trigger for the optimization (negative outputs destined for ReLU), and the intended benefit (reduced computation overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A weight encoding scheme designed to improve the accuracy of bit-level outcome predictions, enabling the early termination mechanism to make more reliable predictions using a reduced number of bits.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the goal (improving prediction accuracy for early termination) and the object (a weight encoding scheme), it does not describe the actual method or logic of the encoding itself (e.g., how the bits are transformed or structured), making it difficult to understand as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A weight encoding scheme designed to improve the accuracy of bit-level outcome predictions, enabling the early termination mechanism to make more reliable predictions using a reduced number of bits."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__PanYLDM23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a software-hardware co-design for a convolutional neural network (CNN) accelerator, specifically introducing bit-serial architecture, bit-level early termination mechanisms, and specialized weight encoding for hardware efficiency.",
+    "title": "BitSET: Bit-Serial Early Termination for Computation Reduction in Convolutional Neural Networks",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yunjie Pan",
+        "display_name": "Yunjie Pan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiecao Yu",
+        "display_name": "Jiecao Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrew Lukefahr",
+        "display_name": "Andrew Lukefahr",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Reetuparna Das",
+        "display_name": "Reetuparna Das",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Scott A. Mahlke",
+        "display_name": "Scott A. Mahlke",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

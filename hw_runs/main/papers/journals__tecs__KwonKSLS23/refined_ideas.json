@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A tower-field multiplication acceleration technique for the F16 field that uses a 256-byte look-up table accessed via ARMv8 TBL and TBX instructions, enabling the parallel calculation of 16 result values using vector registers in a single instruction.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the target field (F16), the exact hardware instructions used (ARMv8 TBL and TBX), the specific data structure (256-byte LUT), and the precise architectural benefit (parallel calculation of 16 values via vector registers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-efficient extension of table-based multiplication for the F256 field that utilizes a small 16-byte supplemental table rather than requiring a full new look-up table.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies the specific application (F256 field multiplication), the optimization method (use of a 16-byte supplemental table), and the intended benefit (memory efficiency compared to a full LUT).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cache side-attack mitigation strategy that aligns look-up table access patterns to the specific hardware cache line size (e.g., 128-byte lines on Apple M1) to ensure deterministic cache hits and eliminate timing variations caused by cache misses.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific implementation method (aligning access patterns to cache line size) to solve a specific hardware security problem (cache side-attacks/timing variations).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A constant-time look-up table access mechanism that performs a fixed, invariant number of memory accesses regardless of the requested index to prevent the leakage of timing information.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it is underspecified. It describes the intended property (fixed number of accesses) and the goal (preventing timing leakage), but lacks the specific algorithmic or architectural method (e.g., bit-masking, linear scanning, or dummy reads) used to achieve that invariance.",
+      "quality": "medium",
+      "revised_idea": "A constant-time look-up table access mechanism that performs a fixed, invariant number of memory accesses regardless of the requested index to prevent the leakage of timing information."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__KwonKSLS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a cryptographic scheme for the 64-bit ARMv8 architecture by leveraging specific hardware instructions (TBL, TBX), vector registers for SIMD parallelization, and hardware-specific cache line characteristics for side-channel resistance.",
+    "title": "Look-up the Rainbow: Table-based Implementation of Rainbow Signature on 64-bit ARMv8 Processors",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hyeokdong Kwon",
+        "display_name": "Hyeokdong Kwon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyunjun Kim",
+        "display_name": "Hyunjun Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minjoo Sim",
+        "display_name": "Minjoo Sim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wai-Kong Lee",
+        "display_name": "Wai-Kong Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hwajeong Seo",
+        "display_name": "Hwajeong Seo",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

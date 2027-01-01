@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "SG-Float, a novel binary number format that uses the exponent to self-gate the mantissa to zero for relatively small values, reducing the number of mantissa multiplications and memory access requirements.",
+      "rationale": "This is a strong technical mechanism. It defines a specific binary number format and explains the concrete mechanism (using the exponent to self-gate the mantissa to zero) and the intended hardware benefit (reduction in multiplications and memory access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-tuning process for determining optimal exponent thresholds within the SG-Float format to minimize accuracy loss caused by approximation errors.",
+      "rationale": "This is a weak contribution. It describes a research objective or a general optimization step ('fine-tuning process') without specifying the actual method, algorithm, or analytical approach used to determine those thresholds.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An SG-Float buffering strategy, a hardware optimization technique designed to match the self-gating number format with CNN accelerators to further reduce memory access overhead.",
+      "rationale": "This is a medium contribution. It identifies a concrete hardware structure (a buffering strategy) and its purpose within a specific context (CNN accelerators), but it is underspecified as it does not explain the actual mechanism of how the buffer 'matches' the format to reduce overhead.",
+      "quality": "medium",
+      "revised_idea": "A hardware buffering strategy for CNN accelerators that leverages the self-gating properties of the SG-Float format to reduce memory access overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__WuHL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents an algorithm-hardware co-design involving a novel binary number format, a hardware buffering strategy for CNN accelerators (specifically vector-vector multiplication PEs), and implementation in TSMC 40nm technology.",
+    "title": "SG-Float: Achieving Memory Access and Computing Power Reduction Using Self-Gating Float in CNNs",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jun-Shen Wu",
+        "display_name": "Jun-Shen Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tsen-Wei Hsu",
+        "display_name": "Tsen-Wei Hsu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ren-Shuo Liu",
+        "display_name": "Ren-Shuo Liu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

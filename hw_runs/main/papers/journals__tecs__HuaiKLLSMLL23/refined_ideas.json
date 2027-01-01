@@ -1,0 +1,90 @@
+{
+  "ratings": [
+    {
+      "idea": "A quantization scheme that reuses existing bit-shift units within crossbar architectures to approximately multiply scaling factors, eliminating the need for dedicated floating-point processors during DNN inference.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware optimization (reusing bit-shift units for approximate multiplication) within a specific architecture (crossbars) to achieve a clear hardware benefit (removal of FP processors).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-aligned pruning strategy combining kernel-group pruning and crossbar pruning specifically designed to eliminate physical hardware units used for data alignment.",
+      "rationale": "This is a strong technical mechanism. It specifies a hybrid pruning approach (kernel-group and crossbar) and links it to a concrete hardware objective (eliminating alignment units), making it a distinct and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 'zerorize-recover' training process designed to maintain model accuracy during the execution of hardware-aligned pruning methods.",
+      "rationale": "This is a technical mechanism (training algorithm), but it is underspecified. While it names the process ('zerorize-recover'), it does not explain the actual mechanism of how the 'zerorize' or 'recover' steps are performed.",
+      "quality": "medium",
+      "revised_idea": "A training methodology termed 'zerorize-recover' that maintains model accuracy during the application of hardware-aligned pruning."
+    },
+    {
+      "idea": "A runtime-aware non-ideality adaptation mechanism utilizing a self-compensation scheme to mitigate the impact of device-level write variations in crossbar-based IMP accelerators.",
+      "rationale": "This is a technical mechanism targeting a specific hardware problem (write variations in IMP accelerators). However, 'self-compensation scheme' is somewhat generic, leaving the exact implementation details underspecified.",
+      "quality": "medium",
+      "revised_idea": "A runtime adaptation mechanism for crossbar-based IMP accelerators that employs a self-compensation scheme to mitigate device-level write variations."
+    },
+    {
+      "idea": "A co-optimization learning framework that integrates quantization, pruning, and non-ideality adaptation into a single training process to optimize the interaction between these factors for higher inference accuracy.",
+      "rationale": "This is a weak contribution as it describes a high-level objective or a 'wrapper' framework. Integrating multiple existing techniques into one process is a general research goal rather than a specific, novel technical mechanism, and it is largely redundant with the individual contributions listed above.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__HuaiKLLSMLL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific architectural and circuit-level optimizations for crossbar-based In-Memory Processing (IMP) accelerators, focusing on quantization hardware reuse, pruning to eliminate alignment units, and non-ideality compensation for device variations.",
+    "title": "CRIMP: Compact & Reliable DNN Inference on In-Memory Processing via Crossbar-Aligned Compression and Non-ideality Adaptation",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shuo Huai",
+        "display_name": "Shuo Huai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hao Kong 0001",
+        "display_name": "Hao Kong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiangzhong Luo 0002",
+        "display_name": "Xiangzhong Luo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shiqing Li",
+        "display_name": "Shiqing Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ravi Subramaniam",
+        "display_name": "Ravi Subramaniam",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Christian Makaya",
+        "display_name": "Christian Makaya",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Qian Lin 0001",
+        "display_name": "Qian Lin",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 7
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

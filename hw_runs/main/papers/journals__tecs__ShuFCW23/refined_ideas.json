@@ -1,0 +1,70 @@
+{
+  "ratings": [
+    {
+      "idea": "A reconfigurable near-data processing (NDP) architecture that allows for the modular replacement of on-device compute units (such as FPGAs or embedded CPUs) and data collectors (such as sensors or cameras) to adapt the hardware to different use cases.",
+      "rationale": "This is a technical mechanism (architecture), but it is underspecified. It describes a design goal (modular replacement) and the types of components involved, but it does not explain the mechanism (e.g., the interconnect or interface standard) that enables this modularity.",
+      "quality": "medium",
+      "revised_idea": "A modular near-data processing (NDP) architecture employing a reconfigurable interface that enables the exchange of on-device compute units (such as FPGAs or embedded CPUs) and data collectors (such as sensors or cameras) to adapt hardware functionality to specific use cases."
+    },
+    {
+      "idea": "A device-level data switch that enables direct data exchange between sensing, computation, and storage hardware components, as well as the host CPU and peripheral sensors, to eliminate redundant data movement overhead.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware structure (a device-level data switch), its specific connectivity (sensing, computation, storage, CPU), and the technical problem it solves (redundant data movement).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An 'offilestream' abstraction layer that represents a data collection and its associated computation task as a file, allowing developers to port applications to NDP hardware using standard POSIX-like interfaces with minimal code modification.",
+      "rationale": "This is a strong technical mechanism. It defines a specific abstraction ('offilestream'), the method of representation (mapping data/tasks to files), and the interface used for implementation (POSIX-like), making it a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pipelined near-data processing execution mechanism designed to increase the effectiveness and throughput of on-device computation.",
+      "rationale": "This is a weak idea. 'Pipelined execution' is a generic architectural concept. The statement describes an intended improvement (increase throughput) rather than a specific, novel mechanism or implementation detail.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A priority-aware I/O scheduling mechanism for managing data transfers within a near-data processing framework to improve system performance.",
+      "rationale": "This is a technical mechanism (scheduling algorithm), but it is underspecified. While it mentions 'priority-aware' scheduling, it does not specify the criteria for priority or the scheduling logic, making it a generic statement of a technique.",
+      "quality": "medium",
+      "revised_idea": "A priority-aware I/O scheduling mechanism for near-data processing frameworks that manages data transfer priorities between on-device components to optimize system-wide performance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__ShuFCW23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and implementation of a near-data processing (NDP) hardware framework, specifically focusing on datapath design, device-level data switches, and the integration of FPGAs and embedded CPUs.",
+    "title": "TH-iSSD: Design and Implementation of a Generic and Reconfigurable Near-Data Processing Framework",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiwu Shu",
+        "display_name": "Jiwu Shu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kedong Fang",
+        "display_name": "Kedong Fang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Youmin Chen",
+        "display_name": "Youmin Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shuo Wang",
+        "display_name": "Shuo Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

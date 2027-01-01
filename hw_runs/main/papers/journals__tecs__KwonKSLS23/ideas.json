@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing a cryptographic scheme for the 64-bit ARMv8 architecture by leveraging specific hardware instructions (TBL, TBX), vector registers for SIMD parallelization, and hardware-specific cache line characteristics for side-channel resistance.",
+  "ideas": [
+    "A tower-field multiplication acceleration technique for the F16 field that uses a 256-byte look-up table accessed via ARMv8 TBL and TBX instructions, enabling the parallel calculation of 16 result values using vector registers in a single instruction.",
+    "A memory-efficient extension of table-based multiplication for the F256 field that utilizes a small 16-byte supplemental table rather than requiring a full new look-up table.",
+    "A cache side-attack mitigation strategy that aligns look-up table access patterns to the specific hardware cache line size (e.g., 128-byte lines on Apple M1) to ensure deterministic cache hits and eliminate timing variations caused by cache misses.",
+    "A constant-time look-up table access mechanism that performs a fixed, invariant number of memory accesses regardless of the requested index to prevent the leakage of timing information."
+  ]
+}

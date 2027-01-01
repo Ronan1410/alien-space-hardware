@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A Rotating-channel Low-power-state-based Dynamic Thermal Management (RL-DTM) mechanism that avoids data migration overheads by cycling 3D memory channels through low power states and balancing the duration each channel remains in those states.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete approach to thermal management in 3D memories (cycling channels through low power states) and identifies a specific technical advantage (avoiding data migration overhead). The mechanism is clearly defined and standalone.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Masked rotating-channel Low-power-state-based DTM (ML-DTM) policy that optimizes the energy-delay product (EDP) by adjusting the low power state rotation based on the specific access rate of each memory channel.",
+      "rationale": "This is a Technical Mechanism. It introduces a specific optimization logic (access-rate awareness) to the base rotation mechanism to optimize a specific hardware metric (EDP). This constitutes a distinct technical contribution from the basic rotation policy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A partial channel closure technique for 3D memories that reduces performance overhead compared to full channel turn-off policies by closing channels only partially and integrating with access-rate aware rotation policies to minimize the total number of disabled channels.",
+      "rationale": "This is a Technical Mechanism. However, the term 'closing channels only partially' is underspecified in a hardware context—it is unclear whether this refers to bank-level power-down, voltage scaling, or a specific architectural state. It is a genuine contribution but lacks the specificity required for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A partial channel closure technique for 3D memories that reduces performance overhead relative to full channel turn-off policies by implementing a partial-disable mechanism for channels, integrated with access-rate aware rotation policies to optimize the number of disabled channels."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__SiddhuBKAPP23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on Dynamic Thermal Management (DTM) specifically for 3D memory architectures, proposing new mechanisms for managing power states and channel closure to address thermal issues.",
+    "title": "Dynamic Thermal Management of 3D Memory through Rotating Low Power States and Partial Channel Closure",
+    "conference": "TECS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lokesh Siddhu",
+        "display_name": "Lokesh Siddhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aritra Bagchi",
+        "display_name": "Aritra Bagchi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rajesh Kedia",
+        "display_name": "Rajesh Kedia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Isaar Ahmad",
+        "display_name": "Isaar Ahmad",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shailja Pandey",
+        "display_name": "Shailja Pandey",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Preeti Ranjan Panda",
+        "display_name": "Preeti Ranjan Panda",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
