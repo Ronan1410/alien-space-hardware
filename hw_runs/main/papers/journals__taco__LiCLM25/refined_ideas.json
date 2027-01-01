@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A column-level data reuse strategy for 3D kernels that employs a fast data exchange mechanism to store and reuse computation results within on-chip registers.",
+      "rationale": "This is a technical mechanism (Type A) that specifies a dimension-specific (column-level) dataflow optimization for a specific workload (3D kernels) using a specific hardware structure (on-chip registers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A row-level data reuse strategy utilizing a sliding window mechanism that uses GPU global memory as an intermediary buffer to store and reuse similarity values between filtered rows.",
+      "rationale": "This is a technical mechanism (Type A) that describes a row-level dataflow optimization using a specific algorithmic approach (sliding window) and a defined memory hierarchy (GPU global memory buffer).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A channel-level data reuse strategy employing a zigzag scanning approach to enable simultaneous computation across multiple channels while using on-chip registers to facilitate data reuse.",
+      "rationale": "This is a technical mechanism (Type A) that specifies a channel-level optimization using a specific scanning algorithm (zigzag) and on-chip registers to facilitate parallel computation.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiCLM25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes GPU kernel optimizations specifically targeted at the memory and computational constraints of embedded GPU hardware (NVIDIA Jetson AGX Xavier), focusing on register usage and memory access patterns.",
+    "title": "3D GNLM: Efficient 3D Non-Local Means Kernel with Nested Reuse Strategies for Embedded GPUs",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xiang Li 0110",
+        "display_name": "Xiang Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qiong Chang",
+        "display_name": "Qiong Chang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yun Li 0015",
+        "display_name": "Yun Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jun Miyazaki",
+        "display_name": "Jun Miyazaki",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

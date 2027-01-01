@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes GPU kernel optimizations specifically targeted at the memory and computational constraints of embedded GPU hardware (NVIDIA Jetson AGX Xavier), focusing on register usage and memory access patterns.",
+  "ideas": [
+    "A column-level data reuse strategy for 3D kernels that employs a fast data exchange mechanism to store and reuse computation results within on-chip registers.",
+    "A row-level data reuse strategy utilizing a sliding window mechanism that uses GPU global memory as an intermediary buffer to store and reuse similarity values between filtered rows.",
+    "A channel-level data reuse strategy employing a zigzag scanning approach to enable simultaneous computation across multiple channels while using on-chip registers to facilitate data reuse."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for establishing tight reconfiguration delay bounds by accurately modeling resource contention in embedded Systems-on-Chip without requiring additional hardware resources.",
+      "rationale": "This is an analytical contribution (Type B). It identifies a specific goal (establishing tight delay bounds) and a technical approach (modeling resource contention). However, it is rated medium because it does not specify the nature of the model (e.g., network calculus, queueing theory, or a specific formal method), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "An analytical method for establishing tight reconfiguration delay bounds in embedded SoCs by modeling resource contention, eliminating the need for additional hardware monitoring resources."
+    },
+    {
+      "idea": "A technique for maintaining a predefined upper limit on reconfiguration delay by leveraging existing hardware Quality-of-Service (QoS) mechanisms within a System-on-Chip to mitigate interference from competing tasks.",
+      "rationale": "This is a technical mechanism (Type A). However, it is redundant with the third idea. The third idea describes the 'automated process' for generating the very QoS configurations this technique relies upon, and it provides more detail regarding the performance trade-offs involved. Per Step 3, the more informative candidate is retained.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated process for generating SoC QoS configurations that ensure a maximum reconfiguration delay while minimizing the performance degradation of competing tasks.",
+      "rationale": "This is a technical mechanism (Type A) focusing on a design-time configuration algorithm. It identifies a clear optimization problem (delay bound vs. performance degradation). It is rated medium because the specific algorithm or methodology used for the 'automated process' is not described.",
+      "quality": "medium",
+      "revised_idea": "An automated process for generating SoC QoS configurations that satisfy a maximum reconfiguration delay constraint while minimizing the performance degradation of competing tasks."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__ValenteMFPM25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA reconfiguration delay, resource contention in System-on-Chip (SoC) architectures, and the use of hardware Quality-of-Service (QoS) mechanisms on a Xilinx Zynq UltraScale+ platform.",
+    "title": "Leveraging traffic injection and quality-of-service to control the reconfiguration delay",
+    "conference": "JSA",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Giacomo Valente",
+        "display_name": "Giacomo Valente",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vittoriano Muttillo",
+        "display_name": "Vittoriano Muttillo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fabio Federici",
+        "display_name": "Fabio Federici",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luigi Pomante",
+        "display_name": "Luigi Pomante",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tania Di Mascio",
+        "display_name": "Tania Di Mascio",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "ratings": [
+    {
+      "idea": "An analytical characterization of the energy consumption of Mixture-of-Experts (MoE) weight offloading, demonstrating that the per-token energy penalty of using Flash-based SSDs is primarily a function of the Flash read energy per bit and remains unmitigated by latency-hiding mechanisms like prefetching.",
+      "rationale": "The idea identifies a specific, reusable technical relationship (the dependence of per-token energy penalty on Flash read energy per bit and its independence from prefetching). However, it is rated medium because the 'analytical characterization' itself is underspecified; the text describes the results/findings of the characterization rather than the specific mathematical framework or analytical methodology used to derive them.",
+      "quality": "medium",
+      "revised_idea": "An analytical model for characterizing the energy consumption of Mixture-of-Experts (MoE) weight offloading to Flash-based SSDs, defining the per-token energy penalty as a function of Flash read energy per bit and demonstrating that latency-hiding mechanisms like prefetching do not mitigate this energy penalty."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__KyungYA25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the energy-efficiency implications of memory hierarchy configurations (HBM, DDR, and Flash SSDs) for a specific large-scale computing workload (MoE LLM inference), which is a fundamental topic in computer architecture and memory systems.",
+    "title": "SSD Offloading for LLM Mixture-of-Experts Weights Considered Harmful in Energy Efficiency",
+    "conference": "CAL",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kwanhee Kyung",
+        "display_name": "Kwanhee Kyung",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sungmin Yun 0001",
+        "display_name": "Sungmin Yun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 2
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

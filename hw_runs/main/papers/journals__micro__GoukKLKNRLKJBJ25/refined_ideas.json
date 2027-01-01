@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU system architecture featuring multiple CXL root ports to enable the integration of diverse storage media, such as DRAM and SSDs, for memory expansion.",
+      "rationale": "This is a Technical Mechanism (Architecture). It proposes a specific structural change to the GPU system (multiple CXL root ports) to achieve a specific goal (diverse storage integration). It is rated medium because while the goal and the high-level structural change are clear, it lacks detail on how the architecture manages these ports or coordinates the diverse media, making it lean toward a system configuration rather than a fully specified mechanism.",
+      "quality": "medium",
+      "revised_idea": "A GPU system architecture that utilizes multiple CXL root ports to enable the simultaneous integration and management of heterogeneous storage media, such as DRAM and SSDs, for memory expansion."
+    },
+    {
+      "idea": "A custom CXL controller implemented at the hardware RTL level, designed to facilitate low-latency (two-digit nanosecond) round-trip communication between a GPU and CXL-attached storage.",
+      "rationale": "This is a Technical Mechanism (Implementation), but it is rated weak because it describes an implementation effort and a performance target rather than a specific technical innovation. Simply stating a controller was implemented in RTL to achieve low latency is a generic statement of intended improvement; it does not identify the actual hardware mechanism or logic optimization that enables that latency reduction.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Speculative read and deterministic store mechanisms designed to mitigate the performance impact of latency variations in backend storage media during read and write operations.",
+      "rationale": "This is a Technical Mechanism. It identifies two specific, identifiable technical approaches (speculative reads and deterministic stores) used to solve a well-defined problem (latency variations in backend storage). It is specific enough to be understood as a reusable contribution without needing the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__GoukKLKNRLKJBJ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research introduces a novel GPU system architecture, a custom hardware RTL-level CXL controller, and specific memory management mechanisms (speculative read and deterministic store) to handle storage media integration, which are core topics in computer architecture and memory systems.",
+    "title": "CXL-GPU: Pushing GPU Memory Boundaries with the Integration of CXL Technologies",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Donghyun Gouk",
+        "display_name": "Donghyun Gouk",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seungkwan Kang",
+        "display_name": "Seungkwan Kang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seungjun Lee",
+        "display_name": "Seungjun Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiseon Kim",
+        "display_name": "Jiseon Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kyungkuk Nam",
+        "display_name": "Kyungkuk Nam",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Eojin Ryu",
+        "display_name": "Eojin Ryu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Sangwon Lee 0014",
+        "display_name": "Sangwon Lee",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dongpyung Kim",
+        "display_name": "Dongpyung Kim",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Junhyeok Jang",
+        "display_name": "Junhyeok Jang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Hanyeoreum Bae",
+        "display_name": "Hanyeoreum Bae",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Myoungsoo Jung",
+        "display_name": "Myoungsoo Jung",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

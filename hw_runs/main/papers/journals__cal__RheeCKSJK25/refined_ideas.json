@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A Shared KV Attention mechanism that optimizes the processing of shared context data by batching concurrent requests to transform memory-bound General Matrix-Vector (GEMV) operations into compute-bound General Matrix-Matrix (GEMM) operations.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (memory-bound GEMV) and a concrete technical solution (batching concurrent requests to enable GEMM), making the contribution clear and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Mixture-of-Experts (MoE)-inspired sparse attention strategy used to prune the search space during the attention process to improve inference efficiency.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it identifies the goal (pruning search space) and the inspiration (MoE), it does not explain the specific logic or method used to perform the pruning.",
+      "quality": "medium",
+      "revised_idea": "A sparse attention strategy, inspired by Mixture-of-Experts (MoE), that improves inference efficiency by pruning the attention search space."
+    },
+    {
+      "idea": "A disaggregated hardware infrastructure that provides specialized hardware resources tailored specifically for handling unique per-request data versus shared context data.",
+      "rationale": "This is a technical mechanism (architecture), but it is underspecified. It describes a high-level structural split (disaggregated resources for unique vs. shared data) without detailing the nature of the specialized resources or the communication mechanism between them.",
+      "quality": "medium",
+      "revised_idea": "A disaggregated hardware architecture that separates the processing of unique per-request data and shared context data into specialized hardware resources."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__RheeCKSJK25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specialized hardware infrastructure and an architectural approach to optimize GPU utilization and memory-bound operations (GEMV to GEMM) specifically for LLM KV cache management.",
+    "title": "MoSKA: Mixture of Shared KV Attention for Efficient Long-Sequence LLM Inference",
+    "conference": "CAL",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Myunghyun Rhee",
+        "display_name": "Myunghyun Rhee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sookyung Choi",
+        "display_name": "Sookyung Choi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Euiseok Kim",
+        "display_name": "Euiseok Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joonseop Sim",
+        "display_name": "Joonseop Sim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Youngpyo Joo",
+        "display_name": "Youngpyo Joo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hoshik Kim",
+        "display_name": "Hoshik Kim",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

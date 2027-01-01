@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A throughput model for DNN training used to evaluate theoretical peak performance and determine the optimal memory allocation specifically for tensor recomputation and swapping.",
+      "rationale": "This is an analytical contribution (Type B). It provides a specific framework for predicting performance and optimizing resource allocation. It is rated medium because while the objective and application are clear, the actual mathematical approach or logic of the model is not described.",
+      "quality": "medium",
+      "revised_idea": "A throughput model for DNN training that provides an analytical framework to evaluate theoretical peak performance and determine optimal memory allocation for tensor recomputation and swapping."
+    },
+    {
+      "idea": "An optimization method to selectively identify and search for specific tensors that should be targeted for either recomputation or swapping to maximize training throughput.",
+      "rationale": "This is a technical mechanism (Type A) involving an optimization algorithm. It is rated medium because it identifies the specific target (tensor selection) and the trade-off (recomputation vs. swapping), but it does not explain the search algorithm or the criteria used for selection.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "Optimized GPU memory pool and CUDA stream control mechanisms designed to minimize the performance gap between actual training execution and theoretical peak throughput.",
+      "rationale": "This is a technical mechanism (Type A) focusing on system implementation. It is rated medium because it specifies the components being optimized (memory pool and stream control) to achieve a concrete goal, but it lacks detail on how these mechanisms were actually modified or optimized.",
+      "quality": "medium",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenDZLWW25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on GPU memory management, CUDA stream control, and memory pool optimization to overcome physical hardware memory constraints during DNN training.",
+    "title": "ATP: Achieving Throughput Peak for DNN Training via Smart GPU Memory Management",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Weiduo Chen",
+        "display_name": "Weiduo Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaoshe Dong",
+        "display_name": "Xiaoshe Dong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fan Zhang 0139",
+        "display_name": "Fan Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bowen Li 0009",
+        "display_name": "Bowen Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yufei Wang 0008",
+        "display_name": "Yufei Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Qiang Wang 0062",
+        "display_name": "Qiang Wang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

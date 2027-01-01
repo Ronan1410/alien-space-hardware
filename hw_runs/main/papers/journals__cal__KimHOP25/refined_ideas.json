@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-precision quantization scheme for activation tensors that selectively assigns higher precision to magnitude-based outliers using Microscaling (MX) formats to maintain accuracy in GEMM-intensive workloads.",
+      "rationale": "This is a strong technical mechanism (Algorithm/Optimization Technique). It identifies a specific problem (activation outliers), a clear method (selective higher precision using MX formats), and the specific application (GEMM workloads), making it a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware accelerator architecture featuring precision-flexible multipliers and dedicated conversion logic to efficiently execute mixed-precision GEMM operations and handle transitions between different MX precision formats.",
+      "rationale": "This is a strong technical mechanism (Architecture/Hardware Structure). It describes a specific hardware implementation (precision-flexible multipliers and conversion logic) designed to support mixed-precision operations, which is distinct from the quantization scheme itself.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__KimHOP25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-algorithm co-design involving a dedicated hardware accelerator (MixDiT accelerator) with specific circuit-level features like precision-flexible multiplications and MX precision conversion units.",
+    "title": "MixDiT: Accelerating Image Diffusion Transformer Inference With Mixed-Precision MX Quantization",
+    "conference": "CAL",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Daeun Kim",
+        "display_name": "Daeun Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jinwoo Hwang",
+        "display_name": "Jinwoo Hwang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changhun Oh",
+        "display_name": "Changhun Oh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jongse Park",
+        "display_name": "Jongse Park",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

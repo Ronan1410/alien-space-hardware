@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive data update mechanism for file systems that selects update strategies based on file access patterns (system calls versus memory mapping) to minimize writes to byte-addressable storage media.",
+      "rationale": "Technical Mechanism. The idea describes a concrete optimization technique with a clearly identified trigger (system calls vs. memory mapping) and a specific target (byte-addressable storage), making it a well-defined and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A contention-aware cache allocation strategy designed to mitigate cache contention in persistent CPU caches, reducing frequent data evictions and the resulting write amplification in underlying storage.",
+      "rationale": "Technical Mechanism. The idea identifies a specific problem and a target architecture, but it is underspecified; it describes the goal (mitigating contention) and the effect (reducing write amplification) without explaining the actual mechanism used to achieve 'contention-awareness'.",
+      "quality": "medium",
+      "revised_idea": "A contention-aware cache allocation strategy for persistent CPU caches that mitigates cache contention to reduce data evictions and subsequent write amplification in underlying storage."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ChenZZH25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research develops a kernel file system (an operating system component) that is explicitly designed to mitigate hardware-level issues, specifically cache contention and write amplification within persistent CPU caches and CXL-based byte-addressable storage.",
+    "title": "FusionFS: A Contention-Resilient File System for Persistent CPU Caches",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Congyong Chen",
+        "display_name": "Congyong Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shengan Zheng",
+        "display_name": "Shengan Zheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuhang Zhang 0027",
+        "display_name": "Yuhang Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Linpeng Huang",
+        "display_name": "Linpeng Huang",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

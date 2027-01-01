@@ -1,0 +1,99 @@
+{
+  "ratings": [
+    {
+      "idea": "An expander-driven prefetching architecture that offloads last-level cache (LLC) prefetching logic from the host CPU to CXL-attached SSDs.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific architectural shift (offloading logic to the device) using a defined approach (expander-driven) to address LLC prefetching.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous prediction algorithm implemented within a CXL-SSD prefetcher to drive data prefetching decisions.",
+      "rationale": "This is a Technical Mechanism. However, the term 'heterogeneous' is underspecified; it does not explain what makes the algorithm heterogeneous or how it operates, making it incomplete.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous prediction algorithm for CXL-SSD prefetchers that utilizes multiple prediction models to determine data prefetching decisions."
+    },
+    {
+      "idea": "A data consistency mechanism for CXL-SSD prefetching that leverages CXL.mem's back-invalidation to maintain coherence between the device and host cache.",
+      "rationale": "This is a Technical Mechanism. It specifies the exact hardware feature used (CXL.mem back-invalidation) and the exact problem it solves (coherence between device and host cache during prefetching).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A topology-aware latency estimation method that accounts for CXL multi-tiered switching to calculate precise end-to-end latency and optimize prefetch timeliness.",
+      "rationale": "This is an Analytical Contribution/Technical Method. It describes a specific method for latency calculation based on a concrete hardware constraint (multi-tiered switching) to achieve a technical goal (prefetch timeliness).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__OhKKNMCJCJLJ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a new prefetching architecture (ExPAND) for Compute Express Link (CXL) and Solid-State Drives (SSDs), focusing on memory hierarchy, cache management, and interconnect topology.",
+    "title": "Compute Express Link Topology-Aware and Expander-Driven Prefetching: Unlocking Solid-State Drive Performance",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dongsuk Oh",
+        "display_name": "Dongsuk Oh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miryeong Kwon",
+        "display_name": "Miryeong Kwon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiseon Kim",
+        "display_name": "Jiseon Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Eunjee Na",
+        "display_name": "Eunjee Na",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Junseok Moon",
+        "display_name": "Junseok Moon",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hyunkyu Choi",
+        "display_name": "Hyunkyu Choi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Seonghyeon Jang",
+        "display_name": "Seonghyeon Jang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hanjin Choi",
+        "display_name": "Hanjin Choi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Hongjoo Jung",
+        "display_name": "Hongjoo Jung",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Sangwon Lee 0014",
+        "display_name": "Sangwon Lee",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Myoungsoo Jung",
+        "display_name": "Myoungsoo Jung",
+        "position": 10
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

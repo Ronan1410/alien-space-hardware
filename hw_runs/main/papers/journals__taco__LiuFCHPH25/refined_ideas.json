@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A workload-aware fair scheduler that enhances fairness by estimating the I/O cost of each application based on its specific workload characteristics.",
+      "rationale": "Technical Mechanism. The idea identifies a specific approach (cost estimation based on workload characteristics) to achieve fairness in scheduling, but it is underspecified regarding how the estimation is performed.",
+      "quality": "medium",
+      "revised_idea": "A fair I/O scheduler that improves resource allocation by estimating the I/O cost of applications based on their specific workload characteristics."
+    },
+    {
+      "idea": "A request dispatch parallelism adjuster that manages channel-level request dispatch parallelism for individual applications to minimize I/O interference.",
+      "rationale": "Technical Mechanism. This describes a concrete lever (channel-level request dispatch parallelism) used to mitigate I/O interference, though the specific adjustment logic is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A mechanism that minimizes I/O interference by dynamically adjusting the channel-level request dispatch parallelism for individual applications."
+    },
+    {
+      "idea": "A global adaptive coordinator designed to alleviate device-level I/O blocking to reduce tail latency and CPU consumption.",
+      "rationale": "Weak. This is a generic statement of a research objective. It describes the intended goal (reducing tail latency and CPU consumption) but does not explain the actual mechanism of the 'adaptive coordinator'.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiuFCHPH25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on host-side scheduling mechanisms designed to manage and optimize hardware-specific behaviors in Zoned Namespace (ZNS) SSDs, specifically addressing channel-level parallelism and device-level I/O blocking.",
+    "title": "ZNSFQ: An Efficient and High-Performance Fair Queue Scheduling Scheme for ZNS SSDs",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yachun Liu",
+        "display_name": "Yachun Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jianxi Chen",
+        "display_name": "Jianxi Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jing Hu",
+        "display_name": "Jing Hu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhouxuan Peng",
+        "display_name": "Zhouxuan Peng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jinlei Hu",
+        "display_name": "Jinlei Hu",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

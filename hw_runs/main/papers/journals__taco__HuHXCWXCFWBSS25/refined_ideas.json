@@ -1,0 +1,98 @@
+{
+  "ratings": [
+    {
+      "idea": "Partitioning prompts into fixed-size chunks to maintain accelerator operation near its computation-saturated limit.",
+      "rationale": "This is a technical mechanism (optimization technique) that describes a specific method of workload management (fixed-size chunking) to achieve a specific hardware utilization goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Disaggregation of the LLM inference prefill and decode phases into independent, separate instances to mitigate phase-specific interference.",
+      "rationale": "This is a technical mechanism (architectural/system approach) that proposes a structural change to the inference pipeline to solve a specific problem (phase interference).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-level scheduling algorithm integrated with predicted resource usage to prevent scheduling hotspots during the decode phase.",
+      "rationale": "This is a technical mechanism (algorithm) that identifies a specific architectural component (two-level scheduler) and its functional integration (resource usage prediction) to address a specific bottleneck.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__HuHXCWXCFWBSS25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes architectural-level scheduling and workload management strategies (disaggregation and chunking) specifically designed to optimize the performance and resource utilization of hardware accelerators during LLM inference.",
+    "title": "ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Cunchen Hu",
+        "display_name": "Cunchen Hu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Heyang Huang",
+        "display_name": "Heyang Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Liangliang Xu",
+        "display_name": "Liangliang Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xusheng Chen",
+        "display_name": "Xusheng Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chenxi Wang 0005",
+        "display_name": "Chenxi Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiang Xu",
+        "display_name": "Jiang Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shuang Chen",
+        "display_name": "Shuang Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hao Feng",
+        "display_name": "Hao Feng",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Sa Wang",
+        "display_name": "Sa Wang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yungang Bao",
+        "display_name": "Yungang Bao",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Ninghui Sun",
+        "display_name": "Ninghui Sun",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Yizhou Shan",
+        "display_name": "Yizhou Shan",
+        "position": 11
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
