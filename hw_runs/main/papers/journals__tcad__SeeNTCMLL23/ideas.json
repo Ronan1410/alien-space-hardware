@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific hardware architecture (a resource-shared systolic tensor array co-processor) and describes circuit-level optimizations (DSP fusion, LUT/FF reduction) and architectural techniques for FPGA implementation.",
+  "ideas": [
+    "A unified hardware architecture that maps both convolutional neural networks (CNNs) and cryptographic polynomial convolutions to generic matrix-multiplication (GEMM) operations to enable resource sharing between different computational domains.",
+    "A systolic tensor array (STA) design optimized to reduce data movement and minimize the requirement for operand registers.",
+    "Architectural techniques, specifically input layer extension and polynomial factorization, designed to mitigate under-utilization in systolic tensor array architectures.",
+    "A method for fusing tensor processing elements (TPEs) using DSP units to reduce the consumption of Look-Up Tables (LUTs) and Flip-Flops (FFs) when implementing multipliers.",
+    "A memory-efficient factorization technique that enables the computation of polynomial convolution on a hardware accelerator optimized for generic matrix multiplication."
+  ]
+}

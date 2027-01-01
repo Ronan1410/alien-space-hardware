@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A data synthesis and annotation methodology that uses decision rules extracted from real datasets to label synthetic data. The process includes generating synthetic data for both categorical and continuous features based on real data distributions and verifying data integrity using a semantic integrity classifier.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, multi-step process (rule extraction, distribution-based generation, and semantic verification) that is sufficiently detailed to be understood as a reusable methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A training scheme that utilizes synthetic data to derive a prior on neural network model parameters. By combining synthetic and real data through specific training schemes, the method provides an optimized initialization for model parameters to improve training efficiency in data-scarce environments.",
+      "rationale": "This is a Technical Mechanism. While it identifies the core approach (using synthetic data to establish a parameter prior for initialization), it is underspecified regarding the 'specific training schemes' used to combine the data.",
+      "quality": "medium",
+      "revised_idea": "A neural network training scheme that derives a parameter prior from synthetic data to provide optimized model initialization, improving training efficiency in data-scarce environments by combining synthetic and real datasets."
+    },
+    {
+      "idea": "A grow-and-prune synthesis paradigm for neural networks that simultaneously optimizes weights and architecture. This mechanism aims to reduce model size and computational complexity (parameters and floating-point operations) while maintaining model accuracy.",
+      "rationale": "This is a Technical Mechanism. It describes a specific algorithmic approach (simultaneous weight and architecture optimization via grow-and-prune) to achieve concrete hardware-relevant goals (reducing parameters and FLOPs).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__HassantabarTJ23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on neural network synthesis and model compression (reducing parameters and floating-point operations) to meet memory and computational requirements, which are critical considerations for hardware implementation. The publication venue, TCAD, is a primary journal for computer-aided design of hardware systems.",
+    "title": "TUTOR: Training Neural Networks Using Decision Rules as Model Priors",
+    "conference": "TCAD",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shayan Hassantabar",
+        "display_name": "Shayan Hassantabar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Prerit Terway",
+        "display_name": "Prerit Terway",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Niraj K. Jha",
+        "display_name": "Niraj K. Jha",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

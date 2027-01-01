@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "idea": "A user-space page fault handling mechanism that leverages eBPF (extended Berkeley Packet Filter) to intercept and manage faults without kernel involvement.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete tool (eBPF) and a clear architectural goal (intercepting page faults in user-space to bypass the kernel), making it a distinct and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A user-space swapping architecture that utilizes user-space I/O drivers to bypass the heavy kernel I/O stack, facilitating high-performance data movement to local SSDs and remote memory.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architecture (user-space swapping) and the means of implementation (user-space I/O drivers) to achieve a specific system optimization (bypassing the kernel I/O stack).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A co-design approach that integrates page fault handling with lightweight thread (LWT) scheduling to optimize system throughput and reduce end-to-end page fault latency.",
+      "rationale": "This is a technical mechanism, but it is rated medium because the 'co-design approach' is underspecified. It identifies what is being integrated (fault handling and LWT scheduling) but does not explain the actual mechanism of that integration.",
+      "quality": "medium",
+      "revised_idea": "A co-design mechanism that integrates page fault handling with lightweight thread (LWT) scheduling to optimize system throughput and reduce end-to-end page fault latency."
+    },
+    {
+      "idea": "A try-catch framework within a swapping system designed to detect and manage swap-in errors that arise from the scaling of semiconductor process technologies.",
+      "rationale": "This is a strong technical mechanism. It introduces a specific error-management framework (try-catch) applied to a specific hardware-induced problem (semiconductor process scaling errors) within a system context.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ZhongCCLYLYLYH23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses memory management and swapping mechanisms, specifically targeting the optimization of interaction with hardware components like local SSDs and remote memory, while addressing error-handling needs driven by semiconductor process technology scaling.",
+    "title": "Revisiting Swapping in User-Space With Lightweight Threading",
+    "conference": "TCAD",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kan Zhong",
+        "display_name": "Kan Zhong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wenlin Cui",
+        "display_name": "Wenlin Cui",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xin Chen",
+        "display_name": "Xin Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qiao Li 0001",
+        "display_name": "Qiao Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhe Yang 0012",
+        "display_name": "Zhe Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Youyou Lu",
+        "display_name": "Youyou Lu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiaodan Yan",
+        "display_name": "Xiaodan Yan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Siwei Luo",
+        "display_name": "Siwei Luo",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Qizhao Yuan",
+        "display_name": "Qizhao Yuan",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Keji Huang",
+        "display_name": "Keji Huang",
+        "position": 9
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

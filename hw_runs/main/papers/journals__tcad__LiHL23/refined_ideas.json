@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An element-wise parallelism execution strategy for Gustavson's algorithm designed to reduce the idle time of processing elements caused by synchronization.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific target (Gustavson's algorithm) and a specific goal (reducing synchronization-induced idle time). However, 'element-wise parallelism' is a relatively broad term, and the specific method for achieving the reduction in synchronization is underspecified.",
+      "quality": "medium",
+      "revised_idea": "An element-wise parallelism execution strategy for Gustavson's algorithm that reduces processing element idle time by optimizing synchronization overhead."
+    },
+    {
+      "idea": "A pattern-aware cache scheme (SpCache) that integrates streaming and caching mechanisms to reduce bank conflicts during irregular memory accesses and manage requests for ordered elements of unpredictable lengths.",
+      "rationale": "This is a Strong Technical Mechanism. It provides a specific name (SpCache), identifies the architectural approach (integrating streaming and caching), and explicitly defines the hardware problems it solves (bank conflicts in irregular access and unpredictable element lengths).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A partial result merging optimization that performs merges on a subset of results to eliminate redundant merge operations while minimizing postprocessing overhead.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization technique to reduce redundancy. It is rated medium because the criteria for selecting the 'subset' of results to be merged is not explained, making the mechanism slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A partial result merging optimization that eliminates redundant merge operations and minimizes postprocessing overhead by restricting merge operations to a specific subset of intermediate results."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__LiHL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design of a hardware accelerator for sparse matrix-matrix multiplication on embedded FPGAs, specifically addressing architectural concerns such as cache design, bank conflicts, and memory access patterns.",
+    "title": "An Efficient Gustavson-Based Sparse Matrix-Matrix Multiplication Accelerator on Embedded FPGAs",
+    "conference": "TCAD",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shiqing Li",
+        "display_name": "Shiqing Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuo Huai",
+        "display_name": "Shuo Huai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Weichen Liu 0001",
+        "display_name": "Weichen Liu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

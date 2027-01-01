@@ -1,0 +1,85 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified hardware architecture that maps both convolutional neural networks (CNNs) and cryptographic polynomial convolutions to generic matrix-multiplication (GEMM) operations to enable resource sharing between different computational domains.",
+      "rationale": "Technical Mechanism. The idea identifies a specific architectural approach (GEMM mapping) to achieve a clear goal (resource sharing between CNNs and cryptography), making it a distinct and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A systolic tensor array (STA) design optimized to reduce data movement and minimize the requirement for operand registers.",
+      "rationale": "Technical Mechanism. This is a generic statement of intended improvement. It describes the goal (reducing data movement and registers) but fails to explain the actual mechanism or technique used to achieve these optimizations.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Architectural techniques, specifically input layer extension and polynomial factorization, designed to mitigate under-utilization in systolic tensor array architectures.",
+      "rationale": "Technical Mechanism. The contribution is specific, naming the exact techniques (input layer extension and polynomial factorization) used to solve a well-defined hardware problem (under-utilization in STAs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for fusing tensor processing elements (TPEs) using DSP units to reduce the consumption of Look-Up Tables (LUTs) and Flip-Flops (FFs) when implementing multipliers.",
+      "rationale": "Technical Mechanism. It describes a concrete implementation strategy (TPE/DSP fusion) to optimize specific hardware resources (LUTs/FFs), providing a reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory-efficient factorization technique that enables the computation of polynomial convolution on a hardware accelerator optimized for generic matrix multiplication.",
+      "rationale": "Technical Mechanism. This idea is redundant. The concept of using factorization to enable polynomial convolutions on a GEMM accelerator is already encompassed by Idea 1 (the unified architecture) and Idea 3 (the specific factorization technique).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__SeeNTCMLL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware architecture (a resource-shared systolic tensor array co-processor) and describes circuit-level optimizations (DSP fusion, LUT/FF reduction) and architectural techniques for FPGA implementation.",
+    "title": "Cryptensor: A Resource-Shared Co-Processor to Accelerate Convolutional Neural Network and Polynomial Convolution",
+    "conference": "TCAD",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jin-Chuan See",
+        "display_name": "Jin-Chuan See",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hui-Fuang Ng",
+        "display_name": "Hui-Fuang Ng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hung-Khoon Tan",
+        "display_name": "Hung-Khoon Tan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jing-Jing Chang",
+        "display_name": "Jing-Jing Chang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kai Ming Mok",
+        "display_name": "Kai Ming Mok",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wai-Kong Lee",
+        "display_name": "Wai-Kong Lee",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chih-Yang Lin",
+        "display_name": "Chih-Yang Lin",
+        "position": 6
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
