@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-aware quantization approach tailored for Kolmogorov-Arnold Networks (KANs)—which use parameterized B-spline functions with trainable coefficients instead of traditional deep neural network weights—to adapt B-spline computations for resource-constrained hardware acceleration.",
+      "rationale": "Contribution type: Technical mechanism (intended). However, the statement only identifies a research topic and objective—quantizing KAN B-spline computations for hardware—without specifying any quantization scheme, bit-width strategy, or adaptation mechanism. It cannot be made specific without inventing unsupported technical details.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparsity-aware mapping strategy for Kolmogorov-Arnold Networks (KANs) that exploits sparsity in the network structure when mapping B-spline computations onto hardware to reduce circuit resource overhead.",
+      "rationale": "Contribution type: Technical mechanism (intended). The idea states only a generic goal of exploiting network sparsity during hardware mapping to reduce resource overhead, without describing any identifiable mapping algorithm, pruning/skipping structure, or hardware allocation method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analog compute-in-memory (ACIM) circuit architecture for accelerating Kolmogorov-Arnold Network inference that pairs resistive RAM (RRAM)-based ACIM arrays with an N:1 time-modulation dynamic voltage input generator to achieve area- and energy-efficient edge execution.",
+      "rationale": "Contribution type: Technical mechanism. The idea identifies concrete architectural components—RRAM-based ACIM arrays combined with an N:1 time-modulation dynamic voltage input generator—indicating a genuine hardware architecture contribution. However, it is underspecified because it does not explain how the N:1 time-modulated voltage inputs and RRAM arrays represent and compute KAN B-spline operations; adding those details would require unsupported assumptions.",
+      "quality": "medium",
+      "revised_idea": "An analog compute-in-memory (ACIM) circuit architecture for accelerating Kolmogorov-Arnold Network inference that pairs resistive RAM (RRAM)-based ACIM arrays with an N:1 time-modulation dynamic voltage input generator to achieve area- and energy-efficient edge execution."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__HuangJKWWCY25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware co-design for accelerating Kolmogorov-Arnold Networks (KANs), including circuit-level analog compute-in-memory (RRAM-ACIM) hardware with an N:1 time-modulation dynamic voltage input generator implemented in a 22nm node, alongside hardware-aware quantization and mapping strategies.",
+    "title": "Hardware Acceleration of Kolmogorov-Arnold Network (KAN) for Lightweight Edge Inference",
+    "conference": "ASPDAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wei-Hsing Huang",
+        "display_name": "Wei-Hsing Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianwei Jia",
+        "display_name": "Jianwei Jia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuyao Kong",
+        "display_name": "Yuyao Kong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Faaiq Waqar",
+        "display_name": "Faaiq Waqar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tai-Hao Wen",
+        "display_name": "Tai-Hao Wen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Meng-Fan Chang",
+        "display_name": "Meng-Fan Chang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shimeng Yu",
+        "display_name": "Shimeng Yu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

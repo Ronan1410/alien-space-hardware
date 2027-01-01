@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A minimalistic, formally verified silicon root-of-trust integrated at the network interface level to establish a verifiable Trusted Computing Base (TCB) for distributed systems.",
+      "rationale": "This is a technical mechanism (A). It specifies the implementation site (NIC level) and the methodology (formal verification). However, it is rated medium because it describes the 'what' rather than the 'how'—the specific constraints that make it 'minimalistic' or the formal verification approach are not detailed.",
+      "quality": "medium",
+      "revised_idea": "A formally verified silicon root-of-trust integrated at the network interface level to establish a verifiable Trusted Computing Base (TCB) for distributed systems."
+    },
+    {
+      "idea": "A host CPU-agnostic security architecture that provides network-level isolation, decoupling the trust and security properties of the network substrate from the host processor.",
+      "rationale": "This is a research objective or high-level architectural goal rather than a concrete technical mechanism. It describes a desired property (CPU-agnosticism/decoupling) without explaining the underlying mechanism used to achieve it.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based mechanism within the NIC's root-of-trust to enforce transferable authentication and non-equivocation, ensuring the integrity of communications in Byzantine cloud environments.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific hardware implementation site (NIC RoT) and targets specific, well-defined technical properties (transferable authentication and non-equivocation) within a specific context (Byzantine cloud environments).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-accelerated trustworthy network stack implemented on SmartNICs to offload security operations from the CPU and improve performance over CPU-centric Trusted Execution Environments (TEEs).",
+      "rationale": "This is a technical mechanism (A) involving the implementation of a network stack on a SmartNIC. It is rated medium because while the implementation target is clear, the specific architectural changes that make the stack 'trustworthy' are not explained, making it lean towards a generic statement of performance improvement.",
+      "quality": "medium",
+      "revised_idea": "A trustworthy network stack implemented on SmartNICs to offload security operations from the host CPU as an alternative to CPU-centric Trusted Execution Environments (TEEs)."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GiantsidiPGKKB25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware architecture for a Network Interface Card (TNIC), involving a silicon root-of-trust and hardware-accelerated security functions implemented on SmartNICs.",
+    "title": "TNIC: A Trusted NIC Architecture: A hardware-network substrate for building high-performance trustworthy distributed systems",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dimitra Giantsidi",
+        "display_name": "Dimitra Giantsidi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Julian Pritzi",
+        "display_name": "Julian Pritzi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Felix Gust",
+        "display_name": "Felix Gust",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Antonios Katsarakis",
+        "display_name": "Antonios Katsarakis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Atsushi Koshiba",
+        "display_name": "Atsushi Koshiba",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Pramod Bhatotia",
+        "display_name": "Pramod Bhatotia",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained mixed-precision quantization algorithm (FMPQ) designed to compress most activations into 4-bit formats with minimal accuracy loss.",
+      "rationale": "This is a technical mechanism (Type A) providing a specific algorithm (FMPQ) with a clearly identifiable approach (fine-grained mixed-precision quantization) and a distinct objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimized mixed-precision matrix multiplication kernel (W4Ax) that supports W4A4 and W4A8 formats to leverage INT4 tensor cores on modern GPUs.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific software implementation (W4Ax kernel) with defined precision formats (W4A4/W4A8) and a specific hardware target (INT4 tensor cores).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mixed-precision data layout combined with a GPU software pipeline to hide the computational and latency overhead of data loading and tensor dequantization.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific dual-component approach (data layout and software pipeline) to solve a specific hardware bottleneck (loading/dequantization latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained streaming multiprocessor (SM) scheduling mechanism designed to improve load balancing across different SMs during inference.",
+      "rationale": "While this represents a technical mechanism (Type A), it is underspecified. 'Fine-grained' is a descriptor rather than a specific identifiable method (e.g., work-stealing or priority-based scheduling), making the central technical approach insufficiently explained.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained streaming multiprocessor (SM) scheduling mechanism designed to improve load balancing across different SMs during inference."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__Liu0RXPWL0W25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software-level components (kernels, data layouts, and scheduling) to specifically exploit GPU hardware features such as INT4 tensor cores and streaming multiprocessors (SMs).",
+    "title": "COMET: Towards Practical W4A4KV4 LLMs Serving",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lian Liu",
+        "display_name": "Lian Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Long Cheng 0003",
+        "display_name": "Long Cheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haimeng Ren",
+        "display_name": "Haimeng Ren",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhaohui Xu",
+        "display_name": "Zhaohui Xu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yudong Pan",
+        "display_name": "Yudong Pan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mengdi Wang 0004",
+        "display_name": "Mengdi Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiaowei Li 0001",
+        "display_name": "Xiaowei Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yinhe Han 0001",
+        "display_name": "Yinhe Han",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Ying Wang 0001",
+        "display_name": "Ying Wang",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

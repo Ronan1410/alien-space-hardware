@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a novel architectural mechanism (Shadow Branch Buffer) and a decoding technique to mitigate Branch Target Buffer (BTB) misses in processor front-ends.",
+  "ideas": [
+    "A shadow branch decoding technique that identifies and decodes branch instructions located in the unused portions of instruction cache lines—specifically the bytes between a previous branch's exit point and the current instruction's entry point—that have been fetched but not yet processed by the standard decoder.",
+    "A Shadow Branch Buffer (SBB) designed to store branches identified through shadow decoding, which is accessed in parallel with the Branch Target Buffer (BTB) to enable Fetch Directed Instruction Prefetching (FDIP) to continue speculating during BTB misses."
+  ]
+}

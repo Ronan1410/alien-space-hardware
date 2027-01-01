@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A parameterized GeMM accelerator generator that integrates a lightweight RISC-V processor with tightly coupled, multi-banked scratchpad memory to balance programmability with high hardware utilization.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete architecture (RISC-V + multi-banked SPM) and the nature of the contribution (a parameterized generator) to solve a specific trade-off between programmability and utilization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A configuration pre-loading mechanism used to enhance hardware utilization and overall system efficiency.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies 'pre-loading' as the method, it does not explain the specific implementation or how it differs from standard configuration shadowing/double-buffering.",
+      "quality": "medium",
+      "revised_idea": "A configuration pre-loading mechanism designed to reduce reconfiguration overhead and improve overall hardware utilization."
+    },
+    {
+      "idea": "An input pre-fetching and output buffering mechanism designed to optimize data movement and improve GeMM core utilization.",
+      "rationale": "This is a technical mechanism, but it is underspecified. Pre-fetching and buffering are standard architectural patterns; the contribution is medium because the specific logic or coordination used to optimize the GeMM core is not described.",
+      "quality": "medium",
+      "revised_idea": "An input pre-fetching and output buffering mechanism implemented to hide memory latency and optimize GeMM core utilization."
+    },
+    {
+      "idea": "A programmable strided memory access mechanism to facilitate efficient data retrieval for diverse workloads such as CNNs and Transformers.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware feature (programmable strided access) and relates it to a concrete technical requirement for specific workloads (CNNs and Transformers).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__YiADSDPV25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and architecture of a hardware accelerator (GeMM accelerator), a RISC-V processor, and memory architectures (scratchpad memory) specifically designed for DNN inference on edge devices.",
+    "title": "OpenGeMM: A Highly-Efficient GeMM Accelerator Generator with Lightweight RISC-V Control and Tight Memory Coupling",
+    "conference": "ASPDAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaoling Yi",
+        "display_name": "Xiaoling Yi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ryan Antonio",
+        "display_name": "Ryan Antonio",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joren Dumoulin",
+        "display_name": "Joren Dumoulin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiacong Sun",
+        "display_name": "Jiacong Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Josse Van Delm",
+        "display_name": "Josse Van Delm",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Guilherme Paim",
+        "display_name": "Guilherme Paim",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Marian Verhelst",
+        "display_name": "Marian Verhelst",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

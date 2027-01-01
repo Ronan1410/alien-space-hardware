@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Partial Experts Checkpointing (PEC): An algorithm-system co-design mechanism that reduces the size of sparse Mixture-of-Experts (MoE) checkpoints by selectively saving only a specific subset of experts.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific method (selective expert subset saving) and a clear objective (reducing MoE checkpoint size), making it a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Two-level checkpointing management: An asynchronous orchestration method that separates the creation of in-memory snapshots from the data persistence process to minimize training overhead.",
+      "rationale": "This is a technical mechanism (Type A). It describes a concrete implementation strategy (asynchronous orchestration via separation of snapshotting and persistence) to solve a performance problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Sharded checkpointing strategies for hybrid parallelism: A method to distribute the checkpointing workload evenly across distributed ranks by integrating with hybrid parallel training strategies, such as data parallelism and expert parallelism.",
+      "rationale": "This is a technical mechanism (Type A). It describes a method for workload distribution that is specifically tied to the communication structures of hybrid parallelism (data and expert parallelism).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__CaiQH25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing fault tolerance and system-level orchestration in large-scale distributed training environments, specifically addressing I/O and memory management (checkpointing) and workload distribution across massive node clusters.",
+    "title": "MoC-System: Efficient Fault Tolerance for Sparse Mixture-of-Experts Model Training",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Weilin Cai",
+        "display_name": "Weilin Cai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Le Qin",
+        "display_name": "Le Qin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiayi Huang 0001",
+        "display_name": "Jiayi Huang",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

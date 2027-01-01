@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipelining mechanism that overlaps encryption operations with GPU computation to hide the latency overhead introduced by data encryption in confidential computing environments.",
+      "rationale": "This idea is a generic statement of a research objective/topic. It describes the goal (hiding latency) and a high-level technique (pipelining) but lacks the specific technical approach or implementation details that would distinguish it as a unique mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A speculative encryption mechanism that predicts data requiring encryption by analyzing the serving patterns of Large Language Models, allowing the encryption module to operate before explicit data requests.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific approach (speculative encryption), a clear method for implementation (analyzing LLM serving patterns), and the intended technical benefit.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-cost pipeline relinquishing approach designed to efficiently recover the execution pipeline in the event of incorrect speculative data predictions.",
+      "rationale": "This represents a genuine technical mechanism (a recovery component), but it is underspecified. The term 'pipeline relinquishing' is not explained, making the specific technical method difficult to understand without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A low-cost pipeline relinquishing approach designed to efficiently recover the execution pipeline in the event of incorrect speculative data predictions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0005TM025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses the performance latency of hardware-level data encryption on GPUs (NVIDIA H100) by proposing architectural mechanisms like pipelining and speculative execution to optimize the interaction between encryption modules and computational units.",
+    "title": "PipeLLM: Fast and Confidential Large Language Model Services with Speculative Pipelined Encryption",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yifan Tan",
+        "display_name": "Yifan Tan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cheng Tan 0005",
+        "display_name": "Cheng Tan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zeyu Mi",
+        "display_name": "Zeyu Mi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haibo Chen 0001",
+        "display_name": "Haibo Chen",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

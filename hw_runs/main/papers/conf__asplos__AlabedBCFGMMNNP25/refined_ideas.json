@@ -1,0 +1,123 @@
+{
+  "ratings": [
+    {
+      "idea": "A compositional framework for neural network partitioning that allows for the combination of multiple sharding strategies—such as data, model, and optimizer sharding—whether they are user-defined or automatically derived.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific framework and its core capability (composition of multiple sharding types: data, model, and optimizer) and specifies how the strategies are provided (user-defined or automatic), making it a distinct and specific contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A decoupled partitioning architecture that separates the definition of sharding strategies from the machine learning implementation, enabling the partitioning system to remain agnostic to the underlying hardware and runtime.",
+      "rationale": "This idea is redundant with the first idea (Type A). It describes the architectural property (decoupling) that enables the compositionality and agnosticism mentioned in the first idea. The first idea is more informative as it specifies the actual types of sharding being combined.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for incremental program transformation that uses a schedule-like API to rewrite the machine learning program's intermediate representation (IR) after each partitioning strategy, allowing for step-by-step performance verification by simulators or users.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific method (incremental program transformation using a schedule-like API) applied to a specific target (ML program IR) for a clear technical purpose (step-by-step performance verification).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__AlabedBCFGMMNNP25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a system for partitioning neural networks across parallel hardware using SPMD (Single Program, Multiple Data) strategies. It involves program transformations and intermediate representation (IR) rewriting to map computations to hardware resources, which is a core concern of compilers and system architectures for ML accelerators.",
+    "title": "PartIR: Composing SPMD Partitioning Strategies for Machine Learning",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sami Alabed",
+        "display_name": "Sami Alabed",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Daniel Belov",
+        "display_name": "Daniel Belov",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bart Chrzaszcz",
+        "display_name": "Bart Chrzaszcz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Juliana Franco",
+        "display_name": "Juliana Franco",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dominik Grewe",
+        "display_name": "Dominik Grewe",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Dougal Maclaurin",
+        "display_name": "Dougal Maclaurin",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:James Molloy",
+        "display_name": "James Molloy",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tom Natan",
+        "display_name": "Tom Natan",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Tamara Norman",
+        "display_name": "Tamara Norman",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xiaoyue Pan",
+        "display_name": "Xiaoyue Pan",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Adam Paszke",
+        "display_name": "Adam Paszke",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Norman A. Rink",
+        "display_name": "Norman A. Rink",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Michael Schaarschmidt",
+        "display_name": "Michael Schaarschmidt",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Timur Sitdikov",
+        "display_name": "Timur Sitdikov",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Agnieszka Swietlik",
+        "display_name": "Agnieszka Swietlik",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Dimitrios Vytiniotis",
+        "display_name": "Dimitrios Vytiniotis",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Joel Wee",
+        "display_name": "Joel Wee",
+        "position": 16
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

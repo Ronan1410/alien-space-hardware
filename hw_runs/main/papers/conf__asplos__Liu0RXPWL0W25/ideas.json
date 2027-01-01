@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing software-level components (kernels, data layouts, and scheduling) to specifically exploit GPU hardware features such as INT4 tensor cores and streaming multiprocessors (SMs).",
+  "ideas": [
+    "A fine-grained mixed-precision quantization algorithm (FMPQ) designed to compress most activations into 4-bit formats with minimal accuracy loss.",
+    "An optimized mixed-precision matrix multiplication kernel (W4Ax) that supports W4A4 and W4A8 formats to leverage INT4 tensor cores on modern GPUs.",
+    "A mixed-precision data layout combined with a GPU software pipeline to hide the computational and latency overhead of data loading and tensor dequantization.",
+    "A fine-grained streaming multiprocessor (SM) scheduling mechanism designed to improve load balancing across different SMs during inference."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A data-driven latency prediction framework for hardware accelerators that trains regression models on simulation data from synthetic graphs to predict the inference latency of input graphs across different accelerator dataflows, enabling identification of the optimal dataflow based on graph structural properties.",
+      "rationale": "This is classified as a technical mechanism. It presents a specific methodology for latency prediction—using synthetic graphs to train regression models—that maps graph structural features to hardware performance across different accelerator dataflows. The approach is sufficiently specific and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dataflow-aware online scheduling algorithm for Graph Neural Network inference that incorporates learned per-dataflow latency regressors into runtime scheduling decisions to account for structural diversity across input graphs and reduce execution and completion times.",
+      "rationale": "This is classified as a technical mechanism. It describes a concrete system-level algorithm that utilizes latency regressors to make scheduling decisions at runtime. It is distinct from the modeling framework (Idea 1) and defines how those models are integrated into an operational scheduling strategy to handle graph diversity.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__Puigdemont0W0AP25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes data-driven regression and online scheduling algorithms rather than designing new hardware circuitry, while explicitly targeting hardware accelerator performance and dataflow selection for Graph Neural Network inference.",
+    "title": "A Data-Driven Approach to Dataflow-Aware Online Scheduling for Graph Neural Network Inference",
+    "conference": "ASPDAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pol Puigdemont",
+        "display_name": "Pol Puigdemont",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Enrico Russo 0002",
+        "display_name": "Enrico Russo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Axel Wassington",
+        "display_name": "Axel Wassington",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Abhijit Das 0002",
+        "display_name": "Abhijit Das",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sergi Abadal",
+        "display_name": "Sergi Abadal",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Maurizio Palesi",
+        "display_name": "Maurizio Palesi",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

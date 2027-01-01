@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for concurrent out-of-distribution (OOD) detection in neural network accelerators by analyzing power side-channel signatures captured through on-chip digital voltage sensors.",
+      "rationale": "This is a technical mechanism (Category A) that clearly defines the sensing hardware (digital voltage sensors), the source signal (power side-channel), and the application (concurrent OOD detection). It is specific and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A non-intrusive hardware monitoring approach for quantized neural networks (QNNs) that detects input anomalies without requiring modifications to the underlying neural network architecture or logic.",
+      "rationale": "This is categorized as a technical mechanism (Category A). However, it is slightly underspecified regarding the monitoring approach (e.g., is it based on the same voltage sensors as Idea 1 or a different method?). It is distinct enough to be considered a separate, albeit broad, contribution.",
+      "quality": "medium",
+      "revised_idea": "A non-intrusive hardware monitoring approach for quantized neural networks (QNNs) that detects input anomalies by analyzing hardware metrics without requiring modifications to the underlying neural network architecture or logic."
+    },
+    {
+      "idea": "A technique for early-stage anomaly detection that identifies out-of-distribution inputs based on hardware power profiles before the accelerator completes the full inference cycle.",
+      "rationale": "This idea is redundant. It describes the same underlying mechanism as the first idea (power-based OOD detection). The claim of 'early-stage' detection is an experimental characteristic or goal rather than a distinct, unique mechanism compared to the concurrent monitoring proposed in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__MeyersHSGT25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a hardware-based monitoring system using digital voltage sensors on FPGAs to perform side-channel analysis for neural network accelerators.",
+    "title": "Towards Functional Safety of Neural Network Hardware Accelerators: Concurrent Out-of-Distribution Detection in Hardware Using Power Side-Channel Analysis",
+    "conference": "ASPDAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vincent Meyers",
+        "display_name": "Vincent Meyers",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Michael Hefenbrock",
+        "display_name": "Michael Hefenbrock",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahboobe Sadeghipourrudsari",
+        "display_name": "Mahboobe Sadeghipourrudsari",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dennis Gnad",
+        "display_name": "Dennis Gnad",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mehdi Baradaran Tahoori",
+        "display_name": "Mehdi Baradaran Tahoori",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

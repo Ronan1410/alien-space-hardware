@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An expert-aware multi-batch pipeline paradigm for Mixture-of-Experts (MoE) inference that utilizes batch processing to extend computation time to overlap with the I/O loading time of the subsequent layer.",
+      "rationale": "This idea describes a high-level research objective and a general paradigm (multi-batch pipelining for compute/IO overlap) rather than a specific, actionable technical mechanism. The term 'expert-aware' is not sufficiently defined to make the mechanism reusable or understandable without the paper.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An inference order orchestration mechanism that minimizes pipeline bubbles by balancing heterogeneous computation and I/O requirements against expert activation patterns across varying batch sizes.",
+      "rationale": "This idea is redundant with Idea 3. It describes the functional logic (orchestration/balancing) that is implemented by the specific architectural components (the planner and prefetcher) identified in Idea 3. Idea 3 is the more informative and specific contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A constraint-sensitive I/O-compute planner and a correlation-aware expert prefetcher designed to optimize inference scheduling to adapt to different hardware environments and model architectures.",
+      "rationale": "This is a strong technical contribution. It identifies two distinct, concrete hardware/software mechanisms (a planner and a prefetcher) and provides specific, identifiable characteristics for each (constraint-sensitive and correlation-aware), explaining their purpose.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__FangHHLC0YZ25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses system-level optimization of Mixture-of-Experts (MoE) models by managing the trade-off between I/O (offloading parameters from CPU/disk to GPU) and computation, specifically targeting the minimization of pipeline bubbles and the optimization of memory-compute overlap.",
+    "title": "Klotski: Efficient Mixture-of-Expert Inference via Expert-Aware Multi-Batch Pipeline",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhiyuan Fang 0002",
+        "display_name": "Zhiyuan Fang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuegui Huang",
+        "display_name": "Yuegui Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zicong Hong",
+        "display_name": "Zicong Hong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yufeng Lyu",
+        "display_name": "Yufeng Lyu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wuhui Chen",
+        "display_name": "Wuhui Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yue Yu 0001",
+        "display_name": "Yue Yu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Fan Yu 0004",
+        "display_name": "Fan Yu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Zibin Zheng",
+        "display_name": "Zibin Zheng",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research addresses system-level optimization of Mixture-of-Experts (MoE) models by managing the trade-off between I/O (offloading parameters from CPU/disk to GPU) and computation, specifically targeting the minimization of pipeline bubbles and the optimization of memory-compute overlap.",
+  "ideas": [
+    "An expert-aware multi-batch pipeline paradigm for Mixture-of-Experts (MoE) inference that utilizes batch processing to extend computation time to overlap with the I/O loading time of the subsequent layer.",
+    "An inference order orchestration mechanism that minimizes pipeline bubbles by balancing heterogeneous computation and I/O requirements against expert activation patterns across varying batch sizes.",
+    "A constraint-sensitive I/O-compute planner and a correlation-aware expert prefetcher designed to optimize inference scheduling to adapt to different hardware environments and model architectures."
+  ]
+}

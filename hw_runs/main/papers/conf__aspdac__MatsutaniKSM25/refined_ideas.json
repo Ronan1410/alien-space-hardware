@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An inter-layer Low-Rank Adaptation (LoRA) topology for neural network fine-tuning that inserts trainable adapters directly between the final network layer and every preceding layer, enhancing expressiveness while reducing backward propagation computational overhead.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a specific architectural modification to the standard LoRA framework by defining a unique connectivity pattern (inter-layer adapters connected to the final layer). It is specific, identifiable, and provides a clear technical approach to reducing overhead while improving model capacity.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An intermediate activation caching strategy for on-device neural network training that stores forward-pass computation results of previously seen samples, allowing redundant forward computations to be skipped during subsequent training epochs on resource-constrained hardware.",
+      "rationale": "This is a Technical Mechanism (Category A). However, it is rated Medium because it is somewhat underspecified. While caching activations is a concrete optimization, the idea lacks detail on how 'redundancy' is identified or managed (e.g., if weights update, the cache typically becomes invalid unless specific layers are frozen), which is critical for a reusable hardware/system-level contribution.",
+      "quality": "medium",
+      "revised_idea": "An intermediate activation caching strategy for on-device neural network training that stores and reuses forward-pass results of input samples to skip redundant computations in static network segments during subsequent training epochs, reducing computational load on resource-constrained hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__MatsutaniKSM25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents an algorithm and caching strategy for on-device deep neural network fine-tuning explicitly tailored to and evaluated on resource-constrained edge hardware, such as single-board computers and microcontrollers.",
+    "title": "Skip2-LoRA: A Lightweight On-device DNN Fine-tuning Method for Low-cost Edge Devices",
+    "conference": "ASPDAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hiroki Matsutani",
+        "display_name": "Hiroki Matsutani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Masaaki Kondo",
+        "display_name": "Masaaki Kondo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kazuki Sunaga",
+        "display_name": "Kazuki Sunaga",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Radu Marculescu",
+        "display_name": "Radu Marculescu",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.6-flash",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A bipolar-INT data format designed to facilitate parallel computing and support symmetric quantization, which reduces data redundancy in large language model computations.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined, actionable design proposal for a numerical representation format. It is specific enough to be evaluated as a standalone architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An arbitrary precision matrix multiplication scheme that performs bit-level decomposition and recovery of matrices, enabling flexible precision levels while maximizing GPU Tensor Core utilization.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific algorithmic approach to matrix operations. It is distinct from the data format proposal and offers a clear, reusable computational scheme.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A matrix preprocessing method that optimizes data layout to enhance the efficiency of subsequent computational tasks.",
+      "rationale": "Category A (Technical Mechanism). This is too vague. 'Optimizing data layout' is a generic objective rather than a concrete mechanism or algorithm. It lacks the detail necessary to understand how the optimization is actually performed.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data recovery-oriented memory management system that strategically utilizes fast shared memory to minimize memory access latency and improve kernel execution speed.",
+      "rationale": "Category A (Technical Mechanism). While this aims to be a mechanism, it currently reads like a high-level motivation. It lacks a description of the 'recovery' mechanism or the management strategy, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A memory management system for matrix operations that utilizes fast shared memory to cache data segments required for bit-level recovery, minimizing global memory access latency during kernel execution."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__MaFSW25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes technical mechanisms specifically designed to optimize the utilization of GPU Tensor Cores, including new data formats, bit-level matrix manipulation, data layout optimization, and shared memory management strategies.",
+    "title": "Efficient Arbitrary Precision Acceleration for Large Language Models on GPU Tensor Cores",
+    "conference": "ASPDAC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shaobo Ma",
+        "display_name": "Shaobo Ma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chao Fang 0005",
+        "display_name": "Chao Fang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haikuo Shao",
+        "display_name": "Haikuo Shao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhongfeng Wang 0001",
+        "display_name": "Zhongfeng Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}
