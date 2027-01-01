@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A Network-attached Accelerator (NAA) architecture that utilizes standalone FPGAs connected via network interfaces rather than being coupled to a host through PCIe, intended to improve scalability, interoperability, and power efficiency.",
+      "rationale": "This is a technical mechanism (architecture). It describes a specific architectural shift from PCIe-coupled to network-attached accelerators. However, it is rated medium because it describes the high-level configuration and intended goals rather than the specific internal mechanisms that enable the NAA to function efficiently (e.g., how it handles memory consistency or synchronization).",
+      "quality": "medium",
+      "revised_idea": "A Network-attached Accelerator (NAA) architecture that decouples FPGA accelerators from the host PCIe bus by utilizing standalone network interfaces to enhance system scalability and interoperability."
+    },
+    {
+      "idea": "A hardware-integrated RoCEv2 (RDMA over Converged Ethernet v2) communication stack designed to provide high-throughput and low-latency data transfer for decoupled FPGA-based accelerators while maintaining low resource utilization on the FPGA hardware.",
+      "rationale": "This is a technical mechanism (hardware implementation of a protocol stack). It is specific to the RoCEv2 protocol and targets a clear hardware constraint (resource utilization). It is rated medium because while the contribution is clear, the specific technical approach used to achieve the 'low resource utilization' or 'high throughput' is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A hardware-integrated RoCEv2 (RDMA over Converged Ethernet v2) communication stack implemented on FPGA to enable high-throughput, low-latency data transfer for decoupled accelerators with minimized logic resource utilization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__ScheltenSKSS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new architectural approach for FPGA accelerators (Network-attached Accelerators) and details a hardware-integrated communication stack (RoCEv2) designed for FPGA implementation.",
+    "title": "A High-Throughput, Resource-Efficient Implementation of the RoCEv2 Remote DMA Protocol and its Application",
+    "conference": "TRETS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Niklas Schelten",
+        "display_name": "Niklas Schelten",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fritjof Steinert",
+        "display_name": "Fritjof Steinert",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Justin Knapheide",
+        "display_name": "Justin Knapheide",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Anton Schulte",
+        "display_name": "Anton Schulte",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Benno Stabernack",
+        "display_name": "Benno Stabernack",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

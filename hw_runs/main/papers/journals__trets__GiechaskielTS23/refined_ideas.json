@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A PCIe-contention-based covert channel for inter-VM communication in cloud FPGAs, achieved by modulating PCIe bus usage to transmit data.",
+      "rationale": "Technical mechanism (A). It describes a specific, identifiable method (modulating PCIe bus usage) to achieve a concrete technical goal (a covert channel).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A side-channel monitoring technique that utilizes PCIe bus contention to detect the initialization of co-located virtual machines and infer the activity patterns of other users.",
+      "rationale": "Technical mechanism (A). While it identifies the vector (PCIe contention), the specific technical method used to 'infer activity patterns' is underspecified, making it difficult to understand the mechanism without the paper.",
+      "quality": "medium",
+      "revised_idea": "A side-channel monitoring technique that utilizes PCIe bus contention to detect the initialization of co-located virtual machines and infer user activity patterns."
+    },
+    {
+      "idea": "The exploitation of shared NVMe SSDs and network traffic as contention-based attack vectors to leak information or disrupt data transfers in FPGA-accelerated cloud environments.",
+      "rationale": "Experimental finding (C). This is a broad observation of potential attack vectors rather than a description of a specific technical mechanism or method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A co-location detection mechanism that identifies whether multiple users share a physical FPGA board by monitoring the thermal signatures of the attached DRAM modules.",
+      "rationale": "Technical mechanism (A). It identifies a specific technical method (monitoring DRAM thermal signatures) to achieve a clear objective (co-location detection).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__GiechaskielTS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware security vulnerabilities in cloud FPGAs, specifically targeting the PCIe bus, DRAM modules, and NVMe SSDs to create covert and side-channel attacks.",
+    "title": "Cross-VM Covert- and Side-Channel Attacks in Cloud FPGAs",
+    "conference": "TRETS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ilias Giechaskiel",
+        "display_name": "Ilias Giechaskiel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shanquan Tian",
+        "display_name": "Shanquan Tian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jakub Szefer",
+        "display_name": "Jakub Szefer",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

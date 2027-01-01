@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A grid-based data representation for interconnect structures that supports both 2-D pattern structures and 3-D window structures with a variable number of conductors, reducing the number of required patterns for capacitance modeling.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, reusable data representation method for interconnects that addresses a concrete problem (reducing the number of required patterns) while specifying the structures it supports (2-D and 3-D windows with variable conductors).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A capacitance extraction framework employing a Residual Network (ResNet) architecture to capture spatial information from interconnect layouts to predict total and coupling capacitance for 2-D and 3-D structures.",
+      "rationale": "This is a Technical Mechanism. However, it is rated medium because it is underspecified; applying a standard ResNet to a dataset is a generic ML approach. It does not explain how the layout is mapped to the network input or if any architectural modifications were made, making the contribution feel like a broad application of existing tools rather than a novel mechanism.",
+      "quality": "medium",
+      "revised_idea": "A capacitance extraction framework that utilizes a Residual Network (ResNet) to predict total and coupling capacitance for 2-D and 3-D interconnect structures by extracting spatial features from layout representations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__YangLYGL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on capacitance extraction for 2-D and 3-D interconnect structures in integrated circuit (IC) design, which is a fundamental part of physical design, timing, and verification in VLSI.",
+    "title": "CNN-Cap: Effective Convolutional Neural Network-based Capacitance Models for Interconnect Capacitance Extraction",
+    "conference": "TODAES",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Dingcheng Yang",
+        "display_name": "Dingcheng Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haoyuan Li 0004",
+        "display_name": "Haoyuan Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wenjian Yu",
+        "display_name": "Wenjian Yu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuanbo Guo",
+        "display_name": "Yuanbo Guo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wenjie Liang",
+        "display_name": "Wenjie Liang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

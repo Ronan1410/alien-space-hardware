@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A modular FPGA firmware architecture comprising 'QiCells,' which are autonomous digital unit cells that encapsulate the logic required to control an individual qubit, including an integrated custom RISC-V-based sequencer.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architectural unit (QiCell) with a clear purpose (qubit control) and a specific implementation detail (integrated RISC-V sequencer), making it a reusable architectural pattern.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A star-point interconnection structure designed to facilitate synchronization and data exchange between multiple modular digital control cells within an FPGA.",
+      "rationale": "This is a technical mechanism, but it is rated medium because 'star-point interconnection' is a generic topology. While its application to qubit control cells is specific, the contribution lacks a unique technical twist or specific mechanism that distinguishes it from a standard star network.",
+      "quality": "medium",
+      "revised_idea": "A star-point interconnection architecture for FPGA-based qubit control designed to synchronize and exchange data across multiple modular digital control cells."
+    },
+    {
+      "idea": "A signal management mechanism that implements versatile routing and frequency-division multiplexing (FDM) to manage the interface between modular control units and signal converters.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete method (FDM and versatile routing) to solve a specific hardware bottleneck (the interface between control units and converters), providing a clear and reusable technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-level hardware programming stack consisting of a custom Python-based description language and a dedicated compiler to automate the configuration of the qubit control hardware.",
+      "rationale": "This is a technical mechanism (a toolchain). It is rated medium because while it describes a complete stack, the description of the 'description language' is generic. It requires more specificity regarding the language's abstractions to be considered a strong standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A hardware configuration toolchain comprising a Python-based domain-specific language and a dedicated compiler to automate the mapping of high-level control descriptions to modular qubit control hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__GebauerKGS23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research details the design of an FPGA-based control system (QiController) using modular digital unit cells, integrated RISC-V sequencers, and specific interconnection structures (star-point) for hardware signal management.",
+    "title": "QiCells: A Modular RFSoC-based Approach to Interface Superconducting Quantum Bits",
+    "conference": "TRETS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Richard Gebauer",
+        "display_name": "Richard Gebauer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nick Karcher",
+        "display_name": "Nick Karcher",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mehmed Güler",
+        "display_name": "Mehmed Güler",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Oliver Sander",
+        "display_name": "Oliver Sander",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

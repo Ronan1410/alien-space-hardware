@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A channel clustering mechanism that groups input feature maps (IFMs) with similar sparsity levels to mitigate workload imbalance across processing elements (PEs) within a rigid systolic array dataflow.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (workload imbalance in rigid systolic arrays) and proposes a concrete method (clustering IFMs by sparsity levels) to solve it.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A load-balancing weight pruning method designed to maintain specific sparsity ratios for each kernel, ensuring consistent PE utilization and reducing performance degradation caused by irregular sparsity.",
+      "rationale": "This is a strong technical mechanism. It describes a specific algorithmic approach to pruning (maintaining per-kernel sparsity ratios) to achieve a hardware-level goal (consistent PE utilization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive dataflow configuration that dynamically selects the computing strategy based on the relative storage ratios of weights and input feature maps to minimize DRAM access and reduce system energy consumption.",
+      "rationale": "This is a strong technical mechanism. It specifies both the trigger (relative storage ratios of weights vs. IFMs) and the action (dynamic selection of computing strategy) to optimize energy and memory traffic.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__SunLZSCK23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture ('Sense') for sparse CNN acceleration based on systolic arrays and provides an implementation on a Zynq FPGA.",
+    "title": "Sense: Model-Hardware Codesign for Accelerating Sparse CNNs on Systolic Arrays",
+    "conference": "TVLSI",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wenhao Sun",
+        "display_name": "Wenhao Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Deng Liu",
+        "display_name": "Deng Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhiwei Zou",
+        "display_name": "Zhiwei Zou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wendi Sun",
+        "display_name": "Wendi Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Song Chen 0001",
+        "display_name": "Song Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yi Kang",
+        "display_name": "Yi Kang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

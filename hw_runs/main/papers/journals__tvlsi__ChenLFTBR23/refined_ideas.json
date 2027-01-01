@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical instruction cache architecture for tightly coupled processor clusters that utilizes private L1 caches and a shared L1.5 cache connected through a two-cycle latency interconnect.",
+      "rationale": "This is a technical mechanism. It defines a specific architectural structure (L1 and L1.5 hierarchy) for a specific use case (tightly coupled clusters) and specifies a key implementation detail (two-cycle latency interconnect).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A next-line prefetcher that employs cache probe filtering (CPF) to transfer instruction data from private L1 caches to a shared L1.5 cache to mitigate L1 capacity misses.",
+      "rationale": "This is a technical mechanism. It identifies a specific prefetching algorithm (next-line) and a distinct technical method (Cache Probe Filtering) to achieve a specific goal (mitigating L1 capacity misses).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimization of the instruction fetch (IF) stage that removes the critical combinational path between the processor core and the L1 cache to improve operating frequency.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the target (IF stage critical path) and the goal (operating frequency), it fails to describe the actual method or technique used to remove the path (e.g., pipelining, logic restructuring, or buffering).",
+      "quality": "medium",
+      "revised_idea": "An optimization of the instruction fetch (IF) stage that removes the critical combinational path between the processor core and the L1 cache to improve operating frequency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__ChenLFTBR23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific architectural modifications to instruction cache hierarchies, including a two-level cache structure, a specialized prefetching mechanism, and logic-level optimizations for the instruction fetch stage in processor clusters.",
+    "title": "Scalable Hierarchical Instruction Cache for Ultralow-Power Processors Clusters",
+    "conference": "TVLSI",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jie Chen 0042",
+        "display_name": "Jie Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Igor Loi",
+        "display_name": "Igor Loi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Eric Flamand",
+        "display_name": "Eric Flamand",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Giuseppe Tagliavini",
+        "display_name": "Giuseppe Tagliavini",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Davide Rossi 0001",
+        "display_name": "Davide Rossi",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

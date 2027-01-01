@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A weights generator module for FPGA-based CNN accelerators that performs on-chip, on-the-fly decompression of weights to reduce the bandwidth requirements and memory wall effects associated with memory-bound layers.",
+      "rationale": "This is a technical mechanism (a hardware module) with a clearly identified approach (on-chip, on-the-fly decompression) and a specific technical objective (reducing bandwidth and memory wall effects).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated hardware-aware methodology that optimizes the weight generation mechanism by tailoring it to the specific characteristics of a given CNN model and target hardware device to balance inference accuracy and performance.",
+      "rationale": "This is a design methodology (technical mechanism), but it is underspecified because it does not describe the actual optimization algorithm, mathematical framework, or specific parameters being tuned.",
+      "quality": "medium",
+      "revised_idea": "An automated hardware-aware methodology that optimizes the weight generation mechanism by mapping CNN model characteristics and target hardware constraints to balance inference accuracy and performance."
+    },
+    {
+      "idea": "An input selective processing element (PE) design that enables dynamic load balancing between PEs to mitigate resource underutilization when CNN layers are suboptimally mapped to a fixed hardware engine configuration.",
+      "rationale": "This is a technical mechanism (a specific PE architecture) that describes a clear method (input selectivity) for a specific purpose (dynamic load balancing to mitigate underutilization).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__VenierisFL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a novel FPGA-based CNN hardware architecture (unzipFPGA), including a specific weights generator module and a redesigned processing element (PE) to address memory bandwidth and load balancing issues.",
+    "title": "Mitigating Memory Wall Effects in CNN Engines with On-the-Fly Weights Generation",
+    "conference": "TODAES",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Stylianos I. Venieris",
+        "display_name": "Stylianos I. Venieris",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Javier Fernández-Marqués",
+        "display_name": "Javier Fernández-Marqués",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nicholas D. Lane",
+        "display_name": "Nicholas D. Lane",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

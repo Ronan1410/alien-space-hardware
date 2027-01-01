@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A model compression strategy that combines structured sensitivity-based pruning and unstructured pruning to reduce the parameter count and computational complexity of deep learning models.",
+      "rationale": "This is a technical mechanism that defines a specific hybrid pruning strategy (combining structured sensitivity-based and unstructured approaches) to achieve a specific goal. It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of a shifted 8-bit floating-point quantization format to replace standard 32-bit floating-point representations, reducing bit-width for deep learning inference.",
+      "rationale": "This describes a concrete technical mechanism—a specific alternative data format (shifted 8-bit float) used to optimize deep learning inference. It is clear and standalone.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method to skip unnecessary computations involving zero-valued kernels or activations by applying decomposition techniques to dilated and transposed convolutions.",
+      "rationale": "This is a technical mechanism focused on optimization for specific convolution types. However, it is rated medium because 'decomposition techniques' is a broad category; the specific type of decomposition is not identified, making the mechanism underspecified.",
+      "quality": "medium",
+      "revised_idea": "A method for skipping computations involving zero-valued kernels or activations in dilated and transposed convolutions by applying decomposition techniques."
+    },
+    {
+      "idea": "A hardware architecture utilizing independent multipliers and accumulators (MACs) integrated with zero-skipping logic to exploit activation sparsity for low-power processing.",
+      "rationale": "This is a technical mechanism describing a specific hardware structure (independent MACs with zero-skipping logic) designed to exploit sparsity. It is distinct from the algorithmic decomposition mentioned in the previous idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__YangC23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a hardware accelerator (DLA) implemented using a 40-nm CMOS process, featuring specific architectural components like MAC units and zero-skipping hardware logic.",
+    "title": "A 1.6-mW Sparse Deep Learning Accelerator for Speech Separation",
+    "conference": "TVLSI",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chih-Chyau Yang",
+        "display_name": "Chih-Chyau Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tian-Sheuan Chang",
+        "display_name": "Tian-Sheuan Chang",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

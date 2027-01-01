@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A constraint optimization formulation that formally models the temperature-aware task graph scheduling problem to define the relationship between task execution and stipulated thermal bounds in heterogeneous distributed systems.",
+      "rationale": "This is an analytical contribution (Type B). It provides a specific mathematical framework (constraint optimization formulation) used to model a complex relationship between execution and thermal bounds, which is a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A generic temperature management strategy designed to adapt existing makespan-minimizing task graph schedulers, ensuring that the resulting schedules do not violate hardware thermal thresholds.",
+      "rationale": "This idea is weak because it is a redundant and underspecified restatement of the TMDS algorithm described in the third idea. It describes the objective/nature of the approach without identifying the specific technical mechanism used to achieve the adaptation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The TMDS heuristic algorithm, which optimizes the scheduling of directed acyclic graphs (DAGs) on heterogeneous distributed systems to minimize the overall makespan while maintaining temperature-aware constraints.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific algorithm (TMDS), its input (DAGs), the target environment (heterogeneous distributed systems), and the specific optimization objectives (makespan vs. thermal constraints).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__SenapatiRKS23",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research develops a scheduling algorithm specifically to address physical thermal constraints (temperature surges) in embedded platforms with high gate densities, directly linking software scheduling to hardware reliability and performance (throttling).",
+    "title": "TMDS: Temperature-aware Makespan Minimizing DAG Scheduler for Heterogeneous Distributed Systems",
+    "conference": "TODAES",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Debabrata Senapati",
+        "display_name": "Debabrata Senapati",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kousik Rajesh",
+        "display_name": "Kousik Rajesh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chandan Karfa",
+        "display_name": "Chandan Karfa",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arnab Sarkar 0001",
+        "display_name": "Arnab Sarkar",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A versatile systolic array architecture designed to efficiently process multiple convolution types, specifically standard, transposed, and dilated convolutions, within a single hardware structure.",
+      "rationale": "This is a Technical Mechanism. It specifies a clear architectural goal (a unified structure for three specific convolution types), but it is rated medium because it does not explain the specific mechanism (e.g., flexible interconnects or configurable processing elements) that enables this versatility.",
+      "quality": "medium",
+      "revised_idea": "A unified systolic array architecture capable of supporting standard, transposed, and dilated convolutions within a single hardware implementation."
+    },
+    {
+      "idea": "A composable hardware acceleration framework that employs dynamic tiling, layer fusion, and data layout optimizations to manage varying layer dimensions and complex dataflow graphs in convolutional neural networks.",
+      "rationale": "This is a Technical Mechanism. It is rated strong because it identifies a specific set of complementary techniques (dynamic tiling, layer fusion, and data layout optimizations) and explains exactly what technical problem they solve (varying dimensions and complex dataflow graphs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fully pipelined software-hardware integration mechanism designed to reduce software overheads by overlapping software control tasks with hardware execution.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a generic statement of a common design goal. Overlapping control and execution is a standard practice (e.g., command queuing), and the idea lacks a specific, novel method of implementation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated compilation flow that performs design space exploration on ONNX 1 representations to generate optimized FPGA-based accelerators.",
+      "rationale": "This is a Technical Mechanism (Toolchain), but it is rated weak because it describes a general functional flow (ONNX to FPGA via DSE) without specifying any novel algorithm, heuristic, or technical innovation in the compilation or exploration process.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__BasalamaSWGC23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel FPGA-based systolic array architecture, hardware optimization techniques (tiling, fusion, data layout), and an automated compilation flow for hardware generation.",
+    "title": "FlexCNN: An End-to-end Framework for Composing CNN Accelerators on FPGA",
+    "conference": "TRETS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Suhail Basalama",
+        "display_name": "Suhail Basalama",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Atefeh Sohrabizadeh",
+        "display_name": "Atefeh Sohrabizadeh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jie Wang 0022",
+        "display_name": "Jie Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Licheng Guo",
+        "display_name": "Licheng Guo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jason Cong",
+        "display_name": "Jason Cong",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

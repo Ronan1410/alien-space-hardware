@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A modular FPGA computing architecture that utilizes multiple partially reconfigurable regions (pblocks) to host individual streaming algorithms, enabling the composable construction of machine learning ensembles.",
+      "rationale": "Technical Mechanism. This idea describes a high-level architectural goal, but it is substantially redundant with Idea 2, which provides the specific technical mechanism (the AXI-switch) that enables this composability.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An interconnection mechanism using an AXI-switch to link partially reconfigurable regions, facilitating the arbitrary composition of different detectors and the runtime merging of their outputs.",
+      "rationale": "Technical Mechanism. This is a strong contribution because it identifies a concrete hardware structure (AXI-switch) and a specific application (linking PR regions for arbitrary composition and output merging), making the mechanism identifiable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware scalability strategy for streaming algorithms that allows for the instantiation of multiple parallel instances of a single algorithm within a single reconfigurable region to increase throughput.",
+      "rationale": "Technical Mechanism. This represents a genuine strategy for throughput scaling, but it is underspecified. It describes the 'what' (parallel instances in one region) but not the 'how' (e.g., the data distribution or synchronization mechanism).",
+      "quality": "medium",
+      "revised_idea": "A throughput-scaling strategy for streaming algorithms that implements multiple parallel instances of a single algorithm within a single reconfigurable region."
+    },
+    {
+      "idea": "A runtime adaptation mechanism leveraging Dynamic Function eXchange (DFX) to reconfigure hardware-accelerated detectors in response to changing environmental conditions.",
+      "rationale": "Technical Mechanism. This is a weak contribution as it is a generic statement of using a tool (DFX) for its primary intended purpose (runtime reconfiguration) without describing a novel method, logic, or control mechanism for how the adaptation is triggered or managed.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__LouBL23",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific FPGA-based architecture utilizing partially reconfigurable regions (pblocks), an AXI-switch for interconnecting these regions, and Dynamic Function eXchange (DFX) for runtime reconfiguration, which are core concepts in FPGA and hardware accelerator design.",
+    "title": "fSEAD: A Composable FPGA-based Streaming Ensemble Anomaly Detection Library",
+    "conference": "TRETS",
+    "venue_year": 2023,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Binglei Lou",
+        "display_name": "Binglei Lou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:David Boland",
+        "display_name": "David Boland",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Philip H. W. Leong",
+        "display_name": "Philip H. W. Leong",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
