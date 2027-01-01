@@ -1,0 +1,41 @@
+{
+  "ratings": [
+    {
+      "idea": "A simplified, mathematically equivalent formulation of the FlashAttention kernel (FLASH-D) that hides softmax division within other nonlinear function evaluations and enables inherently stable exponential computation without the need for maximum value subtraction. This formulation preserves the tiled computation properties of FlashAttention while reducing computational costs, hardware area, and power consumption without introducing numerical approximations.",
+      "rationale": "This is a strong technical and analytical contribution. It describes a specific mathematical reformulation (FLASH-D) of a known algorithm (FlashAttention) and identifies the exact mechanisms used to achieve hardware efficiency: hiding the softmax division and eliminating the need for maximum value subtraction for stability. The contribution is specific, identifiable, and describes the 'how' and 'why' clearly.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__AlexandridisTD25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new mathematical formulation for the FlashAttention algorithm designed for hardware acceleration and provides specific area and power reduction metrics based on a 28nm implementation.",
+    "title": "FLASH-D: FlashAttention with Hidden Softmax Division",
+    "conference": "ISLPED",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kosmas Alexandridis",
+        "display_name": "Kosmas Alexandridis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vasileios Titopoulos",
+        "display_name": "Vasileios Titopoulos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Giorgos Dimitrakopoulos",
+        "display_name": "Giorgos Dimitrakopoulos",
+        "position": 2
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

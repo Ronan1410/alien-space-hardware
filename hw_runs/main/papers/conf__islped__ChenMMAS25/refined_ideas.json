@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid systolic array (HSA) architecture designed to balance the compute-intensive requirements of the prefill stage with the memory-bound constraints of the decode stage during LLM inference.",
+      "rationale": "This is a technical mechanism (architecture). While it identifies a clear problem and a solution (HSA), it is rated medium because it is underspecified; it describes the goal of the architecture (balancing prefill and decode) but does not explain the actual mechanism by which the hybrid nature achieves this balance.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized dataflow for hybrid systolic arrays that integrates MXINT4 weight quantization to minimize external memory access (EMA) and eliminate dequantization overhead while maintaining high hardware utilization.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific dataflow and a specific quantization format (MXINT4), explaining exactly what it targets (EMA and dequantization overhead) and the expected hardware benefit (utilization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-optimized implementation units for Root Mean Square Normalization (RMSNorm) and Rotary Position Embedding (RoPE) to reduce the latency, silicon area, and memory access overhead associated with non-linear operations in LLM inference.",
+      "rationale": "This is a strong technical mechanism. It specifies the exact hardware structures (implementation units for RMSNorm and RoPE) and the specific metrics they optimize, distinguishing these non-linear operations from the main compute array.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__ChenMMAS25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware accelerator architecture (Hybrid Systolic Array) and dedicated hardware units for non-linear operations to optimize LLM inference on edge devices.",
+    "title": "Hybrid Systolic Array Accelerator with Optimized Dataflow for Edge Large Language Model Inference",
+    "conference": "ISLPED",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chun-Ting Chen",
+        "display_name": "Chun-Ting Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Han-Gyeol Mun",
+        "display_name": "Han-Gyeol Mun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jian Meng",
+        "display_name": "Jian Meng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mohamed S. Abdelfattah",
+        "display_name": "Mohamed S. Abdelfattah",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jae-sun Seo",
+        "display_name": "Jae-sun Seo",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
