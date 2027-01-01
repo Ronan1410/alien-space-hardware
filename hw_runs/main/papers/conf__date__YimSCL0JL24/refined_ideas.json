@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A performance modeling approach for large-scale distributed training that incorporates heterogeneous interconnect bandwidths (actual vs. peak) and communication overheads within critical path analysis.",
+      "rationale": "This is an analytical contribution. It specifies a clear technical approach (critical path analysis) and identifies the specific variables being modeled (heterogeneous bandwidths and communication overheads), making it a reusable and identifiable method for performance prediction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory estimation mechanism for multi-dimensional parallelism configurations to ensure that proposed model splits satisfy the physical memory constraints of individual GPUs.",
+      "rationale": "This is a technical mechanism. While it identifies a clear goal and application (memory estimation for multi-dimensional parallelism), it is underspecified as it does not describe the actual method or logic used to perform the estimation.",
+      "quality": "medium",
+      "revised_idea": "A memory estimation mechanism that evaluates multi-dimensional parallelism configurations to ensure that proposed model splits satisfy the physical memory constraints of individual GPUs."
+    },
+    {
+      "idea": "A fine-grained GPU assignment strategy for mapping 3D parallelism (data, pipeline, and tensor parallelism) onto real-world cluster topologies.",
+      "rationale": "This is a technical mechanism. It describes a mapping strategy for specific parallelism types, but it is incomplete because it does not explain the underlying algorithm or heuristic used to achieve the 'fine-grained' assignment.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained GPU assignment strategy that maps 3D parallelism (data, pipeline, and tensor parallelism) onto real-world cluster topologies."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__YimSCL0JL24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the mapping and scheduling of distributed workloads (LLM training) onto physical GPU clusters by accounting for hardware-specific constraints like heterogeneous interconnect bandwidths and per-device memory capacity.",
+    "title": "Pipette: Automatic Fine-Grained Large Language Model Training Configurator for Real-World Clusters",
+    "conference": "DATE",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinkyu Yim",
+        "display_name": "Jinkyu Yim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaeyong Song 0002",
+        "display_name": "Jaeyong Song",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yerim Choi",
+        "display_name": "Yerim Choi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jaebeen Lee",
+        "display_name": "Jaebeen Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaewon Jung 0001",
+        "display_name": "Jaewon Jung",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hongsun Jang",
+        "display_name": "Hongsun Jang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jinho Lee 0001",
+        "display_name": "Jinho Lee",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

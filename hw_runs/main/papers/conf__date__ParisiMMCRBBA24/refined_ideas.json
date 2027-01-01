@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware mechanism that modifies the commit stage of a processor core to stream control flow instructions to a separate Root-of-Trust (RoT), enabling off-core monitoring of control-flow integrity.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural modification (the commit stage) and the exact mechanism (streaming control flow instructions) used to achieve the research goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for implementing Control-Flow Integrity (CFI) enforcement policies within the firmware of a Root-of-Trust (RoT), which avoids the need for custom hardware IPs or modifications to the instruction set architecture (ISA) and compilation toolchains.",
+      "rationale": "This is a technical methodology (Type A), but it is medium because it lacks specificity regarding the actual mechanism used by the firmware to perform the enforcement (e.g., how the firmware processes the stream or validates the integrity). It describes the objective and the constraints more than the technical approach itself.",
+      "quality": "medium",
+      "revised_idea": "A methodology for implementing Control-Flow Integrity (CFI) enforcement policies within Root-of-Trust (RoT) firmware to process streamed control-flow instructions without requiring ISA or compilation toolchain modifications."
+    },
+    {
+      "idea": "A technique for securing Control-Flow Integrity (CFI) metadata by leveraging the existing tamper-proof storage and cryptographic accelerators available within a System-on-Chip's (SoC) Root-of-Trust (RoT).",
+      "rationale": "This is a technical technique (Type A), but it is medium because it does not explain the specific method or protocol used to secure the metadata (e.g., whether it uses hashing, encryption, or a specific storage format), only the resources it utilizes.",
+      "quality": "medium",
+      "revised_idea": "A technique for securing Control-Flow Integrity (CFI) metadata by utilizing the existing tamper-proof storage and cryptographic accelerators within a System-on-Chip's (SoC) Root-of-Trust (RoT)."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ParisiMMCRBBA24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves modifications to the processor pipeline (the commit stage) of a RISC-V core and utilizes existing SoC hardware resources, such as a Root-of-Trust (RoT) and cryptographic accelerators, to implement security features.",
+    "title": "TitanCFI: Toward Enforcing Control-Flow Integrity in the Root -of- Trust",
+    "conference": "DATE",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Emanuele Parisi",
+        "display_name": "Emanuele Parisi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alberto Musa",
+        "display_name": "Alberto Musa",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Simone Manoni",
+        "display_name": "Simone Manoni",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Maicol Ciani",
+        "display_name": "Maicol Ciani",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Davide Rossi 0001",
+        "display_name": "Davide Rossi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Francesco Barchi",
+        "display_name": "Francesco Barchi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Andrea Bartolini",
+        "display_name": "Andrea Bartolini",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Andrea Acquaviva",
+        "display_name": "Andrea Acquaviva",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
