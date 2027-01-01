@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A low-bitwidth floating-point post-training quantization method tailored for diffusion models that integrates weight rounding learning during the mapping of full-precision values to quantized values.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific algorithmic approach—incorporating learnable weight rounding into the PTQ mapping process—which is a reusable and distinct contribution to model compression research.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An evaluation methodology framework for assessing quantization effects in diffusion models to address shortcomings in existing output quality metrics.",
+      "rationale": "This is classified as an experimental procedure (Category D). While it addresses a gap in metrics, it does not define the mechanism or the mathematical framework of the metrics themselves. It is a research objective/framework description rather than a reusable technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A floating-point quantization technique for diffusion models that increases model sparsity by an order of magnitude to enable further optimization opportunities.",
+      "rationale": "This is a description of an experimental finding or goal rather than a technical mechanism (Category C/Weak). It frames the contribution in terms of the outcome (increased sparsity) rather than the method used to achieve it. As it does not specify the technique for inducing this sparsity, it remains underspecified.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__ChenGM24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates the exploitation of hardware platform capabilities (specifically floating-point versus integer arithmetic compute capabilities at identical bitwidths) to optimize post-training quantization and inference efficiency for diffusion models on hardware.",
+    "title": "Low-Bitwidth Floating Point Quantization for Efficient High-Quality Diffusion Models",
+    "conference": "IISWC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Cheng Chen",
+        "display_name": "Cheng Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christina Giannoula",
+        "display_name": "Christina Giannoula",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andreas Moshovos",
+        "display_name": "Andreas Moshovos",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for implementing recursive graph algorithm components, such as augmenting paths and Union-find, as stack-based iterative processes using shared memory to mitigate GPU register spilling and the associated performance penalties.",
+      "rationale": "Type: A (Technical Mechanism). The idea presents a concrete technical mechanism (stack-based iterative processes using shared memory) to solve a specific hardware-software bottleneck (GPU register spilling in recursive graph algorithms). It is specific, identifiable, and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelized execution strategy for the Micali-Vazirani algorithm that utilizes thread-parallel breadth-first search for bridge edge identification and block-parallel execution for path augmentation and blossom contraction.",
+      "rationale": "Type: A (Technical Mechanism). The idea details a specific parallel execution strategy mapping algorithmic sub-tasks (BFS for bridges, block-parallel path augmentation and blossom contraction) to hardware execution paradigms (thread-parallel vs. block-parallel). It is sufficiently specific and distinct from the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__SchwingGS24a",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the implementation of a graph algorithm for GPU architectures by addressing specific hardware constraints, such as register pressure/spilling and the efficient use of shared memory to replace recursive processes.",
+    "title": "Parallel Maximum Cardinality Matching for General Graphs on GPUs",
+    "conference": "IPPS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gregory Schwing",
+        "display_name": "Gregory Schwing",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Daniel Grosu",
+        "display_name": "Daniel Grosu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Loren Schwiebert",
+        "display_name": "Loren Schwiebert",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

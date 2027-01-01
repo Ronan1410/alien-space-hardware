@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A single-entry tracker mechanism that mitigates Rowhammer attacks by probabilistically selecting an activation in an upcoming refresh interval to be mitigated at the next refresh, shifting the tracking paradigm from reactive (past-based) to proactive (future-based).",
+      "rationale": "This idea represents a concrete technical mechanism (Category A) with a clear architectural approach (a single-entry tracker using probabilistic selection for future-based mitigation). It is specific, distinguishable from broad topics, and self-contained.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for ensuring compatibility between low-cost in-DRAM Rowhammer trackers and refresh postponement by analyzing the impact of delayed refreshes on mitigation effectiveness and adjusting the tracking logic accordingly.",
+      "rationale": "This represents a technical mechanism and method for architectural compatibility (Category A). However, the description of 'adjusting the tracking logic accordingly' is somewhat abstract and underspecified regarding *how* the logic is adjusted, placing it just below the threshold for strong without minor expansion, making medium appropriate.",
+      "quality": "medium",
+      "revised_idea": "A technique for ensuring compatibility between low-cost in-DRAM Rowhammer trackers and refresh postponement by analyzing the impact of delayed refreshes on mitigation effectiveness and adjusting the tracking logic to account for delayed refresh intervals."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__QureshiQJ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a memory architecture design (MINT) for in-DRAM Rowhammer mitigation, which involves specific techniques for aggressor tracking and hardware-level memory protection mechanisms.",
+    "title": "MINT: Securely Mitigating Rowhammer with a Minimalist in-DRAM Tracker",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Moinuddin K. Qureshi",
+        "display_name": "Moinuddin K. Qureshi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Salman Qazi",
+        "display_name": "Salman Qazi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

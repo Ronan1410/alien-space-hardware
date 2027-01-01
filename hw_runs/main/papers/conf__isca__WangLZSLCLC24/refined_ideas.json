@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An in-storage computing architecture (SEARSSD) designed for NAND flash memory that natively supports approximate nearest neighbor search kernels and leverages logic unit (LUN)-level parallelism inside flash chips.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific architectural design (SEARSSD) and its integration method (LUN-level parallelism for ANN kernels). It is a clearly defined, reusable hardware architecture concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-level scheduling processing model customized for near-data processing that improves data locality and exploits internal storage bandwidth by cooperating with the in-storage computing architecture.",
+      "rationale": "Category A (Technical Mechanism). This proposes a specific control mechanism (two-level scheduling) to manage near-data processing. While the description is high-level, it outlines a distinct technical strategy for resource orchestration.",
+      "quality": "medium",
+      "revised_idea": "A two-level scheduling model for near-data processing that decomposes tasks to improve data locality and internal storage bandwidth utilization by coordinating task distribution with in-storage computing units."
+    },
+    {
+      "idea": "A speculative searching mechanism integrated into the near-data processing framework to further accelerate graph-traversal-based approximate nearest neighbor search workloads.",
+      "rationale": "Category A (Technical Mechanism). This defines a specific optimization technique (speculative searching) for a targeted workload (graph-based ANN). It is sufficiently specific to be considered a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__WangLZSLCLC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software co-designed near-data processing solution and an in-storage computing architecture (SEARSSD) implemented inside NAND flash chips to accelerate graph-traversal-based approximate nearest neighbor search.",
+    "title": "NDSEARCH: Accelerating Graph-Traversal-Based Approximate Nearest Neighbor Search through Near Data Processing",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yitu Wang",
+        "display_name": "Yitu Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shiyu Li 0001",
+        "display_name": "Shiyu Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qilin Zheng",
+        "display_name": "Qilin Zheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Linghao Song",
+        "display_name": "Linghao Song",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zongwang Li",
+        "display_name": "Zongwang Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Andrew Chang",
+        "display_name": "Andrew Chang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hai Li 0001",
+        "display_name": "Hai Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

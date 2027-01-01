@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A thread-throttling mechanism for memory controllers that identifies and restricts hardware threads triggering RowHammer-preventive actions to reduce memory bandwidth usage and associated system performance degradation.",
+      "rationale": "Weak; this idea is redundant as it describes the same underlying contribution as Idea 2. It is also less informative, as it focuses more on the objective (reducing bandwidth usage/degradation) than the specific technical implementation of the control logic.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A feedback-based orchestration strategy that observes the latency-inducing impact of existing RowHammer mitigation mechanisms and dynamically adjusts the memory access rate of identified 'suspect' threads to lower the frequency of preventive refreshes.",
+      "rationale": "Strong; this is a technical mechanism (A) that clearly identifies the control type (feedback-based orchestration), the observation metric (latency-inducing impact), and the specific action taken (dynamically adjusting memory access rates) to achieve a technical goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__CanpolatYOYTKEM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-level mechanism (BreakHammer) integrated with memory controllers to manage RowHammer-preventive actions and mitigate denial-of-service in DRAM architectures.",
+    "title": "BreakHammer: Enhancing RowHammer Mitigations by Carefully Throttling Suspect Threads",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Oguzhan Canpolat",
+        "display_name": "Oguzhan Canpolat",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ismail Emir Yuksel",
+        "display_name": "Ismail Emir Yuksel",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yahya Can Tugrul",
+        "display_name": "Yahya Can Tugrul",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Oguz Ergin",
+        "display_name": "Oguz Ergin",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

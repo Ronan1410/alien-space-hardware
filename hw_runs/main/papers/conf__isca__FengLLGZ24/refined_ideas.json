@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A radiance warping algorithm used to fundamentally reduce the total computational workload required for Neural Radiance Field (NeRF) rendering.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: MEDIUM. The idea identifies a specific technical mechanism (radiance warping algorithm) to reduce computational workload for NeRF rendering, but it lacks specific details on *how* the warping achieves this reduction (e.g., pixel reprojection, feature-space warping, or geometric approximation), leaving it slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A radiance warping algorithm that reduces the computational workload of Neural Radiance Field (NeRF) rendering by reusing pre-computed representations across frames."
+    },
+    {
+      "idea": "An algorithm designed to eliminate irregular DRAM access patterns in neural rendering to improve memory throughput and efficiency.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: MEDIUM. The idea describes an algorithmic optimization target (eliminating irregular DRAM access in neural rendering), but it does not specify the underlying transformation mechanism (such as tiling, binning, or address linearization) used to achieve regular access.",
+      "quality": "medium",
+      "revised_idea": "An algorithm that reorganizes neural rendering workloads to eliminate irregular DRAM access patterns, improving memory throughput and efficiency."
+    },
+    {
+      "idea": "An on-chip data layout strategy specifically designed to eliminate SRAM bank conflicts during the execution of neural rendering workloads.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: STRONG. This idea is a concrete hardware-software co-design mechanism (on-chip data layout strategy) with a clearly identifiable target (eliminating SRAM bank conflicts) and mechanism (data layout rearrangement) tailored for a specific workload domain (neural rendering). It is sufficiently specific, actionable, and distinct from the other memory-related ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__FengLLGZ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on addressing architectural bottlenecks in neural rendering, specifically proposing an on-chip data layout strategy to eliminate SRAM bank conflicts and algorithms to optimize DRAM access patterns, presented at a top-tier computer architecture conference (ISCA).",
+    "title": "Cicero: Addressing Algorithmic and Architectural Bottlenecks in Neural Rendering by Radiance Warping and Memory Optimizations",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yu Feng 0007",
+        "display_name": "Yu Feng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zihan Liu 0002",
+        "display_name": "Zihan Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuhao Zhu 0001",
+        "display_name": "Yuhao Zhu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

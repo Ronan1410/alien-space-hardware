@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly addresses processor frontend architecture, specifically micro-operation ($\\mu$-op) cache prefetching, branch prediction confidence utilization, and pipeline refill optimization in hardware.",
+  "ideas": [
+    "Alternate Path Micro-operation Cache Prefetching: A hardware prefetching technique that targets the micro-operation ($\\mu$-op) cache by selectively prefetching critical $\\mu$-ops belonging to the alternate (unpredicted) path of hard-to-predict conditional branches, aiming to mitigate $\\mu$-op cache pressure and reduce pipeline refill penalties.",
+    "Branch Predictor Confidence-Based Prefetch Triggering: A mechanism that identifies hard-to-predict conditional branches using existing branch predictor confidence metrics without requiring additional architectural state, utilizing these branches as indicators to trigger speculative refills into the $\\mu$-op cache."
+  ]
+}

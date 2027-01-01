@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU-parallel radix-based top-k selection algorithm designed to support large k values without being constrained by the size-limited on-chip memory typical of merge-based approaches.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific algorithmic approach to solving a memory-constrained hardware problem. It is distinct and identifiable as a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimization framework tailored for GPU hardware to maximize memory bandwidth and resource utilization across non-batch and batch queries.",
+      "rationale": "Category A (Technical Mechanism). This is currently underspecified. While it identifies a goal, it lacks the technical details of the framework (e.g., specific scheduling logic, memory mapping, or dataflow changes) to be considered 'strong'.",
+      "quality": "medium",
+      "revised_idea": "A GPU-tailored optimization framework that adjusts memory access patterns and resource allocation based on query batching to maximize bandwidth utilization."
+    },
+    {
+      "idea": "An adaptive scaling technique for parallel radix top-k selection designed to improve robustness and maintain performance across adversarial input distributions.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific control logic or adaptive mechanism for the core algorithm, providing a distinct enhancement over the baseline algorithm mentioned in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LiZZWLC24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a parallel algorithm (RadiK) optimized specifically for GPU hardware architectures, focusing heavily on memory bandwidth, resource utilization, and on-chip memory constraints.",
+    "title": "RadiK: Scalable and Optimized GPU-Parallel Radix Top-K Selection",
+    "conference": "ICS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yifei Li",
+        "display_name": "Yifei Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bole Zhou",
+        "display_name": "Bole Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiejing Zhang",
+        "display_name": "Jiejing Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xuechao Wei",
+        "display_name": "Xuechao Wei",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yinghan Li 0002",
+        "display_name": "Yinghan Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yingda Chen",
+        "display_name": "Yingda Chen",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

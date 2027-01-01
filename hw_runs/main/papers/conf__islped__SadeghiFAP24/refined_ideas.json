@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A division-free technique for layer normalization that simultaneously approximates the division and square root functions to streamline FPGA implementation.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific, non-trivial approach (simultaneous approximation of two distinct mathematical functions) to solve a specific hardware problem (division-free layer normalization on FPGAs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-scale division strategy combined with a Padé-based approximation for the exponential function to eliminate division operations in the softmax layer.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a concrete, multi-part approach (multi-scale division and Padé approximation) for a specific component (softmax), making the contribution identifiable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A piecewise linear approximation for the GELU activation function designed to bypass computationally intensive mathematical operations in hardware.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it is underspecified. While it identifies the method (piecewise linear approximation), it lacks the specific details (such as the method for determining segments or the hardware-specific optimization) that would distinguish it as a unique or strong contribution compared to general piecewise linear methods.",
+      "quality": "medium",
+      "revised_idea": "A piecewise linear approximation for the GELU activation function designed to bypass computationally intensive mathematical operations in hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__SadeghiFAP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on hardware acceleration and efficient FPGA implementation of Vision Transformer non-linear functions (layer normalization, softmax, and GELU), optimizing hardware resource utilization such as DSPs, LUTs, and registers.",
+    "title": "PEANO-ViT: Power-Efficient Approximations of Non-Linearities in Vision Transformers",
+    "conference": "ISLPED",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammad Erfan Sadeghi",
+        "display_name": "Mohammad Erfan Sadeghi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Arash Fayyazi",
+        "display_name": "Arash Fayyazi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seyedarmin Azizi",
+        "display_name": "Seyedarmin Azizi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Massoud Pedram",
+        "display_name": "Massoud Pedram",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

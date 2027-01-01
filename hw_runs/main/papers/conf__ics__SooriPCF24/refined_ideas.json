@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A software-based technique to reverse-engineer hardware-level cache hashing functions, allowing software to determine the target cache slice for a specific memory block.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This is a specific, well-defined technical method (reverse-engineering hardware cache hashing via software) that represents a clear, reusable mechanism in computer systems and architecture. It is sufficiently specific and understandable on its own.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized memory allocator (NUCAlloc) that manages fine-grained data placement by selecting memory addresses that map to specific, physically proximal cache slices in a NUCA architecture.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes a concrete technical mechanism (a specialized memory allocator targeting physically proximal cache slices in a NUCA architecture). It is distinct from the reverse-engineering technique and represents a standalone systems contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory allocation strategy that abstracts complex cache-aware placement logic from the developer by integrating it directly into high-level programming language containers, such as std::map and std::set.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This describes an integration mechanism wrapping the allocator into standard containers. However, it heavily overlaps conceptually with the NUCAlloc memory allocator mechanism (Idea 2) in terms of exposing/using cache-aware allocation, acting largely as an interface wrapper/application layer of the same underlying systems concept. Under the redundancy check, since it shares the core allocation strategy domain and offers a less distinct core hardware/systems mechanism than the allocator itself, it is rated weak due to redundancy and interface-level abstraction overlap.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__SooriPCF24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on software-level memory management techniques specifically designed to mitigate the performance impact of hardware-level cache slicing and hashing in Non-Uniform Cache Access (NUCA) architectures.",
+    "title": "NUCAlloc: Fine-Grained Block Placement in Hashed Last-Level NUCA Caches",
+    "conference": "ICS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Raveendra Soori",
+        "display_name": "Raveendra Soori",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shreyas Prabhu",
+        "display_name": "Shreyas Prabhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Harpreet Singh Chawla 0001",
+        "display_name": "Harpreet Singh Chawla",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael Ferdman",
+        "display_name": "Michael Ferdman",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

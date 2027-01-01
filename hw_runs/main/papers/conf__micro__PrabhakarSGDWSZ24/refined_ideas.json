@@ -1,0 +1,182 @@
+{
+  "ratings": [
+    {
+      "idea": "A three-tier memory system for AI accelerators comprising on-chip distributed SRAM, on-package High Bandwidth Memory (HBM), and off-package DDR DRAM to address compute-to-memory imbalances and the AI memory wall.",
+      "rationale": "This is a weak idea. It describes a conventional multi-level memory hierarchy already common in high-performance computing and existing AI accelerators. It lacks a specific, novel technical mechanism (e.g., a custom cache coherence protocol, a unique data orchestration algorithm, or a specific interconnect structure) to distinguish it as an original contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A streaming dataflow hardware architecture (SambaNova RDU) coupled with a Composition of Experts (CoE) system (Samba-CoE) designed to overcome low operational intensity in smaller models and accelerate model switching for enterprise training and inference.",
+      "rationale": "This is a medium idea. It identifies a specific technical mechanism (a streaming dataflow RDU paired with a CoE system). While the 'what' is identified, the 'how'—the specific underlying mechanism that enables efficient model switching or CoE execution within the streaming dataflow paradigm—is underspecified. It describes a product-level system design rather than a standalone, reusable architectural contribution, but it contains sufficient technical substance to be improved upon.",
+      "quality": "medium",
+      "revised_idea": "A streaming dataflow architecture utilizing a Composition of Experts (CoE) hardware-software interface to enable dynamic model switching and improve operational intensity by orchestrating expert-layer execution across the dataflow fabric."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__PrabhakarSGDWSZ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the SambaNova SN40L commercial dataflow accelerator architecture, introducing a specific three-tier memory system (on-chip distributed SRAM, on-package HBM, and off-package DDR DRAM), a dedicated inter-RDU network for scaling across sockets, and a streaming dataflow hardware organization.",
+    "title": "SambaNova SN40L: Scaling the AI Memory Wall with Dataflow and Composition of Experts",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Raghu Prabhakar",
+        "display_name": "Raghu Prabhakar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ram Sivaramakrishnan",
+        "display_name": "Ram Sivaramakrishnan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Darshan Gandhi",
+        "display_name": "Darshan Gandhi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yun Du",
+        "display_name": "Yun Du",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mingran Wang",
+        "display_name": "Mingran Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiangyu Song",
+        "display_name": "Xiangyu Song",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Kejie Zhang",
+        "display_name": "Kejie Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tianren Gao",
+        "display_name": "Tianren Gao",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Angela Wang",
+        "display_name": "Angela Wang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xiaoyan Li",
+        "display_name": "Xiaoyan Li",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yongning Sheng",
+        "display_name": "Yongning Sheng",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Joshua Brot",
+        "display_name": "Joshua Brot",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Denis Sokolov",
+        "display_name": "Denis Sokolov",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Apurv Vivek",
+        "display_name": "Apurv Vivek",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Calvin Leung",
+        "display_name": "Calvin Leung",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Arjun Sabnis",
+        "display_name": "Arjun Sabnis",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Jiayu Bai",
+        "display_name": "Jiayu Bai",
+        "position": 16
+      },
+      {
+        "author_id": "dblp:Tuowen Zhao",
+        "display_name": "Tuowen Zhao",
+        "position": 17
+      },
+      {
+        "author_id": "dblp:Mark Gottscho",
+        "display_name": "Mark Gottscho",
+        "position": 18
+      },
+      {
+        "author_id": "dblp:David Jackson",
+        "display_name": "David Jackson",
+        "position": 19
+      },
+      {
+        "author_id": "dblp:Mark Luttrell",
+        "display_name": "Mark Luttrell",
+        "position": 20
+      },
+      {
+        "author_id": "dblp:Manish K. Shah",
+        "display_name": "Manish K. Shah",
+        "position": 21
+      },
+      {
+        "author_id": "dblp:Zhengyu Chen 0002",
+        "display_name": "Zhengyu Chen",
+        "position": 22
+      },
+      {
+        "author_id": "dblp:Kaizhao Liang",
+        "display_name": "Kaizhao Liang",
+        "position": 23
+      },
+      {
+        "author_id": "dblp:Swayambhoo Jain",
+        "display_name": "Swayambhoo Jain",
+        "position": 24
+      },
+      {
+        "author_id": "dblp:Urmish Thakker",
+        "display_name": "Urmish Thakker",
+        "position": 25
+      },
+      {
+        "author_id": "dblp:Dawei Huang",
+        "display_name": "Dawei Huang",
+        "position": 26
+      },
+      {
+        "author_id": "dblp:Sumti Jairath",
+        "display_name": "Sumti Jairath",
+        "position": 27
+      },
+      {
+        "author_id": "dblp:Kevin J. Brown",
+        "display_name": "Kevin J. Brown",
+        "position": 28
+      },
+      {
+        "author_id": "dblp:Kunle Olukotun",
+        "display_name": "Kunle Olukotun",
+        "position": 29
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

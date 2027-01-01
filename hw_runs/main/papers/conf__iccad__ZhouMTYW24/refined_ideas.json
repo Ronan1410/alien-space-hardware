@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "The Exponential-Sparse Data Format (ESDF), a data representation designed during training to be compatible with hardware acceleration, aimed at improving accuracy and reducing inference latency for Binarized Transformer networks.",
+      "rationale": "Category A (Technical Mechanism). This proposes a specific, distinct data representation method designed for hardware-algorithm co-design. It is sufficiently specific to be treated as a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An Instruction Set Architecture (ISA) and compiler utilizing a trigger-update mechanism to support flexible inference execution across various Binarized Transformer network architectures.",
+      "rationale": "Category A (Technical Mechanism). It identifies a specific architectural approach (trigger-update mechanism) for programmable hardware. It provides enough detail to distinguish it as a method for hardware/software co-design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Sparse Matrix XNOR Unit (SMXNOR), a specialized hardware component designed to efficiently accelerate the XNOR-popcount operations fundamental to binarized neural network inference.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined hardware structure (a specialized arithmetic unit) that addresses a specific computational bottleneck. It is a clear, reusable hardware component.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimized Post Process Unit (PPU) specifically tailored to handle the computational requirements of binary operations in Transformer networks.",
+      "rationale": "Category A (Technical Mechanism). While it describes a hardware unit, it is too generic. Without explaining the specific optimization or logic implementation that makes the PPU 'tailored' for binary Transformers, it lacks the technical specificity required for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A Post Process Unit (PPU) architecture optimized for the specific data dependencies and bit-width requirements of Binarized Transformer output stages."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ZhouMTYW24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware-software co-design specifically for FPGA implementation, including the development of a custom Instruction Set Architecture (ISA), a specialized Sparse Matrix XNOR Unit (SMXNOR), and an optimized Post Process Unit (PPU).",
+    "title": "Edge-BiT: Software-Hardware Co-design for Optimizing Binarized Transformer Networks Inference on Edge FPGA",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuai Zhou",
+        "display_name": "Shuai Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sisi Meng",
+        "display_name": "Sisi Meng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Huinan Tian",
+        "display_name": "Huinan Tian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jun Yu 0010",
+        "display_name": "Jun Yu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kun Wang 0005",
+        "display_name": "Kun Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

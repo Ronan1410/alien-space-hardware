@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a microarchitectural technique called Constable to eliminate the execution of load instructions in processors, improving instruction-level parallelism, performance, and power efficiency.",
+  "ideas": [
+    "A microarchitectural technique (Constable) that dynamically identifies likely-stable load instructions—those repeatedly fetching the same data from the same load address—and safely eliminates their execution to mitigate both load data and resource dependences.",
+    "A hardware tracking mechanism that monitors modifications to source architectural registers and memory locations for likely-stable loads, maintaining instruction elimination until a write occurs to the source register, or a store or snoop request targets the load address."
+  ]
+}

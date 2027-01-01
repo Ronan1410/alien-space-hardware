@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A frequency-based embedding placement mechanism that optimizes memory bandwidth and capacity by mapping 'popular' (frequently accessed) embeddings to GPU High Bandwidth Memory (HBM) and 'non-popular' (infrequently accessed) embeddings to CPU main memory.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a clear, actionable heuristic for tiered memory management in heterogeneous systems. It is specific enough to be independently evaluated and constitutes the core contribution of the proposed system.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mini-batch fragmentation scheduling strategy that decomposes training batches into popularity-based micro-batches, enabling the concurrent execution of popular embedding processing on the GPU and non-popular embedding processing on the CPU.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It provides a concrete scheduling method that complements the placement mechanism. It is distinct enough from the memory placement to represent a separate component of a system architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware accelerator designed to dynamically coordinate heterogeneous execution, managing the simultaneous processing of partitioned micro-batches across the GPU and CPU to optimize training throughput.",
+      "rationale": "This is a WEAK idea. It describes an objective ('optimize training throughput') and refers back to the orchestration of the mechanisms defined in the previous two ideas. It is redundant with the combined effects of the placement mechanism and the fragmentation scheduling strategy, offering no additional specific technical detail on how the coordination is performed.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__AdnanMMN24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator and a heterogeneous architecture to manage memory hierarchy (HBM vs. CPU memory) and execution scheduling for large-scale embedding tables in recommendation models.",
+    "title": "Heterogeneous Acceleration Pipeline for Recommendation System Training",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Muhammad Adnan 0018",
+        "display_name": "Muhammad Adnan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yassaman Ebrahimzadeh Maboud",
+        "display_name": "Yassaman Ebrahimzadeh Maboud",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Divya Mahajan 0001",
+        "display_name": "Divya Mahajan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

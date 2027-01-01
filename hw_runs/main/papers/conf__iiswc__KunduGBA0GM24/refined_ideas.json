@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A general analytical performance modeling methodology for distributed large language model training and inference that jointly accounts for compute capabilities, memory subsystems, network performance, and various parallelization strategies (model, data, pipeline, and sequence parallelism).",
+      "rationale": "This represents an ANALYTICAL CONTRIBUTION. It proposes a formal, reusable framework for modeling complex hardware-software interactions. While high-level, it describes a distinct methodological contribution rather than a mere experimental result or setup.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design space exploration framework utilizing technology scaling analysis (from 12 nm to 1 nm) to study the impact of logic, memory, and network scaling on distributed large language model training performance.",
+      "rationale": "This is primarily an EXPERIMENTAL PROCEDURE. It describes a methodology for performing design space exploration (DSE) via parameter sweeps (scaling nodes), which is a common research activity rather than a novel technical mechanism or model. It lacks the specific analytical innovation present in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A matrix-multiply level workload analysis framework for large language model inference that characterizes compute versus memory boundedness across different GPU systems and evaluates the impact of DRAM memory technology scaling on inference latency.",
+      "rationale": "This is a MEDIUM contribution. It combines an analytical framework (workload characterization) with an experimental study (impact of DRAM scaling). While the workload analysis aspect is useful, the description of evaluating DRAM scaling is bordering on an experimental observation rather than a core technical contribution. It is partially redundant with the first idea regarding performance modeling.",
+      "quality": "medium",
+      "revised_idea": "A matrix-multiply level workload analysis framework that maps large language model inference operations to hardware constraints to identify compute-bound versus memory-bound bottlenecks across heterogeneous GPU architectures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__KunduGBA0GM24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents an analytical performance modeling framework and workload analysis for distributed large language model training and inference that explicitly evaluates compute, memory subsystems, network performance, parallelization strategies, and technology scaling from 12 nm to 1 nm across GPU systems.",
+    "title": "Performance Modeling and Workload Analysis of Distributed Large Language Model Training and Inference",
+    "conference": "IISWC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Joyjit Kundu",
+        "display_name": "Joyjit Kundu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wenzhe Guo",
+        "display_name": "Wenzhe Guo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ali BanaGozar",
+        "display_name": "Ali BanaGozar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Udari De Alwis",
+        "display_name": "Udari De Alwis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sourav Sen Gupta 0001",
+        "display_name": "Sourav Sen Gupta",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Puneet Gupta",
+        "display_name": "Puneet Gupta",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Arindam Mallik",
+        "display_name": "Arindam Mallik",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler/architecture codesign for soft error resilience that statically partitions program execution into distinct regions (epochs) to enable localized dynamic verification.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific codesign approach. It identifies the method (static partitioning into epochs) and the objective (localized dynamic verification), making it a standalone, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A three-stage hardware verification pipeline (Execute, Verify, Commit) that mandates error-free validation of a completed program region before allowing the subsequent region to commit.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific hardware architecture and its control logic. It provides the structure (three stages) and the specific enforcement rule (error-free validation before commit).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pipeline execution overlap mechanism that hides verification latency by concurrently executing the 'Verify' stage of a completed region with the 'Execute' stage of the following region.",
+      "rationale": "This is a technical mechanism (Type A) representing a specific optimization technique. It is distinct from the pipeline structure itself by focusing on the concurrency/scheduling logic used to hide latency.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__0001HLJ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware/compiler codesign scheme for soft error resilience, involving processor pipeline modifications (Execute, Verify, Commit stages) and specific hardware resource utilization (registers and timers) to achieve fault tolerance.",
+    "title": "Soft Error Resilience at Near-Zero Cost",
+    "conference": "ICS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jianping Zeng 0001",
+        "display_name": "Jianping Zeng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shao-Yu Huang",
+        "display_name": "Shao-Yu Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiuyang Liu",
+        "display_name": "Jiuyang Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper proposes an algorithmic modification to the s-step GMRES solver specifically to mitigate communication bottlenecks on parallel computer architectures (tested on NVIDIA V100 GPUs), directly addressing the hardware-induced performance trade-off between communication frequency and numerical stability.",
+  "ideas": [
+    "A two-stage block orthogonalization scheme for Krylov subspace methods that decouples the maintenance of basis vector well-conditioning from the final orthogonalization. The first stage maintains well-conditioning at a lower cost, while the second stage delays full orthogonalization until a sufficient number of vectors are generated to maximize throughput and reduce overall communication overhead."
+  ]
+}

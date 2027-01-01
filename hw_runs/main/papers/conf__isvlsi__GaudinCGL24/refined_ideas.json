@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained dynamic cache partitioning mechanism implemented through RISC-V ISA extensions, specifically adding 'lock' and 'unlock' instructions to allow software to explicitly pin cache lines in the data cache memory.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies the specific architecture (RISC-V), the implementation method (ISA extensions via 'lock' and 'unlock' instructions), and the functional purpose (software-explicit cache line pinning), making it a complete and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A security countermeasure for cache-based timing side-channel attacks (such as Prime+Probe) that enforces constant-time access patterns by leveraging cache locking to prevent contention-based exploitation.",
+      "rationale": "This is a weak contribution because it describes a research objective and an application (a security countermeasure) rather than a novel technical mechanism. It relies on the mechanism described in the first idea (cache locking), making it a redundant restatement of the application of the first contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isvlsi__GaudinCGL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a hardware-software co-design approach involving RISC-V ISA extensions for cache memory management to mitigate hardware-level side-channel vulnerabilities.",
+    "title": "A Fine-Grained Dynamic Partitioning Against Cache-Based Timing Attacks via Cache Locking",
+    "conference": "ISVLSI",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nicolas Gaudin",
+        "display_name": "Nicolas Gaudin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pascal Cotret",
+        "display_name": "Pascal Cotret",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guy Gogniat",
+        "display_name": "Guy Gogniat",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Vianney Lapotre",
+        "display_name": "Vianney Lapotre",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

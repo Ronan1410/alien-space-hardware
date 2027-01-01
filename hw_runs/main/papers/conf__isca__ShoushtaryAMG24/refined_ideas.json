@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A register file caching mechanism that repurposes existing components within a GPU's register file to function as a cache, thereby minimizing the hardware area and energy overhead typically associated with adding dedicated cache storage.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea introduces a concrete architectural approach (repurposing existing register file components to act as a cache) to solve area and energy overheads. It is specific, identifiable, and stands as a complete architectural concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive issue scheduling policy that utilizes reuse distance information to dynamically adjust to runtime program characteristics, aiming to maximize GPU performance and the hit rate of the register file cache.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific control/scheduling mechanism (adaptive issue scheduling based on reuse distance). While it interacts with the cache mechanism in the first idea, it constitutes a distinct hardware/software policy layer.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-assisted mechanism that uses profiling to approximate the reuse distance of register values, providing this information to the hardware for runtime use in caching and scheduling control.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This defines a compiler-assisted profiling and annotation mechanism that feeds runtime hint data to the hardware mechanisms. It is distinct from the hardware scheduling policy and the physical caching structure, completing the cross-layer system design.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ShoushtaryAMG24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural modifications to GPU register files, specifically a repurposing-based caching mechanism and an adaptive hardware issue scheduling policy.",
+    "title": "Memento: An Adaptive, Compiler-Assisted Register File Cache for GPUs",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mojtaba Abaie Shoushtary",
+        "display_name": "Mojtaba Abaie Shoushtary",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:José-María Arnau",
+        "display_name": "José-María Arnau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jordi Tubella",
+        "display_name": "Jordi Tubella",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

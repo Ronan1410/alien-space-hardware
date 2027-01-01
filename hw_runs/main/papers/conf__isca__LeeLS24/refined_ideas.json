@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A decomposed quantization technique for large language models where the scale factors of decomposed matrices are constrained to be powers of two apart, avoiding explicit requantization (dequantization/quantization) steps when accumulating partial sums.",
+      "rationale": "This is a technical mechanism (Type A). It describes a concrete algorithmic constraint on matrix decomposition and scale factor alignment that directly addresses a specific computational bottleneck (requantization). It is specific, actionable, and represents a clear hardware-algorithm co-design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A commodity tensor compute hardware extension designed to support low-precision inference via decomposed quantization with minimal architectural intrusiveness.",
+      "rationale": "This is rated weak because it describes the objective/intent of the hardware rather than the technical mechanism itself. It is largely redundant with the first idea; the specific implementation details of the 'extension' are absent, making this a high-level goal statement rather than a reusable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LeeLS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware co-design solution (Tender) for accelerating large language model inference at low precision, involving commodity tensor compute hardware extensions to handle decomposed matrix accumulation.",
+    "title": "Tender: Accelerating Large Language Models via Tensor Decomposition and Runtime Requantization",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jungi Lee",
+        "display_name": "Jungi Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wonbeom Lee",
+        "display_name": "Wonbeom Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jaewoong Sim",
+        "display_name": "Jaewoong Sim",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

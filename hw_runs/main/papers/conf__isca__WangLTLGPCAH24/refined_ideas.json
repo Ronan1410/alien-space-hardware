@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A coarse-grained qubit-to-array mapping mechanism that utilizes a MAX k-Cut algorithm on a gate frequency graph to minimize SWAP overhead for long-range interactions.",
+      "rationale": "This is a strong contribution (Category A). It describes a specific algorithmic mechanism (MAX k-Cut on a frequency graph) for a well-defined hardware problem (qubit mapping/SWAP minimization), which is a reusable technique in quantum circuit optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained qubit-to-atom mapping strategy that incorporates load balancing to ensure the allocation of qubits to specific physical atoms does not violate hardware constraints.",
+      "rationale": "This is a medium contribution (Category A). While it identifies a mechanism, the description is somewhat generic. It lacks detail on how the 'load balancing' is achieved or what the 'hardware constraints' are, but it is sufficiently distinct from the first idea to be treated as a separate, albeit underspecified, mechanism.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained qubit-to-atom mapping strategy that utilizes load-balancing heuristics to enforce physical hardware constraints during qubit-to-atom allocation."
+    },
+    {
+      "idea": "A routing and scheduling mechanism that identifies independent gates and schedules them for simultaneous execution to reduce overall circuit depth.",
+      "rationale": "This is a weak contribution (Category A). This describes a standard parallelization/scheduling objective ubiquitous in compiler design and quantum circuit synthesis (dependency-aware instruction scheduling). Without specific details on the algorithm or the hardware-specific constraints utilized to identify independence, it remains a high-level goal rather than a concrete technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__WangLTLGPCAH24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a compilation framework designed specifically for Reconfigurable Neutral Atom Arrays (RAAs), addressing physical hardware constraints such as load balancing and leveraging specific architectural capabilities like coherent atom movement.",
+    "title": "Atomique: A Quantum Compiler for Reconfigurable Neutral Atom Arrays",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hanrui Wang 0002",
+        "display_name": "Hanrui Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pengyu Liu",
+        "display_name": "Pengyu Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bochen Tan",
+        "display_name": "Bochen Tan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yilian Liu",
+        "display_name": "Yilian Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiaqi Gu 0002",
+        "display_name": "Jiaqi Gu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David Z. Pan",
+        "display_name": "David Z. Pan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jason Cong",
+        "display_name": "Jason Cong",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Umut A. Acar",
+        "display_name": "Umut A. Acar",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Song Han 0003",
+        "display_name": "Song Han",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

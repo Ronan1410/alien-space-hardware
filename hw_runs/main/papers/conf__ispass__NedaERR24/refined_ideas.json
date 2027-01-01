@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A set of three distinct dataflow scheduling strategies—Max-Parallel (MP), Digit-Centric (DC), and Output-Centric (OC)—designed to optimize data reuse and minimize off-chip data movement during the key-switching operation in homomorphic encryption.",
+      "rationale": "This describes a Technical Mechanism (Category A). It identifies a set of specific, distinct design methods to solve a recognized bottleneck (off-chip data movement) in homomorphic encryption. It is sufficiently specific and provides a clear technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An Output-Centric (OC) dataflow mechanism that reduces the intermediate key-switching working set, allowing keys to be streamed from off-chip memory to significantly lower the required on-chip SRAM capacity without substantial performance loss.",
+      "rationale": "This is a redundant restatement of the 'Output-Centric' component already identified in the first idea. While it provides slightly more descriptive detail about the mechanism's effect (SRAM reduction), it does not constitute a distinct technical contribution and therefore fails the redundancy check.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispass__NedaERR24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing dataflow, managing on-chip SRAM, and reducing off-chip bandwidth for a hardware accelerator (the RPU vector processor) specifically for homomorphic encryption operations.",
+    "title": "CiFlow: Dataflow Analysis and Optimization of Key Switching for Homomorphic Encryption",
+    "conference": "ISPASS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Negar Neda",
+        "display_name": "Negar Neda",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Austin Ebel",
+        "display_name": "Austin Ebel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Benedict Reynwar",
+        "display_name": "Benedict Reynwar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Brandon Reagen",
+        "display_name": "Brandon Reagen",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

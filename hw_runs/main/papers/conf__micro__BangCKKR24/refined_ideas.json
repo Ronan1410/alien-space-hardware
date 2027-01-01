@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A profiling-driven simulation framework (vTrain) that enables the evaluation of Large Language Model (LLM) training parallelization strategies by modeling the trade-offs between training time and associated hardware costs.",
+      "rationale": "This is a strong analytical contribution. It describes a specific, named simulation framework (vTrain) and identifies its central technical mechanism (profiling-driven modeling of time-versus-cost trade-offs) used for a specific application.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for determining compute-optimal LLM model architectures and parallelization configurations, allowing for the balancing of training job requirements against fixed physical compute budgets in GPU clusters.",
+      "rationale": "This is an analytical contribution, but it is rated medium because it is underspecified. While it defines the goal (balancing requirements against budgets to find optimality), it does not identify the specific technical mechanism, such as a particular optimization algorithm or heuristic, used to achieve this.",
+      "quality": "medium",
+      "revised_idea": "A methodology for determining compute-optimal LLM model architectures and parallelization configurations by balancing training job requirements against fixed physical compute budgets in GPU clusters."
+    },
+    {
+      "idea": "A multi-tenant GPU cluster scheduling approach that utilizes simulation to optimize the execution and resource allocation of multiple concurrent LLM training jobs.",
+      "rationale": "This is rated weak because it describes a research objective or a general topic rather than a specific technical mechanism. It mentions an 'approach' but fails to provide any identifiable algorithm or scheduling logic, instead stating only that it uses simulation to achieve optimization.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__BangCKKR24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on simulation and performance modeling of GPU cluster utilization and parallelization strategies, which directly impacts the mapping of workloads onto underlying hardware architectures and cluster scheduling.",
+    "title": "vTrain: A Simulation Framework for Evaluating Cost-Effective and Compute-Optimal Large Language Model Training",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jehyeon Bang",
+        "display_name": "Jehyeon Bang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yujeong Choi",
+        "display_name": "Yujeong Choi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Myeongwoo Kim",
+        "display_name": "Myeongwoo Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yongdeok Kim",
+        "display_name": "Yongdeok Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Minsoo Rhu",
+        "display_name": "Minsoo Rhu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

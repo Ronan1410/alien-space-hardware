@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Arkade Filter-Refine: A technique that enables non-Euclidean distance-based k-nearest neighbor searches on GPU ray-tracing cores by transforming the problem into a series of Euclidean distance queries suitable for hardware-accelerated tree traversal.",
+      "rationale": "This idea represents a clear technical mechanism (Category A). It describes the high-level approach (mapping non-Euclidean to Euclidean queries) to leverage existing hardware (RT cores). It is sufficiently specific to be a reusable contribution and distinct from the transformation method itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Arkade Monotone Transformation: A method that maps non-Euclidean distance metrics into a Euclidean-compatible space, allowing for the execution of arbitrary distance-based neighbor queries using the optimized hardware traversal paths provided by GPU ray-tracing units.",
+      "rationale": "This idea describes the specific underlying mathematical/algorithmic transformation required to implement the Filter-Refine technique mentioned in the first idea. While the mapping is the mechanism, it is technically the core component of the 'Arkade' approach. However, because it is essentially the implementation detail of the 'Filter-Refine' strategy, it is redundant. It is rated weak due to being a subset of the previous contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__MandarapuNP024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper develops algorithmic reductions (Arkade) to leverage fixed-function GPU ray-tracing hardware for k-Nearest Neighbor search, which is natively restricted to Euclidean distance metrics.",
+    "title": "Arkade: k-Nearest Neighbor Search With Non-Euclidean Distances using GPU Ray Tracing",
+    "conference": "ICS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Durga Mandarapu",
+        "display_name": "Durga Mandarapu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vani Nagarajan",
+        "display_name": "Vani Nagarajan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Artem Pelenitsyn",
+        "display_name": "Artem Pelenitsyn",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Milind Kulkarni 0001",
+        "display_name": "Milind Kulkarni",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

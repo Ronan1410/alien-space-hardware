@@ -1,0 +1,99 @@
+{
+  "ratings": [
+    {
+      "idea": "Redundancy-aware asynchronous execution architecture: An accelerator design that enables concurrent processing of hyperedge and vertex computations by prioritizing high-degree vertices as roots and prefetching related structures to capture common vertex dependencies, thereby reducing redundant computations.",
+      "rationale": "This describes a specific architectural mechanism (A) for scheduling and data movement. It is the most comprehensive description of the core contribution, effectively subsuming the other ideas.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Topology-driven data loading mechanism: A hardware-level data movement strategy that prefetches vertex data based on the hypergraph structure to minimize off-chip memory traffic and latency during inference.",
+      "rationale": "This is redundant with the prefetching/dependency management logic described in the first idea. It adds no distinct mechanical detail beyond what is already covered.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive data synchronization scheme: A hardware-based mechanism that manages concurrent updates to hyperedges and vertices, mitigating potential data conflicts and inconsistencies arising from asynchronous parallel execution.",
+      "rationale": "This describes a technical mechanism (A), but it is underspecified. It lacks detail on how the synchronization is achieved (e.g., locking, transactional memory, versioning). As a standalone contribution, it is incomplete.",
+      "quality": "medium",
+      "revised_idea": "Adaptive data synchronization scheme: A hardware-based concurrency control mechanism that manages access to shared hyperedge and vertex data during asynchronous execution to ensure consistency while minimizing stall cycles."
+    },
+    {
+      "idea": "Similarity-based data caching strategy: A cache management policy that stores intermediate results of common vertices to reduce redundant off-chip memory transfers and data communication overhead.",
+      "rationale": "This is a technical mechanism (A) related to memory hierarchy. While clear, it describes a standard caching function for common intermediate data; without specifying the 'similarity' metric or the hardware policy for determining commonality, it remains somewhat generic.",
+      "quality": "medium",
+      "revised_idea": "Similarity-based data caching strategy: A cache management policy that identifies and stores intermediate results of highly shared vertices to reduce redundant off-chip memory accesses."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__Yu0HZLXZLLH024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a hardware accelerator (RAHP) specifically designed for Hypergraph Neural Network inference, featuring custom data loading, caching, and synchronization mechanisms implemented on an FPGA.",
+    "title": "RAHP: A Redundancy-aware Accelerator for High-performance Hypergraph Neural Network",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hui Yu 0029",
+        "display_name": "Hui Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yu Zhang 0027",
+        "display_name": "Yu Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ligang He",
+        "display_name": "Ligang He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yingqi Zhao",
+        "display_name": "Yingqi Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xintao Li",
+        "display_name": "Xintao Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ruida Xin",
+        "display_name": "Ruida Xin",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jin Zhao 0003",
+        "display_name": "Jin Zhao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Haikun Liu",
+        "display_name": "Haikun Liu",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Bingsheng He",
+        "display_name": "Bingsheng He",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 10
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

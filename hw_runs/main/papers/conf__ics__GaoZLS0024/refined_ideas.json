@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A workload scheduling mechanism for GPU datacenters that automatically merges foundation model fine-tuning workloads utilizing the same backbone architecture into a single execution stream by exploiting task transferability.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a concrete scheduling mechanism that merges fine-tuning workloads based on backbone architecture and task transferability. However, it remains high-level, lacking specific details on how task transferability is quantified or how the single execution stream is managed at the hardware/runtime layer. It is sufficiently specific to be a technical mechanism, but underspecified regarding implementation details.",
+      "quality": "medium",
+      "revised_idea": "A workload scheduling mechanism for GPU datacenters that merges foundation model fine-tuning workloads utilizing the same backbone architecture into a single execution stream by exploiting task transferability."
+    },
+    {
+      "idea": "A runtime reuse technique designed for foundation model fine-tuning workloads to reduce context switching overhead in GPU clusters.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a runtime technique for reducing context switching overhead. However, it is extremely vague, only stating the objective and the target domain without explaining *how* the runtime reuse is achieved (e.g., state caching, weight persistence, memory mapping). It reads more like a design goal or research objective rather than a fully realized technical mechanism, making it weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__GaoZLS0024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on GPU datacenter resource scheduling and workload management for foundation model fine-tuning, directly addressing execution efficiency, context switch overhead, and cluster-wide scheduling on GPU hardware accelerators.",
+    "title": "Ymir: A Scheduler for Foundation Model Fine-tuning Workloads in Datacenters",
+    "conference": "ICS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wei Gao 0064",
+        "display_name": "Wei Gao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weiming Zhuang",
+        "display_name": "Weiming Zhuang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minghao Li 0005",
+        "display_name": "Minghao Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Peng Sun 0006",
+        "display_name": "Peng Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yonggang Wen 0001",
+        "display_name": "Yonggang Wen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tianwei Zhang 0004",
+        "display_name": "Tianwei Zhang",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

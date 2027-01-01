@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Co-execution through system-wide task scheduling, a fine-grained technique for executing multiple parallel applications simultaneously on the same compute node to improve resource utilization and minimize makespan.",
+      "rationale": "This idea describes the high-level objective/concept of the technique rather than the specific mechanism. It lacks the technical 'how' (the control flow or resource management logic), classifying it as a generic research objective rather than a reusable technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight tasking library (nOS-V) implementation that supports system-wide task scheduling for co-executing applications while integrating with existing programming models without requiring changes to user code.",
+      "rationale": "This is a technical mechanism (a library/API design). While the description is brief, it identifies the tool (nOS-V) and the technical constraint (integration without user-code modification), which is a reusable architectural contribution. It is stronger than the first idea because it defines a concrete artifact.",
+      "quality": "medium",
+      "revised_idea": "The nOS-V tasking library, which implements a system-wide task scheduling mechanism to enable multi-application co-execution by intercepting and managing parallel task execution without requiring modifications to existing application code."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__0006S024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses system-wide task scheduling and node resource utilization for high-performance computing (HPC) systems featuring massive parallelism, many-core processors, and heterogeneous architectures, connecting operating system/runtime techniques directly to hardware execution efficiency.",
+    "title": "nOS-V: Co-Executing HPC Applications Using System-Wide Task Scheduling",
+    "conference": "IPPS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:David Álvarez 0006",
+        "display_name": "David Álvarez",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kevin Sala",
+        "display_name": "Kevin Sala",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vicenç Beltran 0001",
+        "display_name": "Vicenç Beltran",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A Sparse Window Attention algorithm that prioritizes important tokens to induce high sparsity in Transformer attention layers, reducing the memory footprint of Key-Value (KV) caching.",
+      "rationale": "This describes a concrete technical mechanism (Algorithm). It is identifiable, distinct, and directly addresses a hardware-software co-design problem (KV cache memory footprint). It satisfies all criteria for a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A three-phase token-level dynamical scheduling approach that optimizes the trade-off between memory caching and recomputation to maximize inference throughput on resource-constrained hardware systems.",
+      "rationale": "This describes a specific technical mechanism (Scheduling Approach). It provides enough detail regarding the strategy (caching vs. recomputation) to be a reusable contribution. It is distinct from the attention algorithm in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ZhaoWW24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses memory footprint, I/O bottlenecks, and out-of-memory errors during LLM inference on resource-constrained hardware systems (such as a single GPU-CPU system) through an algorithm-system co-design approach optimizing caching and recomputation.",
+    "title": "ALISA: Accelerating Large Language Model Inference via Sparsity-Aware KV Caching",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Youpeng Zhao 0002",
+        "display_name": "Youpeng Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Di Wu 0016",
+        "display_name": "Di Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jun Wang 0001",
+        "display_name": "Jun Wang",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

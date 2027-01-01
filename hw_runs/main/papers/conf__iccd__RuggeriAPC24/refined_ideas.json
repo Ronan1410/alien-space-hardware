@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Tailored data flow strategies for single-core embedding table lookups designed to mitigate performance bottlenecks caused by frequent random memory accesses during deep recommender model inference.",
+      "rationale": "This describes a technical mechanism (data flow strategy) targeting a specific architectural bottleneck (random memory access in embedding lookups). While high-level, it outlines a distinct architectural intervention rather than just an experimental observation or objective.",
+      "quality": "medium",
+      "revised_idea": "A data flow architecture for single-core embedding table lookups that reorders or buffers memory requests to mitigate latency stalls caused by random memory access patterns during recommender model inference."
+    },
+    {
+      "idea": "An automatic framework for the asymmetric mapping of embedding tables across multiple SoC cores, optimized to handle unbalanced workloads and varying query distributions.",
+      "rationale": "This describes a technical mechanism (a mapping framework) for resource allocation in a multi-core SoC environment. It defines a clear problem (unbalanced workloads) and a specific solution (asymmetric mapping).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__RuggeriAPC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing data flows and mapping embedding tables across multiple cores of a System-on-Chip (SoC) to address memory access bottlenecks in AI hardware accelerators.",
+    "title": "Deep Recommender Models Inference: Automatic Asymmetric Data Flow Optimization",
+    "conference": "ICCD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Giuseppe Ruggeri",
+        "display_name": "Giuseppe Ruggeri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Renzo Andri",
+        "display_name": "Renzo Andri",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Daniele Jahier Pagliari",
+        "display_name": "Daniele Jahier Pagliari",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lukas Cavigelli",
+        "display_name": "Lukas Cavigelli",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

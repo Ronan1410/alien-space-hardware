@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A Tensor Core-based optimization technique for high-resolution X-ray computed tomography reconstruction that maintains numerical precision while accelerating the computationally intensive filtering and back-projection processes.",
+      "rationale": "This describes a Technical Mechanism (Category A). It identifies a specific hardware accelerator (Tensor Cores) applied to a specific set of operations (filtering and back-projection) with a explicit constraint (maintaining numerical precision). It is a concrete, reusable approach to hardware-accelerated tomography.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A software framework for distributed X-ray image reconstruction designed to manage multi-GPU environments, enabling the processing of high-resolution volumetric data by distributing end-to-end reconstruction workloads across local GPU clusters.",
+      "rationale": "This is rated medium. While it describes a system-level contribution (Category A), it reads more like a high-level software objective or functional description rather than a specific technical mechanism (e.g., data partitioning strategy, communication scheduling, or synchronization primitive). It requires more detail on how the 'framework' manages the distribution to be considered a strong, reusable technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A framework for distributed X-ray image reconstruction that utilizes a load-balancing and synchronization protocol to partition high-resolution volumetric data across multi-GPU clusters for parallelized end-to-end reconstruction."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__WuC0LMEMW24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing compute-intensive X-ray CT reconstruction algorithms through the targeted use of GPU Tensor Core hardware and the design of a distributed, multi-GPU software framework to manage high-resolution data workloads.",
+    "title": "Real-time High-resolution X-Ray Computed Tomography",
+    "conference": "ICS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Du Wu",
+        "display_name": "Du Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Peng Chen 0035",
+        "display_name": "Peng Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiao Wang 0004",
+        "display_name": "Xiao Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Isaac Lyngaas",
+        "display_name": "Isaac Lyngaas",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Takaaki Miyajima",
+        "display_name": "Takaaki Miyajima",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Toshio Endo",
+        "display_name": "Toshio Endo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Satoshi Matsuoka",
+        "display_name": "Satoshi Matsuoka",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Mohamed Wahib",
+        "display_name": "Mohamed Wahib",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

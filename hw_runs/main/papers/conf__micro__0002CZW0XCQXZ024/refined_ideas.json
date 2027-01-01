@@ -1,0 +1,87 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based memory profiling mechanism that utilizes a dedicated unit (NeoProf) within a CXL device-side controller to monitor memory access patterns and provide page hotness statistics and system state information to the operating system.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific hardware architecture (NeoProf within a CXL device-side controller) with a clear functional role (monitoring memory access, providing page hotness statistics to the OS). It is sufficiently specific, understandable, and represents a concrete technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An OS-level memory tiering strategy that leverages hardware-derived access statistics to enable accurate and timely promotion of hot pages within heterogeneous memory systems.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it touches on OS-level strategy, it is tightly coupled with and dependent on the hardware-derived statistics from the previous idea. However, looking at redundancy and completeness, it describes the software-side consumer mechanism. It provides an identifiable technical approach (memory tiering via hardware statistics for page promotion), but it relies on the first idea for its mechanism. Considered alongside the first idea, it represents the system-level integration of the hardware profiling. It is borderline, but can be classified as a medium-to-strong software mechanism. Let's evaluate strictly: it lacks specific algorithmic detail on *how* the promotion policy works beyond leveraging statistics. Therefore, it is underspecified as a standalone algorithm, making it Medium.",
+      "quality": "medium",
+      "revised_idea": "An OS-level memory tiering strategy that uses hardware-derived access statistics to execute page promotions in heterogeneous memory systems."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__0002CZW0XCQXZ024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves computer architecture, specifically CXL interconnects, heterogeneous memory architectures, and the design of a dedicated hardware unit (NeoProf) for memory profiling.",
+    "title": "NeoMem: Hardware/Software Co-Design for CXL-Native Memory Tiering",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhe Zhou 0002",
+        "display_name": "Zhe Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yiqi Chen",
+        "display_name": "Yiqi Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tao Zhang 0032",
+        "display_name": "Tao Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Wang 0053",
+        "display_name": "Yang Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ran Shu 0001",
+        "display_name": "Ran Shu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shuotao Xu",
+        "display_name": "Shuotao Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Peng Cheng 0005",
+        "display_name": "Peng Cheng",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Lei Qu",
+        "display_name": "Lei Qu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yongqiang Xiong",
+        "display_name": "Yongqiang Xiong",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jie Zhang 0048",
+        "display_name": "Jie Zhang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Guangyu Sun 0003",
+        "display_name": "Guangyu Sun",
+        "position": 10
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

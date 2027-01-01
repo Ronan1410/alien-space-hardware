@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Microarchitecture-aware compiler optimization for GPU embedding kernels to improve execution occupancy by addressing sub-optimal kernel configurations.",
+      "rationale": "Technical mechanism (A). The idea identifies a specific goal (improving occupancy) and a target (GPU embedding kernels), but the actual optimization method—specifically which microarchitectural parameters are tuned or how configurations are addressed—is underspecified.",
+      "quality": "medium",
+      "revised_idea": "Microarchitecture-aware compiler optimization for GPU embedding kernels to improve execution occupancy by addressing sub-optimal kernel configurations."
+    },
+    {
+      "idea": "Software-based prefetching and L2 cache pinning techniques designed to hide and mitigate long memory latency stalls during DLRM embedding table lookups on GPUs.",
+      "rationale": "Technical mechanism (A). It identifies two distinct, concrete techniques (software prefetching and L2 cache pinning) and applies them to a specific problem (memory latency) within a well-defined context (DLRM embedding table lookups).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A combined optimization strategy that integrates software prefetching and L2 pinning to address memory latency bottlenecks in DNN-based recommendation model inference.",
+      "rationale": "Redundant. This idea describes the same combination of software prefetching and L2 pinning mentioned in Idea 2, providing no additional technical insight beyond the more specific Idea 2.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__JainBJSKD24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on GPU microarchitecture characterization and the optimization of GPU execution pipelines for DLRMs, specifically addressing hardware bottlenecks such as occupancy and memory latency through software-level architectural tuning.",
+    "title": "Pushing the Performance Envelope of DNN-based Recommendation Systems Inference on GPUs",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rishabh Jain",
+        "display_name": "Rishabh Jain",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vivek M. Bhasi",
+        "display_name": "Vivek M. Bhasi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Adwait Jog",
+        "display_name": "Adwait Jog",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Anand Sivasubramaniam",
+        "display_name": "Anand Sivasubramaniam",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chita R. Das",
+        "display_name": "Chita R. Das",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

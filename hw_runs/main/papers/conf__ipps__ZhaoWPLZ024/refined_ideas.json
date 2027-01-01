@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A resource-aware quantization strategy that selects operator precision settings for distributed DNN training based on the specific compute and memory capacities of individual heterogeneous devices.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific algorithmic strategy for precision selection based on device resource constraints. It is sufficiently specific and describes a distinct technical mechanism rather than just a goal. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A layer-sensitivity predictor using a bi-directional mixed-precision indicator to evaluate the impact of different low-precision operator types, such as fixed-point versus floating-point, on neural network layer accuracy.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It proposes a concrete component (a layer-sensitivity predictor using a bi-directional mixed-precision indicator) to evaluate precision impacts. It is distinct and actionable as a hardware/software co-design mechanism. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A latency estimation mechanism for distributed mixed-precision training that employs a neighborhood-aware cost mapper to model and predict execution times across heterogeneous hardware.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / B (Analytical Contribution). It outlines a specific mechanism (neighborhood-aware cost mapper) for modeling and predicting execution times. It is specific, reusable, and represents a concrete analytical/technical tool. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A worker synchronization allocator designed to coordinate data-parallel training across hybrid devices while minimizing model accuracy degradation caused by mixed-precision execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It describes an allocator mechanism for coordinating data-parallel training under mixed-precision constraints. It is specific enough to stand as a distinct systems-level design contribution. Quality: strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ZhaoWPLZ024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the challenges of distributed training in heterogeneous GPU clusters, specifically focusing on managing disparities in compute capability and memory capacity across different hardware architectures.",
+    "title": "QSync: Quantization-Minimized Synchronous Distributed Training Across Hybrid Devices",
+    "conference": "IPPS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Juntao Zhao 0002",
+        "display_name": "Juntao Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Borui Wan",
+        "display_name": "Borui Wan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yanghua Peng",
+        "display_name": "Yanghua Peng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haibin Lin",
+        "display_name": "Haibin Lin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yibo Zhu 0001",
+        "display_name": "Yibo Zhu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chuan Wu 0001",
+        "display_name": "Chuan Wu",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

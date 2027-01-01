@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Alternate Path Micro-operation Cache Prefetching: A hardware prefetching technique that targets the micro-operation ($\\mu$-op) cache by selectively prefetching critical $\\mu$-ops belonging to the alternate (unpredicted) path of hard-to-predict conditional branches, aiming to mitigate $\\mu$-op cache pressure and reduce pipeline refill penalties.",
+      "rationale": "This is a technical mechanism (Category A) that clearly defines the target structure ($\\mu$-op cache) and the trigger condition (alternate path of conditional branches). It is actionable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Branch Predictor Confidence-Based Prefetch Triggering: A mechanism that identifies hard-to-predict conditional branches using existing branch predictor confidence metrics without requiring additional architectural state, utilizing these branches as indicators to trigger speculative refills into the $\\mu$-op cache.",
+      "rationale": "This is a technical mechanism (Category A). While related to the first idea, it describes a specific control logic method (using confidence metrics vs. path selection) to enable the prefetching. It provides a distinct implementation detail regarding the trigger mechanism. However, it functions as the control policy for the technique described in the first idea. Because the two ideas essentially define one coherent hardware optimization, this is marked as redundant to prioritize the mechanism defined in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__SinghPJR24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses processor frontend architecture, specifically micro-operation ($\\mu$-op) cache prefetching, branch prediction confidence utilization, and pipeline refill optimization in hardware.",
+    "title": "Alternate Path μ-op Cache Prefetching",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sawan Singh",
+        "display_name": "Sawan Singh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Arthur Perais",
+        "display_name": "Arthur Perais",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alexandra Jimborean",
+        "display_name": "Alexandra Jimborean",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alberto Ros 0001",
+        "display_name": "Alberto Ros",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

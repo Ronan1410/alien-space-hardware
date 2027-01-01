@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A phase-splitting deployment and scheduling strategy for LLM inference that decouples the compute-intensive prompt computation phase from the memory-intensive token generation phase by executing them on separate machines. This approach allows for phase-specific resource management, utilizing hardware that is optimized for the specific bottlenecks of each phase.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific architectural deployment and scheduling strategy (decoupling prompt computation and token generation across separate machines for phase-specific resource optimization). It is identifiable, specific, and constitutes a clear system-level design mechanism for LLM inference. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for transferring request states between machines in a split-phase inference architecture using optimized network libraries over high-speed back-plane interconnects to facilitate efficient communication between specialized hardware units.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a mechanism for request state transfer using optimized network libraries over high-speed interconnects in a split-phase architecture. However, it is slightly generic ('optimized network libraries over high-speed back-plane interconnects') regarding the exact protocol or algorithmic mechanism, but it represents a valid, specific technical sub-component of the broader architecture. Rated medium due to the slight lack of lower-level protocol details, though it is a meaningful technical requirement.",
+      "quality": "medium",
+      "revised_idea": "A state transfer mechanism in a split-phase inference architecture that communicates request states between machines over high-speed back-plane interconnects using optimized network libraries to link specialized hardware units."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__PatelCZSGMB24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes architectural-level deployment and scheduling strategies for GPU clusters, specifically addressing how to match hardware characteristics (compute vs. memory intensity) to the distinct phases of LLM inference.",
+    "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pratyush Patel",
+        "display_name": "Pratyush Patel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Esha Choukse",
+        "display_name": "Esha Choukse",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chaojie Zhang 0001",
+        "display_name": "Chaojie Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Aashaka Shah",
+        "display_name": "Aashaka Shah",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Íñigo Goiri",
+        "display_name": "Íñigo Goiri",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Saeed Maleki",
+        "display_name": "Saeed Maleki",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ricardo Bianchini",
+        "display_name": "Ricardo Bianchini",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

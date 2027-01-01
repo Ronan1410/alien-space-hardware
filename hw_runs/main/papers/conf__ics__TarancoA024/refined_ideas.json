@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "SLIDEX: A vector instruction set architecture (ISA) extension for conventional CPUs that extends the vector SIMD execution model to treat vector registers as variable-sized groups of overlapping pixel windows, enabling simultaneous processing of multiple windows to maximize data level parallelism for sliding window operations.",
+      "rationale": "This is a strong technical mechanism. It clearly defines a specific ISA extension (treating registers as variable-sized overlapping windows) and explains the intended technical benefit (maximizing data-level parallelism for sliding window operations).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cost-effective microarchitecture designed for integration into existing vector processing units with minimal modifications, which reduces data access, movement, alignment, and register file accesses by exploiting the overlapping nature of windowed image processing operations.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the goals (reducing data movement and register file access) and the general approach (exploiting overlapping windows), but it does not describe the specific hardware structures or logic used to achieve these reductions.",
+      "quality": "medium",
+      "revised_idea": "A microarchitecture for vector processing units that reduces data access, movement, and alignment overhead by exploiting the overlapping nature of windowed image processing operations to minimize register file accesses."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__TarancoA024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel vector ISA extension, microarchitecture modifications, and execution model changes for processor Vector Processing Units (VPUs) to optimize sliding window processing.",
+    "title": "SLIDEX: A Novel Architecture for Sliding Window Processing",
+    "conference": "ICS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Raúl Taranco",
+        "display_name": "Raúl Taranco",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:José-María Arnau",
+        "display_name": "José-María Arnau",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

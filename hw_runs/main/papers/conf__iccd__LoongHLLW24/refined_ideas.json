@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A resource-constrained, RRAM-aware Neural Architecture Search (NAS) framework designed to identify optimal neural network architectures that satisfy specific hardware constraints of resistive random-access memory accelerators.",
+      "rationale": "This describes a high-level research objective or framework scope rather than a specific technical mechanism (Category: A, but underspecified). It lacks the details of the search space, constraint modeling, or search algorithm that would make it a reusable technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A hardware-aware NAS framework for RRAM accelerators that incorporates specific RRAM physical constraints (e.g., crossbar size, bit-precision limits) into the reward function to optimize neural network architectures."
+    },
+    {
+      "idea": "An edge compilation approach for RRAM accelerators that employs layer partitioning, duplication, and network packing to maximize the utilization of hardware computation units (crossbars).",
+      "rationale": "This identifies a specific technical mechanism (Category: A) involving a compilation flow for hardware mapping. It describes the 'how' (partitioning, duplication, packing) sufficiently to be considered a distinct technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-objective optimization methodology for RRAM-based networks that combines a one-shot neural network approach with the Non-dominated Sorted Genetic Algorithm II (NSGA-II) to achieve Pareto optimality between model accuracy and latency.",
+      "rationale": "This is a redundant restatement of the NAS framework concept provided in the first idea (Category: A). It describes the optimization engine (NSGA-II + one-shot) for the search process already mentioned. Since the first idea captures the overall framework goal, this is redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__LoongHLLW24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research directly addresses the mapping of deep neural networks onto Resistive Random-Access Memory (RRAM) based computing-in-memory (CIM) hardware accelerators, focusing on crossbar resource utilization and hardware-aware architecture search.",
+    "title": "RNC: Efficient RRAM-aware NAS and Compilation for DNNs on Resource-Constrained Edge Devices",
+    "conference": "ICCD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kam Chi Loong",
+        "display_name": "Kam Chi Loong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shihao Han",
+        "display_name": "Shihao Han",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sishuo Liu",
+        "display_name": "Sishuo Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ning Lin",
+        "display_name": "Ning Lin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhongrui Wang",
+        "display_name": "Zhongrui Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

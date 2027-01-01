@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-based data copy engine designed to offload DRAM-PIM data transfers from the CPU, reducing core utilization and power consumption during memory movement.",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific functional hardware component (copy engine) and its primary purpose. It is a clear architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A PIM-optimized memory scheduler designed to improve the read/write throughput and efficiency of data transfers across the memory bus in PIM systems.",
+      "rationale": "Category: A (Technical Mechanism). This identifies a specific logic block (scheduler) tailored for PIM. While the specific algorithm is not detailed, it represents a concrete design component.",
+      "quality": "medium",
+      "revised_idea": "A PIM-optimized memory scheduler that prioritizes data transfer requests to improve read/write throughput and bus efficiency in systems with distinct PIM and host-CPU address spaces."
+    },
+    {
+      "idea": "A heterogeneity-aware memory mapping function that optimizes how data is mapped between the distinct address spaces of DRAM and PIM to facilitate more efficient transfers.",
+      "rationale": "Category: A (Technical Mechanism). This describes a logical mechanism (a mapping function) to resolve address space challenges. It is distinct from the copy engine and the scheduler.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__LeeHKR24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware/software co-design for a Memory Management Unit (PIM-MMU) specifically for Processing-in-Memory (PIM) architectures, involving the design of a data copy engine and a memory scheduler.",
+    "title": "PIM-MMU: A Memory Management Unit for Accelerating Data Transfers in Commercial PIM Systems",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dongjae Lee",
+        "display_name": "Dongjae Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bongjoon Hyun",
+        "display_name": "Bongjoon Hyun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Taehun Kim",
+        "display_name": "Taehun Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Minsoo Rhu",
+        "display_name": "Minsoo Rhu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

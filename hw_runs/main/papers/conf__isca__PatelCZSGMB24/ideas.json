@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes architectural-level deployment and scheduling strategies for GPU clusters, specifically addressing how to match hardware characteristics (compute vs. memory intensity) to the distinct phases of LLM inference.",
+  "ideas": [
+    "A phase-splitting deployment and scheduling strategy for LLM inference that decouples the compute-intensive prompt computation phase from the memory-intensive token generation phase by executing them on separate machines. This approach allows for phase-specific resource management, utilizing hardware that is optimized for the specific bottlenecks of each phase.",
+    "A mechanism for transferring request states between machines in a split-phase inference architecture using optimized network libraries over high-speed back-plane interconnects to facilitate efficient communication between specialized hardware units."
+  ]
+}

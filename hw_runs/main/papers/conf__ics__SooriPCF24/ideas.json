@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on software-level memory management techniques specifically designed to mitigate the performance impact of hardware-level cache slicing and hashing in Non-Uniform Cache Access (NUCA) architectures.",
+  "ideas": [
+    "A software-based technique to reverse-engineer hardware-level cache hashing functions, allowing software to determine the target cache slice for a specific memory block.",
+    "A specialized memory allocator (NUCAlloc) that manages fine-grained data placement by selecting memory addresses that map to specific, physically proximal cache slices in a NUCA architecture.",
+    "A memory allocation strategy that abstracts complex cache-aware placement logic from the developer by integrating it directly into high-level programming language containers, such as std::map and std::set."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper performs a systematic performance characterization of multi-modal generative AI workloads (TTI/TTV) to identify hardware-level execution bottlenecks, specifically relating architectural components like Convolution and Linear layers to system-level performance.",
+  "ideas": [
+    "Definition of a domain-specific sequence length metric for text-to-image and text-to-video models to quantify workload variability in diffusion model inference.",
+    "Systematic classification of TTI/TTV model architectures into Diffusion-based and Transformer-based categories to differentiate execution bottlenecks, specifically identifying that Diffusion-based models are dominated by Convolution operations while Transformer-based models are limited by Linear layer performance.",
+    "Identification of Temporal Attention as a primary system bottleneck in text-to-video generation workloads, accounting for over 60% of total attention execution time.",
+    "Methodology for characterizing workload behavior by mapping generative AI stages to LLM-centric performance patterns, specifically correlating Diffusion-based TTI inference with the LLM Prefill stage and Transformer-based TTI with the LLM Decode stage."
+  ]
+}

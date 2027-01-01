@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Extension of the Stream Design Space Exploration (DSE) framework to enable the evaluation of transformer network mapping and execution schedules across a diverse range of hardware architectures.",
+      "rationale": "This is a description of an experimental procedure (using a tool to perform evaluation). While a DSE framework can be a contribution, 'extending a framework to enable evaluation' is an procedural objective rather than a novel technical mechanism or analytical model.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Layer-fused scheduling for transformer networks on multi-accelerator platforms designed to optimize latency, energy efficiency, and memory requirements.",
+      "rationale": "This describes a technical mechanism (a scheduling algorithm for hardware mapping). However, it is underspecified; it lacks the core logic of the fusion (e.g., how the scheduling handles data movement or dependency constraints), making it a medium-level description of a technical approach.",
+      "quality": "medium",
+      "revised_idea": "A layer-fusion scheduling algorithm for transformer networks that optimizes multi-accelerator hardware utilization by co-scheduling dependent layers to reduce inter-accelerator communication and off-chip memory access."
+    },
+    {
+      "idea": "A memory-reduction mechanism that adapts the execution schedule of transformer attention heads based on their input size to minimize the memory footprint required for active feature data.",
+      "rationale": "This is a strong candidate for a technical mechanism. It defines a specific constraint (input size), a specific target (attention heads), and a specific technical approach (adaptive scheduling) to solve a clear problem (memory footprint).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isqed__CollemanSJV24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the mapping and execution scheduling of transformer networks on multi-accelerator platforms and neural processor hardware, explicitly dealing with hardware-software co-optimization and design space exploration for hardware architectures.",
+    "title": "Optimizing Layer-Fused Scheduling of Transformer Networks on Multi-accelerator Platforms",
+    "conference": "ISQED",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Steven Colleman",
+        "display_name": "Steven Colleman",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Arne Symons",
+        "display_name": "Arne Symons",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Victor J. B. Jung",
+        "display_name": "Victor J. B. Jung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Marian Verhelst",
+        "display_name": "Marian Verhelst",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

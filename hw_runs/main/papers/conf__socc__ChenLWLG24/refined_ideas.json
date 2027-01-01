@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "Dual-engine hardware accelerator architecture for depthwise separable convolution (DSC) that enables concurrent utilization of depthwise convolution (DWC) and pointwise convolution (PWC) processing elements across all layers.",
+      "rationale": "This describes a technical mechanism (Type A) involving a specific dataflow and architectural organization (dual-engine) to solve a throughput bottleneck in DSCs. It is sufficiently specific and reusable for an accelerator design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Non-convolutional hardware unit designed to merge dequantization, batch normalization, ReLU, and quantization into a combined fixed-point multiplication and addition operation, reducing intermediate data access and latency between DWC and PWC stages.",
+      "rationale": "This is a technical mechanism (Type A) representing a specific hardware logic transformation (fusing activation and normalization operations into fused fixed-point arithmetic). It is distinct from the dual-engine architecture and contributes to a concrete architectural improvement.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__socc__ChenLWLG24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific hardware architecture (dual-engine accelerator) implemented in 22nm FDSOI technology, focusing on circuit-level optimizations and dataflow management for depthwise separable convolutions.",
+    "title": "EDEA: Efficient Dual-Engine Accelerator for Depthwise Separable Convolution with Direct Data Transfer",
+    "conference": "SOCC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yi Chen",
+        "display_name": "Yi Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jie Lou",
+        "display_name": "Jie Lou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Malte Wabnitz",
+        "display_name": "Malte Wabnitz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Johnson Loh",
+        "display_name": "Johnson Loh",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tobias Gemmeke",
+        "display_name": "Tobias Gemmeke",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

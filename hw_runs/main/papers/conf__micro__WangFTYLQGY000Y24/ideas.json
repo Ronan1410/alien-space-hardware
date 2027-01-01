@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper introduces SOFA, a hardware accelerator and algorithm-hardware co-design for dynamic sparse acceleration in Transformer inference, detailing novel computing paradigms, scheduling/tiling mechanisms, and presenting hardware evaluation results against GPUs and other accelerators.",
+  "ideas": [
+    "A leading zero computing paradigm for predicting attention sparsity using log-based add-only operations, designed to avoid the computational overhead of sparsity prediction in Transformer inference.",
+    "A cross-stage coordinated tiling principle combined with distributed sorting and a sorted updating FlashAttention mechanism, designed to coordinate execution stages and optimize memory access and latency during large-scale token parallel processing.",
+    "A compute-memory optimized hardware accelerator architecture (SOFA) tailored to support log-based sparsity prediction, distributed sorting, and cross-stage coordinated tiling for dynamic sparse Transformer inference."
+  ]
+}

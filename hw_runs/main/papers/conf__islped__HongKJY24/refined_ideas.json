@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A DNN weight compression and protection scheme (LOCo) designed for mobile LPDDR memory that features a 3-staged protection mechanism tailored to DNN weight characteristics to mitigate storage overhead.",
+      "rationale": "This is a technical mechanism (Category A). However, it is rated medium because it is underspecified; while it mentions a '3-staged protection mechanism,' it does not explain the nature or function of these stages, leaving the actual technical approach as a black box.",
+      "quality": "medium",
+      "revised_idea": "A DNN weight compression and protection scheme (LOCo) for mobile LPDDR memory that employs a 3-staged protection mechanism tailored to DNN weight characteristics to mitigate storage overhead."
+    },
+    {
+      "idea": "A memory protection granularity reduction technique that shifts the internal Error Correction Code (IECC) engine operation from SEC(136,128) to SECDED(72,64) in LPDDR memory banks to eliminate power-intensive internal read-modify-write operations while enhancing reliability.",
+      "rationale": "This is a strong technical mechanism (Category A). It identifies a specific hardware modification (changing ECC parameters from SEC(136,128) to SECDED(72,64)), the specific location of the change (LPDDR memory banks), and the precise hardware optimization achieved (elimination of internal read-modify-write operations).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__HongKJY24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses mobile device memory architecture (LPDDR), internal Error Correction Code (IECC) engines, memory granularity reduction, and power/latency optimization for hardware memory systems.",
+    "title": "LOCo: LPDDR Optimization with Compression and IECC scheme for DNN Inference",
+    "conference": "ISLPED",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jae-Youn Hong",
+        "display_name": "Jae-Youn Hong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sungkyu Kim",
+        "display_name": "Sungkyu Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Je-Woo Jang",
+        "display_name": "Je-Woo Jang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joon-Sung Yang",
+        "display_name": "Joon-Sung Yang",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

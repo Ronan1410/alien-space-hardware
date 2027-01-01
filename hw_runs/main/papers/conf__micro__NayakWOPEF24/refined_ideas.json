@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Formalization of attention algorithm design space using 'Einsum cascades': A methodology to taxonomize attention kernels by representing them as cascades of Einstein summations, allowing for the inference of lower bounds on input data passes and their relationship to required on-chip buffer capacity.",
+      "rationale": "Contribution Type: B (Analytical Contribution). The idea proposes a specific analytical framework (Einsum cascades) to model attention algorithms, connect them to data pass lower bounds, and derive on-chip buffer requirements. It is a reusable, mathematically and structurally grounded method, making it strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "FuseMax spatial array mapping and binding: A hardware-software co-design approach that maps transformer attention operations onto a spatial array-style architecture to achieve sequence-length-independent on-chip buffer requirements and eliminate off-chip memory bottlenecks.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete hardware-software co-design mapping and binding approach targeted at spatial arrays to solve specific memory scaling bottlenecks in transformers. It is sufficiently specific to be an identifiable architectural/mapping technique, qualifying as strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__NayakWOPEF24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel spatial array-style hardware architecture ('FuseMax') and a specific mapping/binding technique for transformer attention workloads to address memory-bandwidth and compute utilization bottlenecks.",
+    "title": "FuseMax: Leveraging Extended Einsums to Optimize Attention Accelerator Design",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nandeeka Nayak",
+        "display_name": "Nandeeka Nayak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinrui Wu",
+        "display_name": "Xinrui Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Toluwanimi O. Odemuyiwa",
+        "display_name": "Toluwanimi O. Odemuyiwa",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael Pellauer",
+        "display_name": "Michael Pellauer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Christopher W. Fletcher",
+        "display_name": "Christopher W. Fletcher",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A sub-entry sharing-aware Translation Lookaside Buffer (TLB) management technique (STAR) for partitioned GPUs that dynamically shares TLB entries across multiple base addresses to optimize address translation storage and utilization.",
+      "rationale": "This is a redundant restatement of the second idea. While it provides the name of the technique (STAR), it functions as a high-level summary of the objective rather than providing the specific operational mechanism described in the more informative candidate.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic adjustment mechanism for TLB entries that evaluates sub-entry utilization—where sub-entries map to multiple pages within an aligned range—switching between shared and non-shared states based on current workload demand to mitigate sharing interference in multi-instance GPU environments.",
+      "rationale": "Technical Mechanism. This idea identifies a specific mechanism (a state-switching logic between shared and non-shared modes) triggered by a specific metric (sub-entry utilization within aligned ranges) to solve a hardware-specific problem (sharing interference in multi-instance GPUs).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__LiWWE0JT24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on GPU hardware architecture, specifically addressing last-level Translation Lookaside Buffer (TLB) sharing interference and sub-entry utilization within NVIDIA's Multi-Instance GPU (MIG) technology.",
+    "title": "STAR: Sub-Entry Sharing-Aware TLB for Multi-Instance GPU",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bingyao Li 0001",
+        "display_name": "Bingyao Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yueqi Wang 0007",
+        "display_name": "Yueqi Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tianyu Wang",
+        "display_name": "Tianyu Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lieven Eeckhout",
+        "display_name": "Lieven Eeckhout",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jun Yang 0002",
+        "display_name": "Jun Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xulong Tang",
+        "display_name": "Xulong Tang",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

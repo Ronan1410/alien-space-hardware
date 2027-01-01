@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research addresses optimizing distributed inference for Large Language Models by reducing communication overhead (Alltoall) and optimizing the mapping of computational tasks (experts) to physical hardware (GPUs) based on communication patterns and topologies.",
+  "ideas": [
+    "Inter-layer expert affinity exploitation: A method for accelerating Mixture-of-Experts (MoE) inference by leveraging the implicit tendency of tokens to be routed to specific, predictable experts across consecutive layers.",
+    "Context-coherent expert parallelism: A distributed inference strategy that reduces communication overhead by replacing the standard two Alltoall communication operations (required for routing and aggregation) with a single Alltoall operation through optimized expert placement.",
+    "Integer programming for expert-to-GPU mapping: An optimization mechanism that employs an integer programming model to map experts to specific GPUs in a distributed system, minimizing cross-GPU routing latency based on inter-layer affinity characteristics."
+  ]
+}

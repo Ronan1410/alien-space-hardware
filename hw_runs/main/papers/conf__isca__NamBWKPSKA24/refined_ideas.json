@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-method reverse-engineering framework for DRAM chips that cross-validates activate-induced bitflips (AIBs), retention time testing, and RowCopy to map the physical size, structure, and operation of subarrays, memory array tiles (MATs), and rows.",
+      "rationale": "Category: TECHNICAL MECHANISM. The idea describes a concrete multi-method framework (cross-validating AIBs, retention testing, and RowCopy) to map DRAM physical structures. It is specific, identifiable, and constitutes a reusable technical methodology for reverse-engineering DRAM microarchitectures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A microscopic analysis technique for DRAM cell layout (6F2 cell structure) that rectifies misinterpretations of address mapping and data swizzling to identify specific data patterns that accelerate AIBs.",
+      "rationale": "Category: EXPERIMENTAL FINDING / PROCEDURE. While it mentions a microscopic analysis technique, the core of the idea is focused on analyzing layout to rectify mapping interpretations and identify patterns accelerating AIBs. It leans heavily toward an experimental procedure/finding rather than a standalone technical mechanism or analytical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A diagnostic-based protection mechanism for DRAM that leverages the identified physical vulnerabilities in modern DRAM microarchitectures to mitigate AIBs such as RowHammer and RowPress.",
+      "rationale": "Category: TECHNICAL MECHANISM. However, this idea is extremely vague ('diagnostic-based protection mechanism... that leverages identified physical vulnerabilities') without specifying how the protection mechanism actually works, making it underspecified and non-reusable as a concrete technical design.",
+      "quality": "medium",
+      "revised_idea": "A diagnostic-based protection mechanism for DRAM that utilizes physical vulnerability metrics to mitigate activate-induced bitflips such as RowHammer and RowPress."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__NamBWKPSKA24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on reverse-engineering the microarchitecture and internal physical structure (subarrays, MATs, and cell layout) of commodity DRAM chips and proposes mechanisms to mitigate memory-related vulnerabilities like RowHammer.",
+    "title": "DRAMScope: Uncovering DRAM Microarchitecture and Characteristics by Issuing Memory Commands",
+    "conference": "ISCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hwayong Nam",
+        "display_name": "Hwayong Nam",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seungmin Baek",
+        "display_name": "Seungmin Baek",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minbok Wi",
+        "display_name": "Minbok Wi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael Jaemin Kim",
+        "display_name": "Michael Jaemin Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaehyun Park 0006",
+        "display_name": "Jaehyun Park",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chihun Song",
+        "display_name": "Chihun Song",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

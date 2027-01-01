@@ -1,0 +1,87 @@
+{
+  "ratings": [
+    {
+      "idea": "A general-purpose near-data processing (NDP) architecture integrated into CXL memory controllers designed to support diverse memory-bound applications without relying on application-specific hardware units or costly traditional CPU/GPU cores.",
+      "rationale": "This idea represents a TECHNICAL MECHANISM (Category A). It proposes a specific architectural placement (within CXL controllers) and a defined design constraint (general-purpose compute versus application-specific logic). While it describes the 'what' and 'where', it lacks the 'how'—the specific dataflow, ISA, or hardware structure that enables general-purpose compute within the controller. It is a clear architectural proposal, but underspecified.",
+      "quality": "medium",
+      "revised_idea": "A general-purpose NDP architecture integrated into CXL memory controllers that utilizes a programmable processing element (PE) array or lightweight execution engine to support diverse memory-bound applications, substituting application-specific hardware units with a reconfigurable instruction-set-based compute fabric."
+    },
+    {
+      "idea": "A low-latency communication mechanism targeting fine-grained near-data processing offloading to bypass the $\\mu\\mathbf{s}\text{-scale}$ latency overheads typically incurred by standard CXL.io/PCIe-based host-to-controller interfaces.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific bottleneck (CXL.io/PCIe software/protocol overhead) and proposes a specialized low-latency path for offloading. This is a substantive architectural contribution that is distinguishable from the NDP architecture itself, as it focuses on the interconnect protocol and host-device handshake efficiency.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__HamHPSWYBPSLK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses hardware architecture design concerning Compute Express Link (CXL) memory expanders, memory controllers, and near-data processing (NDP) hardware offloading mechanisms.",
+    "title": "Low-Overhead General-Purpose Near-Data Processing in CXL Memory Expanders",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyungkyu Ham",
+        "display_name": "Hyungkyu Ham",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jeongmin Hong 0001",
+        "display_name": "Jeongmin Hong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Geonwoo Park",
+        "display_name": "Geonwoo Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yunseon Shin",
+        "display_name": "Yunseon Shin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Okkyun Woo",
+        "display_name": "Okkyun Woo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wonhyuk Yang",
+        "display_name": "Wonhyuk Yang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jinhoon Bae",
+        "display_name": "Jinhoon Bae",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Eunhyeok Park",
+        "display_name": "Eunhyeok Park",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Hyojin Sung",
+        "display_name": "Hyojin Sung",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Eui-Cheol Lim",
+        "display_name": "Eui-Cheol Lim",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Gwangsun Kim",
+        "display_name": "Gwangsun Kim",
+        "position": 10
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

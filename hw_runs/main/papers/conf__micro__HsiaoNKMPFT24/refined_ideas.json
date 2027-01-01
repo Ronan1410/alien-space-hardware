@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "An automated methodology for synthesizing a complete set of formally verified microarchitectural execution paths (μPATHS) for each instruction from System Verilog processor designs, instruction encodings, and design metadata.",
+      "rationale": "This is a strong contribution (Type A/B). It describes an identifiable, reusable methodology for formal verification of microarchitectural states. It provides a clear, high-level mechanism for bridging RTL and formal verification.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for detecting microarchitectural side channels by identifying instructions that exhibit more than one microarchitectural execution path (μPATH) within a processor design.",
+      "rationale": "This is a medium contribution (Type A). It provides a concrete heuristic for side-channel detection based on the output of the mechanism described in the first idea. It is slightly underspecified regarding the implementation of the detection logic but represents a distinct, actionable technical approach.",
+      "quality": "medium",
+      "revised_idea": "A technique for detecting microarchitectural side channels by flagging instructions that exhibit input-dependent microarchitectural execution paths (μPATHs) within a processor design."
+    },
+    {
+      "idea": "A methodology for synthesizing formally verified leakage contracts from System Verilog processor designs by combining multi-μPATH synthesis with symbolic information flow analysis.",
+      "rationale": "This is a strong contribution (Type A/B). It describes a sophisticated, multi-stage analytical framework that combines formal synthesis with information flow analysis to generate verifiable security properties (leakage contracts). It is distinct from the basic path synthesis and the simple side-channel detection heuristic.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__HsiaoNKMPFT24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the automated synthesis of microarchitectural models from System Verilog RTL for the purposes of hardware security verification and the detection of microarchitectural side channels in processors.",
+    "title": "RTL2MμPATH: Multi-μPATH Synthesis with Applications to Hardware Security Verification",
+    "conference": "MICRO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yao Hsiao",
+        "display_name": "Yao Hsiao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nikos Nikoleris",
+        "display_name": "Nikos Nikoleris",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Artem Khyzha",
+        "display_name": "Artem Khyzha",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dominic P. Mulligan",
+        "display_name": "Dominic P. Mulligan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Gustavo Petri",
+        "display_name": "Gustavo Petri",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Christopher W. Fletcher",
+        "display_name": "Christopher W. Fletcher",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Caroline Trippel",
+        "display_name": "Caroline Trippel",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

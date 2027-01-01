@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A monotonic indexing representation for mesh primitives based on the Morton index, which serves as an alternative to explicit spatial coordinate and refinement level encoding to optimize low-level quadrant manipulation algorithms.",
+      "rationale": "This is a Technical Mechanism (Type A) describing a specific data representation (Morton index-based monotonic indexing) to replace explicit coordinate and level encoding for optimizing mesh manipulation algorithms. It is well-defined, specific, and actionable as a hardware/software data structure design.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A SIMD-optimized data representation for mesh primitives using 128-bit AVX quad integers, designed to leverage data-level parallelism and vector instructions for adaptive mesh refinement algorithms.",
+      "rationale": "This is a Technical Mechanism (Type A) detailing a concrete vectorization scheme (128-bit AVX quad integers) for mesh primitives to exploit SIMD parallelism. It is distinct from the first idea (which focuses on the indexing representation/encoding scheme rather than the hardware vector packing and SIMD execution format) and provides sufficient architectural specificity.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KirilinB24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes new data representations for mesh primitives specifically designed to exploit SIMD (AVX2) hardware architectures and improve computational performance through data-level parallelism.",
+    "title": "Alternative Quadrant Representations with Morton Index and AVX2 Vectorization for AMR Algorithms within the p4est Software Library",
+    "conference": "IPPS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mikhail Kirilin",
+        "display_name": "Mikhail Kirilin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Carsten Burstedde",
+        "display_name": "Carsten Burstedde",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
