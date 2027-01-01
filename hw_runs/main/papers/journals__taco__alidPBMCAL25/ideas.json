@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research addresses performance and scalability bottlenecks in distributed-memory systems by optimizing task-based programming models, specifically focusing on communication-computation overlap and reducing runtime overhead in high-performance computing environments.",
+  "ideas": [
+    "A mechanism for representing iterative applications in task-based programming models by expressing single iterations as cyclic task graphs, which avoids the performance bottleneck of sequentially reconstructing the entire task graph at each timestep.",
+    "A runtime execution strategy that partitions cyclic task graphs across distributed nodes and precomputes MPI transfers to reduce message overhead and task creation latency in iterative workloads.",
+    "An approach to integrate MPI communications directly into the application's task graph, enabling the automatic overlapping of computation and communication in distributed-memory systems."
+  ]
+}

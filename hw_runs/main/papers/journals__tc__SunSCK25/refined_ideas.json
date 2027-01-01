@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An inner-outer-hybrid product (IOHP) dataflow that combines inner product (IP) and outer product (OP) logic. This method enables input matrix reuse across processing elements using IP-style movement while simultaneously bypassing zero-element computations within individual processing elements using OP-style logic.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies a specific architectural approach (IOHP) and explains the precise technical benefit: using IP logic for inter-PE data reuse and OP logic for intra-PE zero-skipping.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified computing pipeline for sparse matrix multiplication consisting of three stages: encoding, partial sum (psum) calculation, and address mapping. This pipeline is designed to efficiently support both sparse-sparse (SSMM) and sparse-dense (SDMM) matrix multiplications by applying hybrid IOHP logic across its execution stages.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it defines the stages of the pipeline, it lacks detail on how these stages are specifically implemented to unify SSMM and SDMM beyond the application of the IOHP logic already described in the first idea.",
+      "quality": "medium",
+      "revised_idea": "A unified computing pipeline for sparse matrix multiplication that supports both sparse-sparse (SSMM) and sparse-dense (SDMM) operations through three integrated stages: encoding, partial sum (psum) calculation, and address mapping, utilizing hybrid IOHP logic to handle the disparate data requirements of both multiplication types."
+    },
+    {
+      "idea": "An adaptive partition strategy for matrix tiling that adjusts the tiling of input matrices based on their sparsity ratios to optimize on-chip memory utilization and reduce DRAM access overhead.",
+      "rationale": "This is a weak contribution. It describes a high-level objective (adaptive tiling based on sparsity) rather than a concrete technical mechanism. It does not explain the 'how'—such as the specific algorithm, heuristic, or formula used to determine the partition boundaries.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__SunSCK25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator (IOPS) for sparse matrix multiplication, specifically discussing processing elements (PEs), on-chip storage, DRAM access reduction, and a specific three-stage computing pipeline.",
+    "title": "IOPS: A Unified SpMM Accelerator Based on Inner-Outer-Hybrid Product",
+    "conference": "TC",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wenhao Sun",
+        "display_name": "Wenhao Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wendi Sun",
+        "display_name": "Wendi Sun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Song Chen 0001",
+        "display_name": "Song Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yi Kang",
+        "display_name": "Yi Kang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

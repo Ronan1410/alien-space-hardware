@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for representing iterative applications in task-based programming models by expressing single iterations as cyclic task graphs, which avoids the performance bottleneck of sequentially reconstructing the entire task graph at each timestep.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific structural approach (cyclic task graphs) to solve a concrete performance problem (graph reconstruction overhead) in a specific domain (iterative applications in task-based models).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime execution strategy that partitions cyclic task graphs across distributed nodes and precomputes MPI transfers to reduce message overhead and task creation latency in iterative workloads.",
+      "rationale": "This is a strong technical mechanism. It describes a specific runtime strategy involving partitioning and precomputation of communication to address latency and overhead in distributed iterative workloads.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An approach to integrate MPI communications directly into the application's task graph, enabling the automatic overlapping of computation and communication in distributed-memory systems.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It states the goal (overlapping computation and communication) and the general method (integrating MPI into the graph), but lacks the specific detail of how this integration is achieved to distinguish it from general task-based communication frameworks.",
+      "quality": "medium",
+      "revised_idea": "A method for representing MPI communication primitives as nodes within a task graph to enable the automatic overlapping of computation and communication in distributed-memory systems."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__alidPBMCAL25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses performance and scalability bottlenecks in distributed-memory systems by optimizing task-based programming models, specifically focusing on communication-computation overlap and reducing runtime overhead in high-performance computing environments.",
+    "title": "Leveraging iterative applications to improve the scalability of task-based programming models on distributed systems",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Omar Shaaban Ibrahim ali",
+        "display_name": "Omar Shaaban Ibrahim ali",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Juliette Fournis d'Albiat",
+        "display_name": "Juliette Fournis d'Albiat",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Isabel Piedrahita",
+        "display_name": "Isabel Piedrahita",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Vicenç Beltran 0001",
+        "display_name": "Vicenç Beltran",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xavier Martorell",
+        "display_name": "Xavier Martorell",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Paul M. Carpenter",
+        "display_name": "Paul M. Carpenter",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Eduard Ayguadé",
+        "display_name": "Eduard Ayguadé",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jesús Labarta",
+        "display_name": "Jesús Labarta",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

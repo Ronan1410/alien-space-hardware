@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A fully pipelined, reconfigurable dataflow architecture for Sparse-Sparse Matrix Multiplication (SpMSpM) that supports multiple distinct dataflow variants simultaneously to adapt to different computing environments.",
+      "rationale": "This is a technical mechanism (architecture). While it describes a concrete goal and a specific capability (simultaneous support for multiple dataflow variants), it is somewhat high-level and underspecified regarding the actual implementation of the reconfigurability, making it a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "A reconfigurable dataflow architecture for Sparse-Sparse Matrix Multiplication (SpMSpM) that simultaneously supports multiple distinct dataflow variants to adapt to varying computing environments."
+    },
+    {
+      "idea": "An element-level merging mechanism for sparse matrix operations that utilizes a Two-stage Pipeline Adder Network (TPAN) and a Position-based Psum Array (PPA) to hide merging computation overhead.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware problem (merging overhead in sparse operations) and proposes a concrete, identifiable solution using named structures (TPAN and PPA). It is specific and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Dataflow Switcher (DSwitcher) that utilizes quantitative analysis of dataflows to enable efficient and accurate transitions between different hardware dataflow configurations.",
+      "rationale": "This is a technical mechanism (control logic). However, the description 'utilizes quantitative analysis' is vague and does not explain the actual method or metric used to perform the switching, which makes the contribution underspecified.",
+      "quality": "medium",
+      "revised_idea": "A Dataflow Switcher (DSwitcher) that employs quantitative dataflow analysis to manage transitions between different hardware dataflow configurations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__WangMZLWZLLC25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware accelerator architecture (SpMARD) for Sparse-Sparse Matrix Multiplication, detailing architectural components such as an adder network, a psum array, and a dataflow switcher.",
+    "title": "SpMARD: A Sparse-Sparse Matrix Multiplication Accelerator with Reconfigurable Dataflow for DNN Workloads",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Bo Wang 0159",
+        "display_name": "Bo Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sheng Ma",
+        "display_name": "Sheng Ma",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunping Zhao",
+        "display_name": "Yunping Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shengbai Luo",
+        "display_name": "Shengbai Luo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lizhou Wu",
+        "display_name": "Lizhou Wu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jianmin Zhang",
+        "display_name": "Jianmin Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dongsheng Li 0001",
+        "display_name": "Dongsheng Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tiejun Li",
+        "display_name": "Tiejun Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zhuojun Chen",
+        "display_name": "Zhuojun Chen",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

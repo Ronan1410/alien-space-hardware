@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A sparsity-aware hardware architecture for Quadratic Programming (QP) solvers that utilizes customized storage schemes and specialized Sparse Matrix Multiplication (SpMM) and Sparse Matrix-Vector Multiplication (SpMV) units tailored to the specific sparse patterns of QP matrix operations.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architecture and the concrete components (custom storage, specialized SpMM/SpMV units) used to address a specific problem (QP sparsity patterns).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-level dataflow optimization strategy for hardware accelerators comprising three tiers: intra-operator acceleration via parallelization and pipelining, inter-operator acceleration via fine-grained pipelining based on data dependency analysis, and system-level acceleration via the pipelined mapping of task steps between a CPU and an FPGA.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a clear, multi-tiered optimization strategy with specific, identifiable techniques (parallelization, dependency-based pipelining, and CPU-FPGA task mapping).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-friendly implementation of the Alternating Direction Method of Multipliers (ADMM) for solving QP problems, integrated with a highly parallelizable Preconditioned Conjugate Gradient (PCG) method to accelerate the resolution of associated linear systems.",
+      "rationale": "This is a technical mechanism (Type A) describing an algorithmic integration, but it is underspecified. While it identifies the algorithms used (ADMM and PCG), it lacks the specific hardware-level mechanisms or design methods that define how the implementation is made 'hardware-friendly'.",
+      "quality": "medium",
+      "revised_idea": "An integrated implementation of the Alternating Direction Method of Multipliers (ADMM) and the Preconditioned Conjugate Gradient (PCG) method for solving Quadratic Programming (QP) problems."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZhangNTZYLH25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and implementation of a dedicated hardware accelerator on an FPGA, including customized storage schemes, sparse matrix operation units, and multi-level dataflow optimizations.",
+    "title": "A Sparsity-Aware Autonomous Path Planning Accelerator with HW/SW Co-Design and Multi-Level Dataflow Optimization",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yifan Zhang",
+        "display_name": "Yifan Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaoyu Niu",
+        "display_name": "Xiaoyu Niu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hongzheng Tian",
+        "display_name": "Hongzheng Tian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yanjun Zhang 0013",
+        "display_name": "Yanjun Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bo Yu 0014",
+        "display_name": "Bo Yu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shaoshan Liu",
+        "display_name": "Shaoshan Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Sitao Huang",
+        "display_name": "Sitao Huang",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

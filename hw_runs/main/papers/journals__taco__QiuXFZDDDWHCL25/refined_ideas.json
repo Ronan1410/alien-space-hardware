@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A divide-and-conquer framework that decomposes a Task Dependency Graph (TDG) into independent subgraphs, enabling the simultaneous exploitation of both coarse-grained and fine-grained parallelism in sparse iterative solvers.",
+      "rationale": "This is a Technical Mechanism. It defines a specific architectural/algorithmic approach (divide-and-conquer decomposition of a TDG) for a specific application (sparse iterative solvers) to achieve a clear technical goal. It is sufficiently specific and standalone.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive in-warp scheduling strategy designed to optimize GPU thread allocation for subgraphs that exhibit varying degrees of parallelism.",
+      "rationale": "This is a Technical Mechanism. While it identifies the goal and the target (GPU warp scheduling for subgraphs), it is underspecified because it does not describe the mechanism used to achieve the 'adaptation'. It is a genuine contribution but lacks detail to be rated strong.",
+      "quality": "medium",
+      "revised_idea": "An adaptive in-warp scheduling strategy for GPU thread allocation that optimizes resource utilization based on the degree of parallelism exhibited by decomposed subgraphs."
+    },
+    {
+      "idea": "A hybrid parallelization scheme that employs different parallelization approaches across different levels of divide-and-conquer recursion to balance the trade-off between execution parallelism and solver convergence.",
+      "rationale": "This is a Technical Mechanism. It describes a specific strategy (multi-level hybrid parallelization) and the technical trade-off it addresses (parallelism vs. convergence). The approach is clearly identifiable and distinct from the general framework.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__QiuXFZDDDWHCL25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a framework and specific scheduling strategies (in-warp scheduling) to optimize the execution of parallel algorithms on GPU architectures, specifically addressing data dependency and thread allocation challenges.",
+    "title": "DCSolver: Accelerating Sparse Iterative Solvers via Divide-and-Conquer on GPUs",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Haozhong Qiu",
+        "display_name": "Haozhong Qiu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chuanfu Xu",
+        "display_name": "Chuanfu Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jianbin Fang",
+        "display_name": "Jianbin Fang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jian Zhang 0115",
+        "display_name": "Jian Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Liang Deng",
+        "display_name": "Liang Deng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhe Dai",
+        "display_name": "Zhe Dai",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yue Ding 0001",
+        "display_name": "Yue Ding",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yue Wang",
+        "display_name": "Yue Wang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zhimeng Han",
+        "display_name": "Zhimeng Han",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yonggang Che",
+        "display_name": "Yonggang Che",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Jie Liu 0002",
+        "display_name": "Jie Liu",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

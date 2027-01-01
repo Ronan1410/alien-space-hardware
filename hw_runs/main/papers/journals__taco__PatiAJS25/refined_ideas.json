@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for identifying 'globally optimized (GO)-Kernels' that are designed based on the global resource availability across all concurrent operations on a GPU, rather than assuming isolated kernel execution, to reduce hardware resource contention.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific approach to kernel design (GO-Kernels) to mitigate resource contention. However, it is rated medium because the 'method for identifying' these kernels is not sufficiently explained; it describes the goal and the basis of the optimization but not the actual technical implementation of the identification process.",
+      "quality": "medium",
+      "revised_idea": "A method for identifying 'globally optimized (GO)-Kernels' by analyzing global resource availability across concurrent GPU operations to reduce hardware resource contention, shifting the design focus from isolated kernel execution to concurrent resource utilization."
+    },
+    {
+      "idea": "A lightweight dynamic logic mechanism for GPU kernel scheduling that utilizes runtime information—such as input sizes and current available hardware parallelism—to select and execute the most performant combinations of concurrent GEMM kernels.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete scheduling logic, identifies the specific runtime inputs used for decision-making (input sizes, available parallelism), and targets a specific workload (GEMM kernels). The approach is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__PatiAJS25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on mitigating resource contention and optimizing kernel scheduling for GPU accelerators, specifically for general matrix multiplication (GEMM) primitives, which directly impacts hardware performance and utilization.",
+    "title": "GOLDYLOC: Global Optimizations & Lightweight Dynamic Logic for Concurrency",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Suchita Pati",
+        "display_name": "Suchita Pati",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shaizeen Aga",
+        "display_name": "Shaizeen Aga",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nuwan Jayasena",
+        "display_name": "Nuwan Jayasena",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Matthew D. Sinclair",
+        "display_name": "Matthew D. Sinclair",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

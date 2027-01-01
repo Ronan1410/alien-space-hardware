@@ -1,0 +1,80 @@
+{
+  "ratings": [
+    {
+      "idea": "A hotness-aware data separation mechanism that stores hot KV pairs in dedicated persistent memory (PM) zones to enable centralized and lightweight compaction.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural approach (hotness-aware separation into dedicated PM zones) and a clear technical objective (centralized, lightweight compaction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized storage zone structure in persistent memory designed to optimize space utilization for cold KV pairs.",
+      "rationale": "This represents a technical mechanism, but it is underspecified. It mentions a 'specialized structure' without describing the characteristics of that structure, making it difficult to understand the implementation without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A specialized storage zone structure in persistent memory specifically optimized to increase space utilization for cold key-value (KV) pairs."
+    },
+    {
+      "idea": "A hierarchical data framework for hot KV pairs in persistent memory intended to increase the cache hit ratio.",
+      "rationale": "This is a technical mechanism that is insufficiently explained. While it proposes a 'hierarchical framework', it does not specify the nature of the hierarchy or how it interacts with the cache.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical data framework for managing hot key-value (KV) pairs in persistent memory to improve the cache hit ratio."
+    },
+    {
+      "idea": "A recycling strategy for invalid hot KV pairs within a storage zone to enhance the space utilization efficiency of persistent memory.",
+      "rationale": "This is a technical mechanism, but it is incomplete. The term 'recycling strategy' is too generic and does not explain the method used to identify or reclaim the invalid pairs.",
+      "quality": "medium",
+      "revised_idea": "A recycling strategy for reclaiming space occupied by invalid hot key-value (KV) pairs within persistent memory storage zones."
+    },
+    {
+      "idea": "A dynamic window-based adaptive adjustment mechanism for managing the persistent memory zone pool to optimize overall space utilization.",
+      "rationale": "This is a strong technical mechanism. It specifies the method (dynamic window-based adaptive adjustment) and the target of the optimization (the PM zone pool).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SunYCZYQ25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes software-level optimizations (LSM-tree management) that are explicitly designed around the architectural properties and space/performance constraints of Persistent Memory (PM) hardware.",
+    "title": "HAKV: A Hotness-Aware Zone Management Approach to Optimizing Performance of LSM-tree-based Key-Value Stores",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hui Sun 0002",
+        "display_name": "Hui Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qianli Yue",
+        "display_name": "Qianli Yue",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guanzhong Chen",
+        "display_name": "Guanzhong Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yi Zou",
+        "display_name": "Yi Zou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yinliang Yue",
+        "display_name": "Yinliang Yue",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiao Qin 0001",
+        "display_name": "Xiao Qin",
+        "position": 5
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

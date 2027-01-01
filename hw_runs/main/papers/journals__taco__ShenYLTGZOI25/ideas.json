@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research optimizes the interaction between a software-level storage structure (LSM-tree) and the specific architectural constraints of Zoned Namespaces (ZNS) SSDs, specifically focusing on zone management and write amplification.",
+  "ideas": [
+    "A data-lifetime estimation technique for LSM-trees that calculates the expected lifetime of data by considering both its associated tree level and the data overlapping ratio between that level and its neighboring levels.",
+    "A zone allocation scheme for ZNS SSDs that uses data-lifetime estimation to group data with similar lifetimes into the same zone, aiming to improve space utilization and reduce write amplification.",
+    "An adaptive garbage collection scheme for ZNS SSDs that selects zones for reclamation based on data overlapping ratios to minimize the volume of data migration."
+  ]
+}

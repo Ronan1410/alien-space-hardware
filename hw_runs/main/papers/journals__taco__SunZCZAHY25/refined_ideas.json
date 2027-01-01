@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A data placement strategy for concurrent graph snapshot processing that minimizes CPU-GPU communication overhead by selectively offloading unshared graph data to the CPU while maintaining shared graph data on the GPU.",
+      "rationale": "This is a Technical Mechanism. It describes a specific data placement logic (shared vs. unshared) to optimize memory movement between CPU and GPU, which is a clear and reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous co-execution model for concurrent graph processing that partitions workloads by using kernel fusion to process shared graph data on the GPU while simultaneously executing snapshot-specific tasks in parallel across dedicated CPU threads.",
+      "rationale": "This is a Technical Mechanism. It describes a specific execution and partitioning model involving kernel fusion on the GPU and parallel thread execution on the CPU. It is distinct from the data placement strategy as it focuses on compute orchestration.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__SunZCZAHY25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a CPU-GPU co-execution model specifically designed to mitigate physical hardware constraints, namely CPU-GPU data transfer overhead and GPU resource underutilization, during concurrent graph processing.",
+    "title": "CGCGraph: Efficient CPU-GPU Co-execution for Concurrent Dynamic Graph Processing",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yiming Sun",
+        "display_name": "Yiming Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jie Zhang 0130",
+        "display_name": "Jie Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Huawei Cao",
+        "display_name": "Huawei Cao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuan Zhang 0031",
+        "display_name": "Yuan Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xuejun An",
+        "display_name": "Xuejun An",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Junying Huang",
+        "display_name": "Junying Huang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiaochun Ye",
+        "display_name": "Xiaochun Ye",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

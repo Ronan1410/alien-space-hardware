@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of batch-based execution for elliptic curve operations on GPUs using Montgomery's trick to increase overall throughput.",
+      "rationale": "Technical Mechanism: It identifies a specific optimization technique (batch-based execution) and a specific mathematical method (Montgomery's trick) applied to a concrete application (ECC on GPUs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique to alleviate modular multiplication bottlenecks by replacing Integer Multiply-Add (IMAD) instructions with addition and subtraction instructions (IADD3) and utilizing predicate registers to handle carry information propagation.",
+      "rationale": "Technical Mechanism: It provides a highly specific instruction-level optimization (IMAD to IADD3) and a corresponding architectural mechanism (predicate registers) to solve a specific problem (carry propagation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical methodology for identifying hardware bottlenecks in modular multiplication by mapping high-level user code to compiled hardware instructions and evaluating the issuance rates of those instructions.",
+      "rationale": "Analytical Contribution: It describes a reusable analytical framework that uses high-level-to-instruction mapping and issuance rate evaluation to identify hardware bottlenecks.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__XiongMSZJHWW25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on microarchitecture-level optimizations for GPU architectures, specifically targeting the reduction of specific hardware instruction bottlenecks (IMAD), the use of predicate registers for carry propagation, and the analysis of instruction issuance rates.",
+    "title": "gECC: A GPU-based high-throughput framework for Elliptic Curve Cryptography",
+    "conference": "TACO",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qian Xiong",
+        "display_name": "Qian Xiong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weiliang Ma",
+        "display_name": "Weiliang Ma",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xuanhua Shi",
+        "display_name": "Xuanhua Shi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yongluan Zhou",
+        "display_name": "Yongluan Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kaiyi Huang",
+        "display_name": "Kaiyi Huang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haozhou Wang",
+        "display_name": "Haozhou Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Zhengru Wang",
+        "display_name": "Zhengru Wang",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
