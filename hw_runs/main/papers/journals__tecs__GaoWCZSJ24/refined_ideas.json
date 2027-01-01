@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A ReRAM crossbar programming latency model that incorporates DNN weight patterns, specific ReRAM programming operations, and PIM architecture characteristics to estimate weight update overhead.",
+      "rationale": "Analytical Contribution (B): This describes a specific, multi-variable mathematical/analytical model that provides a reusable way to estimate a specific performance metric (weight update overhead) based on defined technical inputs.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A static scheduling framework that optimizes the mapping of DNN weights to ReRAM crossbar units (OUs) to minimize the online programming latency required during inference in resource-constrained PIM systems.",
+      "rationale": "Technical Mechanism (A): This is a concrete optimization technique (static scheduling) applied to a specific hardware problem (weight mapping) with a clearly defined technical objective (minimizing online programming latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An OU (Operational Unit) scheduler that coordinates the activation sequences of crossbar units to ensure correct DNN inference execution while managing the weight-to-hardware mapping.",
+      "rationale": "Weak: This idea is redundant with Idea 2, as both describe the management of weight-to-hardware mapping. Furthermore, it lacks a specific, identifiable technical mechanism, instead providing a functional description of what a scheduler does (ensuring correct execution) without explaining 'how'.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__GaoWCZSJ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on ReRAM-based processing-in-memory (PIM) architectures, hardware resource constraints, and the scheduling of weight programming for DNN accelerators.",
+    "title": "Static Scheduling of Weight Programming for DNN Acceleration with Resource Constrained PIM",
+    "conference": "TECS",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xin Gao 0012",
+        "display_name": "Xin Gao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongyue Wang",
+        "display_name": "Hongyue Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yiyan Chen",
+        "display_name": "Yiyan Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuhao Zhang 0006",
+        "display_name": "Yuhao Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhaoyan Shen",
+        "display_name": "Zhaoyan Shen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lei Ju 0001",
+        "display_name": "Lei Ju",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

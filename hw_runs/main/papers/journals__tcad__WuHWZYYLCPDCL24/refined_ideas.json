@@ -1,0 +1,92 @@
+{
+  "ratings": [
+    {
+      "idea": "A block-level mixed-precision quantization scheme for weights and activations. This method is designed to achieve high compression ratios with minimal accuracy loss, specifically addressing the reduced parallelism required in ReRAM crossbars to mitigate conductance variation.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific approach (block-level mixed-precision quantization) and links it to a concrete hardware constraint (reduced parallelism in ReRAM to mitigate conductance variation), making it a complete and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A precision-aware weight mapping method for ReRAM crossbars. This mechanism leverages low-bit-width quantized models to optimize how data is placed within the memory array, thereby increasing the throughput of the ReRAM-based accelerator.",
+      "rationale": "This is a Technical Mechanism, but it is rated medium because the central technical approach is underspecified. While it identifies the goal (precision-aware mapping for throughput), it does not explain the actual mechanism or algorithm used to determine how data is placed (e.g., bit-slicing, specific column-mapping rules, etc.).",
+      "quality": "medium",
+      "revised_idea": "A precision-aware weight mapping method for ReRAM crossbars. This mechanism leverages low-bit-width quantized models to optimize how data is placed within the memory array, thereby increasing the throughput of the ReRAM-based accelerator."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__WuHWZYYLCPDCL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on ReRAM-based processing-in-memory (PIM) architectures, addressing hardware-level non-idealities like conductance variation and proposing specific weight mapping techniques for ReRAM crossbars.",
+    "title": "Block-Wise Mixed-Precision Quantization: Enabling High Efficiency for Practical ReRAM-Based DNN Accelerators",
+    "conference": "TCAD",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xueying Wu",
+        "display_name": "Xueying Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Edward Hanson",
+        "display_name": "Edward Hanson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nansu Wang",
+        "display_name": "Nansu Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qilin Zheng",
+        "display_name": "Qilin Zheng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaoxuan Yang 0001",
+        "display_name": "Xiaoxuan Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Huanrui Yang",
+        "display_name": "Huanrui Yang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shiyu Li 0001",
+        "display_name": "Shiyu Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Feng Cheng",
+        "display_name": "Feng Cheng",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Partha Pratim Pande",
+        "display_name": "Partha Pratim Pande",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Janardhan Rao Doppa",
+        "display_name": "Janardhan Rao Doppa",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Krishnendu Chakrabarty",
+        "display_name": "Krishnendu Chakrabarty",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Hai Li 0001",
+        "display_name": "Hai Li",
+        "position": 11
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

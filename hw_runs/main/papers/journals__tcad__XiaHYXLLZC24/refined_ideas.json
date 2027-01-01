@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical cache-based aggregation mechanism for asynchronous federated learning that manages multiple intermediate models through a two-level cache system. Intermediate models are kept in a low-level cache during local training and are moved to a high-level cache for aggregation once a sufficient number of devices have completed training, which helps mitigate the impact of straggler devices.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware/system architecture (a two-level cache system) for managing model updates to solve a known problem (stragglers in AFL). The mechanism is clearly defined and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A device selection strategy for federated learning that utilizes activation distribution as a metric to ensure feature balance. This mechanism selects participating devices such that the intermediate models are trained on data distributions that are balanced across the selected set of devices, thereby mitigating the effects of data imbalance during the aggregation process.",
+      "rationale": "This is a Technical Mechanism. It defines a specific algorithmic strategy for device selection based on a concrete metric (activation distribution) to achieve feature balance. The approach is specific and distinct from general device selection methods.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__XiaHYXLLZC24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses efficiency and synchronization challenges (stragglers) in AIoT (Artificial Intelligence of Things) environments, which are inherently constrained by the heterogeneous performance and data distributions of distributed physical hardware devices.",
+    "title": "CaBaFL: Asynchronous Federated Learning via Hierarchical Cache and Feature Balance",
+    "conference": "TCAD",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Zeke Xia",
+        "display_name": "Zeke Xia",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ming Hu 0003",
+        "display_name": "Ming Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dengke Yan",
+        "display_name": "Dengke Yan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaofei Xie",
+        "display_name": "Xiaofei Xie",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tianlin Li",
+        "display_name": "Tianlin Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Anran Li 0001",
+        "display_name": "Anran Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Junlong Zhou",
+        "display_name": "Junlong Zhou",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Mingsong Chen 0001",
+        "display_name": "Mingsong Chen",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

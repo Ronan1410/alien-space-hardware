@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-headed deep neural network (DNN) architecture designed for simultaneous multi-task detection, allowing a single model to handle multiple classification classes to reduce the memory and power overhead required to deploy multiple independent models on edge devices.",
+      "rationale": "This is a weak contribution because it describes a generic, well-known deep learning architecture (multi-task learning with shared backbones and multiple heads). It states the objective (reducing memory and power) but does not provide a specific, novel technical mechanism or hardware optimization that distinguishes it from standard DNN design.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data preservation (DP) mechanism for continual learning that identifies and retains an informative subset of real training data from previous tasks to serve as exemplars for replay, mitigating catastrophic forgetting.",
+      "rationale": "This is a technical mechanism (Algorithm/Mechanism) for addressing catastrophic forgetting. However, it is rated medium because it is underspecified; it does not explain the criteria or method used to identify which data is 'informative,' which is the central technical challenge of exemplar selection.",
+      "quality": "medium",
+      "revised_idea": "A data preservation (DP) mechanism for continual learning that mitigates catastrophic forgetting by identifying and retaining a specific subset of informative real training exemplars from previous tasks for replay."
+    },
+    {
+      "idea": "A synthetic data generation (SDG) module that models the probability distribution of real training data to enable generative replay, providing a privacy-preserving method to maintain performance on previous tasks during sequential learning.",
+      "rationale": "This is a technical mechanism (Module/Algorithm) for generative replay. It is rated medium because it lacks specificity regarding the type of probability distribution model used or the specific implementation of the SDG module, making it a broad description of a known ML approach rather than a detailed technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A synthetic data generation (SDG) module that enables privacy-preserving generative replay by modeling the probability distribution of real training data to maintain performance during sequential learning."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__LiJ24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research is motivated by the physical constraints of edge devices (wearable medical sensors), specifically addressing memory consumption and battery life by proposing a single-model framework for multi-task detection.",
+    "title": "DOCTOR: A Multi-Disease Detection Continual Learning Framework Based on Wearable Medical Sensors",
+    "conference": "TECS",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chia-Hao Li",
+        "display_name": "Chia-Hao Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Niraj K. Jha",
+        "display_name": "Niraj K. Jha",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

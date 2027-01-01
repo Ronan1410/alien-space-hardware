@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Weight compression via floating-point component manipulation: A method that exploits weight characteristics by manipulating the exponent and mantissa of floating-point representations (specifically BFloat16) to implement weight approximation and parameter sharing.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete approach (manipulating the exponent and mantissa of BFloat16) to achieve a specific technical goal (weight approximation and parameter sharing), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A retraining methodology for post-compression optimization: A technique used in conjunction with weight approximation and sharing algorithms to mitigate accuracy degradation and enable more aggressive memory savings in pre-trained models.",
+      "rationale": "This is a Technical Mechanism, but it is too generic. Retraining to mitigate accuracy loss after compression is a standard procedure in model optimization. The idea fails to specify the unique technical details of the retraining methodology that would make it a reusable research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__KashikarSS24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes model compression algorithms specifically designed for resource-constrained computing environments, focusing on the manipulation of low-level floating-point components (exponents and mantissa) in the BFloat16 format to optimize memory, energy, and inference latency.",
+    "title": "Combining Weight Approximation, Sharing and Retraining for Neural Network Model Compression",
+    "conference": "TECS",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Prachi Kashikar",
+        "display_name": "Prachi Kashikar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Olivier Sentieys",
+        "display_name": "Olivier Sentieys",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sharad Sinha",
+        "display_name": "Sharad Sinha",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

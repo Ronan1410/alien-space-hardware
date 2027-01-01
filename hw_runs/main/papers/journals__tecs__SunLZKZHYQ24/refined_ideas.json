@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "An asynchronous parallel compaction scheme for LSM-tree-based key-value stores that allows host and Near-Data Processing (NDP) subsystems to operate independently, preventing the total execution time from being bottlenecked by the slowest subsystem.",
+      "rationale": "Contribution type: TECHNICAL MECHANISM. This is a strong idea as it defines a specific architectural scheme (asynchronous parallel compaction) for a specific system (LSM-tree key-value stores) and identifies the technical approach (enabling independent host and NDP operation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A task offloading and scheduling mechanism for NDP-enabled storage that uses a multi-task queue and priority-based scheduling to distribute compaction tasks between host-side and device-side processing modules to maximize resource utilization.",
+      "rationale": "Contribution type: TECHNICAL MECHANISM. While it describes a specific mechanism, it is a redundant implementation detail of the broader asynchronous parallel compaction scheme described in the first idea, focusing on the scheduling logic used to achieve that scheme.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cross-leveled compaction mechanism designed to mitigate the increased write amplification that can occur when performing asynchronous compaction operations in LSM-tree-based storage architectures.",
+      "rationale": "Contribution type: TECHNICAL MECHANISM. This is a strong idea as it identifies a specific, reusable mechanism (cross-leveled compaction) to address a particular technical problem (write amplification in asynchronous LSM-tree architectures).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__SunLZKZHYQ24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an architectural scheme to optimize the interaction between a host system and Near-Data Processing (NDP) enabled hardware, focusing on task offloading and scheduling to improve storage performance.",
+    "title": "Asynchronous Compaction Acceleration Scheme for Near-data Processing-enabled LSM-tree-based KV Stores",
+    "conference": "TECS",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hui Sun 0002",
+        "display_name": "Hui Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bendong Lou",
+        "display_name": "Bendong Lou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chao Zhao",
+        "display_name": "Chao Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Deyan Kong",
+        "display_name": "Deyan Kong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chaowei Zhang 0001",
+        "display_name": "Chaowei Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jianzhong Huang 0001",
+        "display_name": "Jianzhong Huang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yinliang Yue",
+        "display_name": "Yinliang Yue",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xiao Qin 0001",
+        "display_name": "Xiao Qin",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
