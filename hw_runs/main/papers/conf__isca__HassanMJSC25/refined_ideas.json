@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Utilizing STT-RAM with reduced thermal stability to implement 'relaxed non-volatility,' where the cache retention time is tuned to be longer than typical power outage durations to prevent compulsory cache misses without requiring permanent data persistence.",
+      "rationale": "This is a technical design methodology (Type A) that proposes a specific way to utilize a physical property of a device (STT-RAM thermal stability) to achieve a specific architectural goal (relaxed non-volatility) through a defined timing constraint (retention time vs. power outage duration).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A region-level error correction mechanism for relaxed non-volatile caches that partitions programs into regions and verifies execution at each region boundary by scrubbing updated cache lines to detect and trigger re-execution upon multi-bit errors.",
+      "rationale": "This is a concrete technical mechanism (Type A) for error management. It specifies a clear architecture involving program partitioning, boundary-based scrubbing, and a re-execution trigger.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler-driven region formation technique that optimizes the size of execution regions to match the cache scrubbing interval through region stitching (combining shorter regions) and region splitting (dividing longer regions).",
+      "rationale": "This is a specific optimization algorithm/technique (Type A). It describes a clear method (stitching and splitting) and a specific optimization target (aligning region size with the hardware scrubbing interval).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__HassanMJSC25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific STT-RAM cache architecture and compiler-assisted error correction mechanisms for energy harvesting systems, directly addressing memory technology, thermal stability, and hardware fault tolerance.",
+    "title": "WarmCache: Exploiting STT-RAM Cache for Low-Power Intermittent Systems",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Noureldin Hassan",
+        "display_name": "Noureldin Hassan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Byounguk Min",
+        "display_name": "Byounguk Min",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changhee Jung",
+        "display_name": "Changhee Jung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yan Solihin",
+        "display_name": "Yan Solihin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jongouk Choi",
+        "display_name": "Jongouk Choi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

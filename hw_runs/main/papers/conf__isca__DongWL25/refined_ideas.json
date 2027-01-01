@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-layer network topology consisting of non-blocking groups and global routers, where the architecture ensures that any minimally routed packet traveling between different groups traverses at most one global router to minimize diameter and latency.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific architecture with a clearly identifiable structural constraint (at most one global router traversal) and a specific objective (minimizing diameter and latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of large-scale non-blocking sub-networks within a global topology to enable the isolation of concurrent jobs, allowing small and medium-sized workloads to operate without interference from other network traffic.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the structure (non-blocking sub-networks) and the goal (job isolation), it does not explain the mechanism by which isolation is enforced (e.g., through physical partitioning, virtual lanes, or allocation logic).",
+      "quality": "medium",
+      "revised_idea": "The use of large-scale non-blocking sub-networks within a global topology to enable the isolation of concurrent jobs, allowing small and medium-sized workloads to operate without interference from other network traffic."
+    },
+    {
+      "idea": "Adaptive routing algorithms specifically designed for a two-layer topology with non-blocking regions to optimize throughput and performance under mixed AI and HPC traffic patterns.",
+      "rationale": "This is a weak idea because it describes a research objective or topic rather than a specific technical mechanism. It states what is being optimized (throughput/performance) and the target environment (AI/HPC), but fails to describe the actual algorithm or the logic used for adaptive routing.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__DongWL25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new interconnection network topology (Zettafly) and associated routing algorithms for large-scale AI and HPC systems, which directly concerns computer architecture and hardware communication interconnects.",
+    "title": "Zettafly: A Network Topology with Flexible Non-blocking Regions for Large-scale AI and HPC Systems",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dezun Dong",
+        "display_name": "Dezun Dong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ziyu Wang",
+        "display_name": "Ziyu Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fei Lei",
+        "display_name": "Fei Lei",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

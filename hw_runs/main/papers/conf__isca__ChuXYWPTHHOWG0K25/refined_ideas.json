@@ -1,0 +1,149 @@
+{
+  "ratings": [
+    {
+      "idea": "A four-dimensional parallelism strategy that integrates fully sharded data parallelism, tensor parallelism, pipeline parallelism, and context parallelism to scale LLM pre-training across tens of thousands of GPUs.",
+      "rationale": "This is a technical mechanism (system architecture). It identifies a specific 4D orchestration strategy for scaling. However, it is rated medium because it describes the combination of components rather than the specific mechanism of how they are integrated or scheduled.",
+      "quality": "medium",
+      "revised_idea": "A four-dimensional parallelism architecture that orchestrates fully sharded data parallelism, tensor parallelism, pipeline parallelism, and context parallelism to scale LLM pre-training."
+    },
+    {
+      "idea": "A flexible pipeline parallelism mechanism that supports evolving batch sizes and heterogeneous model architectures during the training process.",
+      "rationale": "This is a technical mechanism. It specifies distinct capabilities (support for evolving batch sizes and heterogeneous architectures) that address known limitations in pipeline parallelism. It is medium because the underlying implementation details of how this flexibility is achieved are underspecified.",
+      "quality": "medium",
+      "revised_idea": "A pipeline parallelism mechanism that enables dynamic adjustment of batch sizes and supports heterogeneous model architectures during the training process."
+    },
+    {
+      "idea": "A context parallelism technique specifically designed to enable model innovations such as document-mask attention by distributing context-heavy computations across hardware resources.",
+      "rationale": "This is a technical mechanism. It describes a specific application of context parallelism to support a particular attention mechanism. It is medium because it identifies the 'what' (distributing context-heavy computations) but lacks the 'how' (the specific data distribution or synchronization logic).",
+      "quality": "medium",
+      "revised_idea": "A context parallelism technique that distributes context-heavy computations across hardware resources to enable model features such as document-mask attention."
+    },
+    {
+      "idea": "A diagnostic methodology for detecting and resolving performance bottlenecks and numerical stability issues specifically occurring at the scale of tens of thousands of GPUs.",
+      "rationale": "This is an experimental procedure. It describes a process of troubleshooting and diagnosis used during the research rather than a reusable technical mechanism, algorithm, or analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ChuXYWPTHHOWG0K25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes the design and implementation of distributed parallelism strategies for scaling LLM training across tens of thousands of GPUs and provides recommendations for future hardware design. It was published in ISCA, a premier computer architecture venue, focusing on the mapping of computations to physical hardware resources and the management of communication overhead.",
+    "title": "Scaling Llama 3 Training with Efficient Parallelism Strategies",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Weiwei Chu",
+        "display_name": "Weiwei Chu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinfeng Xie",
+        "display_name": "Xinfeng Xie",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiecao Yu",
+        "display_name": "Jiecao Yu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jie Wang 0022",
+        "display_name": "Jie Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Amar Phanishayee",
+        "display_name": "Amar Phanishayee",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chunqiang Tang",
+        "display_name": "Chunqiang Tang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yuchen Hao",
+        "display_name": "Yuchen Hao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jianyu Huang",
+        "display_name": "Jianyu Huang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Muhammet Mustafa Ozdal",
+        "display_name": "Muhammet Mustafa Ozdal",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jun Wang",
+        "display_name": "Jun Wang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Vedanuj Goswami",
+        "display_name": "Vedanuj Goswami",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Naman Goyal 0001",
+        "display_name": "Naman Goyal",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Abhishek Kadian",
+        "display_name": "Abhishek Kadian",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Andrew Gu",
+        "display_name": "Andrew Gu",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Chris Cai",
+        "display_name": "Chris Cai",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Feng Tian",
+        "display_name": "Feng Tian",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Xiaodong Wang 0020",
+        "display_name": "Xiaodong Wang",
+        "position": 16
+      },
+      {
+        "author_id": "dblp:Min Si",
+        "display_name": "Min Si",
+        "position": 17
+      },
+      {
+        "author_id": "dblp:Pavan Balaji",
+        "display_name": "Pavan Balaji",
+        "position": 18
+      },
+      {
+        "author_id": "dblp:Ching-Hsiang Chu",
+        "display_name": "Ching-Hsiang Chu",
+        "position": 19
+      },
+      {
+        "author_id": "dblp:Jongsoo Park",
+        "display_name": "Jongsoo Park",
+        "position": 20
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

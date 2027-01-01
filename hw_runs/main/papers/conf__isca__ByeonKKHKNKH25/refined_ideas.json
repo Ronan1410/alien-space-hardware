@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A matrix reordering technique that reorders the columns of matrix A to enhance data locality and facilitate the early completion of computations for matrix C during sparse matrix multiplication.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific action (reordering columns of matrix A) within a specific context (sparse matrix multiplication) to achieve a clear technical objective (data locality and early completion).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory management mechanism that optimizes on-chip memory usage by promptly evicting fully computed (dead) products from the cache.",
+      "rationale": "This represents a technical mechanism (cache eviction policy), but it is rated medium because 'promptly' is a qualitative rather than a technical descriptor, and the mechanism for detecting or triggering the eviction of 'dead' products is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A memory management mechanism that optimizes on-chip memory usage by evicting products from the cache immediately upon their computation completion."
+    },
+    {
+      "idea": "A reuse distance-aware caching strategy that maximizes data reuse by caching frequently accessed elements of matrix B based on their predicted reuse distance.",
+      "rationale": "This is a strong technical mechanism. It specifies a clear, identifiable metric (reuse distance), a method (prediction), and a specific target (elements of matrix B).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ByeonKKHKNKH25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware accelerator (Avalanche) specifically designed to optimize on-chip memory utilization for Sparse Matrix Multiplication (SpMM).",
+    "title": "Avalanche: Optimizing Cache Utilization via Matrix Reordering for Sparse Matrix Multiplication Accelerator",
+    "conference": "ISCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gwangeun Byeon",
+        "display_name": "Gwangeun Byeon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seongwook Kim",
+        "display_name": "Seongwook Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyungjin Kim",
+        "display_name": "Hyungjin Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sukhyun Han",
+        "display_name": "Sukhyun Han",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jinkwon Kim",
+        "display_name": "Jinkwon Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Taewook Kang",
+        "display_name": "Taewook Kang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Seokin Hong",
+        "display_name": "Seokin Hong",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
