@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a software-hardware co-designed accelerator (EXION) for diffusion models, featuring a dedicated hardware architecture, a specific hardware data compaction mechanism (ConMerge), and algorithms designed to exploit sparsity in a hardware-efficient manner.",
+  "ideas": [
+    "An FFN-Reuse algorithm that exploits inter-iteration sparsity by identifying and skipping redundant Feed-Forward Network (FFN) computations across the iterative steps of a diffusion model.",
+    "A modified eager prediction method that utilizes two-step leading-one detection to predict attention scores, enabling the skipping of unnecessary computations within a single iteration to exploit intra-iteration sparsity.",
+    "A hardware data compaction mechanism named ConMerge that enhances hardware utilization by condensing and merging sparse matrices into compact forms."
+  ]
+}

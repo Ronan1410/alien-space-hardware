@@ -1,0 +1,108 @@
+{
+  "ratings": [
+    {
+      "idea": "A codebook cache software abstraction that optimizes vector quantization (VQ) access efficiency by adaptively distributing codebook entries across the GPU memory hierarchy, including off-chip global memory, on-chip shared memory, and registers.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific software abstraction and a concrete method (adaptive distribution across a specific memory hierarchy) to solve a particular problem (VQ access efficiency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A codebook-centric computation engine that reduces memory traffic by organizing the dataflow around the codebook and employing kernel fusion optimizations for VQ-augmented computations.",
+      "rationale": "This is a strong technical mechanism. It specifies both a structural approach (codebook-centric dataflow) and a specific optimization technique (kernel fusion) to achieve a defined goal (reducing memory traffic).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive heuristics for the automatic selection of optimization parameters within a kernel generation framework to accommodate diverse VQ configurations, such as varying vector sizes and codebook entry counts.",
+      "rationale": "This is a technical mechanism (heuristics for automation), but it is rated medium because it is underspecified. It states that heuristics are used but does not describe the nature or logic of the heuristics themselves, making it closer to a functional objective than a detailed mechanism.",
+      "quality": "medium",
+      "revised_idea": "A kernel generation framework that employs adaptive heuristics to automatically select optimization parameters based on VQ configurations, such as vector sizes and codebook entry counts."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__0002LGN000C0G0Z25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing the utilization of the GPU memory hierarchy (global memory, shared memory, and registers) and designing hardware-aware dataflows and kernel fusion techniques to accelerate vector quantization for LLM inference. It was published at HPCA, a premier computer architecture venue.",
+    "title": "VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zihan Liu 0002",
+        "display_name": "Zihan Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinhao Luo",
+        "display_name": "Xinhao Luo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Junxian Guo",
+        "display_name": "Junxian Guo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wentao Ni",
+        "display_name": "Wentao Ni",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yangjie Zhou 0001",
+        "display_name": "Yangjie Zhou",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yue Guan 0003",
+        "display_name": "Yue Guan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Cong Guo 0003",
+        "display_name": "Cong Guo",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Weihao Cui",
+        "display_name": "Weihao Cui",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yu Feng 0007",
+        "display_name": "Yu Feng",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yuhao Zhu 0001",
+        "display_name": "Yuhao Zhu",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Minjia Zhang",
+        "display_name": "Minjia Zhang",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Chen Jin",
+        "display_name": "Chen Jin",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 13
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

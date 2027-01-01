@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on DRAM architecture (DDR5), memory security mechanisms (Rowhammer mitigation), and hardware-level protocols such as Per Row Activation Counting (PRAC) and Refresh Management (RFM).",
+  "ideas": [
+    "A priority-based service queue (PSQ) designed for the Per Row Activation Counting (PRAC) framework. This mechanism prioritizes pending Rowhammer mitigation requests based on the activation counts of the affected DRAM rows, providing a secure and scalable way to handle mitigations without requiring prior knowledge of the most frequently activated rows.",
+    "A mitigation scheduling strategy that co-designs the service queue with DRAM refresh operations. This approach utilizes opportunistic mitigation during Refresh Management (RFM) operations and proactive mitigation during standard Refresh (REF) cycles to minimize the performance overhead typically associated with the Alert Back-Off (ABO) protocol."
+  ]
+}

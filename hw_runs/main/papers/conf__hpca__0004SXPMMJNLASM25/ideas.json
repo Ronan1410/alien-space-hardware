@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing memory management (compressed swap/ZRAM) and CPU utilization on mobile devices, addressing hardware constraints such as memory pressure and decompression latency. It was published at HPCA, a primary computer architecture venue.",
+  "ideas": [
+    "A low-overhead data organization mechanism that classifies anonymous memory data into different levels of 'hotness' (access frequency) to enable differentiated handling of data during application relaunch.",
+    "A size-adaptive compression technique that adjusts the compression chunk size based on the data's hotness level, utilizing smaller chunk sizes for hot and warm data to prioritize fast decompression and larger chunk sizes for cold data to maximize the compression ratio.",
+    "A proactive decompression mechanism that predicts the next set of data required during an application relaunch and decompresses it in advance to hide the latency of swapping data back into main memory."
+  ]
+}

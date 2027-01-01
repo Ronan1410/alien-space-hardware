@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Characterization of Variable Read Disturbance (VRD), a phenomenon where the Read Disturbance Threshold (RDT) of a DRAM row—the number of activations or duration an aggressor row is kept open before inducing a bitflip—exhibits significant and unpredictable temporal variation.",
+      "rationale": "This is an experimental finding (Type C) describing an observed phenomenon. While the observation is important, the idea is a description of a measured result/observation rather than a novel technical mechanism or an analytical model.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "RDT guardbanding, a mitigation mechanism that applies a safety margin to the minimum observed Read Disturbance Threshold to compensate for unpredictable temporal fluctuations and prevent bitflips.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It describes the general concept of applying a guardband without providing the specific technical approach, such as how the margin is calculated, the logic used for application, or the hardware implementation.",
+      "quality": "medium",
+      "revised_idea": "RDT guardbanding, a mitigation mechanism that applies a safety margin to the minimum observed Read Disturbance Threshold to compensate for unpredictable temporal fluctuations and prevent bitflips."
+    },
+    {
+      "idea": "Use of specialized error-correcting codes, such as SECDED or Chipkill-like Single Symbol Correction (SSC), as a hardware-level mechanism to mitigate bitflips caused by unpredictable variations in the read disturbance threshold.",
+      "rationale": "This is a generic statement of using existing, standard technologies (SECDED/SSC) to address a problem. It does not describe a novel architectural modification or a unique algorithm, making it a description of an intended improvement rather than a new technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__OlgunBYCLOYPM25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper investigates DRAM reliability and security (RowHammer/RowPress), memory threshold characterization (RDT), and the application of hardware error-correcting codes (ECC) like SECDED and Chipkill-like SSC.",
+    "title": "Variable Read Disturbance: An Experimental Analysis of Temporal Variation in DRAM Read Disturbance",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ismail Emir Yuksel",
+        "display_name": "Ismail Emir Yuksel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Oguzhan Canpolat",
+        "display_name": "Oguzhan Canpolat",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Geraldo F. Oliveira",
+        "display_name": "Geraldo F. Oliveira",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Minesh Patel",
+        "display_name": "Minesh Patel",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

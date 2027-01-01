@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Integration of address-based and direct value prediction into an in-order pipeline to mitigate stalls caused by long-latency instructions, leveraging the in-order execution property to allow aggressive speculation without the complexity of traditional recovery penalties.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific hybrid prediction approach and explains the architectural leverage (the in-order property) used to solve the specific problem of recovery complexity.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A redesigned cache hierarchy featuring a fast first-level (L1) cache designed to support speculative writes to complement data speculation infrastructure in in-order processors.",
+      "rationale": "This is a Technical Mechanism. While it identifies a concrete hardware structure (L1 cache with speculative write support), it is underspecified as it does not describe the actual mechanism used to handle these speculative writes (e.g., buffering, versioning, or tagging).",
+      "quality": "medium",
+      "revised_idea": "A first-level (L1) cache architecture modified to support speculative writes, providing the necessary hardware infrastructure to manage speculative state and complement data speculation in in-order processors."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__RavenelPDP25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes specific architectural modifications to processor pipelines (in-order execution) and cache hierarchies (speculative L1 writes) to implement value prediction.",
+    "title": "Architecting Value Prediction around In-Order Execution",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Pierre Ravenel",
+        "display_name": "Pierre Ravenel",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Arthur Perais",
+        "display_name": "Arthur Perais",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Benoît Dupont de Dinechin",
+        "display_name": "Benoît Dupont de Dinechin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Frédéric Pétrot",
+        "display_name": "Frédéric Pétrot",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

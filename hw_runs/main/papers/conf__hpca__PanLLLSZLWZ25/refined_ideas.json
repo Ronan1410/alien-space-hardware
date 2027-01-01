@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Offloading both the attention computation of the LLM decoding phase and the associated key-value (KV) cache data to Computational Storage Drives (CSDs) to minimize data transfer bottlenecks across the PCIe bus.",
+      "rationale": "This idea is a research objective and a high-level motivation rather than a specific technical mechanism. It describes 'what' is being done (offloading) and 'why' (minimizing bottlenecks), but lacks the 'how'. It is also redundant as it is a broad restatement of the more specific mechanism described in Idea 2.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flash-aware in-storage attention engine and associated KV cache management mechanisms designed to leverage the high internal bandwidth of CSDs for local attention processing.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural component (a flash-aware in-storage attention engine) and an associated management mechanism, providing enough detail to distinguish the technical approach from a general research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Optimized peer-to-peer (P2P) transmission between GPUs and Computational Storage Drives (CSDs) to reduce data migration overheads during inference.",
+      "rationale": "This is a generic statement of intended improvement. While it identifies a target (P2P transmission between GPUs and CSDs), it does not specify the identifiable mechanism or technique used to achieve the optimization, making it a research objective rather than a contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__PanLLLSZLWZ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a system architecture that utilizes Computational Storage Drives (CSDs) to perform in-storage processing (attention computation) and optimizes the hardware communication (P2P transmission) between the GPU and CSDs.",
+    "title": "InstAttention: In-Storage Attention Offloading for Cost-Effective Long-Context LLM Inference",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiurui Pan",
+        "display_name": "Xiurui Pan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Endian Li",
+        "display_name": "Endian Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qiao Li 0001",
+        "display_name": "Qiao Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shengwen Liang",
+        "display_name": "Shengwen Liang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yizhou Shan",
+        "display_name": "Yizhou Shan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ke Zhou 0001",
+        "display_name": "Ke Zhou",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yingwei Luo",
+        "display_name": "Yingwei Luo",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xiaolin Wang 0001",
+        "display_name": "Xiaolin Wang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Jie Zhang 0048",
+        "display_name": "Jie Zhang",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

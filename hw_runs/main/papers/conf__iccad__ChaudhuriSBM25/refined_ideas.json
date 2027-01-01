@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for extracting the internal architecture of Transformer models—specifically the number of encoder/decoder layers and attention heads—by analyzing power and thermal side-channel fluctuations in GPUs.",
+      "rationale": "This is a Technical Mechanism. It defines a specific, reusable methodology for extracting precise architectural hyperparameters from a target model by mapping them to specific hardware side-channel signals (power and thermal) on a GPU.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A black-box transfer adversarial attack technique that leverages architectural information obtained through hardware side-channel leakage to increase the effectiveness of adversarial perturbations against target models.",
+      "rationale": "This is a Technical Mechanism. While it represents a genuine contribution, it is underspecified; it does not explain the mechanism by which the architectural information is used to modify or optimize the adversarial perturbations, making it a high-level strategy rather than a detailed method.",
+      "quality": "medium",
+      "revised_idea": "A black-box transfer adversarial attack technique that improves the effectiveness of adversarial perturbations by incorporating GPU side-channel-derived architectural information (such as layer and head counts) to better approximate the target model's structure."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ChaudhuriSBM25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research investigates hardware security vulnerabilities, specifically focusing on how physical side-channels (power and thermal fluctuations) in a GPU can be exploited to leak sensitive architectural information.",
+    "title": "\"Energon\": Unveiling Transformers from GPU Power and Thermal Side-Channels",
+    "conference": "ICCAD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Arunava Chaudhuri",
+        "display_name": "Arunava Chaudhuri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shubhi Shukla 0001",
+        "display_name": "Shubhi Shukla",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sarani Bhattacharya",
+        "display_name": "Sarani Bhattacharya",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Debdeep Mukhopadhyay",
+        "display_name": "Debdeep Mukhopadhyay",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

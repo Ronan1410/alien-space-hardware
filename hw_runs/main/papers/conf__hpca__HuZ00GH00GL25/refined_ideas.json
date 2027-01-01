@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "idea": "A mathematically adaptive numerical type (MANT) utilizing a flexible encoding paradigm and a fused decoding-computation mechanism to accommodate diverse data distributions within small tensor groups during low-bit quantization.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific new entity (MANT), the underlying methods (flexible encoding and fused decoding-computation), and the specific problem it solves (diverse distributions in small tensor groups).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A framework for adaptive data type assignment that dynamically selects the most appropriate MANT numerical representation for individual tensor groups based on their specific data distributions.",
+      "rationale": "This is a technical mechanism (Type A), but it is medium quality because it is underspecified. It describes the goal (selecting representations based on distributions) but does not explain the technical 'how'—such as whether it uses a hardware-based estimator, a lookup table, or a statistical heuristic.",
+      "quality": "medium",
+      "revised_idea": "An adaptive data type assignment framework that selects MANT numerical representations for individual tensor groups by analyzing their specific data distributions."
+    },
+    {
+      "idea": "A real-time quantization mechanism designed to handle the dynamically generated nature of Key-Value (KV) caches in large language models (LLMs) for immediate compression.",
+      "rationale": "This is a weak idea. It describes the motivation and the target application (KV cache compression in LLMs) rather than a specific, identifiable technical mechanism or algorithm. It lacks the 'how' required for a strong or medium rating.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware architecture for LLM acceleration that integrates specialized processing elements (PEs) and a dedicated real-time quantization unit into a systolic array to natively support adaptive numerical types and group-wise quantization.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete hardware architecture with identifiable components (specialized PEs, real-time quantization unit, systolic array) and a specific functional capability (native support for adaptive types and group-wise quantization).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__HuZ00GH00GL25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new numerical representation (MANT) and describes the design and implementation of specialized hardware components, including processing elements (PEs) and a real-time quantization unit integrated into a systolic array for LLM acceleration.",
+    "title": "M-ANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Weiming Hu 0005",
+        "display_name": "Weiming Hu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haoyan Zhang",
+        "display_name": "Haoyan Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cong Guo 0003",
+        "display_name": "Cong Guo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yu Feng 0007",
+        "display_name": "Yu Feng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Renyang Guan",
+        "display_name": "Renyang Guan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhendong Hua",
+        "display_name": "Zhendong Hua",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zihan Liu 0002",
+        "display_name": "Zihan Liu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yue Guan 0003",
+        "display_name": "Yue Guan",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 9
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An edge-centric initialization mechanism for subgraph isomorphism that identifies and validates first-edge mappings and injects these pre-validated partial states directly at search depth 2 to bypass inefficient early-stage search tree exploration.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific technique (edge-centric initialization), a specific implementation detail (injecting partial states at search depth 2), and a specific objective (bypassing early-stage search tree exploration), making it understandable and actionable without the source paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pattern graph reordering strategy that prioritizes high-connectivity vertices to optimize the search sequence in subgraph isomorphism algorithms.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because the approach (prioritizing high-connectivity vertices) is a common heuristic in graph algorithms. It lacks the specific implementation details required to distinguish it as a highly novel or unique contribution compared to standard reordering techniques.",
+      "quality": "medium",
+      "revised_idea": "A pattern graph reordering strategy that prioritizes high-connectivity vertices to optimize the search sequence in subgraph isomorphism algorithms."
+    },
+    {
+      "idea": "A parallelization strategy for subgraph isomorphism that distributes computation across independent edge candidates identified during an edge-centric initialization phase.",
+      "rationale": "This is a technical mechanism (Type A) representing a parallelization strategy. However, it is medium because it is underspecified; it does not explain the mechanism for identifying 'independent' candidates or how the workload is balanced/distributed, making it less complete than a strong contribution.",
+      "quality": "medium",
+      "revised_idea": "A parallelization strategy for subgraph isomorphism that distributes computation across independent edge candidates identified during an edge-centric initialization phase."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__DindoostRBKB25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a parallel algorithm specifically designed to overcome memory constraints and scalability bottlenecks for massive datasets (e.g., 150M-edge graphs), with a focus on parallelization over independent candidates and publication in a high-performance embedded computing (HPEC) venue.",
+    "title": "HiPerMotif: Novel Parallel Subgraph Isomorphism in Large-Scale Property Graphs",
+    "conference": "HPEC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammad Dindoost",
+        "display_name": "Mohammad Dindoost",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Oliver Alvarado Rodriguez",
+        "display_name": "Oliver Alvarado Rodriguez",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bartosz Bryg",
+        "display_name": "Bartosz Bryg",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ioannis Koutis",
+        "display_name": "Ioannis Koutis",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:David A. Bader",
+        "display_name": "David A. Bader",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes the Gaussian Blending Unit (GBU), a hardware plug-in for edge GPUs, and introduces a specific dataflow, a dedicated rendering engine for workload balancing, and a specialized cache architecture.",
+  "ideas": [
+    "An intra-row sequential shading (IRSS) dataflow that processes pixels sequentially from left to right using a two-step coordinate transformation to enable the sharing of intermediate values between adjacent pixels and the early skipping of Gaussians with minimal contribution.",
+    "A dedicated rendering engine that improves hardware compute utilization by aggregating computations from multiple Gaussians to balance the processing workload across different pixel rows.",
+    "A Gaussian Reuse Cache designed to reduce off-chip memory access frequency by storing and reusing Gaussian data during the rendering process."
+  ]
+}

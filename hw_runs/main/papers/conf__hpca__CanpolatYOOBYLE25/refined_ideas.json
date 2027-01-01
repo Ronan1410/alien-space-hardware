@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A DRAM-die RowHammer mitigation mechanism that separates row activation counters from data to enable concurrent counter updates while serving memory accesses, thereby reducing critical DRAM access latency.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific architectural change—the separation of counters from data—and identifies both the technical approach and the intended performance benefit (reduced latency through concurrency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic control mechanism for RowHammer preventive refreshes that varies the number of refreshes performed to mitigate 'wave attacks' (adversarial access patterns), replacing the constant-count refresh approach used in standard PRAC implementations.",
+      "rationale": "This is a strong technical mechanism (Type A). It defines a specific control policy (dynamic vs. constant refresh counts) to address a specific threat model (wave attacks), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__CanpolatYOOBYLE25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new on-DRAM-die hardware mechanism (Chronus) to mitigate RowHammer read disturbance, specifically improving upon the DDR5 PRAC architecture by modifying how activation counters are updated and how preventive refreshes are controlled.",
+    "title": "Chronus: Understanding and Securing the Cutting-Edge Industry Solutions to DRAM Read Disturbance",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Oguzhan Canpolat",
+        "display_name": "Oguzhan Canpolat",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Geraldo F. Oliveira",
+        "display_name": "Geraldo F. Oliveira",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ismail Emir Yuksel",
+        "display_name": "Ismail Emir Yuksel",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Oguz Ergin",
+        "display_name": "Oguz Ergin",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

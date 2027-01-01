@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "An intra-row sequential shading (IRSS) dataflow that processes pixels sequentially from left to right using a two-step coordinate transformation to enable the sharing of intermediate values between adjacent pixels and the early skipping of Gaussians with minimal contribution.",
+      "rationale": "Technical Mechanism: This is a strong contribution as it identifies a specific, named dataflow (IRSS), a concrete technical method (two-step coordinate transformation), and clearly explains how these enable specific hardware optimizations (value sharing and early skipping).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dedicated rendering engine that improves hardware compute utilization by aggregating computations from multiple Gaussians to balance the processing workload across different pixel rows.",
+      "rationale": "Technical Mechanism: The idea identifies a workload-balancing approach (aggregating computations from multiple Gaussians), but it is underspecified. It does not explain the technical implementation of how the computations are aggregated or how the workload is balanced (e.g., via a specific scheduler or hardware buffer).",
+      "quality": "medium",
+      "revised_idea": "A workload-balancing mechanism that aggregates computations from multiple Gaussians to improve hardware compute utilization across different pixel rows."
+    },
+    {
+      "idea": "A Gaussian Reuse Cache designed to reduce off-chip memory access frequency by storing and reusing Gaussian data during the rendering process.",
+      "rationale": "Technical Mechanism: The idea describes a hardware structure (a cache) and its intended purpose, but it is underspecified. It lacks detail on the management mechanism, such as the indexing scheme, replacement policy, or how Gaussian data is specifically identified for reuse.",
+      "quality": "medium",
+      "revised_idea": "A Gaussian Reuse Cache that reduces off-chip memory access frequency by storing and reusing Gaussian data during the rendering process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__YeFZLZL0WLPL25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes the Gaussian Blending Unit (GBU), a hardware plug-in for edge GPUs, and introduces a specific dataflow, a dedicated rendering engine for workload balancing, and a specialized cache architecture.",
+    "title": "Gaussian Blending Unit: An Edge GPU Plug-in for Real-Time Gaussian-Based Rendering in AR/VR",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhifan Ye",
+        "display_name": "Zhifan Ye",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yonggan Fu",
+        "display_name": "Yonggan Fu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingqun Zhang",
+        "display_name": "Jingqun Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Leshu Li",
+        "display_name": "Leshu Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yongan Zhang",
+        "display_name": "Yongan Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sixu Li",
+        "display_name": "Sixu Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Cheng Wan 0005",
+        "display_name": "Cheng Wan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Chenxi Wan",
+        "display_name": "Chenxi Wan",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Chaojian Li",
+        "display_name": "Chaojian Li",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Sreemanth Prathipati",
+        "display_name": "Sreemanth Prathipati",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yingyan (Celine) Lin",
+        "display_name": "Yingyan (Celine) Lin",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

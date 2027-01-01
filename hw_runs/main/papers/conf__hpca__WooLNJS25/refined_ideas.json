@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A priority-based service queue (PSQ) designed for the Per Row Activation Counting (PRAC) framework. This mechanism prioritizes pending Rowhammer mitigation requests based on the activation counts of the affected DRAM rows, providing a secure and scalable way to handle mitigations without requiring prior knowledge of the most frequently activated rows.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware structure (a priority-based service queue) and the specific logic used for prioritization (activation counts), providing a clear, reusable method for Rowhammer mitigation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mitigation scheduling strategy that co-designs the service queue with DRAM refresh operations. This approach utilizes opportunistic mitigation during Refresh Management (RFM) operations and proactive mitigation during standard Refresh (REF) cycles to minimize the performance overhead typically associated with the Alert Back-Off (ABO) protocol.",
+      "rationale": "This is a Technical Mechanism. It describes a specific scheduling optimization that leverages existing DRAM refresh cycles (RFM and REF) to hide the latency of mitigation, targeting a specific bottleneck (ABO protocol).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__WooLNJS25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on DRAM architecture (DDR5), memory security mechanisms (Rowhammer mitigation), and hardware-level protocols such as Per Row Activation Counting (PRAC) and Refresh Management (RFM).",
+    "title": "QPRAC: Towards Secure and Practical PRAC-based Rowhammer Mitigation using Priority Queues",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jeonghyun Woo",
+        "display_name": "Jeonghyun Woo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chris S. Lin",
+        "display_name": "Chris S. Lin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Gururaj Saileshwar",
+        "display_name": "Gururaj Saileshwar",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

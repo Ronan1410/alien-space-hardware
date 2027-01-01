@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "An FFN-Reuse algorithm that exploits inter-iteration sparsity by identifying and skipping redundant Feed-Forward Network (FFN) computations across the iterative steps of a diffusion model.",
+      "rationale": "Technical Mechanism. The idea specifies a concrete optimization technique (identifying and skipping redundant computations) and a specific target (inter-iteration sparsity in diffusion models), making it a standalone, identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A modified eager prediction method that utilizes two-step leading-one detection to predict attention scores, enabling the skipping of unnecessary computations within a single iteration to exploit intra-iteration sparsity.",
+      "rationale": "Technical Mechanism. This is a strong contribution as it identifies a specific hardware-level technique (two-step leading-one detection) used to achieve a clear technical goal (predicting attention scores to exploit intra-iteration sparsity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware data compaction mechanism named ConMerge that enhances hardware utilization by condensing and merging sparse matrices into compact forms.",
+      "rationale": "Technical Mechanism. While it describes a specific hardware mechanism (ConMerge), the description is underspecified. It states the goal (enhancing utilization via condensing and merging) but does not explain the technical method or logic used to perform the compaction.",
+      "quality": "medium",
+      "revised_idea": "ConMerge, a hardware data compaction mechanism that improves hardware utilization by condensing and merging sparse matrices into compact representations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__HeoPYYL0025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a software-hardware co-designed accelerator (EXION) for diffusion models, featuring a dedicated hardware architecture, a specific hardware data compaction mechanism (ConMerge), and algorithms designed to exploit sparsity in a hardware-efficient manner.",
+    "title": "EXION: Exploiting Inter-and Intra-Iteration Output Sparsity for Diffusion Models",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jaehoon Heo",
+        "display_name": "Jaehoon Heo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Adiwena Putra",
+        "display_name": "Adiwena Putra",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jieon Yoon",
+        "display_name": "Jieon Yoon",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sungwoong Yune",
+        "display_name": "Sungwoong Yune",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hangyeol Lee",
+        "display_name": "Hangyeol Lee",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ji-Hoon Kim 0004",
+        "display_name": "Ji-Hoon Kim",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A qubit reuse-based compilation mechanism designed to minimize data movement between heterogeneous functional zones by retaining qubits in an active execution zone (e.g., an entanglement zone) when an immediate subsequent operation is pending.",
+      "rationale": "This is a Technical Mechanism. It describes a specific compilation strategy (qubit reuse) and the logic used to achieve the goal (retaining qubits based on pending operations), making it a concrete and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Data placement and instruction scheduling strategies specifically optimized for architectures with partitioned functional zones to mitigate the movement overhead and fidelity loss associated with transferring data between specialized hardware units.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a generic statement of intended improvement. It describes research objectives (mitigating overhead and fidelity loss) rather than a specific, identifiable method or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A domain-specific intermediate representation (ZAIR) and a flexible architecture specification framework designed to model the functional partitioning and movement constraints inherent in zoned hardware architectures.",
+      "rationale": "This is a Technical Mechanism. While it identifies a concrete artifact (ZAIR) and its purpose (modeling constraints), it is underspecified regarding how the IR actually represents these constraints, making it medium rather than strong.",
+      "quality": "medium",
+      "revised_idea": "A domain-specific intermediate representation (ZAIR) and architecture specification framework that provides a formal method for modeling functional partitioning and data movement constraints in zoned hardware architectures."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__LinTC25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research develops a compiler (ZAC) specifically optimized for a hardware-defined constraint: zoned quantum architectures. It addresses physical hardware challenges such as data movement overhead between functional zones (storage, entangling, and readout) and the impact of these movements on quantum fidelity.",
+    "title": "Reuse-Aware Compilation for Zoned Quantum Architectures Based on Neutral Atoms",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wan-Hsuan Lin",
+        "display_name": "Wan-Hsuan Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bochen Tan",
+        "display_name": "Bochen Tan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jason Cong",
+        "display_name": "Jason Cong",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

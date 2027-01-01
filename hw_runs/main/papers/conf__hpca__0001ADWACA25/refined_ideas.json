@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Fine-grained weight quantization via group-based data type adaptation, where different numerical data types are assigned to specific groups of weights (e.g., 128 weights) to enable very low-precision quantization while maintaining accuracy.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific quantization optimization technique. It clearly identifies the approach (group-based data type adaptation) and the mechanism (assigning different types to specific weight groups).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bit-serial hardware architecture that utilizes a unified representation to process multiple numerical precisions and varying weight data types, reducing hardware complexity and cost.",
+      "rationale": "This is a technical mechanism (Type A) describing a concrete hardware architecture. It specifies the design approach (bit-serial with a unified representation) to handle varying precisions and data types.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bit-serial dequantization unit designed to rescale per-group partial sums, providing efficient support for fine-grained quantization with minimal hardware overhead.",
+      "rationale": "While this is a technical mechanism (Type A), it describes a specific hardware component (a dequantization unit) that is an implementation detail of the broader hardware architecture described in the second idea, making it redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__0001ADWACA25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware co-design for LLM acceleration, detailing specific hardware innovations including bit-serial processing elements, a unified representation for multiple data types, and a bit-serial dequantization unit.",
+    "title": "BitMoD: Bit-serial Mixture-of-Datatype LLM Acceleration",
+    "conference": "HPCA",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuzong Chen 0001",
+        "display_name": "Yuzong Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ahmed F. AbouElhamayed",
+        "display_name": "Ahmed F. AbouElhamayed",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xilai Dai",
+        "display_name": "Xilai Dai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Wang 0053",
+        "display_name": "Yang Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Marta Andronic",
+        "display_name": "Marta Andronic",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mohamed S. Abdelfattah",
+        "display_name": "Mohamed S. Abdelfattah",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
