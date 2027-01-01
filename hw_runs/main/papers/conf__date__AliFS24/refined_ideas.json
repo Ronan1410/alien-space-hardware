@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A multiply-accumulate (MAC) architecture for DNN training that utilizes 8-bit floating-point (FP8) multiplier inputs paired with a reduced 12-bit floating-point (FP12) accumulator to minimize hardware overhead while maintaining accuracy.",
+      "rationale": "Technical Mechanism: The idea proposes a concrete mixed-precision architecture (FP8 multiplier with an FP12 accumulator) for a specific application (DNN training), making the technical approach identifiable and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An 'eager' stochastic rounding (SR) hardware implementation for floating-point MAC units that mitigates swamping errors (the loss of precision when adding small values to large values) with lower area and delay compared to 'lazy' SR designs.",
+      "rationale": "Technical Mechanism: The idea describes a specific implementation method ('eager' stochastic rounding) for a known problem (swamping errors) and distinguishes it from an existing method ('lazy' SR).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware optimization technique for floating-point MAC units that reduces area and power consumption by removing support for subnormal values.",
+      "rationale": "Technical Mechanism: While the idea describes a specific optimization (removing subnormal support), it is underspecified regarding the actual hardware mechanism or implementation details compared to the other entries.",
+      "quality": "medium",
+      "revised_idea": "A hardware optimization technique for floating-point MAC units that reduces area and power consumption by removing support for subnormal values."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__AliFS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture for a multiply-accumulate (MAC) unit, focusing on floating-point format optimizations (FP8/FP12), circuit area and power reduction, and a specific implementation of stochastic rounding hardware.",
+    "title": "A Stochastic Rounding-Enabled Low-Precision Floating-Point MAC for DNN Training",
+    "conference": "DATE",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sami Ben Ali",
+        "display_name": "Sami Ben Ali",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Silviu-Ioan Filip",
+        "display_name": "Silviu-Ioan Filip",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Olivier Sentieys",
+        "display_name": "Olivier Sentieys",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

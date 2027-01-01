@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A yield estimation mechanism that generalizes Minimal Norm Importance Sampling (MNIS) by utilizing all available failure samples, rather than a single sample, to construct the proposal distribution for Monte Carlo sampling.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific algorithmic contribution (generalizing MNIS), explains the core technical approach (using all available failure samples instead of a single sample), and is specific enough to be understood as a standalone method for proposal distribution construction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tuning-free update method for proposal distribution construction with a computational complexity of O(M), where M is the number of failure samples, leveraging the 'blessing of dimensionality' to improve yield evaluation efficiency.",
+      "rationale": "This is a weak contribution because it is redundant with the first idea. It describes the computational complexity and specific properties (tuning-free, O(M)) of the mechanism already identified in the first idea, rather than providing a distinct, independent technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of multi-failure-sample proposal distribution construction into pre-sampling methodologies (specifically onion sampling) to enhance the efficiency of circuit yield estimation.",
+      "rationale": "This is a weak contribution. It describes the application or integration of the core mechanism (from idea 1) into an existing framework (onion sampling), which is an experimental configuration/methodology rather than a novel, standalone technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__XingLFH24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on yield estimation and optimization for circuit design as technology nodes scale down, which is a core part of VLSI and physical design verification.",
+    "title": "Every Failure Is A Lesson: Utilizing All Failure Samples To Deliver Tuning-Free Efficient Yield Evaluation",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wei W. Xing",
+        "display_name": "Wei W. Xing",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yanfang Liu",
+        "display_name": "Yanfang Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Weijian Fan",
+        "display_name": "Weijian Fan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lei He 0001",
+        "display_name": "Lei He",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
