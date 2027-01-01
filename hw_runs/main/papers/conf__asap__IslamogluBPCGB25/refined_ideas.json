@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A RISC-V ISA extension (MXDOTP) designed to enable hardware-level support for Microscaling (MX) floating-point dot products, specifically targeting the MXFP8 format to improve the efficiency of AI linear algebra primitives.",
+      "rationale": "This is a technical mechanism (ISA extension) that is specific, identifiable by name (MXDOTP), and defines its functional target and purpose.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dedicated MXFP8 dot product-accumulate hardware unit that processes 64-bit inputs containing packed blocks of eight 8-bit operands.",
+      "rationale": "This is a technical mechanism (hardware structure), but it is underspecified. It describes the unit's input format and purpose but lacks the specific architectural or logic-level mechanism that makes it a novel contribution (e.g., how it handles the microscaling factors or exponent management).",
+      "quality": "medium",
+      "revised_idea": "A dedicated MXFP8 dot product-accumulate hardware unit that processes 64-bit inputs containing packed blocks of eight 8-bit operands."
+    },
+    {
+      "idea": "A hardware data-feeding strategy that utilizes Stream Semantic Registers (SSRs) to supply a dot product unit with operands and block scales at a rate of four operands per cycle, achieving high utilization without requiring modifications to the processor's register file.",
+      "rationale": "This is a strong technical mechanism (dataflow/hardware structure). It identifies a specific component (SSRs), a quantifiable performance metric (four operands per cycle), and a specific design constraint it satisfies (no register file modification).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asap__IslamogluBPCGB25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a RISC-V ISA extension and a dedicated hardware dot product-accumulate unit, involving processor architecture and VLSI implementation.",
+    "title": "MXDOTP: A RISC-V ISA Extension for Enabling Microscaling (MX) Floating-Point Dot Products",
+    "conference": "ASAP",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gamze Islamoglu",
+        "display_name": "Gamze Islamoglu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Luca Bertaccini",
+        "display_name": "Luca Bertaccini",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Arpan Suravi Prasad",
+        "display_name": "Arpan Suravi Prasad",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Francesco Conti 0001",
+        "display_name": "Francesco Conti",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Angelo Garofalo",
+        "display_name": "Angelo Garofalo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

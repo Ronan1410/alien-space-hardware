@@ -4,20 +4,20 @@
   "provider": "gemini",
   "preferred_model": "gemini/gemini-3.5-flash-lite",
   "models_used": {
-    "gemini/gemini-3.5-flash-lite": 133,
-    "gemini/gemini-3-flash-preview": 5,
-    "gemini/gemini-3.1-flash-lite": 180,
-    "gemini/gemini-3.8-flash": 4,
-    "gemini/gemini-3.6-flash": 5,
-    "gemini/gemma-4-26b-a4b-it": 1334,
-    "gemini/gemini-4-hydrogen": 6,
-    "gemini/gemma-4-31b-it": 837
+    "gemini/gemini-3.5-flash-lite": 478,
+    "gemini/gemini-3.1-flash-lite": 501,
+    "gemini/gemma-4-26b-a4b-it": 1328,
+    "gemini/gemini-4-hydrogen": 8,
+    "gemini/gemini-3.8-flash": 15,
+    "gemini/gemma-4-31b-it": 604,
+    "gemini/gemini-3-flash-preview": 17,
+    "gemini/gemini-3.6-flash": 8
   },
   "model_pool_status": {
     "gemini/gemini-3.5-flash-lite": {
-      "requests": 143,
-      "successes": 133,
-      "errors": 10,
+      "requests": 498,
+      "successes": 479,
+      "errors": 19,
       "exhausted": true,
       "disabled": false,
       "last_error": "litellm.RateLimitError: litellm.RateLimitError: geminiException - {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-"
@@ -31,9 +31,9 @@
       "last_error": "litellm.InternalServerError: InternalServerError: OpenAIException - Empty or invalid response from LLM endpoint. Received: 'OK\\r\\n'. Check the reverse proxy or model server configuration."
     },
     "gemini/gemma-4-31b-it": {
-      "requests": 1335,
-      "successes": 837,
-      "errors": 498,
+      "requests": 1115,
+      "successes": 604,
+      "errors": 511,
       "exhausted": false,
       "disabled": false,
       "last_error": "litellm.ServiceUnavailableError: GeminiException - {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
@@ -47,12 +47,12 @@
       "last_error": "litellm.InternalServerError: InternalServerError: OpenAIException - Empty or invalid response from LLM endpoint. Received: 'OK\\r\\n'. Check the reverse proxy or model server configuration."
     },
     "gemini/gemini-3.6-flash": {
-      "requests": 6,
-      "successes": 5,
-      "errors": 1,
+      "requests": 28,
+      "successes": 8,
+      "errors": 20,
       "exhausted": true,
       "disabled": false,
-      "last_error": "litellm.RateLimitError: litellm.RateLimitError: geminiException - {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, "
+      "last_error": "litellm.Timeout: Read timed out. Timeout passed=180.0, time taken=180.14 seconds"
     },
     "github/openai/gpt-4.1-nano": {
       "requests": 10,
@@ -63,9 +63,9 @@
       "last_error": "litellm.InternalServerError: InternalServerError: OpenAIException - Empty or invalid response from LLM endpoint. Received: 'OK\\r\\n'. Check the reverse proxy or model server configuration."
     },
     "gemini/gemini-3-flash-preview": {
-      "requests": 6,
-      "successes": 5,
-      "errors": 1,
+      "requests": 19,
+      "successes": 17,
+      "errors": 2,
       "exhausted": true,
       "disabled": false,
       "last_error": "litellm.RateLimitError: litellm.RateLimitError: geminiException - {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, de"
@@ -79,9 +79,9 @@
       "last_error": "litellm.InternalServerError: InternalServerError: OpenAIException - Empty or invalid response from LLM endpoint. Received: 'OK\\r\\n'. Check the reverse proxy or model server configuration."
     },
     "gemini/gemini-3.1-flash-lite": {
-      "requests": 181,
-      "successes": 180,
-      "errors": 1,
+      "requests": 503,
+      "successes": 501,
+      "errors": 2,
       "exhausted": true,
       "disabled": false,
       "last_error": "litellm.RateLimitError: litellm.RateLimitError: geminiException - {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.1-flash-"
@@ -95,45 +95,46 @@
       "last_error": "litellm.InternalServerError: InternalServerError: OpenAIException - Empty or invalid response from LLM endpoint. Received: 'OK\\r\\n'. Check the reverse proxy or model server configuration."
     },
     "gemini/gemma-4-26b-a4b-it": {
-      "requests": 1689,
-      "successes": 1334,
-      "errors": 355,
+      "requests": 1640,
+      "successes": 1329,
+      "errors": 311,
       "exhausted": false,
       "disabled": false,
       "last_error": "litellm.ServiceUnavailableError: GeminiException - {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
     },
     "gemini/gemini-4-hydrogen": {
-      "requests": 7,
-      "successes": 6,
-      "errors": 1,
+      "requests": 24,
+      "successes": 8,
+      "errors": 16,
       "exhausted": true,
       "disabled": false,
-      "last_error": "litellm.RateLimitError: litellm.RateLimitError: geminiException - {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-4-hydrogen,"
+      "last_error": "litellm.Timeout: Read timed out. Timeout passed=180.0, time taken=180.101 seconds"
     },
     "gemini/gemini-3.8-flash": {
-      "requests": 5,
-      "successes": 4,
-      "errors": 1,
+      "requests": 24,
+      "successes": 15,
+      "errors": 9,
       "exhausted": true,
       "disabled": false,
-      "last_error": "litellm.RateLimitError: litellm.RateLimitError: geminiException - {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, "
+      "last_error": "litellm.Timeout: Read timed out. Timeout passed=180.0, time taken=180.146 seconds"
     }
   },
   "total_requested": 16399,
   "total_completed": 16399,
   "counts": {
-    "success": 1300,
-    "skipped": 15099,
+    "success": 1530,
+    "skipped": 14869,
     "failed": 0
   },
   "relevance_counts": {
-    "direct_hardware": 857,
-    "hardware_adjacent": 382,
-    "out_of_scope": 61
+    "hardware_adjacent": 422,
+    "direct_hardware": 1029,
+    "out_of_scope": 77,
+    "uncertain": 2
   },
   "pdf_access": false,
   "paid_fallback": false,
   "quota_exhausted": false,
   "stop_reason": null,
-  "completed_at": "2027-01-01 02:26:29"
+  "completed_at": "2027-01-01 11:50:46"
 }

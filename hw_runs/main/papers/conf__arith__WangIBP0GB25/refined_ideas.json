@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A custom Bfloat16 exponentiation arithmetic block that utilizes an approximation algorithm based on Schraudolph's method to accelerate non-linear computations.",
+      "rationale": "This is a strong technical mechanism. It specifies the data format (Bfloat16), the specific functional goal (exponentiation), the underlying technical method (Schraudolph's approximation), and the application (non-linear computations). It is a concrete, reusable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A RISC-V ISA extension that integrates specialized exponentiation hardware into the Floating-Point Unit (FPU) to enable hardware-level acceleration of Softmax operations.",
+      "rationale": "This is a technical mechanism (ISA extension), but it is rated medium because it is underspecified. It describes the goal (accelerating Softmax) and the location (FPU), but does not detail the actual nature of the ISA extension (e.g., the types of instructions added or the pipeline integration mechanism).",
+      "quality": "medium",
+      "revised_idea": "A RISC-V ISA extension providing specialized instructions for exponentiation, integrated within the Floating-Point Unit (FPU) to accelerate Softmax operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__WangIBP0GB25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves designing a custom arithmetic block, integrating it into a RISC-V Floating-Point Unit (FPU), and developing custom Instruction Set Architecture (ISA) extensions for hardware acceleration.",
+    "title": "VEXP: A Low-Cost RISC-V ISA Extension for Accelerated Softmax Computation in Transformers",
+    "conference": "ARITH",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Run Wang",
+        "display_name": "Run Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gamze Islamoglu",
+        "display_name": "Gamze Islamoglu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrea Belano",
+        "display_name": "Andrea Belano",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Viviane Potocnik",
+        "display_name": "Viviane Potocnik",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Francesco Conti 0001",
+        "display_name": "Francesco Conti",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Angelo Garofalo",
+        "display_name": "Angelo Garofalo",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

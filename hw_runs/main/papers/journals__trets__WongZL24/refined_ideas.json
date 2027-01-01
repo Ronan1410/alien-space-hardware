@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified HLS storage interface that provides a common abstraction for both memory (DRAM) and storage (NVMe) access. This enables a single-source HLS codebase to be portable across different memory/storage hierarchies, allowing the same code to target both DRAM-based and NVMe-based platforms.",
+      "rationale": "This represents a technical mechanism (Type A) for a hardware abstraction layer. It is rated medium because the specific technical implementation of the abstraction (e.g., whether it is implemented via compiler-level transformations, a specialized HLS library, or new hardware primitives) is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A unified HLS storage interface that provides a common abstraction for both memory (DRAM) and storage (NVMe) access, enabling single-source HLS code portability across different memory and storage hierarchies."
+    },
+    {
+      "idea": "An FPGA-orchestrated NVMe access mechanism that supports both FPGA-attached and host-attached storage configurations. This allows HLS kernels to directly manage storage access, minimizing the latency overhead and complex scheduling required by frequent CPU-FPGA synchronization and kernel hand-offs.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete architecture/mechanism (FPGA-orchestrated NVMe access) with identifiable configurations (FPGA-attached and host-attached) and a clear technical purpose (enabling direct kernel-managed storage access to bypass CPU-FPGA synchronization overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__WongZL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research introduces a new interface for FPGA accelerators that enables direct hardware orchestration of NVMe storage and provides a unified abstraction for memory and storage access in HLS-based designs.",
+    "title": "DONGLE 2.0: Direct FPGA-Orchestrated NVMe Storage for HLS",
+    "conference": "TRETS",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Linus Y. Wong",
+        "display_name": "Linus Y. Wong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jialiang Zhang",
+        "display_name": "Jialiang Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jing Jane Li",
+        "display_name": "Jing Jane Li",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

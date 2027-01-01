@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-computation quantization strategy for neural network weights that assigns high-sensitivity weights to a 4-bit Posit representation (providing higher precision around zero) and remaining weights to a 4-bit Fixed-Point (FixP) representation, guided by a heuristic that analyzes weight importance and quantization error.",
+      "rationale": "This is a strong technical mechanism. It specifies the target (NN weights), the precise method (mixed 4-bit Posit and FixP), and the decision logic (heuristic based on sensitivity and error).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A gradient approximation mechanism for Posit representations used to improve the quality of weight updates during the backpropagation process in neural network training.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the goal (improving weight updates) and the context (Posit backpropagation) but does not explain the actual method or nature of the approximation.",
+      "quality": "medium",
+      "revised_idea": "A gradient approximation mechanism for Posit representations designed to enable differentiable weight updates during the backpropagation process in neural network training."
+    },
+    {
+      "idea": "A specialized Multiply-Accumulate (MAC) hardware architecture designed for asymmetric mixed-precision operations, where the first operand is processed as a Posit and the second operand and accumulator are processed as Fixed-Point values.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete hardware structure with specific operand and accumulator data-type assignments, making it a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__AziziNKP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware implementation of a Multiply-Accumulate (MAC) operation and discusses its impact on energy consumption and accuracy for edge computing, and it was published in TVLSI.",
+    "title": "Low-Precision Mixed-Computation Models for Inference on Edge",
+    "conference": "TVLSI",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Seyedarmin Azizi",
+        "display_name": "Seyedarmin Azizi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mahdi Nazemi",
+        "display_name": "Mahdi Nazemi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mehdi Kamal",
+        "display_name": "Mehdi Kamal",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Massoud Pedram",
+        "display_name": "Massoud Pedram",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

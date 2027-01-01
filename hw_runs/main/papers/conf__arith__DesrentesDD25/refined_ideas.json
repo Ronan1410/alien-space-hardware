@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A fused dot product add (FDPAD) operator that employs double-word decomposition to emulate FP32 arithmetic as the sum of lower-precision floating-point numbers, allowing a single operator to support both mixed-precision (FP16, BF16) and single-precision (FP32) computing.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware operator and the underlying method (double-word decomposition) used to achieve multi-precision support, making it a concrete and identifiable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The E9S12 non-normalized floating-point format, which utilizes a 9-bit exponent and a 12-bit significand to represent either FP16/BF16 multiplicands or the decomposed components of FP32 multiplicands within a fused dot product add operator.",
+      "rationale": "This is a Technical Mechanism. It defines a specific, reusable numerical format with a clear bit-allocation strategy to support the decomposition method mentioned in the first idea. It is distinct from the operator itself as it defines the data representation.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__arith__DesrentesDD25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and synthesis of a specialized arithmetic operator (Fused Dot Product Add) and a new floating-point format (E9S12) intended for hardware implementation in deep learning and numerical computing.",
+    "title": "Double-Word Decomposition in a Combined FP16, BF16 and FP32 Dot Product Add Operator",
+    "conference": "ARITH",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Orégane Desrentes",
+        "display_name": "Orégane Desrentes",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Benoît Dupont de Dinechin",
+        "display_name": "Benoît Dupont de Dinechin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Florent de Dinechin",
+        "display_name": "Florent de Dinechin",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

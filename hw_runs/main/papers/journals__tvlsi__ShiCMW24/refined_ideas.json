@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A power-of-two (PoT) post-training quantization (PTQ) scheme for Vision Transformers that utilizes PoT scaling factors to minimize the computational overhead of requantization.",
+      "rationale": "This is a strong technical mechanism. It specifies the target model (Vision Transformers), the specific quantization approach (PTQ), and the exact technical lever used (PoT scaling factors) to achieve a specific hardware benefit (reduced requantization overhead via bit-shifting).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A coarse-to-fine automatic mixed-precision quantization method designed to optimize the tradeoff between model accuracy and hardware efficiency.",
+      "rationale": "This is a technical mechanism, but it is rated medium because 'coarse-to-fine' is a relatively generic strategy. The description lacks the specific algorithmic details or criteria used to drive the coarse-to-fine transition, making it underspecified as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "A chunk-based hardware accelerator architecture featuring multiple specialized subprocessors to handle different Vision Transformer operations, aimed at reducing reconfiguration overhead.",
+      "rationale": "This is a strong technical mechanism. It defines a specific architectural structure (chunk-based), the organizational component (specialized subprocessors), and the targeted hardware problem (reconfiguration overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A row-stationary dataflow designed to exploit pipeline processing opportunities created by power-of-two scaling factors to increase hardware throughput.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific dataflow pattern (row-stationary) and explains how it interacts with a specific numerical property (PoT scaling) to optimize a hardware metric (throughput).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__ShiCMW24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a hardware accelerator architecture, a specific hardware dataflow, and quantization schemes optimized for hardware efficiency, and is published in a VLSI-focused journal.",
+    "title": "P2-ViT: Power-of-Two Post-Training Quantization and Acceleration for Fully Quantized Vision Transformer",
+    "conference": "TVLSI",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Huihong Shi",
+        "display_name": "Huihong Shi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xin Cheng 0015",
+        "display_name": "Xin Cheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wendong Mao",
+        "display_name": "Wendong Mao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhongfeng Wang 0001",
+        "display_name": "Zhongfeng Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
