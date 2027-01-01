@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Multi-RE Finite State Automata (MFSA), an extension of the Finite State Automata (FSA) model that leverages morphological similarities between multiple regular expressions in a ruleset to reduce the total number of states and improve dataset-matching throughput.",
+      "rationale": "This is a strong technical mechanism. It introduces a specific new model (MFSA) and clearly identifies the underlying technical approach (leveraging morphological similarities) to achieve specific performance goals (state reduction and throughput improvement).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-level compilation framework designed to manage the merging and optimization of multiple regular expressions to generate MFSAs.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it describes a tool (a compilation framework) for a specific purpose, it does not explain the actual methods or techniques used for the merging and optimization processes.",
+      "quality": "medium",
+      "revised_idea": "A multi-level compilation framework designed to manage the merging and optimization of multiple regular expressions to generate MFSAs."
+    },
+    {
+      "idea": "The iMFAnt engine, an execution algorithm that extends the iNFAnt algorithm to support the parallel execution of Multi-RE Finite State Automata (MFSAs).",
+      "rationale": "This is a strong technical mechanism. It names a specific algorithm (iMFAnt), identifies its relationship to an existing algorithm (iNFAnt), and specifies the technical extension (support for parallel execution of the MFSA model).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__CicoliniCSC24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a computationally intensive kernel (Regular Expression matching) by introducing a new automaton structure and execution engine to reduce memory footprint (state compression) and increase throughput, which are critical for hardware-constrained stream processing applications like deep packet inspection.",
+    "title": "One Automaton to Rule Them All: Beyond Multiple Regular Expressions Execution",
+    "conference": "CGO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Luisa Cicolini",
+        "display_name": "Luisa Cicolini",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Filippo Carloni",
+        "display_name": "Filippo Carloni",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Marco D. Santambrogio",
+        "display_name": "Marco D. Santambrogio",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Davide Conficconi",
+        "display_name": "Davide Conficconi",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "The Compressed Balanced Sparse Row (CBSR) format, a data structure designed to store the indices and values of a feature matrix following a MaxK nonlinearity to optimize the storage and retrieval of sparse graph features.",
+      "rationale": "Type A (Technical Mechanism). It describes a specific, named data structure (CBSR) with identifiable properties and a clear technical purpose.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A coalescing-enhanced forward computation mechanism that utilizes a row-wise product-based Sparse Matrix-Matrix Multiplication (SpGEMM) kernel, which leverages the CBSR format for feature fetching and employs a sparse output accumulation buffer within shared memory to improve memory access efficiency.",
+      "rationale": "Type A (Technical Mechanism). It provides a highly specific description of an optimization mechanism, including the kernel type, the data structure utilized, and the specific hardware structure (shared memory buffer) used.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimized backward computation strategy for GNN training that utilizes an outer product-based and Sampled Sparse Matrix-Dense Matrix Multiplication (SSpMM) kernel.",
+      "rationale": "Type A (Technical Mechanism). While it identifies a specific mathematical approach (outer product-based SSpMM), the contribution is underspecified as it is framed as a general 'strategy' rather than a detailed mechanism.",
+      "quality": "medium",
+      "revised_idea": "An outer product-based Sampled Sparse Matrix-Dense Matrix Multiplication (SSpMM) kernel for the backward computation phase of GNN training."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__PengXSHZHKKD24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GPU kernel design and data formats (CBSR) to address hardware-specific challenges such as memory traffic and irregular memory access patterns in GNN training.",
+    "title": "MaxK-GNN: Extremely Fast GPU Kernel Design for Accelerating Graph Neural Networks Training",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hongwu Peng",
+        "display_name": "Hongwu Peng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xi Xie",
+        "display_name": "Xi Xie",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaustubh Shivdikar",
+        "display_name": "Kaustubh Shivdikar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Amit Hasan 0001",
+        "display_name": "Amit Hasan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiahui Zhao",
+        "display_name": "Jiahui Zhao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shaoyi Huang",
+        "display_name": "Shaoyi Huang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Omer Khan",
+        "display_name": "Omer Khan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:David R. Kaeli",
+        "display_name": "David R. Kaeli",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

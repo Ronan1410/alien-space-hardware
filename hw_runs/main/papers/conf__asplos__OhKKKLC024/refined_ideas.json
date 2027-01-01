@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A distributed scheduling mechanism for LLM inference that optimizes execution configurations—specifically batch sizes and partial tensor parallelism—by leveraging the statistical distribution of input and output sequences to maximize throughput while satisfying predefined latency constraints.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific approach (leveraging statistical distributions of sequences) to optimize specific parameters (batch sizes and partial tensor parallelism) for a clear objective (throughput under latency constraints), making it a concrete and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A workload-adaptive resource allocation framework that employs Round-Robin Allocation and Workload-Aware Allocation policies to manage the distribution of NLP tasks across a distributed system.",
+      "rationale": "This is a Technical Mechanism, but it is too generic. Round-Robin is a trivial, existing algorithm, and 'Workload-Aware Allocation' is a broad objective rather than a described mechanism. It lacks the specificity required to be a standalone technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__OhKKKLC024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses distributed system scheduling and resource management (specifically batch sizing and tensor parallelism) to optimize the execution of LLM inference workloads, which directly impacts the performance and efficiency of distributed hardware resources.",
+    "title": "ExeGPT: Constraint-Aware Resource Scheduling for LLM Inference",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyungjun Oh",
+        "display_name": "Hyungjun Oh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kihong Kim",
+        "display_name": "Kihong Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jaemin Kim",
+        "display_name": "Jaemin Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sungkyun Kim",
+        "display_name": "Sungkyun Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Junyeol Lee",
+        "display_name": "Junyeol Lee",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Du-Seong Chang",
+        "display_name": "Du-Seong Chang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jiwon Seo 0002",
+        "display_name": "Jiwon Seo",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

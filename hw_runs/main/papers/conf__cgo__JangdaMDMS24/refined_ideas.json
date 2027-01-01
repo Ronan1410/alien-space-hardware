@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A tile-level synchronization framework for GPUs that enables the concurrent execution of independent tiles from dependent kernels, mitigating the under-utilization of execution units typically seen in the final wave of a kernel's execution.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural problem (tail-end under-utilization in GPU kernels) and proposes a concrete technical solution (tile-level synchronization for concurrent execution across dependent kernels). The approach is specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler mechanism that automatically generates diverse fine-grained synchronization policies by analyzing the inter-dependencies between sequential GPU kernels.",
+      "rationale": "This is a Technical Mechanism. It describes a specific compiler-driven approach (inter-dependency analysis) to achieve a technical goal (automatic generation of synchronization policies). It is distinct from the execution framework described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__JangdaMDMS24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research introduces a compiler and framework specifically designed to improve GPU utilization by managing the synchronization of computational tiles, directly addressing hardware-level inefficiencies caused by uneven tile distribution across execution waves.",
+    "title": "A Framework for Fine-Grained Synchronization of Dependent GPU Kernels",
+    "conference": "CGO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Abhinav Jangda",
+        "display_name": "Abhinav Jangda",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Saeed Maleki",
+        "display_name": "Saeed Maleki",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Maryam Mehri Dehnavi",
+        "display_name": "Maryam Mehri Dehnavi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Madan Musuvathi",
+        "display_name": "Madan Musuvathi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Olli Saarikivi",
+        "display_name": "Olli Saarikivi",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

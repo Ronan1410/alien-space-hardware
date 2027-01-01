@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "An RDMA programming framework that provides an interface similar to one-sided RDMA verbs to abstract and mitigate RNIC-specific bottlenecks, including doorbell register contention, cache trashing caused by excessive outstanding work requests, and IOPS wastage from unsuccessful CAS (Compare-and-Swap) retries.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural solution (a programming framework/interface) and identifies the precise hardware and protocol bottlenecks it addresses. The contribution is clear, specific, and understandable without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A speculative lookup optimization for tree-based data structures that shifts memory access patterns from being bandwidth-bound to IOPS-bound, optimizing performance for fine-grained, high-concurrency remote memory accesses.",
+      "rationale": "This is a Technical Mechanism. While it identifies the target (tree-based data structures) and the intended effect (shifting from bandwidth-bound to IOPS-bound), it is underspecified because it does not explain the actual mechanism of the 'speculative lookup'.",
+      "quality": "medium",
+      "revised_idea": "A speculative lookup optimization for tree-based data structures designed to optimize fine-grained, high-concurrency remote memory accesses by altering memory access patterns to be IOPS-bound rather than bandwidth-bound."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__RenZCXCW24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research identifies and addresses specific hardware-level bottlenecks within RDMA Network Interface Cards (RNICs), such as doorbell register contention and cache trashing, to improve the performance of memory-disaggregated systems.",
+    "title": "Scaling Up Memory Disaggregated Applications with SMART",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Feng Ren",
+        "display_name": "Feng Ren",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mingxing Zhang",
+        "display_name": "Mingxing Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kang Chen 0001",
+        "display_name": "Kang Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Huaxia Xia",
+        "display_name": "Huaxia Xia",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zuoning Chen",
+        "display_name": "Zuoning Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yongwei Wu 0001",
+        "display_name": "Yongwei Wu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

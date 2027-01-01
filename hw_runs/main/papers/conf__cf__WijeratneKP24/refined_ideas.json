@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic tensor remapping technique for GPU-based sparse tensor decomposition that enables optimization strategies to be applied across all modes of an input tensor, facilitating support for higher-order tensors.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific method (dynamic tensor remapping) within a specific domain (GPU-based sparse tensor decomposition) and clearly explains the technical purpose and capability of the mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A GPU algorithm design for the Sparse Matricized Tensor Times Khatri-Rao Product (spMTTKRP) kernel that reduces execution overhead by eliminating global atomic operations across thread blocks and minimizing the communication of intermediate values between thread blocks and global memory.",
+      "rationale": "This is a technical mechanism (Type A). It specifies a concrete algorithm design for a specific kernel (spMTTKRP) and explicitly describes the implementation techniques used to achieve the performance goal (eliminating global atomics and minimizing communication).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__WijeratneKP24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes algorithmic optimizations for the spMTTKRP kernel specifically designed to address GPU-specific hardware bottlenecks, such as global atomic operation overhead, memory communication between thread blocks and global memory, and thread block workload balancing.",
+    "title": "Sparse MTTKRP Acceleration for Tensor Decomposition on GPU",
+    "conference": "CF",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sasindu Wijeratne",
+        "display_name": "Sasindu Wijeratne",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rajgopal Kannan",
+        "display_name": "Rajgopal Kannan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Viktor Prasanna 0001",
+        "display_name": "Viktor Prasanna",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

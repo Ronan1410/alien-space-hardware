@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Usage-based dynamic sizing of memory allocator caches to optimize the allocator's cache hierarchy based on actual workload demands.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. The term 'usage-based' is a broad descriptor that does not clarify the specific metrics (e.g., hit rates, access frequency, or latency) used to trigger the resizing.",
+      "quality": "medium",
+      "revised_idea": "Dynamic sizing of memory allocator caches based on workload usage patterns to optimize the allocator's cache hierarchy."
+    },
+    {
+      "idea": "A memory allocation strategy that leverages physical hardware topology to mitigate communication overhead between CPU cores.",
+      "rationale": "This is a research objective or motivation rather than a specific technical mechanism. It describes a goal (mitigating overhead) and a high-level approach (leveraging topology) without defining the actual method or algorithm used.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Statistical-data-driven allocation packing algorithms that optimize the placement of objects in memory based on observed distributions of object sizes and lifetimes.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific class of algorithms (statistical-data-driven packing) and clearly defines the parameters used for the optimization (distributions of object sizes and lifetimes).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ZhouGVK0KMDR24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes optimizations to a memory allocator that specifically leverage hardware topology to mitigate inter-core communication overhead and target the physical cache hierarchy to improve performance on heterogeneous hardware platforms.",
+    "title": "Characterizing a Memory Allocator at Warehouse Scale",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhuangzhuang Zhou",
+        "display_name": "Zhuangzhuang Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vaibhav Gogte",
+        "display_name": "Vaibhav Gogte",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nilay Vaish",
+        "display_name": "Nilay Vaish",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chris Kennelly",
+        "display_name": "Chris Kennelly",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Patrick Xia 0001",
+        "display_name": "Patrick Xia",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Svilen Kanev",
+        "display_name": "Svilen Kanev",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tipp Moseley",
+        "display_name": "Tipp Moseley",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Christina Delimitrou",
+        "display_name": "Christina Delimitrou",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Parthasarathy Ranganathan",
+        "display_name": "Parthasarathy Ranganathan",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

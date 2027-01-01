@@ -1,0 +1,66 @@
+{
+  "ratings": [
+    {
+      "idea": "Optimization techniques for learning-based system-level dynamic binary translation (DBT) to mitigate context-switching overhead. The approach addresses the performance penalty caused by mapping guest CPU states (e.g., condition-code registers) to host registers by reducing individual context-switch latency, minimizing the frequency of context switches, and using code scheduling to eliminate context switches during system-level operations like interrupt handling and address translation.",
+      "rationale": "This is a technical mechanism (Category A). It identifies specific methods for improving DBT, such as mapping guest CPU states to host registers and using code scheduling for system-level operations. However, it is rated medium because it blends specific mechanisms with general objectives (e.g., 'reducing latency' and 'minimizing frequency') and mentions a 'learning-based' aspect without explaining the actual learning mechanism used, making it underspecified as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A learning-based system-level dynamic binary translation (DBT) approach that mitigates context-switching overhead by mapping guest CPU states (e.g., condition-code registers) to host registers and utilizing code scheduling to eliminate context switches during system-level operations, such as interrupt handling and address translation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__JiangLDYZWYZ24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the performance of system-level emulation (QEMU), specifically focusing on how guest CPU states (like condition-code registers) are mapped to host architecture registers and the resulting overhead during hardware-simulated events such as interrupts and address translation.",
+    "title": "A System-Level Dynamic Binary Translator Using Automatically-Learned Translation Rules",
+    "conference": "CGO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinhu Jiang",
+        "display_name": "Jinhu Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chaoyi Liang",
+        "display_name": "Chaoyi Liang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rongchao Dong",
+        "display_name": "Rongchao Dong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhaohui Yang 0001",
+        "display_name": "Zhaohui Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhongjun Zhou",
+        "display_name": "Zhongjun Zhou",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wenwen Wang 0001",
+        "display_name": "Wenwen Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Pen-Chung Yew",
+        "display_name": "Pen-Chung Yew",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Weihua Zhang 0001",
+        "display_name": "Weihua Zhang",
+        "position": 7
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

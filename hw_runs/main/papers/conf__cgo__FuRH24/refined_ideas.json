@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A JIT-based assembly code generation framework that integrates workload division methods to achieve balanced computation distribution across multi-core CPU threads.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because the 'workload division methods' are underspecified. It describes a goal and a general approach but lacks the specific mechanism that distinguishes it from existing JIT load-balancing techniques.",
+      "quality": "medium",
+      "revised_idea": "A JIT-based assembly code generation framework that integrates workload division methods to achieve balanced computation distribution across multi-core CPU threads."
+    },
+    {
+      "idea": "A coarse-grain column merging technique that leverages runtime information to perform loop unrolling, thereby maximizing instruction-level parallelism (ILP).",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific technique (coarse-grain column merging), the trigger for the optimization (runtime information), the specific action (loop unrolling), and the intended architectural benefit (ILP).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A JIT-driven register allocation strategy designed to minimize memory access overhead by caching frequently accessed data in registers.",
+      "rationale": "This is a weak idea because it describes the generic purpose and definition of register allocation rather than a novel or specific technical mechanism. It is a description of a standard optimization goal.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__FuRH24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on compiler-driven optimizations—specifically JIT assembly generation, register allocation, and SIMD utilization—designed to optimize the execution of Sparse Matrix-Matrix Multiplication on multi-core CPU architectures.",
+    "title": "JITSPMM: Just-in-Time Instruction Generation for Accelerated Sparse Matrix-Matrix Multiplication",
+    "conference": "CGO",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qiang Fu",
+        "display_name": "Qiang Fu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Thomas B. Rolinger",
+        "display_name": "Thomas B. Rolinger",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:H. Howie Huang",
+        "display_name": "H. Howie Huang",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

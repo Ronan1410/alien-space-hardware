@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipelining mechanism for Multi-Party Computation (MPC) that orchestrates the overlapping of computation and communication steps to reduce the serialization overhead inherent in secure machine learning protocols.",
+      "rationale": "This is a broad statement of a research objective and a general design goal. It is redundant as it serves as a high-level summary of the specific mechanisms described in the subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An inter-linear pipeline scheme designed to optimize the execution of linear layers within MPC-based machine learning computations.",
+      "rationale": "This represents a technical mechanism (Technical Mechanism). It is rated medium because while it identifies a specific target (linear layers), it does not explain the internal logic or structure of the pipeline mechanism itself.",
+      "quality": "medium",
+      "revised_idea": "An inter-linear pipeline scheme for MPC-based machine learning that optimizes the execution of linear layers by overlapping their computation and communication phases."
+    },
+    {
+      "idea": "An inner-layer pipeline scheme that focuses on overlapping communication and computation specifically during the processing of non-linear layers.",
+      "rationale": "This represents a technical mechanism (Technical Mechanism). It is rated medium because it identifies the target (non-linear layers) and the objective (overlap), but lacks the specific implementation details of the pipeline's operation.",
+      "quality": "medium",
+      "revised_idea": "An inner-layer pipeline scheme for MPC-based machine learning that overlaps communication and computation during the processing of non-linear layers."
+    },
+    {
+      "idea": "An inter-batch pipeline scheme that achieves communication and computation overlap by scheduling operations across different input batches.",
+      "rationale": "This represents a technical mechanism (Technical Mechanism). It is rated medium; while it provides more detail than the previous two ideas by mentioning scheduling across input batches, it still lacks a detailed description of the scheduling logic or hardware orchestration.",
+      "quality": "medium",
+      "revised_idea": "An inter-batch pipeline scheme for MPC-based machine learning that achieves communication and computation overlap by scheduling operations across different input batches."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__WangRA24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the optimization of distributed workloads by employing pipelining strategies to overlap communication and computation. This focus on minimizing serialization overhead and improving throughput and latency is a core concern in systems architecture and high-performance networked computing.",
+    "title": "MPC-Pipe: an Efficient Pipeline Scheme for Semi-honest MPC Machine Learning",
+    "conference": "ASPLOS",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yongqin Wang",
+        "display_name": "Yongqin Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Rachit Rajat",
+        "display_name": "Rachit Rajat",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Murali Annavaram",
+        "display_name": "Murali Annavaram",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

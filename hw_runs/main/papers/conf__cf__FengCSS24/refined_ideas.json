@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A block-level pipelining mechanism for GPUs that overlaps data communication and computation within a single kernel by utilizing persistent thread blocks and cooperative thread groups to distribute sub-tasks across different streaming multiprocessors, using GPU flag arrays to manage task dependencies without CPU intervention.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly identifies the objective (overlapping communication and computation), the specific hardware/software components used (persistent thread blocks, cooperative thread groups, and GPU flag arrays), and the method of synchronization (avoiding CPU intervention).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory management technique that integrates buffer mapping with block-level pipelining to reduce the memory footprint of GPU kernels, enabling memory oversubscription for datasets that exceed the physical capacity of the device memory.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific technical approach—integrating buffer mapping with block-level pipelining—to achieve a distinct goal (memory oversubscription). While it builds upon the pipelining mechanism mentioned in the first idea, it addresses a different technical problem (memory capacity vs. latency/throughput) with a distinct method (buffer mapping).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__FengCSS24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research introduces a programming model extension designed to optimize the utilization of GPU hardware resources, specifically managing task execution across streaming multiprocessors and optimizing memory usage for oversubscription.",
+    "title": "BLP: Block-Level Pipelining for GPUs",
+    "conference": "CF",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wu-chun Feng",
+        "display_name": "Wu-chun Feng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xuewen Cui",
+        "display_name": "Xuewen Cui",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Thomas Scogland",
+        "display_name": "Thomas Scogland",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bronis R. de Supinski",
+        "display_name": "Bronis R. de Supinski",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

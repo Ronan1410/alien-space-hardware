@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "An activation quantization method that utilizes a microscaling data format while specifically preserving a subset of outlier elements within each subtensor block to maintain model accuracy.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a concrete data representation method (microscaling) and a specific algorithmic approach for outlier management (preserving a subset within subtensor blocks).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A layer-wise mixed-precision quantization strategy that assigns varying bit-widths (e.g., 5-bit versus 3-bit) to different layers of an LLM decoder block based on their sensitivity to quantization error.",
+      "rationale": "This represents a genuine technical contribution (Type A) but is underspecified. While it describes the policy (layer-wise assignment based on sensitivity), it does not explain the mechanism for quantifying that sensitivity, making it incomplete.",
+      "quality": "medium",
+      "revised_idea": "A layer-wise mixed-precision quantization strategy that assigns varying bit-widths (e.g., 5-bit versus 3-bit) to different layers of an LLM decoder block based on their sensitivity to quantization error."
+    },
+    {
+      "idea": "A hybrid hardware architecture for quantized inference that employs dedicated floating-point (FP) units to handle preserved outliers while utilizing vectorized integer (INT) multipliers for the majority of non-outlier operations.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a clear architectural description of a hybrid compute engine, specifying the functional split between FP and INT units based on data type (outliers vs. non-outliers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A power-efficient softmax approximation mechanism that utilizes log2-based calculations to reduce the mathematical operation to basic bit-shifting and subtraction.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific mathematical optimization that transforms a complex operation (softmax) into a set of low-complexity hardware primitives (shifts and subtractions).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__0002PJK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a dedicated hardware accelerator (OPAL) for LLM generation, featuring specific architectural components like hybrid FP/INT arithmetic units and a hardware-efficient softmax approximation technique.",
+    "title": "OPAL: Outlier-Preserved Microscaling Quantization Accelerator for Generative Large Language Models",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jahyun Koo 0002",
+        "display_name": "Jahyun Koo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dahoon Park",
+        "display_name": "Dahoon Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sangwoo Jung 0001",
+        "display_name": "Sangwoo Jung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jaeha Kung 0001",
+        "display_name": "Jaeha Kung",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

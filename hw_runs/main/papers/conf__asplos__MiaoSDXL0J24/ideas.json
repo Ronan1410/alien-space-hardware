@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on the distributed serving of LLMs on physical GPU resources, specifically optimizing the mapping of computations to hardware (parallelization), managing communication costs during instance migration, and utilizing hardware-related cloud constraints (grace periods) for recovery.",
+  "ideas": [
+    "A dynamic LLM parallelization configuration mechanism that adjusts the distribution of the model across available GPU instances based on real-time instance availability and workload fluctuations to balance throughput, latency, and monetary cost.",
+    "A migration optimization strategy that formulates the redistribution of tasks across GPU instances as a bipartite graph matching problem, utilizing the Kuhn-Munkres (Hungarian) algorithm to identify a migration plan that minimizes communication overhead.",
+    "A stateful inference recovery mechanism that commits inference progress at a fine-grained level during the cloud provider's preemption grace period, allowing the system to resume computation more efficiently after an instance is preempted."
+  ]
+}
