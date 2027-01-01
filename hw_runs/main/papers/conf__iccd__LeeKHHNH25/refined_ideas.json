@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Activation caching for LLM inference, which stores activation checkpoints instead of key-value (KV) pairs during intermediate stages to reduce memory capacity requirements by half compared to conventional KV caching.",
+      "rationale": "Technical Mechanism: It defines a specific architectural substitution (storing activation checkpoints instead of KV pairs) to address memory capacity constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation-communication overlapping mechanism that utilizes idle GPU resources to perform partial activation recomputation while model parameters are simultaneously transferred from host memory to GPU memory.",
+      "rationale": "Technical Mechanism: It describes a concrete scheduling and execution mechanism for overlapping computation and communication using idle resources.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid caching scheme that determines an optimal ratio between KV cache and activation cache to balance the trade-off between data transfer latency (interconnect bottleneck) and activation recomputation time (compute bottleneck).",
+      "rationale": "Technical Mechanism: The idea describes a management scheme and its objective, but the specific method or algorithm used to calculate the 'optimal ratio' is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A hybrid caching scheme that balances data transfer latency and activation recomputation time by determining an optimal ratio between KV cache and activation cache."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__LeeKHHNH25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on overcoming physical hardware bottlenecks, specifically the host-GPU interconnect bandwidth and GPU memory capacity, through a specialized memory management and computation scheduling strategy.",
+    "title": "Throughput-Oriented LLM Inference via KV-Activation Hybrid Caching with A Single GPU",
+    "conference": "ICCD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sanghyeon Lee",
+        "display_name": "Sanghyeon Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongbeen Kim",
+        "display_name": "Hongbeen Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Soojin Hwang",
+        "display_name": "Soojin Hwang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guseul Heo",
+        "display_name": "Guseul Heo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Minwoo Noh",
+        "display_name": "Minwoo Noh",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jaehyuk Huh 0001",
+        "display_name": "Jaehyuk Huh",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

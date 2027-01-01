@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A one-shot pruning mechanism that rebuilds the sparsity mask of pruned models without requiring weight reconstruction or retraining to mitigate performance degradation caused by shifts in weight significance.",
+      "rationale": "This is a technical mechanism (algorithm/optimization technique) that clearly defines the approach (one-shot sparsity mask rebuilding) and the specific constraints/advantages (no retraining or reconstruction), making it a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A block-aware error optimization strategy that optimizes error across distinct model components, such as Self-Attention and MLP blocks, to facilitate global performance optimization during the pruning process.",
+      "rationale": "This is a technical mechanism (optimization strategy) that specifies the granularity of the approach (block-aware/component-specific) and the target (error optimization across distinct blocks), distinguishing it from global error optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pruning importance metric based on the product of weights and gradients, which provides a lower-complexity alternative to second-order information methods for identifying significant weights in large-scale models.",
+      "rationale": "This is a technical mechanism (mathematical metric) that provides a specific formulaic approach (product of weights and gradients) and identifies its technical niche (lower complexity than second-order methods).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__SuGLJWCCWY25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on model pruning, a critical optimization technique used to reduce the computational and memory requirements of large-scale models, directly impacting the design and efficiency of hardware accelerators and deployment strategies.",
+    "title": "LLM-Barber: Block-Aware Rebuilder for Sparsity Mask in One-Shot for Large Language Models",
+    "conference": "ICCAD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yupeng Su",
+        "display_name": "Yupeng Su",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ziyi Guan",
+        "display_name": "Ziyi Guan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaoqun Liu",
+        "display_name": "Xiaoqun Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tianlai Jin",
+        "display_name": "Tianlai Jin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dongkuan Wu",
+        "display_name": "Dongkuan Wu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhengfei Chen",
+        "display_name": "Zhengfei Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Graziano Chesi",
+        "display_name": "Graziano Chesi",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ngai Wong 0001",
+        "display_name": "Ngai Wong",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Hao Yu 0001",
+        "display_name": "Hao Yu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

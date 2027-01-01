@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A lightweight fault detection mechanism for large models that identifies bit-flips by processing a predefined test vector and auditing the resulting output tensor of a target layer against stored reference data.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a clear, identifiable approach—using a predefined test vector and comparing the output tensor against reference data—to achieve the goal of bit-flip detection.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A rapid fault recovery mechanism that leverages layer-specific auditing to restore corrupted model parameters without requiring a full-model reload from storage.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a distinct contribution from the first idea: a recovery method that utilizes granular (layer-specific) auditing to enable partial parameter restoration, providing a specific architectural benefit (avoiding full reloads).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__TahmasivandZAFK25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware fault tolerance, specifically the detection and recovery of bit-flip errors affecting memory, cache, and arithmetic operations in the context of language model deployment on hardware (specifically mentioning edge devices).",
+    "title": "LM-Fix: Lightweight Bit-Flip Detection and Rapid Recovery Framework for Language Models",
+    "conference": "ICCD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ahmad Tahmasivand",
+        "display_name": "Ahmad Tahmasivand",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Noureldin Zahran",
+        "display_name": "Noureldin Zahran",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Saba Al-Sayouri",
+        "display_name": "Saba Al-Sayouri",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mohamed E. Fouda",
+        "display_name": "Mohamed E. Fouda",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Khaled N. Khasawneh",
+        "display_name": "Khaled N. Khasawneh",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

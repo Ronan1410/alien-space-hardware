@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Sum-of-Power-of-Two (SPoT) quantization: A quantization method that utilizes the sum of power-of-two terms to enable energy-efficient shift-based multiplications while reducing the accuracy loss typically associated with standard logarithmic quantization.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific, identifiable quantization method (SPoT) and its implementation benefit (shift-based multiplication), making it a standalone, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Activation sign prediction for early termination: A mechanism that estimates the sign of pre-activation values using their most significant power-of-two terms, allowing the hardware to skip computations that would be zeroed out by the ReLU activation function.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific logic/control optimization (sign prediction via MSB power-of-two terms) to achieve a hardware goal (early termination for ReLU), which is sufficiently detailed to be understood independently.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccd__EryilmazSA25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design of a specific hardware component (a processing element with a shift-based MAC unit) and proposes low-precision arithmetic techniques (SPoT quantization) to optimize energy efficiency in CNN inference.",
+    "title": "Early Termination with Activation Sign Prediction for Energy-Efficient CNN Inference Using Sum-of-Power-of-Two Quantization",
+    "conference": "ICCD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Emir Eryilmaz",
+        "display_name": "Emir Eryilmaz",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Selim Sandal",
+        "display_name": "Selim Sandal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ismail Akturk",
+        "display_name": "Ismail Akturk",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

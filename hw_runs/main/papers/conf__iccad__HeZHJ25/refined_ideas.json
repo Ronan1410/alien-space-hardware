@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid LPDDR5 processing-in-memory (PIM) architecture designed to address the design trade-offs between GEMV-accelerated operations and the more compute-intensive GEMM operations required by speculative inference.",
+      "rationale": "This is primarily a research objective and motivation describing the purpose and goal of a system, rather than a specific, identifiable technical mechanism or method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A near-data memory controller that enables the reallocation of data between standard DRAM banks and PIM banks to optimize memory usage during LLM inference.",
+      "rationale": "This represents a technical mechanism (a memory controller for bank reallocation), but the specific method or logic used to perform the reallocation is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A near-data memory controller that dynamically reallocates data between standard DRAM banks and PIM banks to optimize memory usage during LLM inference."
+    },
+    {
+      "idea": "A hardware-aware draft token pruner and associated data allocation unit that minimizes energy consumption and maximizes parallel execution by managing redundant tokens in tree-based speculative inference.",
+      "rationale": "This is a strong technical contribution that identifies specific hardware structures (a pruner and a data allocation unit) and a clear mechanism (managing redundant tokens) within a specific context (tree-based speculative inference).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__HeZHJ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research introduces a hybrid LPDDR5 processing-in-memory (PIM) architecture, a near-data memory controller for bank-level data reallocation, and a hardware-aware data allocation unit for managing speculative inference tokens.",
+    "title": "LP-Spec: Leveraging LPDDR PIM for Efficient LLM Mobile Speculative Inference with Architecture-Dataflow Co-Optimization",
+    "conference": "ICCAD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Siyuan He",
+        "display_name": "Siyuan He",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhantong Zhu",
+        "display_name": "Zhantong Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yandong He",
+        "display_name": "Yandong He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tianyu Jia",
+        "display_name": "Tianyu Jia",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

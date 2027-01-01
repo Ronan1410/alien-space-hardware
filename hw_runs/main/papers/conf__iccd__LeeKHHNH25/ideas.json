@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on overcoming physical hardware bottlenecks, specifically the host-GPU interconnect bandwidth and GPU memory capacity, through a specialized memory management and computation scheduling strategy.",
+  "ideas": [
+    "Activation caching for LLM inference, which stores activation checkpoints instead of key-value (KV) pairs during intermediate stages to reduce memory capacity requirements by half compared to conventional KV caching.",
+    "A computation-communication overlapping mechanism that utilizes idle GPU resources to perform partial activation recomputation while model parameters are simultaneously transferred from host memory to GPU memory.",
+    "A hybrid caching scheme that determines an optimal ratio between KV cache and activation cache to balance the trade-off between data transfer latency (interconnect bottleneck) and activation recomputation time (compute bottleneck)."
+  ]
+}

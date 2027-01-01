@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A non-von Neumann accelerator architecture that integrates processing-in-memory (PIM) with a computational network-on-chip (NoC) to co-design computation, memory, and communication.",
+      "rationale": "This is a technical mechanism (Type A) describing an architecture, but it is rated medium because the specific mechanism of how the PIM and NoC are integrated to achieve 'co-design' is not detailed, making it border on a research topic.",
+      "quality": "medium",
+      "revised_idea": "A non-von Neumann accelerator architecture that integrates processing-in-memory (PIM) with a computational network-on-chip (NoC) to co-design computation, memory, and communication."
+    },
+    {
+      "idea": "A task assignment mechanism that allocates matrix multiplications to either PIM or NoC resources based on data dynamicity to maximize data locality.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific task (matrix multiplication allocation), the specific decision metric (data dynamicity), and the target resources (PIM vs NoC), making it a complete and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimization method for model partitioning and mapping that utilizes heuristic design space exploration to distribute LLM workloads across distributed PIM and NoC resources.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because it is underspecified; it mentions 'heuristic design space exploration' without defining the nature of the heuristic or the specific partitioning logic.",
+      "quality": "medium",
+      "revised_idea": "An optimization method for model partitioning and mapping that utilizes heuristic design space exploration to distribute LLM workloads across distributed PIM and NoC resources."
+    },
+    {
+      "idea": "A high-throughput dataflow strategy that employs fine-grained parallelism and tiling techniques to manage computations across distributed hardware resources.",
+      "rationale": "This is a weak contribution because it uses generic technical terms like 'fine-grained parallelism' and 'tiling techniques' without describing a novel or specific approach, making it a description of standard implementation details.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__WangCF25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new hardware accelerator architecture (LEAP) that integrates processing-in-memory (PIM) and computational network-on-chip (NoC), alongside specific hardware-centric optimization techniques like tiling and model partitioning.",
+    "title": "LEAP: LLM Inference on Scalable PIM-NoC Architecture with Balanced Dataflow and Fine-Grained Parallelism",
+    "conference": "ICCAD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yimin Wang 0001",
+        "display_name": "Yimin Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yue Jiet Chong",
+        "display_name": "Yue Jiet Chong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xuanyao Fong",
+        "display_name": "Xuanyao Fong",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
