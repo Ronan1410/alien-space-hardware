@@ -1,0 +1,82 @@
+{
+  "ratings": [
+    {
+      "idea": "Constant Softmax (ConSmax) software-hardware co-design replaces standard Softmax in transformer self-attention by utilizing differentiable normalization parameters, eliminating maximum searching and denominator summation to increase processing parallelism.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific software-hardware co-design approach (ConSmax) and explains the mechanism (differentiable normalization parameters) and the specific hardware bottlenecks it removes (max search and summation) to achieve a goal (parallelism).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scalable hardware design implementing a bitwidth-split look-up table (LUT) to achieve lossless non-linear operations and support mixed-precision computing for transformer inference.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware structure (bitwidth-split LUT) and its intended purpose (lossless non-linear operations and mixed-precision support), which is a concrete and reusable design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LiuTZCFLPSKS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-software co-design (ConSmax) for large language model inference, specifically detailing a scalable hardware design with a bitwidth-split look-up table for non-linear operations, mixed-precision computing support, and evaluations yielding specific power and area metrics in 16nm FinFET and 130nm CMOS technologies.",
+    "title": "ConSmax: Hardware-Friendly Alternative Softmax with Learnable Parameters",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shiwei Liu 0002",
+        "display_name": "Shiwei Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Guanchen Tao",
+        "display_name": "Guanchen Tao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yifei Zou",
+        "display_name": "Yifei Zou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Derek Chow",
+        "display_name": "Derek Chow",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zichen Fan",
+        "display_name": "Zichen Fan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kauna Lei",
+        "display_name": "Kauna Lei",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bangfei Pan",
+        "display_name": "Bangfei Pan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dennis Sylvester",
+        "display_name": "Dennis Sylvester",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Gregory Kielian",
+        "display_name": "Gregory Kielian",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Mehdi Saligane",
+        "display_name": "Mehdi Saligane",
+        "position": 9
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

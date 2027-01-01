@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "An approximate prediction mechanism utilizing shifted-adders to pre-estimate matrix sparsity, allowing the predicted values to be reused in subsequent exact computations to reduce computational load.",
+      "rationale": "This describes a specific technical mechanism (Category A). It identifies the core hardware primitive (shifted-adders) and the functional purpose (sparsity pre-estimation and reuse). It is clear, actionable, and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cross-stage sparsity prediction mechanism for the self-attention module designed to minimize computations during both the Query-Key-Value (QKV) generation and the attention computation phases.",
+      "rationale": "This is a functional objective rather than a specific technical mechanism. While it aims for a technical goal, it lacks the 'how'—the actual method for cross-stage prediction. It is essentially a high-level design goal.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimization strategy for Feed-Forward Network (FFN) modules that exploits sparsity within the first fully connected (FC1) block and employs low-precision multipliers for values near zero to reduce overhead.",
+      "rationale": "This is a technical mechanism (Category A) describing a combination of sparsity exploitation and arithmetic precision scaling. It is specific enough to be a contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dedicated hardware architecture designed to handle the irregular data patterns and computational irregularities inherent in sparse matrices and multi-precision arithmetic.",
+      "rationale": "This is a broad research objective. It describes the problem space (irregular patterns, sparse matrices) rather than a specific, reusable architectural innovation or novel structure.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__WangWZY24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes an algorithm-architecture co-design for an FPGA-based accelerator, specifically mentioning hardware components like shifted-adders, low-precision multipliers, and architectural handling of sparsity and multi-precision.",
+    "title": "FAS-Trans: Fully Exploiting FFN and Attention Sparsity for Transformer on FPGA",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hongji Wang",
+        "display_name": "Hongji Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kun Wang 0005",
+        "display_name": "Kun Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yifan Zhang",
+        "display_name": "Yifan Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jun Yu 0010",
+        "display_name": "Jun Yu",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

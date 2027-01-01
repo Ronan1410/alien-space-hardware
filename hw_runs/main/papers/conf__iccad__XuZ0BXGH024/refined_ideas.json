@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "A ranking-based parameter tuning framework that models the dominance relationship between tool parameters instead of treating tuning as a regression task, mitigating inaccuracies caused by limited training samples.",
+      "rationale": "This idea is a high-level summary of the research objective and the general approach. The specific technical mechanisms that constitute this framework (the Gaussian process model and the sampling method) are more precisely described in the subsequent ideas, making this a redundant restatement of the core concept.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pairwise Gaussian process model designed to estimate the probability and uncertainty of dominance relationships between EDA tool parameters.",
+      "rationale": "This is a strong analytical contribution. It identifies a specific mathematical mechanism (pairwise Gaussian process) and a specific application (estimating dominance probability/uncertainty) that is self-contained and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Duel-Thompson sampling method that balances exploration and exploitation during the parameter selection process to improve search efficiency.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete algorithmic approach (Duel-Thompson sampling) and its functional purpose (exploration vs. exploitation in parameter selection).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dimensionality reduction scheme employing random embedding and trust region techniques to enable parallel search capabilities within large EDA tool parameter spaces.",
+      "rationale": "This is a strong technical mechanism. It provides specific identifiable techniques (random embedding and trust region) used to solve a specific technical problem (parallel search in large parameter spaces).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__XuZ0BXGH024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on automating parameter tuning for Electronic Design Automation (EDA) tools used in the VLSI design flow, which is a core component of physical design and hardware implementation workflows.",
+    "title": "RankTuner: When Design Tool Parameter Tuning Meets Preference Bayesian Optimization",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Peng Xu 0052",
+        "display_name": "Peng Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Su Zheng",
+        "display_name": "Su Zheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuyang Ye 0001",
+        "display_name": "Yuyang Ye",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chen Bai 0001",
+        "display_name": "Chen Bai",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Siyuan Xu",
+        "display_name": "Siyuan Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hao Geng",
+        "display_name": "Hao Geng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tsung-Yi Ho",
+        "display_name": "Tsung-Yi Ho",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Bei Yu 0001",
+        "display_name": "Bei Yu",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware/software co-designed Processing-Using-DRAM (PUD) system that leverages fine-grained DRAM access—the ability to independently access smaller segments of a large DRAM row—to allocate and control only the necessary resources for a given operation.",
+      "rationale": "This describes a technical mechanism (Type A). While it identifies the core architectural intent (fine-grained control of DRAM row segments), it lacks detail on the actual hardware/software interface or the specific logic required to realize the sub-row isolation and control. It is a solid, identifiable, but underspecified architectural concept.",
+      "quality": "medium",
+      "revised_idea": "A hardware/software co-designed PUD architecture featuring logic to partition DRAM rows into independently addressable segments, allowing selective activation and processing for specific sub-row resource utilization."
+    },
+    {
+      "idea": "A multiple-instruction multiple-data (MIMD) execution model implemented within each DRAM subarray (supporting SIMD execution within each DRAM row segment) to overcome the rigid granularity and underutilization limitations of traditional wide-granularity SIMD PUD architectures.",
+      "quality": "strong",
+      "rationale": "This describes a concrete technical mechanism (Type A) for an execution model. It specifies the hierarchy of execution (MIMD at the subarray level, SIMD at the row segment level) and clearly states the architectural problem it solves (granularity and underutilization). It is a distinct, reusable, and well-defined structural contribution.",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__OliveiraOYBGGM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware/software co-designed Processing-Using-DRAM (PUD) system (MIMDRAM) that introduces new mechanisms to allocate and control DRAM resources, enabling fine-grained DRAM access and a multiple-instruction multiple-data (MIMD) execution model within DRAM arrays.",
+    "title": "MIMDRAM: An End-to-End Processing-Using-DRAM System for High-Throughput, Energy-Efficient and Programmer-Transparent Multiple-Instruction Multiple-Data Computing",
+    "conference": "HPCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Geraldo F. Oliveira",
+        "display_name": "Geraldo F. Oliveira",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Saugata Ghose",
+        "display_name": "Saugata Ghose",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

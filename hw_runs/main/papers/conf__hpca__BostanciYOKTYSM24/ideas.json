@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper directly addresses DRAM hardware vulnerabilities (RowHammer and RowPress) and proposes a hardware-level mitigation mechanism to track row activations and prevent bitflips in memory chips.",
+  "ideas": [
+    "A Count-Min Sketch-based row tracking mechanism (CoMeT) that uses hash functions and low-cost counters to track DRAM row activations and prevent RowHammer bitflips with reduced area and energy overheads.",
+    "A hash-based counter allocation technique that maps DRAM rows to a smaller group of counters using multiple hash functions, allowing the system to overestimate rather than underestimate activation counts to securely prevent RowHammer under low thresholds."
+  ]
+}

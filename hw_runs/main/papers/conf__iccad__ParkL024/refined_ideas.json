@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-way computing digital SRAM compute-in-memory (DCIM) architecture that supports both horizontal input sharing vertical accumulation (HIVA) and vertical input sharing horizontal accumulation (VIHA) to avoid fixed dataflow underutilization and eliminate hardware overheads for matrix transposition.",
+      "rationale": "This describes a concrete technical mechanism (A) for reconfigurable dataflow in CIM. It is specific, clearly defined in its function, and provides a clear architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A DCIM macro design incorporating a novel 9T SRAM bitcell and a transposable adder tree to efficiently execute two-way computing modes and reduce matrix transposition costs.",
+      "rationale": "This describes the circuit-level implementation (A) of the architecture proposed in the first idea. While the bitcell and adder tree are specific, they are part of the same contribution as the first idea. As it is less descriptive of the overall system-level methodology than the first, it is marked as redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized dataflow designed for transformer acceleration that resolves CIM underutilization, hides dynamic input generation latency, and improves self-attention execution latency.",
+      "rationale": "This describes a technical mechanism (A) specifically for transformer workloads. It is distinct from the general-purpose two-way architecture and addresses specific latency and utilization bottlenecks, making it a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compute-in-memory-friendly computation skipping scheme implemented to enhance energy efficiency during transformer model execution with negligible accuracy loss.",
+      "rationale": "This describes a technical mechanism (A) (computation skipping) applied to CIM. It is a genuine optimization technique that is sufficiently specific and reusable for transformer-based CIM architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ParkL024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a digital SRAM compute-in-memory (CIM) hardware architecture, specifically detailing a novel SRAM bitcell, a transposable adder tree, and a two-way computing macro designed to accelerate transformer models.",
+    "title": "TP-DCIM: Transposable Digital SRAM CIM Architecture for Energy-Efficient and High Throughput Transformer Acceleration",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junwoo Park",
+        "display_name": "Junwoo Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kyeongho Lee",
+        "display_name": "Kyeongho Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jongsun Park 0001",
+        "display_name": "Jongsun Park",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

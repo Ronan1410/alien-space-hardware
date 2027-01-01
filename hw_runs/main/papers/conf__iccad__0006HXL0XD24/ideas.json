@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes the design of a specialized hardware accelerator (MARCA) for Mamba state-space models, focusing on Processing Element (PE) array architecture, nonlinear function unit optimization, and memory buffer management strategies.",
+  "ideas": [
+    "A reconfigurable processing element (PE) array architecture that supports both linear and element-wise operations by toggling a reduction tree; the reduction tree is enabled for linear operations to perform reductions and disabled for element-wise operations to allow output bypassing.",
+    "A method for implementing nonlinear functions using reconfigurable PEs by decomposing complex functions into simpler operations: exponential functions are decomposed into element-wise operations and shift operations using a fast biased exponential algorithm, while activation functions (e.g., SiLU) are decomposed into range detection and element-wise operations using piecewise approximation.",
+    "A dual-level buffer management strategy that employs an intra-operation management approach to maximize input data sharing for linear operations and an inter-operation management approach to optimize data sharing for element-wise operations."
+  ]
+}

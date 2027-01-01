@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Utilization of eDRAM as the primary on-chip storage for transient training data in AI accelerators to improve storage density and reduce leakage power compared to traditional SRAM-based memory.",
+      "rationale": "This is a research objective/motivation. It describes a design choice (using eDRAM instead of SRAM) and its intended benefits, but it does not provide a specific, novel technical mechanism or method to implement this utilization.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-algorithm co-design approach using reversible DNN architectures to shorten the lifetime of stored data during training, thereby minimizing the frequency of power-intensive eDRAM refresh operations.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific co-design approach (reversible DNN architectures) and explains how it addresses a specific hardware problem (eDRAM refresh power) through a clear method (shortening data lifetime).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized on-device training engine (CAMEL) architecture that manages memory traffic by coordinating eDRAM-specific refresh requirements with the data-access patterns of DNN training workflows to reduce off-chip DRAM traffic.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architecture (CAMEL) and a concrete implementation method (coordinating refresh requirements with data-access patterns) to achieve a performance goal.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__ZhangTCWB24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a co-design methodology for integrating eDRAM-based memory architectures into on-device training hardware, directly addressing memory hierarchy design and hardware-level performance optimization.",
+    "title": "CAMEL: Co-Designing AI Models and eDRAMs for Efficient On-Device Learning",
+    "conference": "HPCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sai Qian Zhang",
+        "display_name": "Sai Qian Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Thierry Tambe",
+        "display_name": "Thierry Tambe",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nestor Cuevas",
+        "display_name": "Nestor Cuevas",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gu-Yeon Wei",
+        "display_name": "Gu-Yeon Wei",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:David Brooks 0001",
+        "display_name": "David Brooks",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

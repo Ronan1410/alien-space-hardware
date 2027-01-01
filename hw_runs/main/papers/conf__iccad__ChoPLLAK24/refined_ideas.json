@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A reinforcement learning-based fill insertion framework (RL-Fill) that generates fills in empty layout spaces and utilizes a policy network to remove timing-critical fills while adhering to density constraints.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific application of RL to a well-defined VLSI design problem (fill insertion), identifying the agent's function (policy network), the action space (fill generation/removal), and the specific design constraints (timing-criticality and density). It is a coherent, reusable method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-phase training process combining offline imitation learning with expert data for faster convergence and stability, followed by online reinforcement learning for further policy optimization.",
+      "rationale": "This is a Technical Mechanism (A). It provides a structured methodology for training RL agents in hardware design spaces. It is technically specific enough to be applied to other RL-based EDA tasks, moving beyond the specific 'fill' problem to a generalizable training framework.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A layout-specific data augmentation technique (LayoutMix) designed to enable data-efficient training when the availability of expert layout data is limited.",
+      "rationale": "This is a Technical Mechanism (A). It describes a novel, reusable algorithmic approach (LayoutMix) to overcome a common limitation in hardware ML (scarcity of labeled layout data). It provides a clear, high-level mechanism for data augmentation in this domain.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ChoPLLAK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on physical design automation (VLSI layout) for timing-aware fill insertion, which directly addresses physical design constraints and timing optimization in semiconductor integrated circuit fabrication.",
+    "title": "RL-Fill: Timing-Aware Fill Insertion using Reinforcement Learning",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinoh Cho",
+        "display_name": "Jinoh Cho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seonghyeon Park",
+        "display_name": "Seonghyeon Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jakang Lee",
+        "display_name": "Jakang Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sung-Yun Lee",
+        "display_name": "Sung-Yun Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jinmo Ahn",
+        "display_name": "Jinmo Ahn",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Seokhyeong Kang",
+        "display_name": "Seokhyeong Kang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

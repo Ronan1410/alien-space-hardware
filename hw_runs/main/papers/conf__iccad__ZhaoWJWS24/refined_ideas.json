@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A spatiotemporal denoising architecture for dynamic vision sensors (DVS) that utilizes set-associative cache-like memories to achieve a reduced space complexity of O(m+n) for an m×n resolution sensor.",
+      "rationale": "This is a strong contribution. It identifies a clear technical mechanism (a set-associative cache-like memory structure) and an analytical improvement (O(m+n) space complexity) to solve a specific problem in DVS denoising.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-stage memory access pipeline featuring a read cancellation mechanism designed to reduce power consumption during data retrieval.",
+      "rationale": "This is a medium contribution. While it describes a technical mechanism (read cancellation), it lacks detail regarding the conditions or the logic that triggers the cancellation, which is necessary to understand the contribution's efficacy.",
+      "quality": "medium",
+      "revised_idea": "A two-stage memory access pipeline featuring a read cancellation mechanism triggered by redundant or irrelevant data requests to reduce power consumption during data retrieval."
+    },
+    {
+      "idea": "A technique for minimizing memory footprint by exploiting bitwidth redundancy within the event data storage mechanism.",
+      "rationale": "This is a medium contribution. It identifies an optimization technique but is underspecified. It does not explain how the 'bitwidth redundancy' is identified or exploited (e.g., via compression, truncation, or packing), which is required to classify this as a distinct technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A technique for minimizing memory footprint in event-based storage by identifying and removing bitwidth redundancy within the stored data words."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ZhaoWJWS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents specific hardware architectural contributions, including a specialized memory organization (set-associative cache-like memories), a power-optimized memory access pipeline with read cancellation, and bitwidth redundancy exploitation for memory efficiency, all implemented on an FPGA.",
+    "title": "An O(m+n)-Space Spatiotemporal Denoising Filter with Cache-Like Memories for Dynamic Vision Sensors",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qinghang Zhao",
+        "display_name": "Qinghang Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaqi Wang",
+        "display_name": "Jiaqi Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yixi Ji",
+        "display_name": "Yixi Ji",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinjian Wu",
+        "display_name": "Jinjian Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Guangming Shi",
+        "display_name": "Guangming Shi",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

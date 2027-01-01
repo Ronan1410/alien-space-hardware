@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A diagonal dataflow organization for systolic arrays designed to facilitate efficient data reuse for both sparse and dense matrix multiplication operations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a specific hardware dataflow organization (diagonal dataflow) for systolic arrays targeting sparse and dense matrix multiplication. It is identifiable and specific enough to represent a concrete architectural contribution without being an experimental artifact.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An encoding and decoding mechanism for sparse parameters aimed at reducing off-chip memory traffic during model execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). While it identifies a technical mechanism (encoding/decoding for sparse parameters), it lacks detail regarding the actual encoding scheme or hardware structure. It is underspecified, making it a medium-quality contribution.",
+      "quality": "medium",
+      "revised_idea": "An encoding and decoding hardware/software mechanism tailored for sparse parameters to reduce off-chip memory bandwidth requirements during model execution."
+    },
+    {
+      "idea": "A memory management strategy for LLM inference that utilizes pinned on-chip KV cache allocation and coalesced memory access to maximize off-chip bandwidth utilization.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea clearly specifies the technical components (pinned on-chip KV cache allocation and coalesced memory access) of a memory management strategy for LLM inference, making it a strong, specific, and self-contained architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ZhaoLWH24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of an FPGA-based overlay processor, specifically detailing architectural components like systolic array dataflow, hardware-level encoding/decoding for sparse parameters, and memory management techniques for KV cache.",
+    "title": "ChatOPU: An FPGA-based Overlay Processor for Large Language Models with Unstructured Sparsity",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tiandong Zhao",
+        "display_name": "Tiandong Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shaoqiang Lu",
+        "display_name": "Shaoqiang Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chen Wu",
+        "display_name": "Chen Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lei He 0001",
+        "display_name": "Lei He",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

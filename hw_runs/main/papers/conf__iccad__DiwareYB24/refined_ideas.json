@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-aware quantization methodology for memristor-based Computation-In-Memory (CIM) hardware that tunes weight bit-precision to align conductance variation-induced computational errors with lower-order output bits of fixed-point arithmetic, thereby reducing their numerical impact on inference accuracy.",
+      "rationale": "This describes a technical mechanism (A) for error-resilient quantization. It is specific, actionable, and provides a clear logic for how hardware-level noise is mitigated through architectural alignment. It meets the criteria for a strong, reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A residual error reduction technique for CIM-based neural networks that selectively discards bits exhibiting low information content and high error to achieve error-free computations with low hardware overhead.",
+      "rationale": "This is a technical mechanism (A) for error mitigation. However, it is slightly underspecified compared to the first idea (lacking the 'how' regarding identification of high-error bits or the implementation of the discarding logic), yet it is distinct from the quantization method. It is a genuine technical contribution but sits at the medium level due to the brevity of the mechanism description.",
+      "quality": "medium",
+      "revised_idea": "A residual error reduction technique for CIM-based neural networks that identifies and masks output bits exhibiting high error-to-information-content ratios to suppress the propagation of memristor-induced computational noise."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__DiwareYB24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses memristor-based Computation-In-Memory (CIM) hardware, mitigating physical conductance variation issues in memory technologies through hardware-aware quantization and fixed-point arithmetic.",
+    "title": "Hardware-Aware Quantization for Accurate Memristor-Based Neural Networks",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sumit Diware",
+        "display_name": "Sumit Diware",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohammad Amin Yaldagard",
+        "display_name": "Mohammad Amin Yaldagard",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rajendra Bishnoi",
+        "display_name": "Rajendra Bishnoi",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "PI-aware training strategy that concurrently optimizes model weights with weight-level and feature-level soft masks, which are subsequently discretized into binary masks to facilitate workload adjustment.",
+      "rationale": "This describes a technical mechanism (A) for model compression/adaptation. It specifies the unique combination of dual-granularity soft masking (weight and feature) and the discretization process, which constitutes a distinct, reusable training methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Sequential training method using increasingly dense binary masks to tune model capacity for varying edge device energy budgets, enabling a single model deployment to adapt to diverse resource constraints.",
+      "rationale": "This is a technical mechanism (A) related to progressive model pruning. While it shares the 'masking' concept with the first idea, it describes a specific scheduling strategy (sequential training with varying density) that is functionally distinct from the concurrent optimization described in the first idea. It is a reusable approach for hardware-aware model optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__0002ZLXWD024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses Private Inference (PI) in edge computing, focusing on optimizing computation and communication workloads relative to dynamic physical energy budgets on edge devices.",
+    "title": "AdaPI: Facilitating DNN Model Adaptivity for Efficient Private Inference in Edge Computing",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tong Zhou 0002",
+        "display_name": "Tong Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiahui Zhao",
+        "display_name": "Jiahui Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yukui Luo",
+        "display_name": "Yukui Luo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xi Xie",
+        "display_name": "Xi Xie",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wujie Wen",
+        "display_name": "Wujie Wen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Caiwen Ding",
+        "display_name": "Caiwen Ding",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiaolin Xu 0001",
+        "display_name": "Xiaolin Xu",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

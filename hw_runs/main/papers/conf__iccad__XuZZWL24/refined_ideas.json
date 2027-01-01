@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A network/protocol co-optimization methodology that simultaneously optimizes neural network quantization algorithms and secure two-party computation (2PC) protocols to minimize communication overhead during private inference.",
+      "rationale": "This is categorized as a Technical Mechanism (A). It describes a co-design methodology for bridging quantization and 2PC. It is strong because it defines a specific intersection of two domains that, when optimized together, yields a distinct, reusable design principle.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "DNN architecture-aware optimization of 2PC protocols, which tailors the execution of communication-intensive quantized operators to the specific structural requirements of the neural network.",
+      "rationale": "This is a Technical Mechanism (A), but it overlaps significantly with the first idea. It describes the application of the co-optimization to specific operators. Since it is less comprehensive than the methodology in the first idea, it is downgraded to weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Graph-level operator fusion designed to reduce the volume of communication required during secure two-party computation processes.",
+      "rationale": "This is a Technical Mechanism (A). While 'operator fusion' is a standard compiler technique, applying it specifically to the graph-level communication reduction in 2PC is a concrete, reusable technical contribution. It is distinguishable from the holistic co-optimization methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication-aware mixed-precision quantization algorithm that selects optimal bit widths for weights and activations based on the communication costs associated with the underlying 2PC protocol.",
+      "rationale": "This is a Technical Mechanism (A). It specifies a concrete algorithm (mixed-precision selection) driven by a cost function (communication cost in 2PC). It is a clear, reusable, and specific technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__XuZZWL24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses communication efficiency and latency in secure distributed computing by employing co-optimization techniques, architecture-aware protocol modifications, and operator fusion—all of which are critical for the implementation and performance of hardware-software systems in privacy-preserving machine learning.",
+    "title": "PrivQuant: Communication-Efficient Private Inference with Quantized Network/Protocol Co-Optimization",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tianshi Xu",
+        "display_name": "Tianshi Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shuzhang Zhong",
+        "display_name": "Shuzhang Zhong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wenxuan Zeng",
+        "display_name": "Wenxuan Zeng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Runsheng Wang",
+        "display_name": "Runsheng Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Meng Li 0004",
+        "display_name": "Meng Li",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

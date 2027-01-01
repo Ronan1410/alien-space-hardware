@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid multilevel optimization framework for large-scale Quadratic Unconstrained Binary Optimization (QUBO) problems that bypasses QPU qubit-count limitations by iteratively coarsening the target problem and using the QPU as a sub-solver for small-scale instances to construct a global solution.",
+      "rationale": "This describes a concrete algorithmic mechanism (Type A). It defines a clear technical approach—hierarchical coarsening combined with a hybrid sub-solving strategy—to overcome a specific hardware constraint (qubit count). It is self-contained and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Heuristic extensions of the Noise-Directed Adaptive Remapping (NDAR) and Quantum Relax & Round (QRR) algorithms, which incorporate additional classical processing steps to enhance their performance as sub-solvers within a hybrid quantum-classical multilevel optimization strategy.",
+      "rationale": "This describes an improvement to existing algorithmic mechanisms (Type A). However, it is slightly underspecified, as it refers to 'additional classical processing steps' without identifying the nature of those steps. It qualifies as a genuine technical contribution but requires further detail to be 'strong'.",
+      "quality": "medium",
+      "revised_idea": "Heuristic extensions of the Noise-Directed Adaptive Remapping (NDAR) and Quantum Relax & Round (QRR) algorithms that incorporate classical post-processing steps (such as local search or rounding refinement) to improve solution quality when used as sub-solvers in a multilevel quantum-classical optimization framework."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__MaciejewskiBDLS24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an algorithmic strategy (multilevel/multigrid optimization) specifically designed to mitigate the physical hardware constraints of current NISQ-era quantum processing units, such as limited qubit counts, by decomposing large problems into smaller sub-problems suitable for the hardware.",
+    "title": "A Multilevel Approach for Solving Large-Scale QUBO Problems with Noisy Hybrid Quantum Approximate Optimization",
+    "conference": "HPEC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Filip B. Maciejewski",
+        "display_name": "Filip B. Maciejewski",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bao Bach",
+        "display_name": "Bao Bach",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Maxime Dupont",
+        "display_name": "Maxime Dupont",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Paul Aaron Lott",
+        "display_name": "Paul Aaron Lott",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bhuvanesh Sundar",
+        "display_name": "Bhuvanesh Sundar",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:David E. Bernal",
+        "display_name": "David E. Bernal",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ilya Safro",
+        "display_name": "Ilya Safro",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Davide Venturelli",
+        "display_name": "Davide Venturelli",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

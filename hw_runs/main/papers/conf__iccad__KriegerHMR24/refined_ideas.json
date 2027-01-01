@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An NTT processing order that facilitates the integration of conflict-free memory access with on-the-fly twiddle factor generation (TFG), enabling efficient computation without storing large precomputed twiddle factor tables.",
+      "rationale": "This is a strong technical mechanism. It proposes a specific coordination between memory access patterns (conflict-free) and computational flow (on-the-fly TFG) to address a clear hardware bottleneck (table storage). It is sufficiently specific to be a reusable architecture-level strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flexible, automated hardware compilation framework that generates optimized NTT accelerator architectures by dynamically adjusting TFG mechanisms to support various NTT parameter sets.",
+      "rationale": "This is a medium contribution. While it describes an automated framework, it lacks detail on the mechanism used for 'dynamic adjustment.' It falls under technical mechanism but is underspecified regarding the implementation method for the parameter-agnostic hardware generation.",
+      "quality": "medium",
+      "revised_idea": "A hardware compilation framework that parameterizes NTT accelerator generation by synthesizing custom on-the-fly twiddle factor generators (TFG) based on input NTT transform sizes."
+    },
+    {
+      "idea": "A frequency-optimized hardware architecture for NTT polynomial multiplication that minimizes memory usage by replacing static memory-based twiddle factor lookups with procedural on-the-fly generation.",
+      "rationale": "This is redundant with the first idea. The first idea already specifies the integration of on-the-fly TFG with memory optimization. This version adds 'frequency-optimized' which is an objective, not a unique mechanism, and adds no novel technical detail.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__KriegerHMR24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an automated framework for generating hardware accelerators (FPGAs) for Number-Theoretic Transform (NTT) operations, focusing on architectural design, memory access patterns, and hardware-specific optimizations.",
+    "title": "OpenNTT - An Automated Toolchain for Compiling High-Performance NTT Accelerators in FHE",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Florian Krieger",
+        "display_name": "Florian Krieger",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Florian Hirner",
+        "display_name": "Florian Hirner",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ahmet Can Mert",
+        "display_name": "Ahmet Can Mert",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sujoy Sinha Roy",
+        "display_name": "Sujoy Sinha Roy",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Eager output gradient predictor: A hardware-level mechanism that monitors sparsity correlations and propagation features during forward propagation to predict inefficient output gradients, enabling the skipping of redundant computations and memory accesses in the subsequent backward propagation phase.",
+      "rationale": "Technical mechanism (Type A). It identifies a specific method (monitoring sparsity correlations and propagation features) to achieve a concrete goal (predicting gradients to skip redundant backward-pass work).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dual-phase runtime sparse processing dataflow: An architectural optimization in the OFT accelerator that performs sparse processing only once during forward propagation, utilizing the generated gradient predictions to serve both the forward and backward propagation phases.",
+      "rationale": "Technical mechanism (Type A). It describes a specific architectural dataflow (dual-phase processing) that utilizes prediction data to unify the requirements of both forward and backward propagation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Parallel predictor-forward execution architecture: An accelerator design that executes the output gradient prediction logic in parallel with the forward propagation pass to facilitate real-time sparsity identification without incurring additional latency.",
+      "rationale": "Weak. This is an implementation detail of the predictor described in Idea 1. Describing parallel execution as a means to hide latency is a standard hardware design practice rather than a novel technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__WangZWYZ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a customized hardware accelerator (OFT) specifically designed for attention-based model training on edge devices, incorporating new architectural features for gradient prediction and dataflow optimization.",
+    "title": "OFT: An accelerator with eager gradient prediction for attention training",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Miao Wang",
+        "display_name": "Miao Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shengbing Zhang",
+        "display_name": "Shengbing Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sijia Wang",
+        "display_name": "Sijia Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhao Yang 0005",
+        "display_name": "Zhao Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Meng Zhang 0047",
+        "display_name": "Meng Zhang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

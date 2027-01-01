@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Vectorization of Rule Map Construction for submanifold sparse convolutions: A method to accelerate the mapping process of sparse point cloud data by leveraging RISC-V Vector extensions, addressing latency bottlenecks in sparse convolutional network workloads.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific optimization (vectorized rule map construction) and the hardware mechanism used to achieve it (RISC-V Vector extensions) to address a specific workload bottleneck.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level cooperative execution flow for GMS (Gather-MatMul-Scatter) operations: An architecture that partitions computational tasks by offloading dense GEMM operations to a Gemmini systolic array while utilizing vector processing units for data orchestration to reduce overall memory footprint and latency.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architectural dataflow/partitioning strategy for GMS operations, clearly distinguishing between the roles of the systolic array and the vector units.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-software co-design for submanifold sparse convolutional networks on RISC-V: A System-on-Chip (SoC) integration strategy using the Chipyard framework that combines vector-based sparse mapping and systolic-array-based matrix multiplication to achieve real-time inference for 3D segmentation and detection tasks.",
+      "rationale": "This is a weak contribution because it is a redundant restatement of the first two ideas. It describes the high-level system integration (the SoC) of the mechanisms already identified, without introducing a unique, independent technical method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LinZXCZ0024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a custom RISC-V SoC architecture within the Chipyard framework to optimize submanifold sparse convolutional networks (SSCNs) using systolic array accelerators and vector extensions.",
+    "title": "RISCSparse: Point Cloud Inference Engine on RISC-V Processor",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shangran Lin",
+        "display_name": "Shangran Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinrui Zhu",
+        "display_name": "Xinrui Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Baohui Xie",
+        "display_name": "Baohui Xie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tinghuan Chen",
+        "display_name": "Tinghuan Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cheng Zhuo",
+        "display_name": "Cheng Zhuo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Qi Sun 0002",
+        "display_name": "Qi Sun",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bei Yu 0001",
+        "display_name": "Bei Yu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

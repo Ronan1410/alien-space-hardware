@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Utilization of persistent MPI communication routines to amortize setup costs for iterative stencil operations, reducing overall communication overhead.",
+      "rationale": "This is a technical mechanism (Type A) that describes an optimization using persistent MPI routines to target setup costs in stencil operations. It is rated medium because it describes the application of an existing MPI feature to a specific workload rather than a novel algorithmic or architectural mechanism, and it lacks details on the specific implementation or orchestration logic.",
+      "quality": "medium",
+      "revised_idea": "Utilization of persistent MPI communication routines to amortize setup costs for iterative stencil operations, reducing overall communication overhead."
+    },
+    {
+      "idea": "Implementation of partitioned MPI communication to decouple data transfer from synchronization requirements, allowing for reduced synchronization overhead in threaded parallel stencil applications.",
+      "rationale": "This is a technical mechanism (Type A) aimed at decoupling data transfer from synchronization. It is rated medium because the term 'partitioned MPI communication' is underspecified; the idea does not explain the methodology of the partitioning (e.g., whether it involves partitioning the communicator, the message, or the temporal execution phases).",
+      "quality": "medium",
+      "revised_idea": "Implementation of partitioned MPI communication to decouple data transfer from synchronization requirements, allowing for reduced synchronization overhead in threaded parallel stencil applications."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__CollomBPB24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing communication mechanisms (persistent and partitioned MPI) for stencil operations, which directly impacts the performance of parallel hardware architectures and interconnect utilization in high-performance computing systems.",
+    "title": "Persistent and Partitioned MPI for Stencil Communication",
+    "conference": "HPEC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gerald Collom",
+        "display_name": "Gerald Collom",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jason Burmark",
+        "display_name": "Jason Burmark",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Olga Pearce",
+        "display_name": "Olga Pearce",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Amanda Bienz",
+        "display_name": "Amanda Bienz",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A PIM-oriented exponent-free non-uniform (PN) data format that utilizes bit-slicing-based integer operations to approximate floating-point accuracy for matrix-vector multiplications (MVMs) while remaining quantization error-insensitive.",
+      "rationale": "Classified as A (Technical Mechanism). This idea clearly defines a specific data format (PN data format) and an implementation approach (bit-slicing-based integer operations) targeting a specific hardware operation (MVMs). It is self-contained, technically specific, and represents a reusable architectural/data representation contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Multiplication-free approximated floating-point multiplication logic designed to reduce hardware overhead during element-wise multiplication (EWM) operations within PIM architectures.",
+      "rationale": "Classified as A (Technical Mechanism). This describes a specific logic design goal and mechanism (multiplication-free approximated floating-point multiplication) aimed at a defined hardware block (EWM in PIM). However, the internal mechanics of how 'multiplication-free' is achieved are slightly underspecified compared to the first idea, making it a border case, but it contains enough distinct architectural intent to qualify as a medium technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A multiplication-free approximated floating-point multiplication logic utilizing shift or bit-manipulation techniques to reduce hardware overhead during element-wise multiplication (EWM) operations within PIM architectures."
+    },
+    {
+      "idea": "A hybrid Processing-In-Memory (PIM) architecture that integrates RRAM-based analog PIM (using shift-and-add for PN-based MVMs) with 3D-SRAM-based digital PIM (optimized for high-utilization, multiplication-free EWMs).",
+      "rationale": "Classified as A (Technical Mechanism). This is a comprehensive architectural contribution that clearly delineates the integration of RRAM-based analog PIM and 3D-SRAM-based digital PIM mapped to specific algorithmic tasks (shift-and-add for MVMs and multiplication-free EWMs). It is well-defined and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__GuoZLNLDYF024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hybrid Processing-In-Memory (PIM) architecture utilizing RRAM and 3D-SRAM, alongside novel data formats and arithmetic logic designed to optimize hardware-level execution of large language models.",
+    "title": "Towards Floating Point-Based Attention-Free LLM: Hybrid PIM with Non-Uniform Data Format and Reduced Multiplications",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lidong Guo",
+        "display_name": "Lidong Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhenhua Zhu 0002",
+        "display_name": "Zhenhua Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tengxuan Liu",
+        "display_name": "Tengxuan Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xuefei Ning",
+        "display_name": "Xuefei Ning",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shiyao Li",
+        "display_name": "Shiyao Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Huazhong Yang",
+        "display_name": "Huazhong Yang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Wangyang Fu",
+        "display_name": "Wangyang Fu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yu Wang 0002",
+        "display_name": "Yu Wang",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

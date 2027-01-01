@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Partitioning of computation modules into general-purpose and special-purpose units within a hardware accelerator to enable flexible scheduling and reduced resource consumption for the CKKS bootstrapping process.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific architectural strategy—partitioning modules into general-purpose and special-purpose units—to achieve defined hardware objectives (flexible scheduling and resource reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Implementation of reconfigurable computation modules designed to mitigate memory access overhead by minimizing data movement during intermediate stages of the CKKS bootstrapping computation.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies 'reconfigurable computation modules' as the approach, it does not explain the specific mechanism of reconfiguration or how it specifically minimizes data movement (e.g., through buffer management, tiling, or interconnect reconfiguration).",
+      "quality": "medium",
+      "revised_idea": "Implementation of reconfigurable computation modules designed to mitigate memory access overhead by minimizing data movement during intermediate stages of the CKKS bootstrapping computation."
+    },
+    {
+      "idea": "Optimization of the CKKS computation dataflow to increase structural regularity, thereby reducing the complexity and overhead of the hardware control logic.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. 'Optimization of the dataflow' is a broad objective; it does not specify the actual technique used to achieve structural regularity (e.g., systolic array mapping, periodic data reuse, or specific operand scheduling).",
+      "quality": "medium",
+      "revised_idea": "Optimization of the CKKS computation dataflow to increase structural regularity, thereby reducing the complexity and overhead of the hardware control logic."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__WangZPL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel hardware acceleration architecture specifically designed to optimize the CKKS homomorphic encryption bootstrapping process, involving computation flow analysis, module partitioning, and hardware reconfigurability.",
+    "title": "HERMES: Homomorphic Encryption over Residual Number System for Multi-level EvaluationS",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Antian Wang 0001",
+        "display_name": "Antian Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kaiyuan Zhang",
+        "display_name": "Kaiyuan Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Keshab K. Parhi",
+        "display_name": "Keshab K. Parhi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yingjie Lao",
+        "display_name": "Yingjie Lao",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

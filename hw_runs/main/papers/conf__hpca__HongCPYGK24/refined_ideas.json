@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "An SCM-aware DRAM cache bypass policy for GPUs that analyzes the multi-dimensional characteristics of memory accesses to bypass the DRAM cache for data with low performance utility, preventing cache thrashing caused by massive GPU thread counts.",
+      "rationale": "Classified as A (Technical Mechanism). It defines a specific hardware/software policy (SCM-aware DRAM cache bypass) with a clear objective and operational premise (analyzing multi-dimensional characteristics to filter low-utility data and prevent thread-induced cache thrashing). It is sufficiently specific to be a standalone architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Configurable Tag Cache (CTC) that repurposes a user-adjustable portion of the L2 cache to store DRAM cacheline tags, reducing DRAM cache probe traffic and increasing effective DRAM bandwidth.",
+      "rationale": "Classified as A (Technical Mechanism). It outlines a concrete architectural structure (Configurable Tag Cache) that reallocates a cache resource (L2 cache) for a specific purpose (storing DRAM cacheline tags) to achieve defined performance benefits (reduced probe traffic, increased bandwidth).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An Aggregated Metadata-In-Last-column (AMIL) DRAM cache organization that co-locates all DRAM cacheline tags within a single column of a row to minimize probe traffic during CTC misses while maintaining full Error Correction Code (ECC) protection.",
+      "rationale": "Classified as A (Technical Mechanism). It introduces a specific cache layout organization (AMIL) that addresses a precise hardware design constraint (minimizing probe traffic on CTC misses while preserving ECC protection).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory management strategy for Storage-Class Memory (SCM) that combines SCM throttling to limit power consumption with the adaptive use of Single-Level Cell (SLC) and Multi-Level Cell (MLC) modes to match the workload's memory footprint.",
+      "rationale": "Classified as A (Technical Mechanism). It describes a multi-faceted management strategy integrating power throttling and dynamic mode switching (SLC/MLC) based on workload footprints, representing a valid and complete system-level hardware management mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__HongCPYGK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific memory hierarchy architecture for GPUs, involving the integration of Storage-Class Memory (SCM), DRAM caching mechanisms, and physical memory stacking.",
+    "title": "Bandwidth-Effective DRAM Cache for GPU s with Storage-Class Memory",
+    "conference": "HPCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jeongmin Hong 0001",
+        "display_name": "Jeongmin Hong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sungjun Cho",
+        "display_name": "Sungjun Cho",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Geonwoo Park",
+        "display_name": "Geonwoo Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wonhyuk Yang",
+        "display_name": "Wonhyuk Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Young-Ho Gong",
+        "display_name": "Young-Ho Gong",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Gwangsun Kim",
+        "display_name": "Gwangsun Kim",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific memory hierarchy architecture for GPUs, involving the integration of Storage-Class Memory (SCM), DRAM caching mechanisms, and physical memory stacking.",
+  "ideas": [
+    "An SCM-aware DRAM cache bypass policy for GPUs that analyzes the multi-dimensional characteristics of memory accesses to bypass the DRAM cache for data with low performance utility, preventing cache thrashing caused by massive GPU thread counts.",
+    "A Configurable Tag Cache (CTC) that repurposes a user-adjustable portion of the L2 cache to store DRAM cacheline tags, reducing DRAM cache probe traffic and increasing effective DRAM bandwidth.",
+    "An Aggregated Metadata-In-Last-column (AMIL) DRAM cache organization that co-locates all DRAM cacheline tags within a single column of a row to minimize probe traffic during CTC misses while maintaining full Error Correction Code (ECC) protection.",
+    "A memory management strategy for Storage-Class Memory (SCM) that combines SCM throttling to limit power consumption with the adaptive use of Single-Level Cell (SLC) and Multi-Level Cell (MLC) modes to match the workload's memory footprint."
+  ]
+}

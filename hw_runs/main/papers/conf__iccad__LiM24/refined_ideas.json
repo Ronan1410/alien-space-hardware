@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid data compression scheme for Finite Difference Method (FDM) stencil computations that utilizes spatial and temporal value similarity within a single timestep to reduce memory storage requirements.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific application (FDM stencil computations), a specific method (hybrid compression using spatial and temporal similarity), and a specific objective (reducing memory storage).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bit-slice computation architecture that identifies and processes only the data slices that exhibit significant value changes across iterations, effectively skipping redundant high-precision updates.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete architecture and the specific logic/mechanism used to achieve the optimization (detecting significant value changes to skip updates).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized arithmetic compute module designed to prioritize summation operations over multiplication, reducing the computational overhead and logic complexity when integrated with bit-slice processing.",
+      "rationale": "This is a weak idea. It describes a design objective and an intended improvement (prioritizing summation to reduce overhead) rather than an identifiable technical mechanism or implementation method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__LiM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes an algorithm-hardware co-design and the development of specialized hardware acceleration modules (compression, bit-slice, and sum-before-multiply units) for solving Partial Differential Equations.",
+    "title": "Partial Differential Equation Acceleration by Exploiting Value Similarity",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zehua Li",
+        "display_name": "Zehua Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kaisheng Ma",
+        "display_name": "Kaisheng Ma",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

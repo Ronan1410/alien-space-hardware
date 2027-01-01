@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A tool infrastructure for the automated generation of SPICE-level circuit designs for analog compute-in-memory (ACIM) architectures based on deep neural network specifications.",
+      "rationale": "Classified as Type A (Technical Mechanism). It describes a concrete design automation tool/infrastructure for translating high-level DNN specs into SPICE-level circuits. However, it lacks specific details on *how* the automated generation is achieved (e.g., specific algorithms, mapping techniques, or optimization loops), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A tool infrastructure for the automated generation of SPICE-level circuit designs for analog compute-in-memory (ACIM) architectures that translates deep neural network specifications into parameterized netlists."
+    },
+    {
+      "idea": "A simulation acceleration technique for large-scale analog and mixed-signal circuit simulation that reduces runtime for deep neural network models while maintaining SPICE-level accuracy.",
+      "rationale": "Classified as Type A (Technical Mechanism). It states the objective of reducing runtime while preserving SPICE-level accuracy, but the core algorithmic or structural mechanism behind the acceleration is completely omitted, rendering it a high-level statement of intent or objective.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to ensure simulation convergence for large-scale eNVM crossbar netlists, enabling the SPICE-level simulation of hardware with hundreds of thousands of parameters that would otherwise fail to converge in contemporary simulators.",
+      "rationale": "Classified as Type A (Technical Mechanism). It identifies a specific technical problem (convergence in large eNVM crossbars) and proposes a mechanism to solve it. However, it does not reveal the actual numerical or algorithmic approach used to enforce convergence, keeping it too generic.",
+      "quality": "medium",
+      "revised_idea": "A simulation mechanism targeting large-scale eNVM crossbar netlists to enforce convergence during SPICE-level transient or DC analysis for networks containing hundreds of thousands of parameters."
+    },
+    {
+      "idea": "A methodology for integrating detailed SPICE-level circuit simulation with high-level architectural simulators to facilitate comprehensive system-level simulation of ACIM-based hardware.",
+      "rationale": "Classified as Type A (Technical Mechanism). It proposes a co-simulation or integration methodology bridging circuit and architectural levels. While it describes the intent and purpose, the exact coupling interface, abstraction method, or data exchange mechanism is not specified.",
+      "quality": "medium",
+      "revised_idea": "A co-simulation methodology that integrates SPICE-level analog circuit models with high-level architectural simulators through a defined interface for system-level evaluation of ACIM hardware."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__AhsanSCHHH24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design, simulation, and optimization of analog compute-in-memory (ACIM) architectures using emerging non-volatile resistive memory (eNVM) crossbars, which directly relates to circuit design and memory architectures.",
+    "title": "Accurate, Yet Scalable: A SPICE-based Design and Optimization Framework for eNVM based Analog In-memory Computing",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:S. M. Mojahidul Ahsan",
+        "display_name": "S. M. Mojahidul Ahsan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Muhammad Sakib Shahriar",
+        "display_name": "Muhammad Sakib Shahriar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mrittika Chowdhury",
+        "display_name": "Mrittika Chowdhury",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tanvir Hossain",
+        "display_name": "Tanvir Hossain",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Md Sakib Hasan",
+        "display_name": "Md Sakib Hasan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tamzidul Hoque",
+        "display_name": "Tamzidul Hoque",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

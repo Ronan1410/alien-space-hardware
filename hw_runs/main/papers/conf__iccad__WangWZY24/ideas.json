@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes an algorithm-architecture co-design for an FPGA-based accelerator, specifically mentioning hardware components like shifted-adders, low-precision multipliers, and architectural handling of sparsity and multi-precision.",
+  "ideas": [
+    "An approximate prediction mechanism utilizing shifted-adders to pre-estimate matrix sparsity, allowing the predicted values to be reused in subsequent exact computations to reduce computational load.",
+    "A cross-stage sparsity prediction mechanism for the self-attention module designed to minimize computations during both the Query-Key-Value (QKV) generation and the attention computation phases.",
+    "An optimization strategy for Feed-Forward Network (FFN) modules that exploits sparsity within the first fully connected (FC1) block and employs low-precision multipliers for values near zero to reduce overhead.",
+    "A dedicated hardware architecture designed to handle the irregular data patterns and computational irregularities inherent in sparse matrices and multi-precision arithmetic."
+  ]
+}

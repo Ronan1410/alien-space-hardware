@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A reprogramming-free in-memory-computing framework (BasisN) that represents deep neural network kernels as combinations of global basis vectors shared across layers with quantized coefficients, allowing weights to be written to crossbars only once.",
+      "rationale": "This idea describes a concrete technical mechanism (Type A: Technical Mechanism) defining a specific architectural framework (BasisN) that decomposes neural network kernels into shared global basis vectors and quantized coefficients to eliminate the need for frequent crossbar reprogramming. It is clearly specified and understandable as a standalone hardware/system contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized training approach designed to enhance computation parallelization with global basis vectors and optimize the quantized coefficients used to construct layer kernels on physical crossbar arrays.",
+      "rationale": "This idea describes a training-time algorithmic technique (Type A: Technical Mechanism) tailored to the BasisN framework to optimize coefficients and layout for physical crossbars. While slightly high-level, it outlines a distinct and identifiable algorithmic contribution associated with the hardware framework. However, given its close coupling to the first idea and slightly broader phrasing, it represents a dependent technical mechanism. It provides enough identifiable intent to remain as a distinct algorithmic component, though bordering on medium due to brevity. Let's rate it medium as it relies on the context established by the first idea and could be more specific about the optimization formulation.",
+      "quality": "medium",
+      "revised_idea": "A specialized training algorithm tailored to optimize quantized coefficients and enhance computation parallelization using global basis vectors for physical crossbar arrays."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__EldebikyZYZLS024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on resistive RAM (RRAM)-based analog in-memory-computing hardware accelerators for deep neural networks, addressing physical constraints such as crossbar capacity limitations and the time/energy overhead of device reprogramming.",
+    "title": "BasisN: Reprogramming-Free RRAM-Based In-Memory-Computing by Basis Combination for Deep Neural Networks",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Amro Eldebiky",
+        "display_name": "Amro Eldebiky",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Grace Li Zhang",
+        "display_name": "Grace Li Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xunzhao Yin",
+        "display_name": "Xunzhao Yin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cheng Zhuo",
+        "display_name": "Cheng Zhuo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ing-Chao Lin",
+        "display_name": "Ing-Chao Lin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ulf Schlichtmann",
+        "display_name": "Ulf Schlichtmann",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bing Li 0005",
+        "display_name": "Bing Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

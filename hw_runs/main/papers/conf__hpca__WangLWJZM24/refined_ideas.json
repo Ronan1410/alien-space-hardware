@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "In-place-update linear model for learned FTL indexing: A method for constructing learned indexes that facilitates efficient address translation within the FTL while minimizing the overhead of maintaining index structures.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific architectural approach (in-place-update linear model) for a clear problem (FTL index overhead). It is specific enough to be distinct from a general objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Virtual PPN representation for address mapping: A mechanism that maps logical page numbers (LPNs) to virtual physical page numbers (PPNs) to achieve contiguous PPN representations, thereby optimizing flash translation and reducing translation-induced read accesses.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific mapping logic to optimize memory accesses. It is a concrete architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Group-based allocation and model training strategy: A technique for managing model training overhead by integrating the training process with garbage collection (GC) and rewrite operations, ensuring that the learned index models stay current without disrupting system performance.",
+      "rationale": "This is a technical mechanism (Type A). While it is specific, it is somewhat underspecified regarding the exact 'grouping' logic (how the grouping is defined or executed), but it represents a clear and distinct system-level optimization strategy.",
+      "quality": "medium",
+      "revised_idea": "A group-based allocation and model training strategy that orchestrates the retraining of learned index models by piggybacking on garbage collection (GC) and rewrite cycles to minimize runtime overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__WangLWJZM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel design for a Flash Translation Layer (FTL), which is a core component of SSD memory architecture, focusing on optimizing address translation mechanisms and hardware-level flash memory access patterns.",
+    "title": "LearnedFTL: A Learning-Based Page-Level FTL for Reducing Double Reads in Flash-Based SSDs",
+    "conference": "HPCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shengzhe Wang 0001",
+        "display_name": "Shengzhe Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zihang Lin",
+        "display_name": "Zihang Lin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Suzhen Wu",
+        "display_name": "Suzhen Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hong Jiang 0001",
+        "display_name": "Hong Jiang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jie Zhang 0048",
+        "display_name": "Jie Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Bo Mao 0003",
+        "display_name": "Bo Mao",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive resource allocation mechanism for DNN inference that leverages the human visual system's foveation nature to prioritize computational resources for the user's focus of view while reducing computation in unimportant peripheral regions.",
+      "rationale": "Category A (Technical Mechanism). This idea describes a clear technical mechanism for resource management in hardware/software co-design. It identifies a specific control logic (adaptive allocation) based on a well-defined heuristic (foveation). It is the most comprehensive description of the core contribution in the set.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A user-driven configuration approach for DNN inference acceleration that allows the speedup and distribution of computational resources to be tailored to individual user preferences.",
+      "rationale": "Category A (Technical Mechanism). This describes a system-level configuration method. However, it is underspecified compared to the first idea and lacks the technical detail on *how* the acceleration is achieved. It borders on a high-level research objective.",
+      "quality": "medium",
+      "revised_idea": "A configuration interface for DNN inference hardware that adjusts resource distribution and throughput scaling parameters based on user-defined performance profiles."
+    },
+    {
+      "idea": "An architecture-aware foveated processing technique that optimizes the reduction of computation based on the specific structure of the employed DNN model to preserve the quality of the generated content.",
+      "rationale": "Category A (Technical Mechanism). This is redundant with the first idea. While it adds the detail of 'architecture-aware' and 'DNN model structure' awareness, these are nuances of the same underlying foveated mechanism described in the first idea. As it does not propose a distinct alternative method, it is treated as redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__0001BZKKD24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on DNN inference acceleration and adaptive resource allocation on a specific edge GPU SoC (NVIDIA Jetson Orin Nano) to address physical constraints such as energy efficiency and computational latency.",
+    "title": "Foveated HDR: Efficient HDR Content Generation on Edge Devices Leveraging User's Visual Attention",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ziyu Ying 0001",
+        "display_name": "Ziyu Ying",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sandeepa Bhuyan",
+        "display_name": "Sandeepa Bhuyan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yingtian Zhang",
+        "display_name": "Yingtian Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yan Kang",
+        "display_name": "Yan Kang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mahmut T. Kandemir",
+        "display_name": "Mahmut T. Kandemir",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chita R. Das",
+        "display_name": "Chita R. Das",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

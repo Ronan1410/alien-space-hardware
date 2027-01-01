@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents Leda, a hardware accelerator design implemented on FPGAs specifically optimized for high-bandwidth memory (HBM) architectures to perform SpMM operations for GNNs.",
+  "ideas": [
+    "Tiling-based sparse data format for workload balancing: A memory layout technique for sparse matrices that partitions data into tiles to balance the workload across multiple processing engines (PEs) and enhance data locality on FPGA architectures.",
+    "Outer-product dataflow scheduling: A dataflow orchestration strategy designed to mitigate random memory access bottlenecks on HBM-equipped FPGAs by restructuring the sparse matrix-dense matrix multiplication (SpMM) execution order.",
+    "Minimum similarity reordering algorithm: A pre-processing technique that reorders matrix data to optimize read-after-write (RAW) dependencies, intended to increase compute occupancy and overall throughput in parallel hardware architectures.",
+    "Input matrix reusability architecture: A hardware-level design for FPGAs that maximizes the utilization of retrieved dense matrix elements within the accelerator's pipeline to improve efficiency in GNN-specific SpMM kernels."
+  ]
+}

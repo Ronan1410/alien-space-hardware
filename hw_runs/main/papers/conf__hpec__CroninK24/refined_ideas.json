@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "An open-source deep learning framework providing fine-grained algorithmic control and selection for individual deep neural network operations.",
+      "rationale": "This is classified as a WEAK idea. It describes a high-level software system or research objective rather than a concrete technical mechanism. 'Fine-grained algorithmic control' is a vague descriptor that lacks the technical specificity of an architecture or algorithm required for a strong rating.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for incorporating user-implemented custom algorithms for deep learning operations alongside built-in high-performance implementations without incurring additional performance overhead.",
+      "rationale": "This is classified as a MEDIUM idea. It describes a technical mechanism (a plug-in or dispatch framework) and defines a clear design constraint (zero-overhead execution). While it is a genuine technical contribution, the description lacks the specific implementation details (e.g., how dispatch overhead is eliminated via compiler passes, JIT injection, or hardware-assisted metadata) to qualify as strong.",
+      "quality": "medium",
+      "revised_idea": "A software-hardware interface mechanism that enables the integration of custom-defined deep learning operation kernels with native high-performance implementations, utilizing a dispatch architecture that eliminates runtime overhead by bridging custom code into the execution pipeline without additional latency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpec__CroninK24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents an open-source framework for deep neural networks that provides fine-grained algorithmic control, operation-level algorithm selection, and high-performance implementations designed to run without performance overhead compared to existing frameworks like PyTorch.",
+    "title": "A Framework to Enable Algorithmic Design Choice Exploration in DNNs",
+    "conference": "HPEC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Timothy L. Cronin IV",
+        "display_name": "Timothy L. Cronin IV",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sanmukh R. Kuppannagari",
+        "display_name": "Sanmukh R. Kuppannagari",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

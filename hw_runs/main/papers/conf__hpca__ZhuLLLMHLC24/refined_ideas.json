@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "Degree-Aware mixed-precision quantization method that learns and allocates bitwidths to graph nodes based on their in-degree to improve compression and maintain accuracy.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete method (mixed-precision quantization) and a clear heuristic for implementation (allocating bitwidths based on node in-degree), making it a specific and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Heterogeneous hardware architecture for graph neural network acceleration where the aggregation and combination phases are implemented separately using different dataflows.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to GNN acceleration by decoupling the aggregation and combination phases into distinct hardware implementations with tailored dataflows.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive-Package data format designed to mitigate storage overhead caused by fine-grained bitwidth quantization and diverse sparsity.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific contribution (the Adaptive-Package format) and its purpose, it is underspecified as it does not explain the mechanism of how the packaging achieves the overhead mitigation.",
+      "quality": "medium",
+      "revised_idea": "An Adaptive-Package data format designed to reduce storage overhead associated with fine-grained bitwidth quantization and diverse sparsity patterns in graph data."
+    },
+    {
+      "idea": "Condense-Edge scheduling method to improve data locality and mitigate access irregularity induced by sparse adjacency matrices in graph workloads.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific scheduling method (Condense-Edge) and targets a well-defined hardware problem (memory access irregularity and locality in sparse adjacency matrices).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__ZhuLLLMHLC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specialized hardware accelerator (MEGA) for Graph Neural Networks, incorporating algorithm-hardware co-design, heterogeneous hardware architectures, custom dataflows, and physical implementation in a 28nm technology node.",
+    "title": "MEGA: A Memory-Efficient GNN Accelerator Exploiting Degree-Aware Mixed-Precision Quantization",
+    "conference": "HPCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zeyu Zhu",
+        "display_name": "Zeyu Zhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fanrong Li",
+        "display_name": "Fanrong Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gang Li 0015",
+        "display_name": "Gang Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zejian Liu",
+        "display_name": "Zejian Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zitao Mo",
+        "display_name": "Zitao Mo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Qinghao Hu 0001",
+        "display_name": "Qinghao Hu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiaoyao Liang",
+        "display_name": "Xiaoyao Liang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jian Cheng 0001",
+        "display_name": "Jian Cheng",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

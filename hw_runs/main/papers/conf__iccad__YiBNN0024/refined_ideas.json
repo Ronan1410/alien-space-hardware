@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "Tiling-based sparse data format for workload balancing: A memory layout technique for sparse matrices that partitions data into tiles to balance the workload across multiple processing engines (PEs) and enhance data locality on FPGA architectures.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the method (tiling-based partitioning), the application (sparse matrix memory layout), and the technical objectives (workload balancing and data locality) on a specific platform (FPGA).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Outer-product dataflow scheduling: A dataflow orchestration strategy designed to mitigate random memory access bottlenecks on HBM-equipped FPGAs by restructuring the sparse matrix-dense matrix multiplication (SpMM) execution order.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific orchestration strategy (outer-product dataflow) and a concrete implementation method (restructuring SpMM execution order) to address a specific hardware bottleneck (HBM random access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Minimum similarity reordering algorithm: A pre-processing technique that reorders matrix data to optimize read-after-write (RAW) dependencies, intended to increase compute occupancy and overall throughput in parallel hardware architectures.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific algorithmic approach (minimum similarity reordering) and its direct technical impact on hardware performance (optimizing RAW dependencies to increase occupancy).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Input matrix reusability architecture: A hardware-level design for FPGAs that maximizes the utilization of retrieved dense matrix elements within the accelerator's pipeline to improve efficiency in GNN-specific SpMM kernels.",
+      "rationale": "This is a medium technical mechanism (Type A). While it identifies a design target (reusability architecture for GNN SpMM), it is underspecified because it describes the functional goal (maximizing utilization) rather than the specific architectural mechanism (e.g., a specific buffer structure or logic) used to achieve it.",
+      "quality": "medium",
+      "revised_idea": "A hardware-level architecture for FPGAs that maximizes the reuse of retrieved dense matrix elements within the accelerator pipeline to improve efficiency in GNN-specific SpMM kernels."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__YiBNN0024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents Leda, a hardware accelerator design implemented on FPGAs specifically optimized for high-bandwidth memory (HBM) architectures to perform SpMM operations for GNNs.",
+    "title": "Leda: Leveraging Tiling Dataflow to Accelerate SpMM on HBM-Equipped FPGAs for GNNs",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Enxin Yi",
+        "display_name": "Enxin Yi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiarui Bai",
+        "display_name": "Jiarui Bai",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yijie Nie",
+        "display_name": "Yijie Nie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Niu",
+        "display_name": "Dan Niu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhou Jin 0001",
+        "display_name": "Zhou Jin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weifeng Liu 0002",
+        "display_name": "Weifeng Liu",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

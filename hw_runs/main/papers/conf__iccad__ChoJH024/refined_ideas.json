@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid protocol for privacy-preserving inference that minimizes Garbled Circuit (GC) latency by reallocating specific workloads to alternative computation methods, such as Homomorphic Encryption (HE) or standard matrix operations.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a system-level optimization framework for privacy-preserving inference. However, it remains high-level and lacks specific architectural or algorithmic details on how the reallocation decisions are made dynamically or statically, making it underspecified for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A hybrid protocol for privacy-preserving inference that minimizes Garbled Circuit (GC) latency by reallocating specific workloads to alternative computation methods, such as Homomorphic Encryption (HE) or standard matrix operations based on computational cost profiles."
+    },
+    {
+      "idea": "A circuit generation technique optimized for Garbled Circuits that specifically aims to reduce the count of AND gates, which represent the most computationally expensive operator in the protocol.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This identifies a specific optimization target (minimizing AND gates) for circuit generation in Garbled Circuits. However, it states the goal rather than the actual algorithmic or circuit-level mechanism used to achieve the reduction, leaving it incomplete.",
+      "quality": "medium",
+      "revised_idea": "A circuit generation technique optimized for Garbled Circuits that applies logic synthesis transformations to reduce the count of AND gates."
+    },
+    {
+      "idea": "A netlist scheduling mechanism that integrates coarse-grained operation mapping with fine-grained scheduling to maximize data reuse and minimize operational dependencies.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a well-defined technical mechanism specifying a netlist scheduling approach that combines two distinct granularities (coarse-grained mapping and fine-grained scheduling) to achieve clear hardware optimization goals (data reuse and dependency minimization). It is specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware accelerator architecture that employs compiler-driven speculation to mitigate memory stall issues during the execution of privacy-preserving inference.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This clearly states a specific architectural feature (compiler-driven speculation) mapped to a concrete hardware bottleneck (memory stalls in privacy-preserving inference workloads). It is sufficiently specific and describes a reusable hardware/software co-design mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ChoJH024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a hardware accelerator, a netlist scheduling mechanism, and a compiler-driven approach to mitigate memory stalls, which are core topics in computer architecture and hardware design.",
+    "title": "APINT: A Full-Stack Framework for Acceleration of Privacy-Preserving Inference of Transformers based on Garbled Circuits",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunjun Cho",
+        "display_name": "Hyunjun Cho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaeho Jeon",
+        "display_name": "Jaeho Jeon",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jaehoon Heo",
+        "display_name": "Jaehoon Heo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

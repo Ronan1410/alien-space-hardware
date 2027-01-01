@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-software co-design framework that integrates configurable mixed-precision arithmetic, ISA extensions, and cycle-accurate emulation for DNN inference on RISC-V architectures.",
+      "rationale": "This idea is classified as a research topic or a high-level summary of the entire work rather than a specific, standalone technical mechanism. It functions as an umbrella term that encompasses the other more specific contributions (the ALU expansion, the ISA extension, and the SIMD technique) and lacks a unique, identifiable method of its own.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A micro-architectural expansion of the ALU unit to support configurable mixed-precision arithmetic operations, incorporating multi-pumping to reduce execution latency.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific hardware structure (ALU), a functional capability (mixed-precision), and a concrete implementation technique (multi-pumping) to address a specific performance metric (latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A soft SIMD optimization technique specifically implemented for 2-bit precision arithmetic operations to increase throughput on RISC-V cores.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific optimization technique (soft SIMD) targeting a specific data precision (2-bit) to achieve a specific performance goal (throughput).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An extension of the RISC-V ISA comprising three distinct multiply-accumulate (MAC) instructions, each encoded for specific mixed-precision modes to facilitate direct compiler support for hardware-accelerated inference.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific ISA-level contribution, detailing the instruction type (MAC), the number of instructions, and the encoding mechanism for mixed-precision modes to enable compiler compatibility.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ArmeniakosMXS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents specific RISC-V ISA extensions and micro-architectural modifications to an ALU for mixed-precision neural network execution, which constitutes direct research in computer architecture and hardware design.",
+    "title": "Mixed-precision Neural Networks on RISC-V Cores: ISA extensions for Multi-Pumped Soft SIMD Operations",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Giorgos Armeniakos",
+        "display_name": "Giorgos Armeniakos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alexis Maras",
+        "display_name": "Alexis Maras",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sotirios Xydis",
+        "display_name": "Sotirios Xydis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dimitrios Soudris",
+        "display_name": "Dimitrios Soudris",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

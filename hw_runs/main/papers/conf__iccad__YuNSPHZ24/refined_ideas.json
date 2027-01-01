@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid RRAM-SRAM compute-in-memory (CIM) architecture that partitions Transformer self-attention tasks between different memory technologies. It maps sparse feature transformations to RRAM arrays and uses SRAM-based systolic arrays for attention reconstruction, which circumvents the endurance limits of non-volatile memory by eliminating runtime write access to RRAM.",
+      "rationale": "This idea represents a technical mechanism (Type A) proposing a specific hybrid RRAM-SRAM architecture partitioning strategy for Transformer self-attention. The mechanism, mapping logic, and target bottleneck (RRAM endurance via write elimination) are clearly defined and distinguishable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation mapping technique that applies eigen-decomposition to the product of weight matrices (WQ and WK^T) to exploit the properties of symmetric and skew-symmetric real matrices. This method transforms dynamic attention computations into a sparse feature transformation format, reducing the static memory footprint required in non-volatile memory arrays.",
+      "rationale": "This idea represents a technical mechanism/analytical technique (Type A/B) detailing a specific mathematical transformation (eigen-decomposition of weight matrix products) mapped to hardware constraints to reduce non-volatile memory footprint. It provides sufficient algorithmic and architectural context to be a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__YuNSPHZ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hybrid RRAM-SRAM compute-in-memory (CIM) architecture and focuses on hardware-level optimizations such as memory endurance, memory footprint reduction, and systolic array integration for Transformer acceleration.",
+    "title": "AESHA: Accelerating Eigen-decomposition-based Sparse Transformer with Hybrid RRAM-SRAM Architecture",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xuliang Yu",
+        "display_name": "Xuliang Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tianwei Ni",
+        "display_name": "Tianwei Ni",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinsong Sheng",
+        "display_name": "Xinsong Sheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yun Pan",
+        "display_name": "Yun Pan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lei He 0001",
+        "display_name": "Lei He",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Liang Zhao",
+        "display_name": "Liang Zhao",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

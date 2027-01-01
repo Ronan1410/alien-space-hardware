@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A reconfigurable processing element (PE) array architecture that supports both linear and element-wise operations by toggling a reduction tree; the reduction tree is enabled for linear operations to perform reductions and disabled for element-wise operations to allow output bypassing.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural modification (a togglable reduction tree) and explains exactly how it enables two different operational modes (reduction vs. bypassing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for implementing nonlinear functions using reconfigurable PEs by decomposing complex functions into simpler operations: exponential functions are decomposed into element-wise operations and shift operations using a fast biased exponential algorithm, while activation functions (e.g., SiLU) are decomposed into range detection and element-wise operations using piecewise approximation.",
+      "rationale": "This is a strong technical mechanism. It provides a specific design method for function decomposition and identifies the concrete algorithms used (fast biased exponential and piecewise approximation) to achieve the implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual-level buffer management strategy that employs an intra-operation management approach to maximize input data sharing for linear operations and an inter-operation management approach to optimize data sharing for element-wise operations.",
+      "rationale": "This is a medium technical mechanism. While it identifies a specific strategy (dual-level management divided by operation type), it is underspecified regarding the actual mechanism of 'intra-operation' and 'inter-operation' management. It describes the goal and the split, but not the implementation.",
+      "quality": "medium",
+      "revised_idea": "A dual-level buffer management strategy that maximizes data sharing by applying distinct management approaches based on operation type: intra-operation management for linear operations and inter-operation management for element-wise operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__0006HXL0XD24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a specialized hardware accelerator (MARCA) for Mamba state-space models, focusing on Processing Element (PE) array architecture, nonlinear function unit optimization, and memory buffer management strategies.",
+    "title": "MARCA: Mamba Accelerator with Reconfigurable Architecture",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinhao Li 0006",
+        "display_name": "Jinhao Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shan Huang 0010",
+        "display_name": "Shan Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiaming Xu",
+        "display_name": "Jiaming Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jun Liu 0117",
+        "display_name": "Jun Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Li Ding 0012",
+        "display_name": "Li Ding",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ningyi Xu",
+        "display_name": "Ningyi Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

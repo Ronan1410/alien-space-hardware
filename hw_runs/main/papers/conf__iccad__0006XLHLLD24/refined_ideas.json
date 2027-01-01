@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "An intra-weight mixed-precision quantization scheme that selectively assigns 4-bit precision to groups with high sensitivity (determined by Hessian value and range variation) and 2-bit precision to others, optimized for GPU memory alignment.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a concrete optimization technique (sensitivity-based mixed-precision) and identifies the exact metrics used (Hessian value and range variation) as well as the hardware constraint (GPU memory alignment).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for managing sparse outliers in 2-bit quantized weight groups by reserving a small fraction of high-magnitude weights in 16-bit precision to reduce accuracy loss while minimizing speed degradation.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific, identifiable method for handling precision loss (outlier reservation in higher precision) that is distinct from the general quantization scheme described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An asynchronous dequantization mechanism for GPUs that decouples the computation of group scales (second-order dequantization) from the loading of quantized weights (first-order dequantization) to reduce the overall execution time of the dequantization process.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific architectural/implementation approach (asynchronous decoupling of scale computation and weight loading) to improve execution efficiency.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__0006XLHLLD24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing LLM inference specifically for GPU hardware, addressing GPU memory alignment and designing an asynchronous dequantization mechanism to reduce execution time on the device.",
+    "title": "Fast and Efficient 2-bit LLM Inference on GPU: 2/4/16-bit in a Weight Matrix with Asynchronous Dequantization",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinhao Li 0006",
+        "display_name": "Jinhao Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaming Xu",
+        "display_name": "Jiaming Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shiyao Li",
+        "display_name": "Shiyao Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shan Huang 0010",
+        "display_name": "Shan Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jun Liu 0117",
+        "display_name": "Jun Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yaoxiu Lian",
+        "display_name": "Yaoxiu Lian",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A differentiable shape mechanism for rectilinear soft modules that treats modules as shape-adjustable rectangles rather than circles, allowing an analytical floorplanner to account for how module aspect ratios impact overall floorplan quality.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific, novel approach to modeling module geometry in analytical floorplanning. It is distinct from the subsequent legalization and refinement steps and provides a concrete, reusable methodology for handling rectilinear constraints in a differentiable manner.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A legalization algorithm utilizing overlap graphs and shortest-path migration to resolve module overlaps. The method identifies neighborhoods of overlaps, modules, and whitespaces, then migrates area from overlapping regions to available whitespace through a chain of modules while respecting rectilinear shape constraints.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined algorithmic approach for floorplan legalization. It identifies the mechanism (overlap graphs, shortest-path migration) and the operational logic, making it a clear, reusable research contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An iterative bounding box refinement technique that expands and shrinks the bounding boxes of modules to optimize area utilization and further minimize wirelength following the legalization phase.",
+      "rationale": "Category A (Technical Mechanism). This is a distinct post-legalization optimization technique. While concise, it describes a clear technical step (iterative adjustment based on area and wirelength) that is independent of the previous two phases.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ChenLHJCCC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on VLSI physical design, specifically addressing floorplanning optimization, which is a core component of hardware implementation and semiconductor design.",
+    "title": "Modern Fixed-Outline Floorplanning with Rectilinear Soft Modules",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuyang Chen 0004",
+        "display_name": "Yuyang Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yi-Chen Lin",
+        "display_name": "Yi-Chen Lin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tzu-Han Hsu",
+        "display_name": "Tzu-Han Hsu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Iris Hui-Ru Jiang",
+        "display_name": "Iris Hui-Ru Jiang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tung-Chieh Chen",
+        "display_name": "Tung-Chieh Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tai-Chen Chen",
+        "display_name": "Tai-Chen Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hua-Yu Chang",
+        "display_name": "Hua-Yu Chang",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

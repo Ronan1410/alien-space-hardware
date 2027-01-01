@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A host-managed heterogeneous zone storage architecture that couples SLC and QLC flash management directly into host-side zone management for Zoned Namespace (ZNS) SSDs, avoiding the performance and endurance overheads of host-transparent hybrid flash architectures.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (coupling SLC and QLC management into host-side ZNS management) and clearly states the technical objective (avoiding overheads of host-transparent architectures) without relying on specific experimental results.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An integrated SSD firmware and host software co-design (implemented via RocksDB and its ZenFS filesystem backend) that coordinates data placement across hybrid SLC/QLC architectures to reduce QLC write volume and improve load performance.",
+      "rationale": "This idea is a redundant restatement of the first idea. While it describes a co-design (Type A), the core mechanism (coordinating data placement across SLC/QLC) is the same as the architecture described in the first idea, and the inclusion of specific software implementation details (RocksDB/ZenFS) makes it a description of an implementation rather than a standalone reusable mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__WangCNLY24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a storage system architecture (ZnH2) combining SSD firmware and host software to manage heterogeneous flash architectures (SLC/QLC) within Zoned Namespace (ZNS) storage interfaces, directly connecting software storage design to physical hardware constraints and memory characteristics.",
+    "title": "ZnH2: Augmenting ZNS-based Storage System with Host-Managed Heterogeneous Zones",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yingjia Wang",
+        "display_name": "Yingjia Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lok Yin Chow",
+        "display_name": "Lok Yin Chow",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xirui Nie",
+        "display_name": "Xirui Nie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuhong Liang",
+        "display_name": "Yuhong Liang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ming-Chang Yang",
+        "display_name": "Ming-Chang Yang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

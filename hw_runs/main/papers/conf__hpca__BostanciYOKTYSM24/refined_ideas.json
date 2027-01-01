@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A Count-Min Sketch-based row tracking mechanism (CoMeT) that uses hash functions and low-cost counters to track DRAM row activations and prevent RowHammer bitflips with reduced area and energy overheads.",
+      "rationale": "This describes a concrete technical mechanism (Type A). It identifies the core data structure (Count-Min Sketch) and the application (RowHammer mitigation) with clear intent. It is a complete and distinct proposal for a hardware architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hash-based counter allocation technique that maps DRAM rows to a smaller group of counters using multiple hash functions, allowing the system to overestimate rather than underestimate activation counts to securely prevent RowHammer under low thresholds.",
+      "rationale": "This idea is redundant (Type A). It describes the operational logic of the CoMeT mechanism identified in the first idea. Because the first idea encompasses the overall architecture and this provides a specific detail of that same architecture, this is considered a redundant subset.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__BostanciYOKTYSM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses DRAM hardware vulnerabilities (RowHammer and RowPress) and proposes a hardware-level mitigation mechanism to track row activations and prevent bitflips in memory chips.",
+    "title": "CoMeT: Count-Min-Sketch-based Row Tracking to Mitigate RowHammer at Low Cost",
+    "conference": "HPCA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nisa Bostanci",
+        "display_name": "Nisa Bostanci",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ismail Emir Yuksel",
+        "display_name": "Ismail Emir Yuksel",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yahya Can Tugrul",
+        "display_name": "Yahya Can Tugrul",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

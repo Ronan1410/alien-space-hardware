@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A scheduling-driven netlist partitioning framework (TopoOrderPart) for processor-based emulation that simultaneously balances topological order and minimizes cut size to reduce scheduling time steps.",
+      "rationale": "This is a high-level description of the overall framework and its objectives. It is redundant as the specific technical mechanisms that comprise the framework are detailed in the subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A balance-aware multilevel coarsening strategy that achieves topological balance among clusters in the early stages of netlist partitioning.",
+      "rationale": "This is a technical mechanism (a coarsening strategy), but it is underspecified. While it identifies the goal (topological balance during coarsening), it does not explain the specific mechanism used to achieve that balance.",
+      "quality": "medium",
+      "revised_idea": "A multilevel coarsening strategy for netlist partitioning that incorporates topological balance constraints during cluster formation to ensure balanced distributions in the early stages of the partitioning flow."
+    },
+    {
+      "idea": "A super-far root growing initial partitioning method that selects root nodes with distant relationships in the connection space to form initial partitions.",
+      "rationale": "This is a strong technical mechanism. It describes a specific algorithm for initial partitioning and clearly explains the core logic (selecting root nodes based on distance in the connection space), making it understandable and reusable without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "TopoRefine algorithms designed to refine the partitioning solution while maintaining topological order balancing and cut size constraints.",
+      "rationale": "This represents a technical mechanism (a refinement algorithm), but it is underspecified. It states the constraints the algorithm must maintain but does not describe the actual refinement method or the logic used to optimize the solution.",
+      "quality": "medium",
+      "revised_idea": "A partitioning refinement algorithm (TopoRefine) that iteratively optimizes the netlist partition to minimize cut size while preserving the topological order balance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__BiTYWLS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper deals with netlist partitioning, scheduling, and mapping techniques specifically for processor-based emulation systems, which fall directly under physical design and hardware verification domains.",
+    "title": "TopoOrderPart: a Multi-level Scheduling-Driven Partitioning Framework for Processor-Based Emulation",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shunyang Bi",
+        "display_name": "Shunyang Bi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jing Tang",
+        "display_name": "Jing Tang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hailong You",
+        "display_name": "Hailong You",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haonan Wu",
+        "display_name": "Haonan Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cong Li 0023",
+        "display_name": "Cong Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Richard Sun",
+        "display_name": "Richard Sun",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-dimensional parallel fault simulation framework (DDP-Fsim) for deterministic test patterns that exploits the characteristic where a small subset of patterns detects the majority of faults.",
+      "rationale": "This describes a technical mechanism (Category A) for fault simulation. While it outlines the core heuristic (exploiting fault-detecting patterns), it lacks sufficient implementation detail (e.g., how the 2D parallelism is structurally achieved or the specific data flow) to be fully actionable, placing it in the Medium category.",
+      "quality": "medium",
+      "revised_idea": "A two-dimensional parallel fault simulation framework (DDP-Fsim) that partitions fault simulation into fault-dimension and pattern-dimension parallelism, prioritizing fault detection by exploiting the distribution of pattern effectiveness."
+    },
+    {
+      "idea": "A dynamic task scheduling method for fault-dimension parallelism that schedules fanout-free regions (FFR) to process easy-to-detect faults efficiently on multi-core systems.",
+      "rationale": "This is a technical mechanism (Category A) that specifies a scheduling strategy based on structural circuit properties (FFRs). It is specific enough to be a reusable technical approach, making it a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic task scheduling method for pattern-dimension parallelism that schedules test patterns to handle remaining hard-to-detect faults after the initial fault-dimension phase.",
+      "rationale": "This is a technical mechanism (Category A). It represents a distinct scheduling approach from the first phase, providing a necessary second step in the proposed framework. It is sufficiently specific and non-redundant in the context of a multi-stage simulation flow.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__GuWMLTWW0LL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on fault simulation for deterministic test patterns in full-scan circuits, which is a core component of hardware design for testability (DFT) and automatic test pattern generation (ATPG).",
+    "title": "DDP-Fsim: Efficient and Scalable Fault Simulation for Deterministic Patterns with Two-Dimensional Parallelism",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Feng Gu",
+        "display_name": "Feng Gu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mingjun Wang",
+        "display_name": "Mingjun Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jianan Mu",
+        "display_name": "Jianan Mu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zizhen Liu",
+        "display_name": "Zizhen Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiaping Tang",
+        "display_name": "Jiaping Tang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hui Wang 0152",
+        "display_name": "Hui Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yonghao Wang",
+        "display_name": "Yonghao Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jing Ye 0001",
+        "display_name": "Jing Ye",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Huawei Li 0001",
+        "display_name": "Huawei Li",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xiaowei Li 0001",
+        "display_name": "Xiaowei Li",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

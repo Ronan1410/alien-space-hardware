@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a near-storage processing system architecture featuring custom near-storage accelerators, hardware-assisted compression/decompression, and specialized data transfer handlers for storage-offloaded LLM training.",
+  "ideas": [
+    "Offloading parameter updates to custom near-storage accelerators during storage-offloaded model training, which eliminates the bottleneck of transferring parameter data across the host-storage interface.",
+    "A data transfer handler mechanism for near-storage processing that overlaps data transfers with execution while maintaining a fixed memory footprint by systematically reusing device buffers.",
+    "Accelerator-assisted gradient compression and decompression where gradients are compressed on the GPU before transmission and decompressed directly on near-storage accelerators to reduce shared-channel write traffic in multi-device systems."
+  ]
+}

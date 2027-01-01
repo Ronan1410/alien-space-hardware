@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A parallel-in-time simulation method for linear circuits that decomposes the transient solution into a natural decay component (from the initial state) and an input excitation component using the linear superposition principle.",
+      "rationale": "Classified as B (Analytical Contribution). It provides a clear, principled mathematical framework for parallel-in-time simulation using linear superposition. The method is specific, identifiable, and acts as the foundational analytical technique for the subsequent mechanisms.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for computing intermediate time-point solutions of natural decay by utilizing the scaling invariant property of the rational Krylov subspace to derive multiple solutions from a single matrix-exponential-vector product.",
+      "rationale": "Classified as A (Technical Mechanism) / B (Analytical Contribution). It describes a concrete algorithmic technique (leveraging scaling invariance of rational Krylov subspaces) to compute multiple time-point solutions efficiently. It is specific, technically sound, and stands as a reusable numerical method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelization strategy for input excitation components that leverages a constant system matrix and predefined input vectors to compute Krylov subspaces for different time points independently and in parallel.",
+      "rationale": "Classified as A (Technical Mechanism). It defines a specific parallelization strategy exploiting constant system matrices and predefined inputs for independent Krylov subspace computations. It is sufficiently detailed and distinct from the natural decay mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance enhancement technique for simulating input slopes that reduces computational overhead by reusing previously generated Krylov subspaces.",
+      "rationale": "Classified as A (Technical Mechanism). While it describes an optimization technique (subspace reuse for input slopes), it is somewhat brief compared to the others. However, it represents a clear, identifiable algorithmic optimization for circuit simulation. Given its clear standalone technical approach, it qualifies as strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__ZhouC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on transient linear circuit simulation, which is a core component of analog and digital circuit design and verification (Electronic Design Automation - EDA).",
+    "title": "EI-PIT: A Parallel-in-Time Exponential Integrator Method for Transient Linear Circuit Simulation",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hang Zhou",
+        "display_name": "Hang Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Quan Chen 0007",
+        "display_name": "Quan Chen",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

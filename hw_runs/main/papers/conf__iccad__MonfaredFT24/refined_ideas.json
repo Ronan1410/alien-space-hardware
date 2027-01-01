@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A defense mechanism against impedance side-channel attacks that uses the partial reconfiguration (PR) feature of FPGAs and programmable SoCs to randomly change the placement and routing of secret-sensitive circuitry at runtime, thereby decorrelating data-dependent computation from the impedance variations of the power delivery network (PDN).",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea outlines a concrete technical mechanism (runtime partial reconfiguration of placement and routing to decorrelate data-dependent computations from PDN impedance variations). It is identifiable, specific, explains the core operational principle without needing the original paper, and is distinct from mere experimental procedures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for accelerating the runtime randomization of hardware configurations by employing open-source bitstream manipulation tools on programmable SoCs, enabling real-time protection against side-channel analysis by reducing reconfiguration latency.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This idea describes a specific technical optimization/method (using open-source bitstream manipulation tools to accelerate runtime reconfiguration for side-channel protection). However, it partially overlaps with the first idea's focus on PR-based runtime randomization and leans slightly into describing the implementation flow/tools rather than a distinct architectural mechanism, making it somewhat redundant or underspecified regarding the exact algorithmic acceleration technique. Rated Medium due to the strong conceptual overlap with the primary defense mechanism while lacking distinct algorithmic depth.",
+      "quality": "medium",
+      "revised_idea": "A method for accelerating the runtime randomization of hardware configurations by employing open-source bitstream manipulation tools on programmable SoCs to reduce reconfiguration latency and enable real-time protection against side-channel analysis."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iccad__MonfaredFT24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware security, specifically mitigating side-channel attacks by leveraging FPGA Partial Reconfiguration and addressing physical properties of the Power Delivery Network (PDN).",
+    "title": "RandOhm: Mitigating Impedance Side-channel Attacks using Randomized Circuit Configurations",
+    "conference": "ICCAD",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Saleh Khalaj Monfared",
+        "display_name": "Saleh Khalaj Monfared",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Domenic Forte",
+        "display_name": "Domenic Forte",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shahin Tajik",
+        "display_name": "Shahin Tajik",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
