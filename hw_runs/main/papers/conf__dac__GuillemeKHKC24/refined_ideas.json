@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A fault analysis methodology for neural networks that identifies bit transitions from 0 to 1 as the primary drivers of classification errors in all layers except the final output layer, enabling targeted hardware hardening.",
+      "rationale": "This is an experimental finding. It describes an observation about the impact of specific bit transitions rather than providing a reusable technical mechanism or an analytical framework. It reports a result restated as a methodology.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based fault detection and mitigation mechanism utilizing AND gates to protect embedded neural networks against Single-Event Upsets (SEUs) by targeting the specific impact of 0-to-1 bit transitions.",
+      "rationale": "This is a technical mechanism. It proposes a concrete hardware structure (AND gates) to solve a specific problem (SEUs in NNs). It is rated medium because the specific circuit implementation or the logic of how the AND gates are configured to mitigate 0-to-1 transitions is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A hardware-based fault detection and mitigation mechanism that utilizes AND gates to protect embedded neural networks against Single-Event Upsets (SEUs) by specifically targeting and neutralizing the impact of 0-to-1 bit transitions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__GuillemeKHKC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware block using AND gates to mitigate Single-Event Upsets (SEUs) in embedded neural network hardware, focusing on hardware metrics like area overhead and critical path.",
+    "title": "HTAG-eNN: Hardening Technique with AND Gates for Embedded Neural Networks",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wilfread Guillemé",
+        "display_name": "Wilfread Guillemé",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Angeliki Kritikakou",
+        "display_name": "Angeliki Kritikakou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Youri Helen",
+        "display_name": "Youri Helen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cédric Killian",
+        "display_name": "Cédric Killian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Daniel Chillet",
+        "display_name": "Daniel Chillet",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

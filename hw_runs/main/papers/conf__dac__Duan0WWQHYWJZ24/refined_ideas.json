@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A weight sparsity algorithm utilizing a 'dyadic block' (DB) pattern that restricts the number of non-zero bits within each weight to improve hardware regularity while preserving the random distribution of these bits to maintain model accuracy.",
+      "rationale": "Technical mechanism (Algorithm). It defines a specific, identifiable sparsity pattern ('dyadic block') and details the technical constraints (restricting non-zero bits) and the dual objectives (hardware regularity and accuracy preservation) required for the algorithm.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A custom Processing-In-Memory (PIM) macro for Multiply-Accumulate (MAC) operations that employs dyadic block multiplication units (DBMUs) and Canonical Signed Digit (CSD)-based adder trees to efficiently process bit-level sparsity.",
+      "rationale": "Technical mechanism (Architecture). It specifies a concrete hardware structure (PIM macro) and identifies the specific technical components (DBMUs and CSD-based adder trees) used to achieve its objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An input pre-processing unit (IPU) integrated into a PIM architecture to enhance performance and energy efficiency by exploiting block-wise sparsity in input data.",
+      "rationale": "Technical mechanism (Architecture). While it identifies a specific component and a high-level goal, it is underspecified because it does not describe the actual mechanism or logic the IPU uses to exploit the sparsity.",
+      "quality": "medium",
+      "revised_idea": "An input pre-processing unit (IPU) integrated into a PIM architecture that exploits block-wise sparsity in input data to improve performance and energy efficiency."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__Duan0WWQHYWJZ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a custom SRAM-PIM (Processing-In-Memory) hardware architecture, including specific circuit components like multiplication units and adder trees, to accelerate neural network computations.",
+    "title": "Towards Efficient SRAM-PIM Architecture Design by Exploiting Unstructured Bit-Level Sparsity",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Cenlin Duan",
+        "display_name": "Cenlin Duan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianlei Yang 0001",
+        "display_name": "Jianlei Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yiou Wang 0002",
+        "display_name": "Yiou Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yikun Wang",
+        "display_name": "Yikun Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yingjie Qi",
+        "display_name": "Yingjie Qi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiaolin He",
+        "display_name": "Xiaolin He",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bonan Yan",
+        "display_name": "Bonan Yan",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xueyan Wang",
+        "display_name": "Xueyan Wang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiaotao Jia",
+        "display_name": "Xiaotao Jia",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Weisheng Zhao 0001",
+        "display_name": "Weisheng Zhao",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

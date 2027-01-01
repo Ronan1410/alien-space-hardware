@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-precision quantization mechanism that utilizes the Hessian trace as a sensitivity metric to inform the reduction of bit-width across different model layers while retaining overall performance.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific optimization technique (mixed-precision quantization), a concrete mathematical metric (Hessian trace), and the specific implementation goal (layer-wise bit-width reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An attention-aware sensitivity analysis method for quantization that incorporates the nonlinear effects of attention outputs on the entire model, supplementing standard second-order weight information.",
+      "rationale": "This is a strong analytical/technical contribution (Type A/B). It describes a specific method for sensitivity analysis that goes beyond standard second-order information by incorporating the nonlinear effects of attention outputs, providing a clear, reusable technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__GuanHSHW024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on post-training mixed-precision quantization specifically to enable the deployment of Large Language Models (LLMs) on edge devices, addressing hardware constraints like computational load and model size.",
+    "title": "APTQ: Attention-aware Post-Training Mixed-Precision Quantization for Large Language Models",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ziyi Guan",
+        "display_name": "Ziyi Guan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hantao Huang",
+        "display_name": "Hantao Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yupeng Su",
+        "display_name": "Yupeng Su",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hong Huang",
+        "display_name": "Hong Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ngai Wong 0001",
+        "display_name": "Ngai Wong",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hao Yu 0001",
+        "display_name": "Hao Yu",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

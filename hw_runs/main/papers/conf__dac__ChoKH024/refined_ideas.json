@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A sparse attention mechanism that utilizes row-wise clustering to exploit redundancies in transformer attention maps, calculating attention scores once per cluster to achieve approximate attention.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific approach (row-wise clustering) and a concrete method of execution (calculating scores once per cluster) to achieve a defined goal (approximate attention). It is self-contained and specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fully pipelined hardware accelerator architecture with a dedicated memory hierarchy designed to leverage the high parallelism inherent in clustering-based approximate attention.",
+      "rationale": "This is a Technical Mechanism. While it describes a hardware contribution, it is underspecified. Terms like 'dedicated memory hierarchy' are generic and do not explain the specific architectural mechanism (e.g., specific buffering, tiling, or dataflow) used to enable the parallelism.",
+      "quality": "medium",
+      "revised_idea": "A fully pipelined hardware accelerator architecture featuring a dedicated memory hierarchy optimized to support the specific data access patterns and parallelism required by clustering-based approximate attention."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChoKH024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes SpARC, a dedicated hardware accelerator for transformer models, featuring a fully pipelined architecture and a specialized memory hierarchy designed to support sparse attention computations.",
+    "title": "SpARC: Token Similarity-Aware Sparse Attention Transformer Accelerator via Row-wise Clustering",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Han Cho",
+        "display_name": "Han Cho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dongjun Kim",
+        "display_name": "Dongjun Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seungeon Hwang 0001",
+        "display_name": "Seungeon Hwang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jongsun Park 0001",
+        "display_name": "Jongsun Park",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A domain-knowledge-based verification criterion for Reinforcement Learning (RL) agents, designed to ensure the reliability and safety of control policies within physical environment constraints.",
+      "rationale": "Analytical contribution (intended), rated weak. The idea states a broad objective—ensuring RL control policy safety and reliability within physical constraints—without specifying what the verification criterion is, how domain knowledge is formalized, or how verification is performed. It also overlaps with the fourth idea's focus on policy verification.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A policy extraction procedure that transforms complex thermal dynamics models into deterministic decision trees, enabling the transition from black-box models to interpretable, verifiable control logic.",
+      "rationale": "Technical mechanism, rated medium. The idea identifies a concrete target representation (deterministic decision trees) for converting black-box models into verifiable control logic, but it is underspecified because it does not explain how the extraction procedure constructs the trees or preserves model behavior.",
+      "quality": "medium",
+      "revised_idea": "A policy extraction procedure that transforms complex thermal dynamics models into deterministic decision trees, enabling the transition from black-box models to interpretable, verifiable control logic."
+    },
+    {
+      "idea": "An importance sampling technique conditioned on historical data distributions to mitigate high-dimensional input challenges, aimed at improving the computational efficiency of policy extraction.",
+      "rationale": "Technical mechanism / analytical contribution, rated medium. It identifies a specific statistical approach—conditioning importance sampling on historical data distributions—to address high-dimensional input spaces during policy extraction, which is distinct from the second idea's tree-representation goal. However, it remains incomplete without explaining how the proposal and target distributions are formulated or how importance weights are applied in the extraction process.",
+      "quality": "medium",
+      "revised_idea": "An importance sampling technique conditioned on historical data distributions to mitigate high-dimensional input challenges, aimed at improving the computational efficiency of policy extraction."
+    },
+    {
+      "idea": "An offline verification algorithm for control policies that provides formal reliability guarantees, allowing for the pre-deployment validation of agent behavior in safety-critical HVAC control applications.",
+      "rationale": "Analytical contribution (intended), rated weak. While it names an offline verification algorithm for HVAC control policies, it describes only the desired capability and application goal (formal reliability guarantees and pre-deployment validation) with no identifiable algorithmic mechanism explaining how formal verification is achieved. It also conceptually overlaps with the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__AnDD24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses the control of physical infrastructure (HVAC systems) and explicitly focuses on reducing computational overhead for real-time control, which is a key constraint in embedded systems and hardware-constrained deployment environments.",
+    "title": "Go Beyond Black-box Policies: Rethinking the Design of Learning Agent for Interpretable and Verifiable HVAC Control",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhiyu An",
+        "display_name": "Zhiyu An",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xianzhong Ding",
+        "display_name": "Xianzhong Ding",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wan Du",
+        "display_name": "Wan Du",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

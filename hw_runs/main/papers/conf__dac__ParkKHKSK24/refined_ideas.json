@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A token pruning mechanism for the attention mechanism in text generation that estimates probabilities before the softmax function to selectively remove low-probability tokens, reducing off-chip memory transfer without requiring model fine-tuning.",
+      "rationale": "This is a strong technical mechanism (algorithm). It specifies the exact technical approach—estimating probabilities before the softmax function—and clearly identifies the functional benefit and constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware architecture that supports seamless on-demand off-chip memory access to facilitate the execution of token pruning and minimize data transfer during inference.",
+      "rationale": "This is a technical mechanism (architecture), but it is underspecified. It describes the purpose and the capability (on-demand memory access) but does not explain the specific architectural structure, logic, or mechanism that enables this behavior.",
+      "quality": "medium",
+      "revised_idea": "A hardware architecture that supports on-demand off-chip memory access to facilitate the execution of token pruning and minimize data transfer during inference."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ParkKHKSK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware design to optimize off-chip memory access and implement a token-pruning mechanism for accelerating the attention mechanism in text generation, and it was published at DAC (Design Automation Conference).",
+    "title": "Token-Picker: Accelerating Attention in Text Generation with Minimized Memory Transfer via Probability Estimation",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junyoung Park",
+        "display_name": "Junyoung Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Myeonggu Kang",
+        "display_name": "Myeonggu Kang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunki Han",
+        "display_name": "Yunki Han",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yanggon Kim 0001",
+        "display_name": "Yanggon Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaekang Shin",
+        "display_name": "Jaekang Shin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Lee-Sup Kim",
+        "display_name": "Lee-Sup Kim",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

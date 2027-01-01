@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A segment-group-based memory management policy for MCUs that ensures isolated memory usage within a segment group and sharded memory usage across different segment groups to facilitate the parallel execution of segmented DNN models.",
+      "rationale": "This is a technical mechanism (A) that provides a concrete, identifiable method (segment-group-based isolation and sharding) to solve a specific problem (parallel execution of segmented DNN models).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An intra-task scheduling mechanism specialized for segment-group-based memory management to provide timing guarantees for multiple concurrent DNN inference tasks executing on an MCU with external memory.",
+      "rationale": "This is a technical mechanism (A) describing a specific scheduling algorithm/approach designed to provide timing guarantees. Although it builds upon the memory policy in the first idea, it is a distinct layer of the system (scheduling vs. memory management) and represents a separate contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KangLKC024",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a real-time scheduling and memory management framework specifically for microcontrollers (MCUs) utilizing external memory, focusing on physical resource constraints and timing guarantees in embedded hardware.",
+    "title": "RT-MDM: Real-Time Scheduling Framework for Multi-DNN on MCU Using External Memory",
+    "conference": "DAC",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sukmin Kang",
+        "display_name": "Sukmin Kang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seongtae Lee",
+        "display_name": "Seongtae Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyunwoo Koo",
+        "display_name": "Hyunwoo Koo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hoon Sung Chwa",
+        "display_name": "Hoon Sung Chwa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jinkyu Lee 0001",
+        "display_name": "Jinkyu Lee",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
