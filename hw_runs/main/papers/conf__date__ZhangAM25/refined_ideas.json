@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic expert allocation mechanism that partitions model experts between CPU and GPU memory based on per-sequence activation patterns to optimize resource utilization in memory-constrained environments.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific approach (partitioning based on per-sequence activation patterns) to solve a concrete problem (memory constraints in MoE models). It is specific and understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A predictive pre-calculation strategy that selectively performs computations for predicted experts on the CPU to minimize the latency associated with transferring data between the CPU and GPU.",
+      "rationale": "This is a Technical Mechanism. It describes a specific method (predictive pre-calculation on CPU) to address a specific hardware bottleneck (CPU-GPU transfer latency). It is distinct from the memory allocation mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A graceful degradation mechanism designed to maintain model accuracy when operating under varying levels of available expert cache capacity.",
+      "rationale": "This is categorized as a Technical Mechanism but is too underspecified. It describes the objective (maintaining accuracy under varying capacity) rather than the actual technical method used to achieve that degradation. It reads more like a design goal than a reusable contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ZhangAM25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an inference engine optimization strategy that specifically addresses physical hardware constraints, namely the limited memory capacity of GPUs and the communication latency involved in data transfers between CPU and GPU memory hierarchies.",
+    "title": "DAOP: Data-Aware Offloading and Predictive Pre-Calculation for Efficient MoE Inference",
+    "conference": "DATE",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yujie Zhang 0007",
+        "display_name": "Yujie Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shivam Aggarwal",
+        "display_name": "Shivam Aggarwal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tulika Mitra",
+        "display_name": "Tulika Mitra",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

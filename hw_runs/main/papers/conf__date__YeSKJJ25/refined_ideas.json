@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An iterative L2-normalization method for 1D input vectors that achieves high precision and fast convergence within five iteration steps for FP32 and BFloat16 data formats.",
+      "rationale": "This is a technical mechanism (algorithm), but it is underspecified. While it provides specific performance metrics (five iteration steps) and data formats, it fails to identify the actual mathematical or logical mechanism used to achieve the convergence, making the technical approach unidentifiable.",
+      "quality": "medium",
+      "revised_idea": "An iterative L2-normalization method for 1D input vectors that achieves high precision and fast convergence within five iteration steps for FP32 and BFloat16 data formats."
+    },
+    {
+      "idea": "A hardware macro for $d$-dimensional vector normalization ($64 \\le d \\le 1024$) designed for integration on the same chip as matrix-matrix multiplication engines to minimize data movement in Transformer-based workloads.",
+      "rationale": "This is a strong technical mechanism (hardware architecture). It specifies the component (a normalization macro), the operational scope ($d$-dimensional range), the architectural integration strategy (on-chip with matrix-matrix multiplication engines), and the specific application-driven motivation (minimizing data movement in Transformers).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__YeSKJJ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a specific hardware macro (IterL2Norm) implemented in 32/28nm CMOS, aimed at accelerating layer normalization and reducing data movement in Transformer-based architectures.",
+    "title": "IterL2Norm: Fast Iterative L2-Normalization",
+    "conference": "DATE",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Changmin Ye",
+        "display_name": "Changmin Ye",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yonguk Sim",
+        "display_name": "Yonguk Sim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Youngchae Kim",
+        "display_name": "Youngchae Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:SeongMin Jin",
+        "display_name": "SeongMin Jin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Doo Seok Jeong",
+        "display_name": "Doo Seok Jeong",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

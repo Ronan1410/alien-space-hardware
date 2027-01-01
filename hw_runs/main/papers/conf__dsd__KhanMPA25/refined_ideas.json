@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Implementation of the Evict+Spec+Time side-channel attack on the RISC-V architecture, utilizing the Zicbom extension's cbo.flush instruction to perform targeted cache line eviction.",
+      "rationale": "This is a technical mechanism (A) that specifies the use of the Zicbom extension's cbo.flush for a specific purpose. However, it is phrased as an implementation of an existing attack (Evict+Spec+Time) on a specific architecture, which leans toward a demonstration rather than a novel method. It is rated medium as it describes a concrete technical approach but lacks the novelty of a primary mechanism.",
+      "quality": "medium",
+      "revised_idea": "A method for performing targeted cache line eviction in RISC-V processors by utilizing the Zicbom extension's cbo.flush instruction to enable high-precision Evict+Spec+Time side-channel attacks."
+    },
+    {
+      "idea": "A technique to manipulate microarchitectural resources, specifically the reorder buffer, in out-of-order RISC-V processors to limit the processor's ability to mask cache-miss latency, thereby enabling precise timing measurements of secret-dependent memory access patterns.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a specific microarchitectural target (the reorder buffer), a concrete action (manipulation to limit latency masking), and a clear technical objective (precise timing measurements). It is a reusable method for improving side-channel attack precision in out-of-order cores.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A microarchitectural analysis methodology using the gem5 simulator to quantify the correlation between cache contention, pipeline stalls, and latency variations during the execution of side-channel attacks on RISC-V.",
+      "rationale": "This is an experimental procedure (D). Using a standard simulator (gem5) to quantify correlations between existing metrics (contention, stalls, latency) is a standard evaluation flow and does not introduce a new analytical framework or technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dsd__KhanMPA25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on microarchitectural side-channel attacks specifically targeting RISC-V processor architectures, involving the analysis of cache contention, out-of-order execution, and the reorder buffer.",
+    "title": "Evict+Spec+Time on RISC-V: Gem5-Based Implementation and Microarchitectural Analysis",
+    "conference": "DSD",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mahreen Khan",
+        "display_name": "Mahreen Khan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maria Mushtaq",
+        "display_name": "Maria Mushtaq",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Renaud Pacalet",
+        "display_name": "Renaud Pacalet",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ludovic Apvrille",
+        "display_name": "Ludovic Apvrille",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

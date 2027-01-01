@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A chunk-level quantization search mechanism that determines optimal bitwidth configurations for key-value (KV) cache chunks based on similarity scores between the query and corresponding context chunks to reduce search time compared to token-level granularity.",
+      "rationale": "This is a Technical Mechanism. It describes a specific method (using similarity scores to determine bitwidth) and a specific granularity (chunk-level), distinguishing it from standard token-level approaches. The mechanism is identifiable and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A chunk-level KV cache computation technique that reorders KV cache chunks prior to quantization to avoid hardware inefficiencies typically encountered during mixed-precision inference computation.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific action (reordering chunks) to solve a specific hardware problem (mixed-precision inefficiencies), it is underspecified because it does not explain the criteria or logic used for the reordering process.",
+      "quality": "medium",
+      "revised_idea": "A technique to mitigate hardware inefficiencies during mixed-precision inference by reordering KV cache chunks prior to quantization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__TaoZQWW25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on reducing GPU memory usage and inference latency by optimizing the KV cache. Specifically, it introduces a mechanism to reorder data chunks to mitigate hardware inefficiencies caused by mixed-precision computation.",
+    "title": "Cocktail: Chunk-Adaptive Mixed-Precision Quantization for Long-Context LLM Inference",
+    "conference": "DATE",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wei Tao",
+        "display_name": "Wei Tao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bin Zhang",
+        "display_name": "Bin Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaoyang Qu",
+        "display_name": "Xiaoyang Qu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiguang Wan 0001",
+        "display_name": "Jiguang Wan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jianzong Wang",
+        "display_name": "Jianzong Wang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
