@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on the design of a memory architecture utilizing Memory-Semantic SSDs (MS-SSDs), Persistent Memory (PM), and NAND flash, specifically addressing hardware-level constraints like garbage collection overhead and write latency in hybrid memory systems.",
+  "ideas": [
+    "A multi-layer hash indexing structure combined with opportunistic data movement (ODM) to transform random writes into multi-streamed writes by separating data based on update frequency, thereby reducing garbage collection overhead in NAND flash-based MS-SSDs.",
+    "A data placement strategy for hybrid memory that places the most frequently updated (highest skew) layer of a tiered hash index in persistent memory (PM) to minimize write latency.",
+    "A prefetch mechanism that leverages the internal parallelism of NAND flash to mitigate the search overhead incurred by data movement within a tiered indexing scheme."
+  ]
+}

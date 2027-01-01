@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-layer hash indexing structure combined with opportunistic data movement (ODM) to transform random writes into multi-streamed writes by separating data based on update frequency, thereby reducing garbage collection overhead in NAND flash-based MS-SSDs.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architecture (multi-layer hash index), a concrete optimization technique (ODM), the underlying method (separating data by update frequency), and the specific goal (transforming random writes to multi-streamed to reduce GC overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data placement strategy for hybrid memory that places the most frequently updated (highest skew) layer of a tiered hash index in persistent memory (PM) to minimize write latency.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific, identifiable data placement strategy based on update skew and targets a specific hardware configuration (hybrid memory/PM) to achieve a specific performance goal (latency reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A prefetch mechanism that leverages the internal parallelism of NAND flash to mitigate the search overhead incurred by data movement within a tiered indexing scheme.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific method (leveraging NAND internal parallelism) applied to a specific problem (search overhead from data movement in tiered indexing).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__HuangZWZZZLWW24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design of a memory architecture utilizing Memory-Semantic SSDs (MS-SSDs), Persistent Memory (PM), and NAND flash, specifically addressing hardware-level constraints like garbage collection overhead and write latency in hybrid memory systems.",
+    "title": "TieredHM: Hotspot-Optimized Hash Indexing for Memory-Semantic SSD-Based Hybrid Memory",
+    "conference": "TCAD",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Weizhou Huang",
+        "display_name": "Weizhou Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jian Zhou 0004",
+        "display_name": "Jian Zhou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Meng Wang",
+        "display_name": "Meng Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:You Zhou 0009",
+        "display_name": "You Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaoyi Zhang",
+        "display_name": "Xiaoyi Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Feng Zhu 0024",
+        "display_name": "Feng Zhu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shu Li",
+        "display_name": "Shu Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kun Wang 0029",
+        "display_name": "Kun Wang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Fei Wu 0005",
+        "display_name": "Fei Wu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

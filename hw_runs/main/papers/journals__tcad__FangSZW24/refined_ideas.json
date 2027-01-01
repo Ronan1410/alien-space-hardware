@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A bidirectional weight pruning (BDWP) method that enforces N:M structured sparsity—where only N out of M consecutive elements are non-zero—during both the forward and backward passes of DNN training to reduce computational overhead.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly defines the specific algorithm (BDWP), the exact constraint applied (N:M structured sparsity), and the specific implementation phase (both forward and backward passes), making it a standalone, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparse accelerator architecture (SAT) designed to natively support the execution of both standard dense operations and computation-efficient N:M structured sparse operations for DNN training.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architecture (SAT) and its primary distinguishing feature (native dual-support for dense and N:M structured sparse operations), providing enough specificity to be distinguished from general sparse accelerators.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dataflow optimization strategy for sparse hardware that utilizes interleave mapping and the pregeneration of N:M sparse weights to enhance computational efficiency.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies two concrete technical levers—interleave mapping and pregeneration of sparse weights—that constitute the optimization strategy, making the method identifiable and reproducible.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An offline scheduling mechanism implemented at the dataflow level to optimize execution and increase the training throughput of sparse DNN accelerators.",
+      "rationale": "This is a medium technical mechanism (Type A). While it identifies the contribution as an offline scheduling mechanism, it is underspecified; it describes the goal (optimizing execution and throughput) rather than the specific logic or method used to achieve that scheduling.",
+      "quality": "medium",
+      "revised_idea": "An offline scheduling mechanism for sparse DNN accelerators that optimizes dataflow execution to increase training throughput."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__FangSZW24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and FPGA implementation of a specialized hardware accelerator (SAT) and accompanying dataflow and algorithmic optimizations for N:M sparse DNN training.",
+    "title": "Efficient N:M Sparse DNN Training Using Algorithm, Architecture, and Dataflow Co-Design",
+    "conference": "TCAD",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chao Fang 0005",
+        "display_name": "Chao Fang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wei Sun",
+        "display_name": "Wei Sun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aojun Zhou",
+        "display_name": "Aojun Zhou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhongfeng Wang 0001",
+        "display_name": "Zhongfeng Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A SIMD-based ASIC architecture for Quantized Neural Network (QNN) inference designed to support variable precision and tunable energy efficiency.",
+      "rationale": "This is a research topic or objective. It describes the purpose and intended goals of the architecture (variable precision, energy efficiency) rather than describing a specific technical mechanism or method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A processing element (PE) microarchitecture utilizing binary neurons implemented as standard cells. These neurons perform threshold functions (specifically inner-product and thresholding) on binary inputs, are interconnected via multiplexers, and include dedicated local registers for each neuron.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific microarchitecture, the implementation method (standard cells), the specific functional logic (inner-product and thresholding), the interconnection method (multiplexers), and the storage component (local registers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reconfiguration mechanism that enables binary neurons to implement a variety of standard QNN operations through a single change in control signals.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it explains the functional outcome (implementing various QNN operations), it does not provide enough detail about the underlying hardware mechanism used to achieve reconfiguration beyond the generic mention of control signals.",
+      "quality": "medium",
+      "revised_idea": "A reconfiguration mechanism that enables binary neurons to implement various QNN operations by switching their functional logic via control signals."
+    },
+    {
+      "idea": "An algorithmic mapping strategy that implements QNN operations on specialized hardware by executing a specific schedule of threshold functions.",
+      "rationale": "This is a technical mechanism (an algorithmic mapping strategy), but it is underspecified. The core contribution—the 'specific schedule'—is not described, making the idea a description of a method rather than the method itself.",
+      "quality": "medium",
+      "revised_idea": "An algorithmic mapping strategy that implements QNN operations on specialized hardware by scheduling specific sequences of threshold functions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__WagleSKV24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of an ASIC architecture (TULIP) including specific processing element microarchitectures, circuit-level implementations using standard cells, and hardware-software mapping algorithms for neural network acceleration.",
+    "title": "An ASIC Accelerator for QNN With Variable Precision and Tunable Energy Efficiency",
+    "conference": "TCAD",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ankit Wagle",
+        "display_name": "Ankit Wagle",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gian Singh",
+        "display_name": "Gian Singh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sunil P. Khatri",
+        "display_name": "Sunil P. Khatri",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sarma B. K. Vrudhula",
+        "display_name": "Sarma B. K. Vrudhula",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

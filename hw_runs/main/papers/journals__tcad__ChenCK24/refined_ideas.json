@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "In-situ data filtering within NAND flash memory chips that performs equality tests to isolate relevant data subsets, transmitting only search results to the host rather than full memory pages to reduce I/O traffic.",
+      "rationale": "This is a strong technical mechanism. It identifies a concrete architecture (in-situ filtering), a specific technical approach (equality testing), and a clear system-level benefit (reduction of I/O traffic).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for bitwise parallel matching that repurposes existing internal NAND flash circuitry instead of adding new complex circuits to execute data comparisons.",
+      "rationale": "This idea is a redundant restatement of the implementation detail for the equality testing mechanism described in the first idea. While it specifies the circuit-level method, it does not represent a distinct contribution from the in-situ filtering mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flexible SIMD (Single Instruction, Multiple Data) command interface that allows various data structures to offload index search operations directly to the flash memory chip.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural component (a SIMD command interface) and its distinct functional role (enabling offloading of index searches) which is separate from the internal data-path execution logic.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ChenCK24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes modifying the internal functionality and circuitry of NAND flash memory chips to enable in-situ data matching, falling under memory architectures and hardware acceleration.",
+    "title": "Search-in-Memory: Reliable, Versatile, and Efficient Data Matching in SSD's NAND Flash Memory Chip for Data Indexing Acceleration",
+    "conference": "TCAD",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yun-Chih Chen",
+        "display_name": "Yun-Chih Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuan-Hao Chang 0001",
+        "display_name": "Yuan-Hao Chang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tei-Wei Kuo",
+        "display_name": "Tei-Wei Kuo",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

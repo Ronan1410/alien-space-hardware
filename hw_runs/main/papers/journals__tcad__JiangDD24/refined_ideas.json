@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A group-wise quantization mechanism that increases precision granularity by clustering convolutional kernels within a single layer into groups, allowing each group to share a distinct bit precision rather than applying a uniform precision to the entire layer.",
+      "rationale": "This is a technical mechanism (A) that specifies a concrete method (clustering convolutional kernels into groups) to achieve a specific technical goal (increased precision granularity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-objective optimization algorithm for automatically determining quantization policies by balancing competing hardware and performance objectives, such as model accuracy, model size, and computation cost.",
+      "rationale": "This is a technical mechanism (A) but is underspecified. While it identifies the optimization framework, it does not describe the specific algorithmic approach or the method used to achieve the multi-objective balance.",
+      "quality": "medium",
+      "revised_idea": "A multi-objective optimization algorithm for determining quantization policies by balancing model accuracy, model size, and computation cost."
+    },
+    {
+      "idea": "A lookup table (LUT)-based mixed-precision processing element (LMPE) designed for CNN accelerators to efficiently implement mixed-precision computations with reduced power and area overhead compared to conventional implementations.",
+      "rationale": "This is a technical mechanism (A) that identifies a specific hardware structure (LUT-based processing element) and its intended application (CNN accelerators).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__JiangDD24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes both a quantization methodology specifically for CNN accelerators and a concrete hardware implementation in the form of a lookup table (LUT)-based mixed-precision processing element (LMPE).",
+    "title": "GroupQ: Group-Wise Quantization With Multi-Objective Optimization for CNN Accelerators",
+    "conference": "TCAD",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aojie Jiang",
+        "display_name": "Aojie Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Li Du",
+        "display_name": "Li Du",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuan Du",
+        "display_name": "Yuan Du",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
