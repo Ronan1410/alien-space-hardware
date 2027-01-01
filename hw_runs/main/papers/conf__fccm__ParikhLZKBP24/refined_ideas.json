@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A simultaneous pruning approach that combines hardware-aware structured block-pruning for model weights with dynamic token pruning for removing unimportant token vectors.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific method of combining two distinct pruning techniques (structured block-pruning and dynamic token pruning) to achieve a goal, making it a clear and identifiable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A training algorithm specifically designed to minimize accuracy degradation caused by the simultaneous application of static weight pruning and dynamic token pruning.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it describes the objective (minimizing accuracy degradation) rather than the actual mechanism or algorithm used to achieve that objective. It is a generic statement of intended improvement.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware accelerator architecture that utilizes multi-level parallelism and a load-balancing strategy to manage the irregular computation patterns resulting from combined static and dynamic pruning methods.",
+      "rationale": "This is a Technical Mechanism. It specifies the architectural features (multi-level parallelism and load-balancing) used to solve a specific hardware problem (irregular computation patterns), making it a strong, standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware mechanism specifically designed for the efficient, on-the-fly execution of dynamic token pruning during inference.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is too broad and lacks specificity. It states what the mechanism does (efficient on-the-fly execution) without explaining how it works. Furthermore, it is redundant as it is a subset of the functionality described in the accelerator architecture idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__ParikhLZKBP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware codesign specifically for FPGA acceleration, detailing a novel hardware accelerator architecture that includes multi-level parallelism, load-balancing strategies, and a specific hardware mechanism for on-the-fly token pruning.",
+    "title": "Accelerating ViT Inference on FPGA through Static and Dynamic Pruning",
+    "conference": "FCCM",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dhruv Parikh",
+        "display_name": "Dhruv Parikh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shouyi Li",
+        "display_name": "Shouyi Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bingyi Zhang",
+        "display_name": "Bingyi Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rajgopal Kannan",
+        "display_name": "Rajgopal Kannan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Carl E. Busart",
+        "display_name": "Carl E. Busart",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Viktor Prasanna 0001",
+        "display_name": "Viktor Prasanna",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

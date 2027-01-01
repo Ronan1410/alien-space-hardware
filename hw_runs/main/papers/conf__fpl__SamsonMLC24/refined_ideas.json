@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An open-source FPGA implementation of arithmetic operations and concrete data formats defined by the Open Compute Project MX standard, supporting conversion into and out of MX formats as well as arbitrary fixed-point and floating-point formats.",
+      "rationale": "This is a technical mechanism (hardware implementation) for format conversion and arithmetic support. It is rated medium because it describes the functional scope of the implementation rather than the specific architectural logic or optimization that distinguishes this hardware from a standard engineering implementation of the specification.",
+      "quality": "medium",
+      "revised_idea": "A modular hardware architecture for format conversion between Microscaling (MX) sub-byte data formats and arbitrary fixed-point or floating-point representations, designed for integration into FPGA-based arithmetic units."
+    },
+    {
+      "idea": "A library of optimized hardware components for implementing MX standard arithmetic on FPGAs, utilizing custom datapaths to exploit area footprint advantages for low-precision formats like INT5 and FP6.",
+      "rationale": "This is a technical mechanism (hardware optimization). It identifies a specific architectural strategy—using custom datapaths to leverage FPGA logic for non-standard, low-precision bit widths (INT5, FP6)—to achieve area efficiency. This represents a concrete and reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Concrete FPGA-inspired hardware design choices for implementation-defined elements of the Open Compute Project MX standard.",
+      "rationale": "This is a technical mechanism category, but it is weak because it fails to identify or describe the actual design choices. It serves as a placeholder for a contribution rather than describing the contribution itself.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__SamsonMLC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an open-source FPGA implementation and optimized hardware component library for the Open Compute Project MX standard for low-precision computation, directly involving digital circuit design and FPGA architecture.",
+    "title": "Exploring FPGA designs for MX and beyond",
+    "conference": "FPL",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ebby Samson",
+        "display_name": "Ebby Samson",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Naveen Mellempudi",
+        "display_name": "Naveen Mellempudi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wayne Luk",
+        "display_name": "Wayne Luk",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

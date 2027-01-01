@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid hardware description framework (CmtHDL) that integrates event-based procedural specifications with traditional Register-Transfer Level (RTL) descriptions, allowing for high-level programming productivity without losing the structural control of RTL.",
+      "rationale": "This describes a Technical Mechanism (A). It identifies a specific structural approach (integrating event-based procedural specs with RTL) that is reusable and distinct from standard HLS or traditional Verilog/VHDL, addressing a clear design abstraction problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cycle-deterministic abstraction for high-level hardware design that ensures behavioral specifications in an embedded Hardware Description Language (eHDL) maintain predictable, cycle-by-cycle temporal behavior during synthesis.",
+      "rationale": "This describes an Analytical Contribution (B). It identifies a formal property (cycle-determinism) as an abstraction layer. While closely related to the framework in idea 1, it defines the necessary semantic constraint for the toolchain to function correctly.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A timing-aware hardware compilation and synthesis workflow (CmtC) that performs static analysis of hardware timing behavior to map high-level procedural specifications into FPGA implementations while meeting specific performance and cycle-deterministic constraints.",
+      "rationale": "This is primarily a Technical Mechanism (A), but it is heavily redundant with the integration provided in the first idea. It describes the implementation workflow (the 'how') of the framework mentioned in the first idea rather than a distinct, independent mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__XiaoLZ024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the development of a hardware description language (CmtHDL) and a compiler (CmtC) specifically for FPGA hardware design and synthesis.",
+    "title": "Cement: Streamlining FPGA Hardware Design with Cycle-Deterministic eHDL and Synthesis",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Youwei Xiao",
+        "display_name": "Youwei Xiao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zizhang Luo",
+        "display_name": "Zizhang Luo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kexing Zhou",
+        "display_name": "Kexing Zhou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yun Liang 0001",
+        "display_name": "Yun Liang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

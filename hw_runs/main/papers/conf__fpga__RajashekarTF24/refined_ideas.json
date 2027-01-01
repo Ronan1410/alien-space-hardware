@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Hybrid row distribution network: A hardware-level load balancing mechanism that employs both inter-row and intra-row distribution to mitigate workload imbalance in sparse matrix processing across parallel processing elements.",
+      "rationale": "This is a technical mechanism that specifies both the hardware structure (inter-row and intra-row distribution) and the specific problem it solves (workload imbalance in sparse matrix processing).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Pipelined accumulation architecture: A circular buffer and adder tree combination integrated into the processing element pipeline to manage read-after-write dependencies and prevent stalls during floating-point accumulation.",
+      "rationale": "This is a concrete technical mechanism that identifies specific architectural components (circular buffer and adder tree) and their exact purpose in managing pipeline hazards.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic input vector buffering: A memory access optimization technique that switches between private partitioned buffers and shared ping-pong buffers to mitigate input vector loading bottlenecks from off-chip HBM memory.",
+      "rationale": "This is a technical mechanism that describes a specific optimization strategy (switching between partitioned and ping-pong buffers) to address a identified memory bottleneck.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Automated hardware generation framework: A software-based design automation tool that translates user-defined configurations into optimized FPGA accelerator implementations for sparse matrix-vector multiplication.",
+      "rationale": "This represents a technical mechanism (a design automation tool), but it is underspecified because it does not explain the underlying methodology or the specific optimization logic used to perform the translation.",
+      "quality": "medium",
+      "revised_idea": "A software-based design automation framework that translates user-defined configurations into optimized FPGA accelerator implementations for sparse matrix-vector multiplication."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__RajashekarTF24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a custom FPGA-based hardware accelerator architecture (HiSpMV) for Sparse Matrix-Vector Multiplication, involving specific circuit-level designs for data distribution, buffering, and pipeline accumulation.",
+    "title": "HiSpMV: Hybrid Row Distribution and Vector Buffering for Imbalanced SpMV Acceleration on FPGAs",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Manoj B. Rajashekar",
+        "display_name": "Manoj B. Rajashekar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xingyu Tian",
+        "display_name": "Xingyu Tian",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhenman Fang",
+        "display_name": "Zhenman Fang",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

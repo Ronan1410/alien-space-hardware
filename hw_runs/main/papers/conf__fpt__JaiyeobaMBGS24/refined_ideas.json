@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A decoupled, asynchronous execution model for the Gather-Apply-Scatter (GAS) graph processing scheme on FPGAs, which eliminates bulk-synchronous barriers to prevent throughput bottlenecks caused by the slowest processing tasks.",
+      "rationale": "This describes a clear technical mechanism (an asynchronous execution model) designed to address a specific architectural bottleneck. It is a distinct, reusable methodology for FPGA-based graph accelerators.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical graph partitioning strategy that distributes subgraphs across multiple FPGAs and further subdivides each subgraph into intervals based on source vertex IDs to optimize local data access and parallel processing.",
+      "rationale": "This describes a specific algorithmic contribution (hierarchical partitioning with source-ID interval subdivision) that directly impacts data locality and hardware utilization. It provides enough detail to be a reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-FPGA hardware architecture designed to maximize concurrent utilization of High-Bandwidth Memory (HBM), on-chip BRAM/URAM, and PCIe communication links to scale graph processing to datasets exceeding 500 million edges.",
+      "rationale": "This is rated as weak because it describes a broad system-level objective rather than a specific technical mechanism. The reference to scaling datasets is an outcome, not an identifiable innovation in hardware architecture or dataflow.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpt__JaiyeobaMBGS24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents Swift, a multi-FPGA hardware accelerator framework specifically designed for graph analytics, focusing on custom datapath design, high-bandwidth memory (HBM) utilization, and multi-FPGA interconnect scaling.",
+    "title": "Swift: A Multi-FPGA Framework for Scaling Up Accelerated Graph Analytics",
+    "conference": "FPT",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Oluwole Jaiyeoba",
+        "display_name": "Oluwole Jaiyeoba",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abdullah T. Mughrabi",
+        "display_name": "Abdullah T. Mughrabi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Morteza Baradaran",
+        "display_name": "Morteza Baradaran",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Beenish Gul",
+        "display_name": "Beenish Gul",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kevin Skadron",
+        "display_name": "Kevin Skadron",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A fine-grained parallelization technique for FPGA routing shortest-path algorithms (such as Dijkstra's, A*, and directed search) that multi-threads the path search completing a single connection.",
+      "rationale": "This idea describes a high-level strategy (parallelizing the search of a single connection) rather than a concrete technical mechanism. While it identifies a specific scope for parallelization, it is redundant with the second idea in the list, which provides the actual technical mechanism (the MultiQueue and algorithmic enhancements) used to achieve this goal.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Utilization of a concurrency-friendly, weakly ordered data structure (the MultiQueue) combined with algorithmic enhancements to compensate for imperfect priority ordering of partial routings during parallel path search.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific data structure (MultiQueue) and a clear technical strategy (compensating for weak ordering) to address the primary bottleneck in parallelizing shortest-path algorithms like Dijkstra's—the synchronization overhead of a centralized priority queue. It is specific, identifiable, and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpt__SingerYZJSB24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on FPGA routing algorithms, optimizing computer-aided design (CAD) tools specifically for Field Programmable Gate Arrays (FPGAs) to improve parallelism, wirelength, and critical path delay.",
+    "title": "Multiqueue-Based FPGA Routing: Relaxed A* Priority Ordering for Improved Parallelism",
+    "conference": "FPT",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alexandre Singer",
+        "display_name": "Alexandre Singer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hang Yan 0014",
+        "display_name": "Hang Yan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guozheng Zhang",
+        "display_name": "Guozheng Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mark C. Jeffrey",
+        "display_name": "Mark C. Jeffrey",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mirjana Stojilovic",
+        "display_name": "Mirjana Stojilovic",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Vaughn Betz",
+        "display_name": "Vaughn Betz",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

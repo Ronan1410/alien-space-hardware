@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Application of the Posit numerical format to Spiking Neural Networks (SNNs) within a continual learning framework to reduce memory footprint and energy consumption on hardware.",
+      "rationale": "Contribution type: A (Technical Mechanism / High-level concept). Rating: WEAK. This is a broad research objective and motivation statement rather than a specific technical mechanism or architecture detailing how Posit is integrated into SNNs for continual learning.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A distribution-aware quantization strategy that assigns varying bit-precision to model parameters based on their underlying weight distribution using the Posit format.",
+      "rationale": "Contribution type: A (Technical Mechanism). Rating: STRONG. It outlines a distinct, identifiable technical method (distribution-aware quantization assigning varying bit-precision based on weight distributions using Posit) that can stand as a reusable hardware-software optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integration of gradient scaling and gradient accumulation techniques during the training of quantized spiking models to mitigate quantization errors inherent in low-precision numerical formats.",
+      "rationale": "Contribution type: A (Technical Mechanism). Rating: MEDIUM. It describes a recognizable algorithmic training technique for low-precision models, but lacks specific architectural or mathematical details about how gradient scaling and accumulation are tailored specifically for the spiking/Posit context here.",
+      "quality": "medium",
+      "revised_idea": "Integration of gradient scaling and gradient accumulation techniques during the training of quantized spiking models to mitigate quantization errors inherent in low-precision numerical formats."
+    },
+    {
+      "idea": "Targeted 8-bit Posit quantization of critical synapses and regularization parameters to prevent catastrophic forgetting while minimizing hardware resource usage.",
+      "rationale": "Contribution type: A (Technical Mechanism). Rating: MEDIUM. This specifies a targeted application of 8-bit Posit quantization to specific model components (critical synapses and regularization parameters), but it substantially overlaps with the broader quantization strategy in idea 2 and lacks details on the selection criteria for 'critical' parameters.",
+      "quality": "medium",
+      "revised_idea": "Targeted 8-bit Posit quantization of critical synapses and regularization parameters to prevent catastrophic forgetting while minimizing hardware resource usage."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__KariaZK24",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a model compression approach using the Posit numerical format (a hardware-friendly alternative to floating-point) specifically to optimize memory and energy efficiency for edge device deployment, evaluating performance against standard hardware formats like fixed-point.",
+    "title": "PositCL: Compact Continual Learning with Posit Aware Quantization",
+    "conference": "GLVLSI",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vedant Karia",
+        "display_name": "Vedant Karia",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abdullah M. Zyarah",
+        "display_name": "Abdullah M. Zyarah",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dhireesha Kudithipudi",
+        "display_name": "Dhireesha Kudithipudi",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

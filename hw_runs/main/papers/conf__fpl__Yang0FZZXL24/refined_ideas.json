@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A row-temporal weight stationary 4-bit systolic array dataflow (BaseSA) designed to complement the loop execution order of 4-bit fully DSP packing in conventional systolic array architectures.",
+      "rationale": "This is a technical mechanism describing a specific dataflow strategy for systolic arrays. It is rated medium because while it identifies the core approach (row-temporal weight stationary) and the target hardware (4-bit DSP packing), it does not sufficiently detail how the 'row-temporal' mechanism functions or how the loop transformation specifically interacts with the hardware packing to be fully understood without the source paper.",
+      "quality": "medium",
+      "revised_idea": "A 4-bit systolic array dataflow (BaseSA) using a row-temporal weight stationary mapping to align the computation loop execution order with the hardware constraints of 4-bit DSP packing structures."
+    },
+    {
+      "idea": "A hierarchical systolic array architecture (SA4) utilizing custom processing element units (SAUs) that replace buffer-based data suppliers with shift-register-based ones, substitute LUT-intensive inter-PE FIFO connections with simple registers, and offload finite state machine logic and data unpacking to a global FSM per SAU and shared column data splitters.",
+      "rationale": "This is a technical mechanism providing a clear and specific architectural description. It outlines concrete hardware optimizations (shift-register replacement, centralized FSM logic, and shared splitters) aimed at reducing LUT overhead in FPGA-based systolic arrays. The contribution is identifiable, specific, and provides enough detail to be reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__Yang0FZZXL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the analysis and hardware architecture optimization of systolic arrays for 4-bit convolutions on FPGAs, involving hardware resource efficiency, DSP packing, and custom processing element design.",
+    "title": "SA4: A Comprehensive Analysis and Optimization of Systolic Array Architecture for 4-bit Convolutions",
+    "conference": "FPL",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Geng Yang 0001",
+        "display_name": "Geng Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jie Lei 0001",
+        "display_name": "Jie Lei",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhenman Fang",
+        "display_name": "Zhenman Fang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jiaqing Zhang",
+        "display_name": "Jiaqing Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Junrong Zhang 0002",
+        "display_name": "Junrong Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weiying Xie",
+        "display_name": "Weiying Xie",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yunsong Li 0001",
+        "display_name": "Yunsong Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

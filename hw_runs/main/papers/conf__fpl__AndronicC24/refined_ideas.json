@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for mapping entire neural network sub-networks into single FPGA lookup tables (LUTs), which decouples the internal network topology and precision from the final circuit size.",
+      "rationale": "Classified as a Technical Mechanism. The concept of collapsing multi-layer sub-networks into individual LUTs to decouple internal representation from circuit footprint is an identifiable technical method, but it is underspecified regarding the exact partitioning, synthesis, or tabulation procedure used to execute the mapping.",
+      "quality": "medium",
+      "revised_idea": "A hardware mapping methodology that transforms multi-layer neural network sub-networks into individual FPGA lookup tables (LUTs), decoupling internal sub-network topology, depth, and arithmetic precision from the final circuit area."
+    },
+    {
+      "idea": "A hardware-aware training strategy that employs high-precision floating-point fully connected layers within LUT-mapped partitions while enforcing rigid sparsity and quantization constraints between partitions to maintain a manageable circuit topology.",
+      "rationale": "Classified as a Technical Mechanism. The idea describes a concrete, hardware-aware training algorithm that pairs unrestricted high-precision training within sub-network partitions (which are later tabulated) with strict boundary sparsity and quantization constraints to satisfy FPGA routing and LUT fan-in limitations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of skip connections specifically within sub-network partitions to mitigate vanishing gradients in deep neural networks designed for FPGA LUT-based implementation.",
+      "rationale": "Classified as a Technical Mechanism. Incorporating standard residual/skip connections within network sub-partitions to alleviate vanishing gradients is a conventional deep learning technique rather than a distinct hardware architecture or hardware-algorithm contribution. It lacks sufficient standalone novelty and technical specificity.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__AndronicC24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing the mapping of deep neural networks to FPGA hardware, specifically by utilizing lookup tables (LUTs) and manipulating circuit-level network depth and sparsity to reduce latency.",
+    "title": "NeuraLUT: Hiding Neural Network Density in Boolean Synthesizable Functions",
+    "conference": "FPL",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Marta Andronic",
+        "display_name": "Marta Andronic",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:George A. Constantinides",
+        "display_name": "George A. Constantinides",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

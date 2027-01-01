@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a custom FPGA-based hardware accelerator architecture (HiSpMV) for Sparse Matrix-Vector Multiplication, involving specific circuit-level designs for data distribution, buffering, and pipeline accumulation.",
+  "ideas": [
+    "Hybrid row distribution network: A hardware-level load balancing mechanism that employs both inter-row and intra-row distribution to mitigate workload imbalance in sparse matrix processing across parallel processing elements.",
+    "Pipelined accumulation architecture: A circular buffer and adder tree combination integrated into the processing element pipeline to manage read-after-write dependencies and prevent stalls during floating-point accumulation.",
+    "Dynamic input vector buffering: A memory access optimization technique that switches between private partitioned buffers and shared ping-pong buffers to mitigate input vector loading bottlenecks from off-chip HBM memory.",
+    "Automated hardware generation framework: A software-based design automation tool that translates user-defined configurations into optimized FPGA accelerator implementations for sparse matrix-vector multiplication."
+  ]
+}

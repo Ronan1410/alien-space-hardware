@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid memory architecture for layer-pipelined FPGA accelerators that utilizes both High-Bandwidth Memory (HBM) and on-chip storage to overcome the capacity limitations of storing all CNN weights on-chip.",
+      "rationale": "This idea represents a research objective and a high-level architectural concept rather than a specific, identifiable technical mechanism. It describes the 'what' and the 'why' (overcoming capacity) but lacks the 'how' regarding the specific structural or management innovation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource allocation algorithm for HBM-backed FPGA accelerators that determines which weight buffers to offload to HBM and configures on-chip FIFO buffer depths to minimize compute unit stalling based on HBM latency and access patterns.",
+      "rationale": "This is a strong technical mechanism (an algorithm) that identifies a specific problem (compute stalling), a specific method (determining weight buffer offloading and FIFO depth), and the specific technical parameters used for optimization (HBM latency and access patterns).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An integrated hardware-compiler flow that extends existing layer-pipelined dataflow architectures to support external HBM, enabling the execution of large-scale CNN models on FPGAs.",
+      "rationale": "This represents a technical mechanism (a hardware-compiler flow), but it is underspecified. It does not explain the specific transformations, scheduling logic, or optimization techniques that allow the flow to support HBM.",
+      "quality": "medium",
+      "revised_idea": "An integrated hardware-compiler flow that extends existing layer-pipelined dataflow architectures to support external HBM, enabling the execution of large-scale CNN models on FPGAs."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__DoumetSHB24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific architectural approach for FPGA-based CNN acceleration by integrating High-Bandwidth Memory (HBM) with on-chip storage and optimizing dataflow for layer-pipelined execution.",
+    "title": "H2PIPE: High Throughput CNN Inference on FPGAs with High-Bandwidth Memory",
+    "conference": "FPL",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mario Doumet",
+        "display_name": "Mario Doumet",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marius Stan",
+        "display_name": "Marius Stan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mathew Hall",
+        "display_name": "Mathew Hall",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Vaughn Betz",
+        "display_name": "Vaughn Betz",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research describes the design and implementation of a dedicated FPGA hardware accelerator (LevelST) utilizing High Bandwidth Memory (HBM) to optimize the Sparse Triangular Solver (SpTRSV) operator.",
+  "ideas": [
+    "A stream-based dependency resolution mechanism, developed through algorithm-hardware co-design, to handle the sequential dependencies of forward and backward substitutions in sparse triangular solvers while reducing off-chip data movement.",
+    "An index modulo scheduling strategy used to balance computationally unbalanced workloads across memory channels resulting from the sparsity of the input matrices.",
+    "A selective data prefetching mechanism for off-chip memory to mitigate the latency associated with accessing large sparse matrices and vectors.",
+    "A resource sharing architecture designed to increase overall resource utilization on the FPGA, enabling the hardware accelerator to scale up more effectively."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A split CPU-FPGA architecture for accelerating elliptic curve Multi-Scalar Multiplication (MSM) on the BLS12-377 curve, implemented in Hardcaml to partition MSM execution between a host CPU and an FPGA accelerator.",
+      "rationale": "Classification: A (Technical Mechanism). This idea describes a concrete architectural partitioning strategy and implementation mechanism for a specific cryptographic operation. It provides enough specificity (target curve, tool/language, and partition boundary) to represent a distinct technical design rather than a generic goal. It is rated strong as a standalone hardware architecture contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A latency-masking execution technique for CPU-FPGA Multi-Scalar Multiplication (MSM) that hides host I/O and memory access latency across multiple computation rounds when reusing the same base points with varying random scalars.",
+      "rationale": "Classification: A (Technical Mechanism). This idea details a specific execution and scheduling technique (latency-masking) tied to a concrete computational pattern (reusing base points with varying scalars across rounds). It outlines the mechanism and the specific bottleneck it targets, making it a reusable technical optimization method. It is rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__RayDQY24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an FPGA-based hardware accelerator architecture (a split CPU-FPGA engine written in Hardcaml running at 278 MHz with 52 W average power) for elliptic curve multi-scalar multiplication.",
+    "title": "Hardcaml MSM: A High-Performance Split CPU-FPGA Multi-Scalar Multiplication Engine",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Andy Ray",
+        "display_name": "Andy Ray",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Benjamin Devlin",
+        "display_name": "Benjamin Devlin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fu Yong Quah",
+        "display_name": "Fu Yong Quah",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rahul Yesantharao",
+        "display_name": "Rahul Yesantharao",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

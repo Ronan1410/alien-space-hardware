@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A lookup-based Multiply-Accumulate (MAC) mechanism that programs quantized neural network weights as lookup operations within FPGA soft logic to enable computing-in-memory and mitigate memory bandwidth bottlenecks.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware architectural approach (mapping weights to LUT functions) to achieve a specific goal (computing-in-memory), providing enough detail to be understood as a distinct contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A weight-mapping strategy that clusters and maps unique groups of weights to lookup-based processing elements, exploiting parameter redundancy to improve the scalability and parallelism of quantized neural network implementations.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization algorithm/method (clustering unique weight groups) to improve the efficiency of a hardware implementation, distinct from the underlying MAC mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Specialized place and route algorithms designed to reduce Look-Up Table (LUT) utilization and alleviate routing congestion in lookup-based FPGA computing architectures.",
+      "rationale": "This is a Weak contribution because it is a generic statement of intent. It identifies the objective (reducing LUT utilization and congestion) but fails to describe the actual mechanism, logic, or algorithmic change that makes the place and route process 'specialized'.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__GerlinghoffCGW024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA architecture, specifically utilizing soft logic (LUTs) for computing-in-memory, designing hardware processing elements for quantized neural networks, and optimizing physical implementation via place and route algorithms.",
+    "title": "Table-Lookup MAC: Scalable Processing of Quantised Neural Networks in FPGA Soft Logic",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daniel Gerlinghoff",
+        "display_name": "Daniel Gerlinghoff",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Benjamin Chen Ming Choong",
+        "display_name": "Benjamin Chen Ming Choong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rick Siow Mong Goh",
+        "display_name": "Rick Siow Mong Goh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Weng-Fai Wong",
+        "display_name": "Weng-Fai Wong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tao Luo 0014",
+        "display_name": "Tao Luo",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

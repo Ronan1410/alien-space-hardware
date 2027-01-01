@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic mapping mechanism that organizes network tasks into virtual chains and maps them to various physical chain configurations on an FPGA, adapting to current workload load and available hardware space.",
+      "rationale": "This is a technical mechanism that defines a specific approach (virtual-to-physical chain mapping) for FPGA-based network task management. It is sufficiently specific to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated scaling technique for network task chains that utilizes different types of parallelism to adjust to varying computational requirements.",
+      "rationale": "This represents a technical mechanism but is underspecified. It does not define which 'types of parallelism' are used or how the automated scaling logic operates, making it less reusable without the original paper.",
+      "quality": "medium",
+      "revised_idea": "An automated scaling technique for network task chains that dynamically selects among different types of hardware parallelism (such as data-level or task-level) to adjust to varying computational demands."
+    },
+    {
+      "idea": "A multi-tenant resource management mechanism that achieves fairness by managing both space sharing (spatial allocation) and time sharing (temporal allocation) of diverse hardware resources.",
+      "rationale": "This is a technical mechanism that identifies the combined use of spatial and temporal allocation for fairness in multi-tenant systems. However, the description is high-level and does not detail the specific policy or algorithm that coordinates these two types of allocation.",
+      "quality": "medium",
+      "revised_idea": "A multi-tenant resource management mechanism that achieves fairness by co-optimizing spatial resource partitioning and temporal task scheduling across diverse hardware resources."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__LinSKK024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design and architecture of an FPGA-based SmartNIC, specifically addressing hardware resource allocation, dynamic mapping of tasks to physical FPGA structures, and hardware-level parallelism and scheduling for multi-tenant environments.",
+    "title": "SuperNIC: An FPGA-Based, Cloud-Oriented SmartNIC",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Will Lin",
+        "display_name": "Will Lin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yizhou Shan",
+        "display_name": "Yizhou Shan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ryan Kosta",
+        "display_name": "Ryan Kosta",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arvind Krishnamurthy",
+        "display_name": "Arvind Krishnamurthy",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yiying Zhang 0005",
+        "display_name": "Yiying Zhang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

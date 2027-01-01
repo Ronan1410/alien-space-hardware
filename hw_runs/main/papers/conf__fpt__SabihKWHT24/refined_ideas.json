@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A semi-structured sparsity acceleration technique that utilizes the fine-grained bit-level configurability of Fpgas by reserving specific bits within a weight block to encode sparsity information for succeeding blocks, enabling a custom functional unit to skip unnecessary computations.",
+      "rationale": "This is a strong technical mechanism. It describes a specific method (bit-level encoding within weight blocks) to achieve a technical goal (sparsity acceleration/skipping computations) and specifies the hardware context (FPGA configurability).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A variable-cycle sequential multiply-and-accumulate unit designed to exploit unstructured sparsity by executing only the number of multiplication cycles corresponding to the non-zero weights.",
+      "rationale": "This is a strong technical mechanism. It identifies a concrete hardware structure (variable-cycle sequential MAC) and the specific logic used to optimize execution based on non-zero weights.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A combined hardware/software co-design RISC-V extension architecture that simultaneously integrates semi-structured and unstructured sparsity acceleration mechanisms to support sparse deep neural network execution on small FPGAs.",
+      "rationale": "This is a technical mechanism (architecture), but it is rated medium because it is primarily an integration of the previous two ideas. While the RISC-V extension and co-design aspect provide a system-level contribution, the specific 'how' of the co-design is underspecified compared to the individual acceleration mechanisms.",
+      "quality": "medium",
+      "revised_idea": "A RISC-V extension architecture designed for sparse deep neural network execution on small FPGAs, utilizing a hardware/software co-design to integrate both semi-structured and unstructured sparsity acceleration mechanisms."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpt__SabihKWHT24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly involves FPGA architecture, custom functional units, RISC-V instruction set extensions, and hardware/software co-design for sparse deep neural network acceleration.",
+    "title": "Hardware/Software Co-Design of RISC-V Extensions for Accelerating Sparse DNNs on FPGAs",
+    "conference": "FPT",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Muhammad Sabih",
+        "display_name": "Muhammad Sabih",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abrarul Karim",
+        "display_name": "Abrarul Karim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jakob Wittmann",
+        "display_name": "Jakob Wittmann",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Frank Hannig",
+        "display_name": "Frank Hannig",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jürgen Teich",
+        "display_name": "Jürgen Teich",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents Swift, a multi-FPGA hardware accelerator framework specifically designed for graph analytics, focusing on custom datapath design, high-bandwidth memory (HBM) utilization, and multi-FPGA interconnect scaling.",
+  "ideas": [
+    "A decoupled, asynchronous execution model for the Gather-Apply-Scatter (GAS) graph processing scheme on FPGAs, which eliminates bulk-synchronous barriers to prevent throughput bottlenecks caused by the slowest processing tasks.",
+    "A hierarchical graph partitioning strategy that distributes subgraphs across multiple FPGAs and further subdivides each subgraph into intervals based on source vertex IDs to optimize local data access and parallel processing.",
+    "A multi-FPGA hardware architecture designed to maximize concurrent utilization of High-Bandwidth Memory (HBM), on-chip BRAM/URAM, and PCIe communication links to scale graph processing to datasets exceeding 500 million edges."
+  ]
+}

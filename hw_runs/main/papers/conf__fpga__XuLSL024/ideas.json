@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a novel non-blocking cache architecture specifically designed for FPGAs, focusing on the hardware implementation of Miss Status Holding Registers (MSHRs) and pipeline optimization.",
+  "ideas": [
+    "An MSHR-inclusive cache architecture where cache data and Miss Status Holding Register (MSHR) entries share the same physical storage blocks (e.g., BRAM), allowing the hardware to dynamically allocate resources between data storage and miss tracking based on the application's memory access patterns.",
+    "A unified storage structure and lookup mechanism for both cache lines and MSHR entries, enabling a consistent hardware path for determining hit/miss status and managing outstanding memory requests within the same memory resource.",
+    "A parallel dual-pipeline organization for non-blocking caches that separates the processing of requests from processing elements (PEs) and the handling of data responses from off-chip memory to reduce pipeline contention and improve performance under high memory latency."
+  ]
+}

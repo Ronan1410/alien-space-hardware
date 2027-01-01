@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A bottleneck identification mechanism for FPGA-based streaming computations that utilizes runtime feedback by extracting FIFO (First-In, First-Out) event counters directly from hardware execution to pinpoint performance-limiting operations.",
+      "rationale": "This represents a technical mechanism for performance profiling in streaming architectures. However, it is rated medium because it is underspecified: while it identifies the data source (hardware FIFO event counters), it omits the concrete analysis method or algorithm used to deduce bottlenecks (e.g., distinguishing between backpressure, starvation, or stall propagation).",
+      "quality": "medium",
+      "revised_idea": "A bottleneck identification mechanism for FPGA-based streaming computations that instruments streaming channels with runtime FIFO event counters to capture hardware stall and occupancy metrics, pinpointing performance-limiting operations across the dataflow pipeline."
+    },
+    {
+      "idea": "A phased FPGA compilation strategy that employs separate, incremental compilation to enable rapid design space exploration and iteration, subsequently migrating to a monolithic compilation flow to eliminate the area overhead and communication bandwidth limits inherent in the separate compilation approach.",
+      "rationale": "This represents a technical design methodology/CAD compilation strategy. While the operational concept and trade-offs (fast exploration via incremental builds transitioning to monolithic builds for final resource and timing optimization) are clear, it is rated medium because it does not detail how the flow manages inter-module interfaces or automates the migration between separate and monolithic stages.",
+      "quality": "medium",
+      "revised_idea": "A phased FPGA compilation methodology that uses separate, incremental compilation of individual modules during design space exploration to accelerate iteration cycles, followed by automated migration to a monolithic compilation flow to eliminate inter-module routing overheads and bandwidth constraints in the final implementation."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__ParkD24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on FPGA architecture optimization, specifically addressing hardware bottleneck identification through runtime monitoring and specialized FPGA compilation strategies.",
+    "title": "REFINE: Runtime Execution Feedback for INcremental Evolution on FPGA Designs",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dongjoon Park",
+        "display_name": "Dongjoon Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:André DeHon",
+        "display_name": "André DeHon",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

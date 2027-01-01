@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Two-step convolution approach for GCNNs on FPGA: A hardware optimization technique that utilizes additional BlockRAM (BRAM) buffers to shift storage requirements away from LUTs, thereby reducing LUT usage for multiplications in graph convolution operations.",
+      "rationale": "Identified as a technical mechanism. The idea describes an optimization technique that uses BRAM buffering to offload storage from LUT-based memory and free logic resources for arithmetic. However, it is underspecified because it does not define the two operational steps of the convolution or explain how dataflow and intermediate buffering are organized.",
+      "quality": "medium",
+      "revised_idea": "A two-step graph convolution hardware optimization for FPGAs that buffers intermediate computation stages in BlockRAM (BRAM) instead of LUT-based distributed storage, reducing LUT memory footprint to reserve logic resources for graph convolution multiplications."
+    },
+    {
+      "idea": "Resource-flexible hardware design for graph convolution: A modular implementation strategy that allows for configurable selection of FPGA resources (BRAM, DSP, and LUT) to improve the scalability of GCNNs for deployment in resource-constrained heterogeneous SoC environments.",
+      "rationale": "Identified as a technical mechanism / design goal. The idea states a high-level objective of modularity and parameterization across heterogeneous FPGA resources (BRAM, DSP, and LUT), but fails to present an identifiable technical mechanism, microarchitecture, or resource-allocation algorithm explaining how this flexibility is realized.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpt__WzorekJKP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on FPGA implementation, specifically proposing a hardware-level optimization technique for graph convolution modules on heterogeneous SoC FPGAs by adjusting resource usage (BRAM, DSP, LUT).",
+    "title": "Increasing the Scalability of Graph Convolution for FPGA-Implemented Event-Based Vision: (PhD Forum Paper)",
+    "conference": "FPT",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Piotr Wzorek",
+        "display_name": "Piotr Wzorek",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kamil Jeziorek",
+        "display_name": "Kamil Jeziorek",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tomasz Kryjak",
+        "display_name": "Tomasz Kryjak",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andréa Pinna 0001",
+        "display_name": "Andréa Pinna",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

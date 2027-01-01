@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An MSHR-inclusive cache architecture where cache data and Miss Status Holding Register (MSHR) entries share the same physical storage blocks (e.g., BRAM), allowing the hardware to dynamically allocate resources between data storage and miss tracking based on the application's memory access patterns.",
+      "rationale": "This is a strong contribution (Type A). It defines a specific architectural mechanism—unified physical storage for distinct logic functions—and explains the rationale (dynamic resource allocation) without being redundant.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified storage structure and lookup mechanism for both cache lines and MSHR entries, enabling a consistent hardware path for determining hit/miss status and managing outstanding memory requests within the same memory resource.",
+      "rationale": "This is weak due to redundancy. It describes the same underlying architectural mechanism as the first idea but with less focus on the dynamic allocation aspect. It provides no independent technical innovation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel dual-pipeline organization for non-blocking caches that separates the processing of requests from processing elements (PEs) and the handling of data responses from off-chip memory to reduce pipeline contention and improve performance under high memory latency.",
+      "rationale": "This is a medium contribution (Type A). It proposes a distinct microarchitectural organization (parallel dual-pipeline). It is slightly underspecified regarding the interface between the pipelines and how they resolve contention for shared cache ports, but it represents a clear, reusable architectural concept.",
+      "quality": "medium",
+      "revised_idea": "A dual-pipeline organization for non-blocking caches that decouples request processing (from PEs) and response processing (from off-chip memory) to reduce pipeline structural contention during high-latency memory operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__XuLSL024",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel non-blocking cache architecture specifically designed for FPGAs, focusing on the hardware implementation of Miss Status Holding Registers (MSHRs) and pipeline optimization.",
+    "title": "MiCache: An MSHR-inclusive Non-blocking Cache Design for FPGAs",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shaoxian Xu",
+        "display_name": "Shaoxian Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sitong Lu",
+        "display_name": "Sitong Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhiyuan Shao",
+        "display_name": "Zhiyuan Shao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

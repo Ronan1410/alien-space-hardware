@@ -1,0 +1,123 @@
+{
+  "ratings": [
+    {
+      "idea": "A configurable sparse digital signal processing (DSP) chain architecture on FPGAs (e.g., utilizing DSP48 blocks) designed to adaptively handle diverse sparsity patterns in compressed large language models while maintaining high computational efficiency.",
+      "rationale": "Identifies a technical mechanism: a hardware compute architecture that chains FPGA DSP48 blocks for sparse LLM workloads. However, it is underspecified because it does not describe the concrete circuitry or dataflow used to detect, bypass, or route varying sparsity patterns across the DSP chain.",
+      "quality": "medium",
+      "revised_idea": "A configurable sparse DSP chain architecture on FPGAs that cascades DSP48 blocks to adaptively execute computations across diverse sparsity patterns in compressed large language models."
+    },
+    {
+      "idea": "An always-on-chip decode scheme that leverages an FPGA's heterogeneous memory hierarchy alongside mixed-precision support to reduce memory bottlenecks and improve effective memory bandwidth utilization during autoregressive token generation.",
+      "rationale": "Represents a technical mechanism describing an on-chip memory and precision organization strategy for autoregressive decoding. It remains underspecified as it does not explain how model weights and states are partitioned across the heterogeneous memory blocks or how mixed-precision execution is coordinated.",
+      "quality": "medium",
+      "revised_idea": "An always-on-chip decode architecture that maps large language model autoregressive generation entirely onto an FPGA's heterogeneous on-chip memory hierarchy using mixed-precision data representations to eliminate off-chip memory bottlenecks."
+    },
+    {
+      "idea": "A length-adaptive compilation method for mapping large language models onto FPGA hardware that accommodates varying input or sequence lengths while reducing overall compilation overhead.",
+      "rationale": "While categorized under a technical mechanism or design method, the statement describes an objective and desired outcome rather than an identifiable compilation technique. It lacks any algorithmic detail, graph transformation, or scheduling strategy explaining how sequence-length adaptivity or overhead reduction is achieved.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__ZengLDY0WMSLHDL24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an FPGA-based hardware accelerator architecture and mapping flow for large language models, specifically leveraging FPGA digital signal processing blocks (DSP48) and a heterogeneous on-chip/off-chip memory hierarchy.",
+    "title": "FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shulin Zeng",
+        "display_name": "Shulin Zeng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jun Liu 0117",
+        "display_name": "Jun Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xinhao Yang",
+        "display_name": "Xinhao Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tianyu Fu 0004",
+        "display_name": "Tianyu Fu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hongyi Wang",
+        "display_name": "Hongyi Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wenheng Ma",
+        "display_name": "Wenheng Ma",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hanbo Sun",
+        "display_name": "Hanbo Sun",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Shiyao Li",
+        "display_name": "Shiyao Li",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zixiao Huang 0001",
+        "display_name": "Zixiao Huang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yadong Dai",
+        "display_name": "Yadong Dai",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Jintao Li 0004",
+        "display_name": "Jintao Li",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Zehao Wang",
+        "display_name": "Zehao Wang",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Ruoyu Zhang",
+        "display_name": "Ruoyu Zhang",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Kairui Wen",
+        "display_name": "Kairui Wen",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Xuefei Ning",
+        "display_name": "Xuefei Ning",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Yu Wang 0002",
+        "display_name": "Yu Wang",
+        "position": 16
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

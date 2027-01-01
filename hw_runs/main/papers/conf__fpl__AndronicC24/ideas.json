@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing the mapping of deep neural networks to FPGA hardware, specifically by utilizing lookup tables (LUTs) and manipulating circuit-level network depth and sparsity to reduce latency.",
+  "ideas": [
+    "A methodology for mapping entire neural network sub-networks into single FPGA lookup tables (LUTs), which decouples the internal network topology and precision from the final circuit size.",
+    "A hardware-aware training strategy that employs high-precision floating-point fully connected layers within LUT-mapped partitions while enforcing rigid sparsity and quantization constraints between partitions to maintain a manageable circuit topology.",
+    "The integration of skip connections specifically within sub-network partitions to mitigate vanishing gradients in deep neural networks designed for FPGA LUT-based implementation."
+  ]
+}

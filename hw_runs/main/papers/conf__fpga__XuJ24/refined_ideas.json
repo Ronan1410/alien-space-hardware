@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A linear programming (LP) based strategy for latency and occupancy balancing in dataflow circuits that identifies and eliminates unnecessary handshake logic by enforcing predictable data exchange periodicity.",
+      "rationale": "This is a Technical Mechanism (Type A). It provides a specific, identifiable method (LP-based optimization) to solve a concrete problem (handshake overhead in dataflow circuits) by introducing a reusable concept (enforcing periodicity). It is described with enough detail to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A circuit transformation method that replaces distributed handshake mechanisms with simple, area-efficient local controllers in segments of dataflow circuits where dynamic scheduling is determined to be redundant.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a specific hardware transformation (replacing distributed handshakes with local controllers) and identifies the specific condition under which this transformation is applicable (redundant dynamic scheduling). It is distinct from the scheduling strategy as it focuses on the structural implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A systematic trade-off methodology that modulates the degree of dataflow dynamism in HLS-generated circuits by adjusting latency and occupancy constraints to achieve desired area and performance targets.",
+      "rationale": "This is a Technical Mechanism (Type A) but it is rated Medium because it is less specific than the other ideas. While it identifies 'latency and occupancy constraints' as the tuning knobs, it describes the methodology more in terms of its goals (modulating dynamism, achieving targets) than its internal technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A design methodology for High-Level Synthesis (HLS) that enables a continuum between static and dynamic scheduling by using latency and occupancy constraints as parameters to selectively reduce dataflow dynamism and optimize the area-performance trade-off."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__XuJ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on optimizing dataflow circuit architectures in FPGA-based high-level synthesis (HLS) by manipulating scheduling and control logic to reduce resource overhead.",
+    "title": "Suppressing Spurious Dynamism of Dataflow Circuits via Latency and Occupancy Balancing",
+    "conference": "FPGA",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiahui Xu",
+        "display_name": "Jiahui Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lana Josipovic",
+        "display_name": "Lana Josipovic",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

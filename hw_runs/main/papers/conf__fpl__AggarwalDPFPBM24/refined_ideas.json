@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "The use of 'minifloats'—reduced-precision floating-point formats with bit-widths smaller than 8 bits—as a means of post-training quantization (PTQ) to reduce the memory footprint, latency, and energy consumption of neural networks.",
+      "rationale": "This idea represents a broad research topic and application objective rather than a specific technical mechanism. It states the high-level concept of applying minifloats for PTQ without detailing a novel algorithmic or architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A custom FPGA-based multiply-accumulate (MAC) operator library specifically implemented to support reduced-precision representations ranging from 3 to 8 bits for both weights and activations.",
+      "rationale": "This is a technical mechanism (hardware implementation). It describes a concrete hardware structure—a custom FPGA MAC operator library tailored for 3-to-8-bit reduced-precision representations. It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodological approach to adapt and apply existing integer-based quantization techniques to reduced-precision floating-point (minifloat) representations.",
+      "rationale": "This idea describes a technical method or algorithmic adaptation approach. However, it remains high-level without specifying the exact transformation, mapping, or mathematical steps used to bridge integer and floating-point representations. It is underspecified as a reusable technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A methodological adaptation approach that maps existing integer-based quantization techniques to reduced-precision floating-point (minifloat) representations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpl__AggarwalDPFPBM24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves the design and implementation of a custom hardware multiply-accumulate (MAC) operator library on FPGAs to support specific low-precision numerical formats.",
+    "title": "Shedding the Bits: Pushing the Boundaries of Quantization with Minifloats on FPGAs",
+    "conference": "FPL",
+    "venue_year": 2024,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shivam Aggarwal",
+        "display_name": "Shivam Aggarwal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hans Jakob Damsgaard",
+        "display_name": "Hans Jakob Damsgaard",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Alessandro Pappalardo",
+        "display_name": "Alessandro Pappalardo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Giuseppe Franco",
+        "display_name": "Giuseppe Franco",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Thomas B. Preußer",
+        "display_name": "Thomas B. Preußer",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Michaela Blott",
+        "display_name": "Michaela Blott",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tulika Mitra",
+        "display_name": "Tulika Mitra",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}
