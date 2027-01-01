@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "An efficient Extended Kalman Filter (EKF) update mechanism that utilizes a rank-1 update to replace computationally expensive matrix inversions with vector operations, reducing the per-iteration runtime for real-time model refinement.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete mathematical optimization (rank-1 update replacing matrix inversion with vector operations) applied to a specific algorithm (EKF), clearly explaining the 'how' and the resulting benefit.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A measurement-aligned covariance inflation strategy that accelerates the convergence of an estimation model by adjusting covariance in response to unexpected measurement innovations.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While 'covariance inflation' is a recognized technique, the term 'measurement-aligned' is not sufficiently explained to understand the exact mechanism of the adjustment without referring to the original paper.",
+      "quality": "medium",
+      "revised_idea": "A covariance inflation strategy that accelerates estimation model convergence by dynamically adjusting the covariance matrix in response to measurement innovations."
+    },
+    {
+      "idea": "A hybrid nonlinearity modeling approach that extends static mismatch models (such as capacitor mismatch) with a low-order carrier polynomial to capture systematic nonlinearities.",
+      "rationale": "This is a strong technical/analytical contribution. It defines a specific modeling methodology (combining static mismatch models with low-order carrier polynomials) to solve a specific problem (systematic nonlinearities).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive test termination mechanism based on trace-based convergence monitoring, which dynamically adjusts test length to prevent redundant iterations or premature stopping.",
+      "rationale": "This is a strong technical mechanism. It identifies the specific trigger for the adaptive behavior (trace-based convergence monitoring) and the resulting action (dynamic adjustment of test length).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ats__ScheyKWM25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses testing and characterization methodologies for Successive Approximation Register (SAR) Analog-to-Digital Converters (ADCs), which is a fundamental aspect of analog/mixed-signal circuit verification and semiconductor production.",
+    "title": "Advanced Strategies for Uncertainty-Guided Live Measurement Sequencing in Fast, Robust SAR ADC Linearity Testing",
+    "conference": "ATS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thorben Schey",
+        "display_name": "Thorben Schey",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Khaled Karoonlatifi",
+        "display_name": "Khaled Karoonlatifi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael Weyrich",
+        "display_name": "Michael Weyrich",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andrey Morozov 0001",
+        "display_name": "Andrey Morozov",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

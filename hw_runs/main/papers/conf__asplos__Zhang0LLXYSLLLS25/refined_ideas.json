@@ -1,0 +1,128 @@
+{
+  "ratings": [
+    {
+      "idea": "A redundant peer architecture for split hypervisors that treats the hypervisor components on the DPU SoC and the Host as mutual backups, preventing a failure in either unit from crashing the entire virtual machine (VM).",
+      "rationale": "This is a technical mechanism (A) that describes a specific architecture. It identifies the entities involved (DPU SoC and Host) and the specific structural approach (mutual backup peer architecture) to achieve fault tolerance.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid synchronization mechanism that maintains VM state accessibility across both the DPU SoC and the Host with minimal synchronization overhead, ensuring that a verified state is available on either peer regardless of which component fails.",
+      "rationale": "This is a technical mechanism (A) that describes a specific synchronization approach (hybrid synchronization) designed to solve the state consistency problem inherent in the peer architecture mentioned in the first idea. It is distinct from the architecture itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault-escaping recovery scheme that prioritizes migrating a verified VM state to a new machine over attempting to recover a failed local hypervisor, reducing the recovery time objective (RTO).",
+      "rationale": "This is a technical mechanism (A) in the form of a recovery scheme/algorithm. It provides a specific decision-making logic (prioritizing migration over local recovery) to achieve a specific technical goal (reducing RTO).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__Zhang0LLXYSLLLS25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the system architecture and fault tolerance of platforms using Data Processing Units (DPUs), specifically addressing how to maintain VM availability when virtualization functions are split across a DPU SoC and a host processor.",
+    "title": "Fault Escaping: Improving Robustness of DPU Enhanced Platform with Mutual Assisted VM Recovery",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chao Zhang 0115",
+        "display_name": "Chao Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tao Xu 0057",
+        "display_name": "Tao Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Junming Liu",
+        "display_name": "Junming Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pai Liu",
+        "display_name": "Pai Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhilang Xu",
+        "display_name": "Zhilang Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kang Yan",
+        "display_name": "Kang Yan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shuo Shi",
+        "display_name": "Shuo Shi",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jintao Li",
+        "display_name": "Jintao Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Jinhu Li",
+        "display_name": "Jinhu Li",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Chen Liang",
+        "display_name": "Chen Liang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Wenhui Shu",
+        "display_name": "Wenhui Shu",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Feifei Fan",
+        "display_name": "Feifei Fan",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Yibin Shen",
+        "display_name": "Yibin Shen",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Hang Yang",
+        "display_name": "Hang Yang",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Jianming Song",
+        "display_name": "Jianming Song",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Xudong Zheng",
+        "display_name": "Xudong Zheng",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Jiesheng Wu",
+        "display_name": "Jiesheng Wu",
+        "position": 16
+      },
+      {
+        "author_id": "dblp:Jian Li 0021",
+        "display_name": "Jian Li",
+        "position": 17
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

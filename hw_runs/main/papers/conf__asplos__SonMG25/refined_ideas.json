@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for inducing and measuring timing discrepancies in x86 instruction caches by leveraging the microarchitectural behaviors of self-modifying code (SMC) to distinguish between cache hits and misses.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific way to distinguish cache states using a concrete microarchitectural trigger (SMC). It is rated medium because while the approach is clear, the specific 'behaviors' used to induce the discrepancy are not fully detailed in the text.",
+      "quality": "medium",
+      "revised_idea": "A mechanism for distinguishing x86 instruction cache hits from misses by leveraging microarchitectural timing discrepancies induced by self-modifying code (SMC)."
+    },
+    {
+      "idea": "Techniques to enhance the precision and reduce noise in Prime+Probe and Flush+Reload cache attacks by utilizing timing variations derived from self-modifying code conflicts.",
+      "rationale": "This is a Technical Mechanism, but it is redundant. It describes an application of the same SMC-based timing mechanism introduced in the first idea to existing attack primitives. It does not provide a distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic detection methodology for identifying instruction cache attacks by monitoring hardware performance counters to detect signatures associated with the exploitation of self-modifying code.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific detection strategy using a known hardware feature (performance counters) targeting a specific behavior (SMC). It is rated medium because it does not specify which counters or what the signatures are, leaving it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A dynamic detection methodology for instruction cache attacks that monitors hardware performance counters to identify microarchitectural signatures associated with the exploitation of self-modifying code."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__SonMG25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on x86 processor microarchitecture, specifically the behavior of the instruction cache during self-modifying code (SMC) execution and the use of hardware performance counters for security detection.",
+    "title": "SMaCk: Efficient Instruction Cache Attacks via Self-Modifying Code Conflicts",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seonghun Son",
+        "display_name": "Seonghun Son",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Daniel Moghimi",
+        "display_name": "Daniel Moghimi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Berk Gülmezoglu",
+        "display_name": "Berk Gülmezoglu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

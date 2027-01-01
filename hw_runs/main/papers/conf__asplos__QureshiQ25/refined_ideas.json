@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A Rowhammer mitigation mechanism that employs two distinct internal thresholds: an Eligibility Threshold (ETH) used to determine when a row requires mitigation, and an ALERT Threshold (ATH) used to trigger an ALERT-Back-Off (ABO) signal to the memory controller.",
+      "rationale": "This is a technical mechanism (Type A). It describes a concrete hardware-based mitigation architecture with specific, identifiable components (ETH, ATH, and ABO) and clearly defines their functional roles.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specific activation sequence, termed the 'Jailbreak pattern,' used to bypass per-row activation counting security mechanisms by inducing significantly more activations on a target row than the configured safety threshold.",
+      "rationale": "This is an experimental finding (Type C). It describes an observed vulnerability/bypass effect rather than a constructive technical mechanism or analytical model. Because it names the pattern but does not describe the actual sequence of activations, it is a description of a research discovery rather than a reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__QureshiQ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific architectural modification to DDR5 memory (MOAT) to mitigate the Rowhammer hardware vulnerability using internal thresholds and counter mechanisms.",
+    "title": "MOAT: Securely Mitigating Rowhammer with Per-Row Activation Counters",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Moinuddin K. Qureshi",
+        "display_name": "Moinuddin K. Qureshi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Salman Qazi",
+        "display_name": "Salman Qazi",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

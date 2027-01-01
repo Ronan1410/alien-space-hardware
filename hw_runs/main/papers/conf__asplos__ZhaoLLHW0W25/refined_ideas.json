@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware abstraction attribute that incorporates the dynamic capability of CIM accelerators to switch between compute and memory modes into the compiler's optimization space.",
+      "rationale": "This is a technical mechanism (compiler-hardware interface). While it identifies a specific approach to exposing hardware capabilities to a compiler, it is underspecified regarding the nature or structure of the 'attribute,' making it feel more like a design goal than a fully described mechanism.",
+      "quality": "medium",
+      "revised_idea": "A hardware abstraction attribute that exposes the dynamic mode-switching capabilities of CIM accelerators to the compiler, enabling the inclusion of compute-to-memory mode transitions within the compiler's optimization space."
+    },
+    {
+      "idea": "An optimization methodology using dynamic programming and mixed-integer programming to identify optimal network segments and determine the most efficient resource allocations for compute vs. memory modes in CIM accelerators.",
+      "rationale": "This is a strong technical mechanism/analytical contribution. It specifies the exact mathematical tools used (dynamic programming and mixed-integer programming) and the specific problem they solve (network segmentation and resource allocation for CIM modes), making the contribution clear and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A generalized representation mechanism for compilation results that utilizes tailored meta-operators to express complex, mode-aware resource allocation and scheduling.",
+      "rationale": "This is a technical mechanism (representation/IR). It introduces a specific method ('tailored meta-operators') to handle a complex hardware requirement. However, it is rated medium because it does not explain the nature of these meta-operators, leaving the mechanism partially underspecified.",
+      "quality": "medium",
+      "revised_idea": "A representation mechanism for compilation results that employs specialized meta-operators to encode mode-aware resource allocation and scheduling constraints for hardware accelerators."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ZhaoLLHW0W25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a compiler designed to optimize for a specific hardware capability: the dynamic switching of CIM (Computing-in-Memory) accelerators between compute and memory modes. This establishes a direct link between software compilation and hardware architectural constraints and features.",
+    "title": "Be CIM or Be Memory: A Dual-mode-aware DNN Compiler for CIM Accelerators",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shixin Zhao",
+        "display_name": "Shixin Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuming Li",
+        "display_name": "Yuming Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bing Li 0017",
+        "display_name": "Bing Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yintao He",
+        "display_name": "Yintao He",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mengdi Wang 0004",
+        "display_name": "Mengdi Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yinhe Han 0001",
+        "display_name": "Yinhe Han",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ying Wang 0001",
+        "display_name": "Ying Wang",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

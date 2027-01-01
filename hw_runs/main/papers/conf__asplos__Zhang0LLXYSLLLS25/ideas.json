@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on the system architecture and fault tolerance of platforms using Data Processing Units (DPUs), specifically addressing how to maintain VM availability when virtualization functions are split across a DPU SoC and a host processor.",
+  "ideas": [
+    "A redundant peer architecture for split hypervisors that treats the hypervisor components on the DPU SoC and the Host as mutual backups, preventing a failure in either unit from crashing the entire virtual machine (VM).",
+    "A hybrid synchronization mechanism that maintains VM state accessibility across both the DPU SoC and the Host with minimal synchronization overhead, ensuring that a verified state is available on either peer regardless of which component fails.",
+    "A fault-escaping recovery scheme that prioritizes migrating a verified VM state to a new machine over attempting to recover a failed local hypervisor, reducing the recovery time objective (RTO)."
+  ]
+}

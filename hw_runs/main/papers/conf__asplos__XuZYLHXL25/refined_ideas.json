@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A prompt-level partitioning mechanism that divides variable-length prompts into multiple fixed-sized chunks while preserving data dependencies to enable efficient NPU offloading.",
+      "rationale": "This is a technical mechanism (Type A) that specifies the granularity (prompt-level), the method (partitioning variable-length into fixed-sized chunks), and a key technical constraint (preserving data dependencies).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tensor-level outlier extraction technique that identifies significant numerical outliers to be processed on the CPU or GPU in parallel with NPU execution, minimizing the accuracy overhead of offloading.",
+      "rationale": "This is a technical mechanism (Type A) that defines a specific method (tensor-level outlier extraction) and a hardware execution strategy (parallel CPU/GPU/NPU processing) to solve a specific problem (accuracy overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A block-level out-of-order scheduling strategy that distributes Transformer blocks across heterogeneous hardware (CPU, GPU, and NPU) based on their hardware affinity and sensitivity to numerical accuracy.",
+      "rationale": "This is a technical mechanism (Type A) describing a scheduling strategy with clear, identifiable decision criteria (hardware affinity and numerical accuracy sensitivity) at a specific granularity (block-level).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__XuZYLHXL25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a system for optimizing LLM inference through the offloading and heterogeneous scheduling of computations across NPUs, CPUs, and GPUs, focusing on hardware affinity and execution efficiency.",
+    "title": "Fast On-device LLM Inference with NPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daliang Xu",
+        "display_name": "Daliang Xu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hao Zhang 0108",
+        "display_name": "Hao Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Liming Yang",
+        "display_name": "Liming Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ruiqi Liu 0001",
+        "display_name": "Ruiqi Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Gang Huang 0001",
+        "display_name": "Gang Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mengwei Xu 0001",
+        "display_name": "Mengwei Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xuanzhe Liu",
+        "display_name": "Xuanzhe Liu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

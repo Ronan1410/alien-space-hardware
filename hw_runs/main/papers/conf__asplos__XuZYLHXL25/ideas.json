@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper describes a system for optimizing LLM inference through the offloading and heterogeneous scheduling of computations across NPUs, CPUs, and GPUs, focusing on hardware affinity and execution efficiency.",
+  "ideas": [
+    "A prompt-level partitioning mechanism that divides variable-length prompts into multiple fixed-sized chunks while preserving data dependencies to enable efficient NPU offloading.",
+    "A tensor-level outlier extraction technique that identifies significant numerical outliers to be processed on the CPU or GPU in parallel with NPU execution, minimizing the accuracy overhead of offloading.",
+    "A block-level out-of-order scheduling strategy that distributes Transformer blocks across heterogeneous hardware (CPU, GPU, and NPU) based on their hardware affinity and sensitivity to numerical accuracy."
+  ]
+}
