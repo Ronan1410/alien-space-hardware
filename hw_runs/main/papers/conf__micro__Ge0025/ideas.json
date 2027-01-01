@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes an execution model and mapping/scheduling optimizations (interleaved execution, thread-data mapping, and synchronization management) specifically designed to improve data reuse and throughput on GPU architectures.",
+  "ideas": [
+    "An interleaved execution model for bitstream programs that fuses multiple instructions into a single loop for block-wise processing, aimed at increasing data reuse and reducing memory consumption.",
+    "Dependency-Aware Thread-Data Mapping, a mechanism that resolves cross-block data dependencies during interleaved execution through the use of selective recomputation.",
+    "Shift Rebalancing, an optimization that balances dependency chains in parallel execution to reduce the frequency and impact of synchronization barriers.",
+    "Zero Block Skipping, a technique that leverages bitstream sparsity to identify and bypass computation on blocks containing no information (zero blocks)."
+  ]
+}

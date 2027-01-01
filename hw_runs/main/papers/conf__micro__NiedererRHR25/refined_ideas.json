@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of microarchitectural synchronization conditions in stack pointer tracking (stack engine) units, specifically determining when the engine must synchronize stack pointer values with the processor backend.",
+      "rationale": "This is an experimental finding or research objective. It describes the act of identifying conditions rather than providing the conditions themselves or a reusable analytical framework for identifying them.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of microarchitectural primitives—Direct Underflow, Sync+Reload, and Prime+Sync+Probe—designed to exploit the stack engine for side-channel and covert-channel information leakage.",
+      "rationale": "This is a technical mechanism. It introduces specific, named primitives for exploitation, but it is rated medium because the internal logic/mechanism of how these primitives operate is not explained in the text.",
+      "quality": "medium",
+      "revised_idea": "A set of microarchitectural primitives—Direct Underflow, Sync+Reload, and Prime+Sync+Probe—that leverage the synchronization behavior of the stack engine to enable side-channel and covert-channel information leakage."
+    },
+    {
+      "idea": "A hardware mitigation strategy for stack engine vulnerabilities using undocumented 'chicken bits' to disable the stack engine optimization, allowing for a configurable trade-off between security and performance.",
+      "rationale": "This is a technical mechanism. While it provides a specific mitigation strategy, the mechanism (toggling existing configuration bits to disable a feature) is relatively simple and lacks significant architectural novelty.",
+      "quality": "medium",
+      "revised_idea": "A hardware mitigation strategy for stack engine vulnerabilities that utilizes processor configuration bits ('chicken bits') to disable stack engine optimizations, providing a configurable trade-off between security and performance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__NiedererRHR25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the microarchitectural behavior of the 'stack engine' (a stack pointer tracking optimization) in Intel and AMD processors and explores hardware-level mitigations.",
+    "title": "One Flew over the Stack Engine's Nest: Practical Microarchitectural Attacks on the Stack Engine",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Silvan Niederer",
+        "display_name": "Silvan Niederer",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sandro Rüegge",
+        "display_name": "Sandro Rüegge",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ali Hajiabadi",
+        "display_name": "Ali Hajiabadi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kaveh Razavi",
+        "display_name": "Kaveh Razavi",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

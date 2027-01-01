@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid reuse predictor architecture for sliced Last-Level Caches (LLCs) that utilizes a per-core yet global reuse predictor combined with local, per-slice sampled caches. This approach aims to provide a global view of reuse behavior while avoiding the high interconnect traffic overhead that a fully centralized predictor would incur.",
+      "rationale": "This is a Technical Mechanism. It describes a specific hardware architecture (hybrid predictor with per-core global and per-slice local components) and explains the technical trade-off it addresses (global visibility vs. interconnect traffic). It is sufficiently specific to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A per-slice dynamic sampled cache mechanism designed to improve the effectiveness of cache replacement policies. This mechanism increases the utility of the specific LLC sets designated for sampling by addressing the problem of insufficient miss rates in those sets within sliced cache architectures.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific problem (insufficient miss rates in sampling sets) and a goal, it is underspecified because it does not explain how the mechanism is made 'dynamic' or the specific method used to increase the utility of the sets.",
+      "quality": "medium",
+      "revised_idea": "A per-slice dynamic sampled cache mechanism for sliced LLCs that improves cache replacement policy effectiveness by increasing the utility of sampling sets to resolve insufficient miss rates within those sets."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__SwetaPP25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on Last-Level Cache (LLC) replacement policies and architectural optimizations for many-core systems, specifically addressing hardware structures like sliced LLCs, reuse predictors, and sampled caches.",
+    "title": "Drishti: Do Not Forget Slicing While Designing Last-Level Cache Replacement Policies for Many-Core Systems",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sweta 0001",
+        "display_name": "Sweta",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Prerna Priyadarshini",
+        "display_name": "Prerna Priyadarshini",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Biswabandan Panda",
+        "display_name": "Biswabandan Panda",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

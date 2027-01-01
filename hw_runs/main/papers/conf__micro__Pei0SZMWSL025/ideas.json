@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a dedicated hardware accelerator (GCC) for 3DGS inference, featuring novel dataflow optimizations and a physical implementation in 28nm technology.",
+  "ideas": [
+    "Cross-stage conditional processing that interleaves the preprocessing and rendering stages to dynamically skip the preprocessing of Gaussians that are not required for the final rendering.",
+    "A Gaussian-wise rendering dataflow that completes all rendering operations for a single Gaussian before moving to the next, eliminating the need to repeatedly load the same Gaussian across different tile renderings.",
+    "An alpha-based boundary identification method used to derive compact and accurate Gaussian regions to reduce the total computational cost of the rendering process."
+  ]
+}

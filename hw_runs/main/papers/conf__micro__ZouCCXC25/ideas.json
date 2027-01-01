@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific hardware architecture (a GEMM unit and systolic array) with specialized processing elements (PEs) designed to replace traditional multipliers with low-bit integer additions for efficient LLM inference.",
+  "ideas": [
+    "An approximate GEMM architecture that replaces traditional multipliers with low-bit integer additions within a systolic array by combining weight-only quantization with floating-point multiplication approximation (FPMA).",
+    "A mixed-precision processing element (PE) designed to perform direct computation using compressed weights and high-precision activations through floating-point multiplication approximation.",
+    "An accuracy preservation strategy for approximate computing that incorporates subnormal number handling, error compensation, and format-aware quantization.",
+    "Systolic array architectural optimizations that utilize shared correction and normalization logic to improve computational efficiency."
+  ]
+}

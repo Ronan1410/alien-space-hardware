@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Use of Hadamard transformation in linear layers to eliminate outliers, enabling accurate 8-bit quantization for State Space Model (SSM) deployment.",
+      "rationale": "This is a technical mechanism (A) that identifies a specific mathematical transformation (Hadamard) applied to a specific problem (outliers in linear layers) to achieve a specific goal (8-bit quantization in SSMs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained power-of-two quantization framework designed specifically for the convolution layers and SSM blocks to improve hardware efficiency.",
+      "rationale": "This is a technical mechanism (A) that identifies a specific quantization technique (power-of-two) and targets (convolution/SSM), but it is underspecified because the technical implementation of the 'fine-grained' aspect is not clearly defined.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained power-of-two quantization framework designed specifically for the convolution layers and SSM blocks to improve hardware efficiency."
+    },
+    {
+      "idea": "Implementation of first-order linear approximation to replace hardware-unfriendly nonlinear functions within the SSM block.",
+      "rationale": "This is a technical mechanism (A) that proposes a specific mathematical method (first-order linear approximation) to replace nonlinearities, providing a clear technical approach for improving hardware efficiency in SSMs.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An FPGA-based accelerator architecture integrating parallel vector processing units, a pipelined execution dataflow, and a dedicated SSM Nonlinear Approximation Unit.",
+      "rationale": "This is a technical mechanism (A) describing a specific hardware architecture with identifiable components and a specialized functional unit tailored for SSM processing.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isvlsi__WangSMW25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents the design and implementation of a dedicated hardware accelerator on an FPGA for the Mamba2 state space model, including specific architectural units and quantization mechanisms.",
+    "title": "FastMamba: A High-Speed and Efficient Mamba Accelerator on FPGA with Accurate Quantization",
+    "conference": "ISVLSI",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Aotao Wang",
+        "display_name": "Aotao Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haikuo Shao",
+        "display_name": "Haikuo Shao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shaobo Ma",
+        "display_name": "Shaobo Ma",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhongfeng Wang 0001",
+        "display_name": "Zhongfeng Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

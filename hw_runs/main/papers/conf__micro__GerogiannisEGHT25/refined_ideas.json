@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A near-core hardware accelerator (DECA) designed to perform the dequantization and de-sparsification of weight matrices to alleviate memory bandwidth bottlenecks during Large Language Model (LLM) inference.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete hardware structure (near-core accelerator), its specific function (dequantization and de-sparsification of weight matrices), and the targeted problem (memory bandwidth bottlenecks in LLM inference).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural design methodology grounded in a 3D roofline model to account for and optimize the performance interactions between memory resources, vector units, and hardware matrix engines.",
+      "rationale": "This is an Analytical Contribution. It proposes a reusable framework (3D roofline model) for a specific hardware optimization problem. It is rated medium because 'design methodology' is slightly underspecified; the specific parameters or axes of the 3D model that enable this optimization are not detailed.",
+      "quality": "medium",
+      "revised_idea": "An architectural design methodology utilizing a 3D roofline model to analyze and optimize performance interactions between memory resources, vector units, and hardware matrix engines."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GerogiannisEGHT25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new hardware accelerator (DECA) specifically designed for decompression tasks in LLM inference and discusses architectural interactions between memory, vector units, and matrix engines.",
+    "title": "DECA: A Near-Core LLM Decompression Accelerator Grounded on a 3D Roofline Model",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Gerasimos Gerogiannis",
+        "display_name": "Gerasimos Gerogiannis",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Stijn Eyerman",
+        "display_name": "Stijn Eyerman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Evangelos Georganas",
+        "display_name": "Evangelos Georganas",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wim Heirman",
+        "display_name": "Wim Heirman",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

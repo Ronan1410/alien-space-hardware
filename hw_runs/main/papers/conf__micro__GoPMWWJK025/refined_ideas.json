@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A characterization framework for distributed LLM training that analyzes the interaction between diverse parallelism strategies (tensor, pipeline, data, and expert) and hardware-level physical metrics, including power consumption, thermal behavior, and resource utilization across heterogeneous GPU platforms.",
+      "rationale": "This is an Experimental Procedure/Research Topic. It describes the scope of a study and the metrics being measured rather than a novel technical mechanism or an analytical model. It is essentially a description of a parameter sweep across different configurations.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analysis identifying that the combination of tensor and pipeline parallelism can lead to hardware bandwidth underutilization specifically due to inefficient data chunking.",
+      "rationale": "This is an Experimental Finding. It identifies a specific technical relationship between parallelism strategies and a hardware performance bottleneck (bandwidth underutilization) with a cited cause (data chunking). While useful, it is an observation rather than a mechanism or a formal model, placing it in the medium category.",
+      "quality": "medium",
+      "revised_idea": "An empirical identification of hardware bandwidth underutilization caused by inefficient data chunking when combining tensor and pipeline parallelism in distributed LLM training."
+    },
+    {
+      "idea": "A characterization of the relationship between microbatch sizes and hardware stability, demonstrating that increasing microbatch sizes beyond a specific threshold induces bursty execution and peak power excursions that trigger thermal throttling.",
+      "rationale": "This is an Experimental Finding. It describes a specific, reproducible technical trade-off and a causal chain (microbatch size -> bursty execution -> power excursions -> thermal throttling). It is a reusable insight into hardware-software interaction, but as a measured result, it does not meet the criteria for 'strong'.",
+      "quality": "medium",
+      "revised_idea": "An empirical characterization of the relationship between microbatch size and hardware stability, identifying a threshold beyond which increased microbatch sizes induce bursty execution and peak power excursions that trigger thermal throttling."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__GoPMWWJK025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the physical and architectural performance of multi-GPU hardware platforms (NVIDIA H100/H200 and AMD MI250), specifically analyzing power consumption, thermal throttling, and bandwidth utilization in the context of distributed LLM training.",
+    "title": "Characterizing the Efficiency of Distributed Training: A Power, Performance, and Thermal Perspective",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seokjin Go",
+        "display_name": "Seokjin Go",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joongun Park",
+        "display_name": "Joongun Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Spandan More",
+        "display_name": "Spandan More",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hanjiang Wu",
+        "display_name": "Hanjiang Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Irene Wang",
+        "display_name": "Irene Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Aaron Jezghani",
+        "display_name": "Aaron Jezghani",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tushar Krishna",
+        "display_name": "Tushar Krishna",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Divya Mahajan 0001",
+        "display_name": "Divya Mahajan",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

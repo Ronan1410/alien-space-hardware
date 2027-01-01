@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A software-hardware interface for multicast control that provides sharer group configuration and sharer-exposed prefetching instructions, allowing software to explicitly direct the initiation of data multicasts.",
+      "rationale": "This is a technical mechanism (Category A). It specifies a concrete interface consisting of configuration capabilities and specific ISA extensions (prefetching instructions) to achieve a defined goal. It is sufficiently specific and understandable as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A microarchitecture for the last-level cache (LLC) that enables sharer-group-based multicast triggering, where a representative prefetch request from a designated leader thread triggers the delivery of data to all members of a configured sharer group.",
+      "rationale": "This is a technical mechanism (Category A). It describes a specific microarchitectural behavior in the LLC and identifies the exact trigger (representative prefetch from a leader) and the resulting action (multicast delivery to a group), making it a strong, identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic leader thread switching algorithm designed to maintain the efficiency of representative-based multicast triggering by adapting to variations in thread execution and behavior.",
+      "rationale": "This is a technical mechanism (Category A). While it identifies a specific algorithm and its purpose, it is underspecified because it does not explain the logic or criteria used to perform the 'adaptation' to thread behavior. It is therefore rated medium.",
+      "quality": "medium",
+      "revised_idea": "A dynamic leader thread switching algorithm that adapts the selection of the leader thread based on variations in thread execution and behavior to maintain the efficiency of representative-based multicast triggering."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__ChenFWH025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a software-hardware co-design involving Last-Level Cache (LLC) microarchitecture and Network-on-Chip (NoC) bandwidth optimization for manycore processors.",
+    "title": "Software Prefetch Multicast: Sharer-Exposed Prefetching for Bandwidth Efficiency in Manycore Processors",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yanhua Chen",
+        "display_name": "Yanhua Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiong Feng",
+        "display_name": "Jiong Feng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhe Wang 0023",
+        "display_name": "Zhe Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Christopher J. Hughes",
+        "display_name": "Christopher J. Hughes",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiayi Huang 0001",
+        "display_name": "Jiayi Huang",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

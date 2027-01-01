@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic workload assignment mechanism for heterogeneous GPU-PIM systems that balances tasks between processing units to maximize parallelism despite unpredictable branching and variable batch sizes.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because the specific method or logic used to 'balance tasks' is underspecified. It describes the goal and the context well, but lacks the identifiable technical approach required for a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A dynamic workload assignment mechanism for heterogeneous GPU-PIM systems that balances tasks between processing units to maximize parallelism despite unpredictable branching and variable batch sizes."
+    },
+    {
+      "idea": "A branch-aware pipelining technique that utilizes speculative execution to mitigate pipeline stalls caused by branch dependencies during sequential reasoning steps.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because 'speculative execution' is a very broad and standard technique. The idea does not sufficiently explain what makes the pipelining specifically 'branch-aware' beyond standard speculation, making the unique contribution unclear.",
+      "quality": "medium",
+      "revised_idea": "A branch-aware pipelining technique that utilizes speculative execution to mitigate pipeline stalls caused by branch dependencies during sequential reasoning steps."
+    },
+    {
+      "idea": "A fragmentation-aware memory structuring method that employs coordinated caching and optimized memory layout reorganization to enhance data locality and mitigate irregular access patterns caused by branch pruning.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific problem (irregular access from branch pruning), a specific context (fragmentation-aware memory structuring), and a concrete, multi-component technical approach (coordinated caching and memory layout reorganization).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__LiCLFWYYYZZL25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a heterogeneous system architecture combining GPUs and Processing-in-Memory (PIM) units, specifically addressing hardware-level challenges such as workload scheduling, pipeline stalls, and memory fragmentation/layout optimization.",
+    "title": "ORCHES: Orchestrated Test-Time-Compute-based LLM Reasoning on Collaborative GPU-PIM HEterogeneous System",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sixu Li",
+        "display_name": "Sixu Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuzhou Chen",
+        "display_name": "Yuzhou Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chaojian Li",
+        "display_name": "Chaojian Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yonggan Fu",
+        "display_name": "Yonggan Fu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zheng Wang",
+        "display_name": "Zheng Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhongzhi Yu",
+        "display_name": "Zhongzhi Yu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haoran You",
+        "display_name": "Haoran You",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Zhifan Ye",
+        "display_name": "Zhifan Ye",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Wei Zhou",
+        "display_name": "Wei Zhou",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yongan Zhang",
+        "display_name": "Yongan Zhang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yingyan (Celine) Lin",
+        "display_name": "Yingyan (Celine) Lin",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

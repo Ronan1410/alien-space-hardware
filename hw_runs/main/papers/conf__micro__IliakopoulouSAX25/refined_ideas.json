@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive caching mechanism for Low-Rank Adaptation (LoRA) adapters designed to manage memory efficiency and reduce the CPU-GPU interconnect bandwidth consumed by frequent adapter loading in heterogeneous workloads.",
+      "rationale": "Technical Mechanism. The idea identifies a specific component (adaptive caching) and its intended purpose (reducing bandwidth and memory usage), but it is underspecified because it does not explain the specific logic, heuristics, or criteria used to make the caching 'adaptive'.",
+      "quality": "medium",
+      "revised_idea": "An adaptive caching mechanism for Low-Rank Adaptation (LoRA) adapters designed to manage memory efficiency and reduce the CPU-GPU interconnect bandwidth consumed by frequent adapter loading in heterogeneous workloads."
+    },
+    {
+      "idea": "A task scheduling strategy for multi-task LLM inference environments designed to mitigate head-of-line blocking when serving concurrent queries that utilize different task-specific adapters.",
+      "rationale": "Technical Mechanism. The idea identifies a specific system approach (task scheduling) and the specific bottleneck it addresses (head-of-line blocking in multi-task LLM inference), but it is underspecified as it lacks the description of the actual scheduling algorithm or mechanism.",
+      "quality": "medium",
+      "revised_idea": "A task scheduling strategy for multi-task LLM inference environments designed to mitigate head-of-line blocking when serving concurrent queries that utilize different task-specific adapters."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__micro__IliakopoulouSAX25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses system-level bottlenecks in LLM inference, specifically focusing on memory management (caching), interconnect bandwidth (CPU-GPU link), and task scheduling to optimize hardware resource utilization in multi-adapter environments.",
+    "title": "Chameleon: Adaptive Caching and Scheduling for Many-Adapter LLM Inference Environments",
+    "conference": "MICRO",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nikoleta Iliakopoulou",
+        "display_name": "Nikoleta Iliakopoulou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jovan Stojkovic",
+        "display_name": "Jovan Stojkovic",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chloe Alverti",
+        "display_name": "Chloe Alverti",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tianyin Xu",
+        "display_name": "Tianyin Xu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hubertus Franke",
+        "display_name": "Hubertus Franke",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Josep Torrellas",
+        "display_name": "Josep Torrellas",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
