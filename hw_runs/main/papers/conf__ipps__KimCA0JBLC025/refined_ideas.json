@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-interface SSD architecture that partitions logical NAND flash space to simultaneously support standard block-level access and a specialized key-value interface. This mechanism enables the SSD to function as a temporary write buffer to mitigate write stalls in host-side LSM-tree-based key-value stores.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware architecture (dual-interface SSD) and a concrete design method (partitioning logical NAND flash space) to achieve a specific functionality (simultaneous block and KV access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An in-device LSM-based write buffer mechanism that utilizes an iterator-based range scan to manage key-value data within the SSD, ensuring consistency between the host and the storage device.",
+      "rationale": "This is a strong technical mechanism. It describes a specific data management method (iterator-based range scan) applied to a specific structure (LSM-based write buffer) to solve a technical requirement (consistency). It is distinct from the architectural partitioning described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__KimCA0JBLC025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware-software co-design involving a novel SSD architecture featuring a dual-interface (block and key-value) and an in-device LSM-based write buffer to optimize storage performance.",
+    "title": "KVACCEL: A Novel Write Accelerator for LSM-Tree-Based KV Stores with Host-SSD Collaboration",
+    "conference": "IPPS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kihwan Kim",
+        "display_name": "Kihwan Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyunsun Chung",
+        "display_name": "Hyunsun Chung",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seonghoon Ahn",
+        "display_name": "Seonghoon Ahn",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Junhyeok Park 0002",
+        "display_name": "Junhyeok Park",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Safdar Jamil",
+        "display_name": "Safdar Jamil",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hongsu Byun",
+        "display_name": "Hongsu Byun",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Myungcheol Lee",
+        "display_name": "Myungcheol Lee",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jinchun Choi",
+        "display_name": "Jinchun Choi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Youngjae Kim 0001",
+        "display_name": "Youngjae Kim",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

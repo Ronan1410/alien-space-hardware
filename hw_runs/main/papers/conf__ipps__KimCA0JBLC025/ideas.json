@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hardware-software co-design involving a novel SSD architecture featuring a dual-interface (block and key-value) and an in-device LSM-based write buffer to optimize storage performance.",
+  "ideas": [
+    "A dual-interface SSD architecture that partitions logical NAND flash space to simultaneously support standard block-level access and a specialized key-value interface. This mechanism enables the SSD to function as a temporary write buffer to mitigate write stalls in host-side LSM-tree-based key-value stores.",
+    "An in-device LSM-based write buffer mechanism that utilizes an iterator-based range scan to manage key-value data within the SSD, ensuring consistency between the host and the storage device."
+  ]
+}

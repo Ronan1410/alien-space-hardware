@@ -1,0 +1,51 @@
+{
+  "ratings": [
+    {
+      "idea": "GPU-accelerated assembly of the FETI (Finite Element Tearing and Interconnecting) dual operator. By performing the assembly of the dense dual operator matrix on the GPU using CUDA instead of the CPU, the preprocessing latency is reduced, allowing the solver to leverage efficient explicit dense matrix-vector multiplication on the GPU much earlier in the iterative process.",
+      "rationale": "The idea identifies a specific optimization (offloading the FETI dual operator assembly to the GPU) to facilitate faster subsequent dense matrix-vector operations. However, it is rated medium because it describes the target and the benefit without specifying the technical mechanism or the specific parallel assembly algorithm used to achieve the acceleration, describing a workload shift rather than a novel method.",
+      "quality": "medium",
+      "revised_idea": "GPU-accelerated assembly of the FETI (Finite Element Tearing and Interconnecting) dual operator. By performing the assembly of the dense dual operator matrix on the GPU using CUDA instead of the CPU, the preprocessing latency is reduced, allowing the solver to leverage efficient explicit dense matrix-vector multiplication on the GPU much earlier in the iterative process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__HomolaVMBR25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a numerical solver by offloading a specific preprocessing task—the assembly of a dense dual operator matrix—from the CPU to the GPU using CUDA. This addresses the performance bottleneck associated with the transition from CPU-based implicit methods to GPU-based explicit methods.",
+    "title": "Assembly of FETI dual operator using CUDA",
+    "conference": "IPPS",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jakub Homola",
+        "display_name": "Jakub Homola",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Radim Vavrík",
+        "display_name": "Radim Vavrík",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ondrej Meca",
+        "display_name": "Ondrej Meca",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tomás Brzobohatý",
+        "display_name": "Tomás Brzobohatý",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lubomir Riha",
+        "display_name": "Lubomir Riha",
+        "position": 4
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

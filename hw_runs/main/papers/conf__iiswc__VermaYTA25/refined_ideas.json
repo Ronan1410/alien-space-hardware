@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of the computational bottleneck shift in ZKP-GPU pipelines, where optimizing Multi-Scalar Multiplication (MSM) causes the primary performance bottleneck to migrate to Number-Theoretic Transform (NTT) kernels.",
+      "rationale": "Experimental finding (C) describing a measured performance shift between kernels; it is an empirical observation of a system's behavior rather than a novel technical mechanism, mathematical model, or reusable analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Characterization of ZKP arithmetic hardware constraints, specifically the exclusive reliance on 32-bit integer pipelines and the reduction of instruction-level parallelism (ILP) due to data dependencies.",
+      "rationale": "Experimental finding (C) describing the characterization of existing hardware limitations; it is a measurement of current system constraints rather than a novel architectural or algorithmic contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Scaling ZKP performance through runtime parameter tuning, utilizing techniques such as precomputed inputs and alternative data representations to optimize execution on existing GPU hardware resources.",
+      "rationale": "Technical mechanism (A) that proposes optimization via runtime parameter tuning and data representation, but it is underspecified regarding the specific tuning logic and the nature of the alternative representations used.",
+      "quality": "medium",
+      "revised_idea": "Scaling ZKP performance through runtime parameter tuning, utilizing techniques such as precomputed inputs and alternative data representations to optimize execution on existing GPU hardware resources."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__VermaYTA25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research provides a systematic performance characterization of cryptographic workloads (ZKP) on GPU architectures, specifically identifying how algorithmic bottlenecks (NTT/MSM) interact with hardware-level features such as 32-bit integer pipelines, instruction-level parallelism (ILP), and asynchronous compute/memory operations.",
+    "title": "ZKProphet: Understanding Performance of Zero-Knowledge Proofs on GPUs",
+    "conference": "IISWC",
+    "venue_year": 2025,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tarunesh Verma",
+        "display_name": "Tarunesh Verma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yichao Yuan",
+        "display_name": "Yichao Yuan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nishil Talati",
+        "display_name": "Nishil Talati",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Todd M. Austin",
+        "display_name": "Todd M. Austin",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
