@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware logging architecture that utilizes the CPU cache as a transient persistence domain (leveraging eADR) to provide transaction-level atomic durability for persistent memory.",
+      "rationale": "This idea is a high-level description of the system architecture and its objective. It is redundant with Idea 2, which provides the specific technical mechanism that implements this architecture.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory controller mechanism that redirects and persists cache lines evicted before a transaction commit into in-persistent memory log entries to prevent the loss of the redo log copy.",
+      "rationale": "This is a strong technical mechanism. It identifies the specific hardware component (memory controller), the precise action (redirection of pre-commit evictions), and the technical purpose (preserving redo log integrity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lazy persistence strategy that minimizes persistent memory write overhead by performing pmem writes only during cache replacement events at runtime.",
+      "rationale": "This is a strong technical mechanism/optimization technique. It specifies a clear strategy (lazy persistence) and the specific trigger mechanism (cache replacement events) used to minimize write overhead.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__YeCJW24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a hardware logging architecture involving specific components in the CPU cache, memory controller (MC), and persistent memory (pmem) to manage data atomicity and durability.",
+    "title": "Hercules: Enabling Atomic Durability for Persistent Memory with Transient Persistence Domain",
+    "conference": "TECS",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chongnan Ye",
+        "display_name": "Chongnan Ye",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Meng Chen",
+        "display_name": "Meng Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Qisheng Jiang 0001",
+        "display_name": "Qisheng Jiang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chundong Wang 0001",
+        "display_name": "Chundong Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

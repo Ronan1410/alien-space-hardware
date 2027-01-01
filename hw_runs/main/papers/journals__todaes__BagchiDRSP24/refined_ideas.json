@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A cache bypass mechanism for non-volatile caches that targets both cache writebacks (dirty data from higher-level caches) and memory responses (data from off-chip memory) to mitigate bandwidth contention, prioritizing the reduction of NVM write operations over maximizing data reuse.",
+      "rationale": "Type: Technical Mechanism. This is a strong contribution because it identifies a specific architecture (cache bypass), the exact data flows it operates on (writebacks and memory responses), the problem it solves (bandwidth contention), and the design trade-off being made (write reduction vs. data reuse).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A wear-leveling mechanism for non-volatile caches that enhances endurance and reliability by redistributing write operations across different cache lines.",
+      "rationale": "Type: Technical Mechanism. While it describes a mechanism, it is underspecified. It essentially defines what wear-leveling is (redistributing writes) without providing the specific technical method, algorithm, or hardware structure used to achieve that redistribution, making it more of a research objective than a specific contribution.",
+      "quality": "medium",
+      "revised_idea": "A wear-leveling mechanism for non-volatile caches that enhances endurance and reliability by redistributing write operations across different cache lines."
+    },
+    {
+      "idea": "A multi-objective management framework that employs a tunable policy parameter to allow designers to assign varying priorities to the conflicting system-level objectives of performance optimization and endurance management.",
+      "rationale": "Type: Technical Mechanism. This describes a management framework and a control method (a tunable parameter), but it is insufficiently detailed. It does not explain the underlying implementation of the parameter or the logic used to resolve the conflict between performance and endurance.",
+      "quality": "medium",
+      "revised_idea": "A multi-objective management framework that employs a tunable policy parameter to allow designers to assign varying priorities to the conflicting system-level objectives of performance optimization and endurance management."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__BagchiDRSP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses architectural challenges in Non-volatile Memory (NVM) caches within Multi-Processor Systems-on-Chip (MPSoCs), specifically focusing on memory hierarchy contention, write-based endurance management, and wear leveling.",
+    "title": "POEM: Performance Optimization and Endurance Management for Non-volatile Caches",
+    "conference": "TODAES",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Aritra Bagchi",
+        "display_name": "Aritra Bagchi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dharamjeet",
+        "display_name": "Dharamjeet",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ohm Rishabh",
+        "display_name": "Ohm Rishabh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Manan Suri",
+        "display_name": "Manan Suri",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Preeti Ranjan Panda",
+        "display_name": "Preeti Ranjan Panda",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

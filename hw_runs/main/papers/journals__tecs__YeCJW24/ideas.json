@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research describes a hardware logging architecture involving specific components in the CPU cache, memory controller (MC), and persistent memory (pmem) to manage data atomicity and durability.",
+  "ideas": [
+    "A hardware logging architecture that utilizes the CPU cache as a transient persistence domain (leveraging eADR) to provide transaction-level atomic durability for persistent memory.",
+    "A memory controller mechanism that redirects and persists cache lines evicted before a transaction commit into in-persistent memory log entries to prevent the loss of the redo log copy.",
+    "A lazy persistence strategy that minimizes persistent memory write overhead by performing pmem writes only during cache replacement events at runtime."
+  ]
+}

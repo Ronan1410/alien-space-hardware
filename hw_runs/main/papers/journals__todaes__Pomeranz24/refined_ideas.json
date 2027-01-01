@@ -1,0 +1,37 @@
+{
+  "ratings": [
+    {
+      "idea": "A storage scheme for compressed Logic Built-In Self-Test (LBIST) seeds that encodes a set of N compressed tests (each B bits long) into a single continuous bit sequence of length N * B. By treating every B consecutive bits within this sequence as an individual compressed test, the scheme provides nearly B times more tests than the original set without requiring additional on-chip decompression hardware.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific encoding and interpretation method (a sliding window approach over a continuous bit sequence) to increase test density, and it clearly states the hardware constraints and the intended benefit.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An offline software optimization procedure used to reduce the length of a bit sequence representing compressed LBIST tests while ensuring that the fault coverage for the target fault set is preserved.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because the central technical approach—the specific optimization algorithm or method used to achieve the reduction—is not described, making the contribution underspecified.",
+      "quality": "medium",
+      "revised_idea": "An offline software optimization procedure to reduce the length of compressed LBIST test sequences while preserving the target fault coverage."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__Pomeranz24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on Logic Built-In Self-Test (LBIST) and on-chip storage optimization for test data compression, which are core topics in VLSI and hardware testing/verification.",
+    "title": "Reduced On-chip Storage of Seeds for Built-in Test Generation",
+    "conference": "TODAES",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Irith Pomeranz",
+        "display_name": "Irith Pomeranz",
+        "position": 0
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

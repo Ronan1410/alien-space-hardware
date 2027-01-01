@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A sensitive target search algorithm designed to identify the specific components or processing units within a Deep Neural Network (DNN) that are most critical to inference results and most vulnerable to hardware faults.",
+      "rationale": "This is a technical mechanism (an algorithm), but it is underspecified. While it identifies the target (DNN components) and the goal (identifying vulnerability), it does not explain the underlying technical approach or how the 'sensitive target search' is actually performed. Therefore, it is classified as medium.",
+      "quality": "medium",
+      "revised_idea": "A sensitive target search algorithm designed to identify the specific components or processing units within a Deep Neural Network (DNN) that are most critical to inference results and most vulnerable to hardware faults."
+    },
+    {
+      "idea": "A method for inducing precise, hardware-driven transient faults in GPU-based deep learning accelerators by manipulating Dynamic Voltage and Frequency Scaling (DVFS) parameters.",
+      "rationale": "This idea is redundant with the third idea. The third idea provides a much more specific and informative technical mechanism (a genetic algorithm-based optimization) for the same process (manipulating DVFS to induce faults).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A genetic algorithm-based optimization technique used to automatically determine the optimal DVFS settings required to successfully trigger hardware-induced faults for both targeted and non-targeted attacks.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific optimization technique (genetic algorithm), the specific parameters being optimized (DVFS settings), the hardware context (implied by the target), and the specific technical objective (triggering targeted and non-targeted faults).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__SunQLDWWQ24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware security, specifically attacking GPU hardware accelerators using Dynamic Voltage and Frequency Scaling (DVFS) to induce transient faults.",
+    "title": "Lightning: Leveraging DVFS-induced Transient Fault Injection to Attack Deep Learning Accelerator of GPUs",
+    "conference": "TODAES",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Rihui Sun",
+        "display_name": "Rihui Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Pengfei Qiu",
+        "display_name": "Pengfei Qiu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yongqiang Lyu 0001",
+        "display_name": "Yongqiang Lyu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jian Dong 0010",
+        "display_name": "Jian Dong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haixia Wang 0001",
+        "display_name": "Haixia Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Dongsheng Wang 0002",
+        "display_name": "Dongsheng Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Gang Qu 0001",
+        "display_name": "Gang Qu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

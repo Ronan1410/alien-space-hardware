@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A pipelined execution mode for heterogeneous multi-processor systems that optimizes inference throughput by partitioning neural networks and processing consecutive input frames through different processor segments.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to increasing throughput (pipelining frames across partitioned network segments on heterogeneous hardware), which is a distinct and identifiable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A layer-switched inference mechanism that improves single-frame latency by distributing the layers of a single input frame across multiple heterogeneous processors, such as CPUs and GPUs.",
+      "rationale": "This is a Technical Mechanism. It describes a specific scheduling/execution strategy for reducing latency by distributing a single workload across heterogeneous processors, distinguishing it clearly from the throughput-oriented pipelining in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A layer-wise Dynamic Voltage and Frequency Scaling (DVFS) technique for CPUs and GPUs that adjusts power states at the granularity of individual neural network layers to improve energy efficiency during inference.",
+      "rationale": "This is a Technical Mechanism. It defines a specific granularity (layer-wise) for applying a known optimization (DVFS) to improve energy efficiency in a specific context (NN inference on heterogeneous systems).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__AghapourSPP24",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses the cooperative utilization of heterogeneous processors (CPUs, GPUs, and NPUs) in HMPSoC architectures, specifically focusing on task partitioning, hardware synchronization, and layer-wise hardware power management through DVFS.",
+    "title": "ARM-CO-UP: ARM COoperative Utilization of Processors",
+    "conference": "TODAES",
+    "venue_year": 2024,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ehsan Aghapour",
+        "display_name": "Ehsan Aghapour",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dolly Sapra",
+        "display_name": "Dolly Sapra",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andy D. Pimentel",
+        "display_name": "Andy D. Pimentel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Anuj Pathania",
+        "display_name": "Anuj Pathania",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
