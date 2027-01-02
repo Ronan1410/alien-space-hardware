@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A 'mixture of big-little experts' mechanism that dynamically adjusts the number of active experts based on token importance, utilizing a reduced set of experts (little experts) for unimportant tokens to decrease data transfer requirements while retaining full experts (big experts) for important tokens to maintain model quality.",
+      "rationale": "This is a technical mechanism (Type A) that defines a specific architectural scaling logic for Mixture-of-Experts models, using token importance as a trigger to balance computational/data transfer efficiency with model quality.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dedicated fallback and prefetching mechanism designed to manage the transition between reduced (little) and full (big) expert sets, optimizing memory efficiency and reducing the latency associated with switching expert scales during inference.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architectural support strategy (fallback and prefetching) to mitigate the data movement and latency overheads introduced by the scaling mechanism described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__ZhaoQWYHWHY26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on mitigating the CPU-GPU interconnect bandwidth bottleneck through a specific memory offloading and prefetching strategy for Mixture-of-Experts (MoE) models on consumer GPU systems.",
+    "title": "MoBiLE: Efficient Mixture-of-Experts Inference on Consumer GPU with Mixture of Big Little Experts",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yushu Zhao",
+        "display_name": "Yushu Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yubin Qin",
+        "display_name": "Yubin Qin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yang Wang 0089",
+        "display_name": "Yang Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xiaolong Yang",
+        "display_name": "Xiaolong Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Huiming Han",
+        "display_name": "Huiming Han",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shaojun Wei",
+        "display_name": "Shaojun Wei",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yang Hu 0001",
+        "display_name": "Yang Hu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shouyi Yin",
+        "display_name": "Shouyi Yin",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

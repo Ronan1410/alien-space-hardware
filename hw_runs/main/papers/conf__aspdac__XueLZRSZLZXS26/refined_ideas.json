@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "Reframing arithmetic circuit synthesis as a conditional image generation task to enable the exploration of design spaces using generative diffusion models.",
+      "rationale": "This is a Technical Mechanism (design method). It proposes a specific conceptual mapping (circuits as images) to leverage a specific class of models (diffusion models). It is rated medium because while the approach is identifiable, the specific representation of the circuit as an image is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A circuit synthesis methodology that represents arithmetic circuits as images to enable design space exploration using conditional generative diffusion models."
+    },
+    {
+      "idea": "Conditioning the denoising process of a diffusion model on target quality-of-results (QoRs) to guide the generation of circuit designs toward specific performance, power, or area goals.",
+      "rationale": "This is a Technical Mechanism (optimization technique). It describes a specific way to steer the generative process (conditioning the denoising step) to achieve specific hardware goals. It is rated medium as it describes the 'what' and 'where' but not the 'how' of the conditioning mechanism.",
+      "quality": "medium",
+      "revised_idea": "A method for guiding circuit generation by conditioning the denoising process of a diffusion model on target quality-of-results (QoRs), such as performance, power, and area."
+    },
+    {
+      "idea": "An iterative optimization loop where generated circuit designs are used to fine-tune a conditional diffusion model, concentrating the design space exploration near the Pareto frontier of optimal trade-offs.",
+      "rationale": "This is a Technical Mechanism (training/optimization loop). It describes a feedback loop for refining a model to target the Pareto frontier. It is rated medium because it is a relatively standard ML fine-tuning strategy applied to this domain and lacks specific details on the loss function or selection criteria.",
+      "quality": "medium",
+      "revised_idea": "An iterative refinement framework that fine-tunes a conditional diffusion model using generated circuit designs to bias the search space toward the Pareto frontier of optimal design trade-offs."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__XueLZRSZLZXS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the optimization of arithmetic circuits (specifically adders and multipliers), which are fundamental components of digital VLSI and ASIC design.",
+    "title": "AC-Refiner: Efficient Arithmetic Circuit Optimization Using Conditional Diffusion Models",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chenhao Xue",
+        "display_name": "Chenhao Xue",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kezhi Li",
+        "display_name": "Kezhi Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiaxing Zhang",
+        "display_name": "Jiaxing Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yi Ren",
+        "display_name": "Yi Ren",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhengyuan Shi",
+        "display_name": "Zhengyuan Shi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Chen Zhang 0001",
+        "display_name": "Chen Zhang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yibo Lin",
+        "display_name": "Yibo Lin",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Lining Zhang",
+        "display_name": "Lining Zhang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Qiang Xu 0001",
+        "display_name": "Qiang Xu",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Guangyu Sun 0003",
+        "display_name": "Guangyu Sun",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

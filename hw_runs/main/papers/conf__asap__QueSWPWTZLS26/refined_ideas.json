@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A leaf-value quantization scheme that combines a global quantization step with tree-wise shifts, enabling the use of compact non-negative integer representations and reducing datapath complexity through controlled clipping/pruning and bias folding.",
+      "rationale": "This is a strong technical mechanism. It clearly defines the method (global step + tree-wise shifts), the resulting representation (compact non-negative integers), and the specific hardware optimizations enabled (bias folding, clipping/pruning).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A quantization-aware boosting training strategy where quantization is integrated into the iterative training process, allowing subsequent trees in the ensemble to adapt to the quantization errors introduced by previously quantized trees.",
+      "rationale": "This is a strong technical mechanism. It describes a specific algorithmic approach to training (integrating quantization into the iterative boosting loop) to achieve a specific technical goal (error adaptation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automated compiler-based hardware generation framework that transforms trained, quantized boosted decision tree models into low-latency hardware implementations.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the purpose of the framework (transforming models to hardware) without explaining the actual mechanism, mapping strategy, or transformation logic used to achieve low latency.",
+      "quality": "medium",
+      "revised_idea": "An automated compiler-based hardware generation framework that transforms trained, quantized boosted decision tree models into low-latency hardware implementations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asap__QueSWPWTZLS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on hardware-oriented quantization schemes to reduce datapath costs, FPGA-based implementation optimization, and a compiler-based framework for automatic hardware generation of boosted decision trees.",
+    "title": "FQTree: Fine-Grained Quantization and Hardware Generation of Boosted Decision Trees",
+    "conference": "ASAP",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhiqiang Que",
+        "display_name": "Zhiqiang Que",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chang Sun",
+        "display_name": "Chang Sun",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haiyang Wang 0001",
+        "display_name": "Haiyang Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dinesh Pamunuwa",
+        "display_name": "Dinesh Pamunuwa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Roshan Weerasekera",
+        "display_name": "Roshan Weerasekera",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Qijia Tang",
+        "display_name": "Qijia Tang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bakhtiar Zadeh",
+        "display_name": "Bakhtiar Zadeh",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Wayne Luk",
+        "display_name": "Wayne Luk",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Maria Spiropulu",
+        "display_name": "Maria Spiropulu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

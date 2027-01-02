@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A bit-serial enable stage fusion (BESF) mechanism that merges the sparsity prediction stage into the execution stage, enabling the progressive termination of trivial tokens to minimize memory access and eliminate the overhead of a separate prediction phase.",
+      "rationale": "Technical Mechanism. The idea describes a concrete architectural change (fusing the prediction and execution stages) and a specific implementation method (bit-serial enable) to achieve a clear technical goal (progressive termination).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight and adaptive token selection (LATS) strategy that operates in conjunction with bit-level sparsity speculation to dynamically identify and select relevant tokens.",
+      "rationale": "Technical Mechanism. The idea identifies a functional strategy (token selection via sparsity speculation), but it is underspecified; terms like 'lightweight' and 'adaptive' are descriptors of the goal rather than details of the mechanism itself.",
+      "quality": "medium",
+      "revised_idea": "A token selection (LATS) strategy that utilizes bit-level sparsity speculation to dynamically identify and select relevant tokens."
+    },
+    {
+      "idea": "A bit-level asynchronous processing (BAP) strategy that enhances compute utilization by decoupling the execution from on-demand, bit-grained memory fetching.",
+      "rationale": "Technical Mechanism. It proposes a specific hardware strategy (bit-level asynchronous processing) and identifies the central technical approach (decoupling execution from bit-grained memory fetching).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__WangWWHY26a",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware accelerator architecture for Transformer attention, introducing architectural and algorithmic mechanisms for memory access reduction and asynchronous compute utilization.",
+    "title": "BitStopper: An Efficient Transformer Attention Accelerator via Stage-fusion and Early Termination",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Huizheng Wang",
+        "display_name": "Huizheng Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongbin Wang",
+        "display_name": "Hongbin Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shaojun Wei",
+        "display_name": "Shaojun Wei",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Hu 0001",
+        "display_name": "Yang Hu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shouyi Yin",
+        "display_name": "Shouyi Yin",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

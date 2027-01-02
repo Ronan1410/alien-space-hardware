@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A two-stage algorithm that employs low-rank based approximation of query and key matrices to identify dynamic sparsity patterns in attention mechanisms, reducing the computational complexity of 3D full attention.",
+      "rationale": "This is a Technical Mechanism. It specifies a clear method (two-stage algorithm using low-rank approximation), a target (Q and K matrices), and a specific objective (identifying dynamic sparsity for 3D attention). It is sufficiently specific and standalone.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Custom compute kernels designed to efficiently identify critical key-value pairs and execute sparse attention computations based on identified sparsity patterns.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. It describes what the kernels are designed to do (identify pairs and execute computations) without explaining the actual mechanism, dataflow, or hardware optimization that makes them 'efficient' or 'custom'.",
+      "quality": "medium",
+      "revised_idea": "Specialized compute kernels that implement the logic to identify critical key-value pairs and execute sparse attention computations according to specific sparsity patterns."
+    },
+    {
+      "idea": "A hybrid sparsity-aware context parallelism mechanism that re-balances skewed workloads across attention heads and blocks to mitigate the performance degradation caused by sparsity heterogeneity during large-scale distributed training.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific problem (sparsity heterogeneity/skewed workloads), the mechanism used to solve it (hybrid sparsity-aware context parallelism), and the implementation level (re-balancing across heads and blocks).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0004CJ00DZJ026",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research presents system-level optimizations for large-scale GPU training, including custom kernels and a new parallelism strategy to manage workload imbalance and memory constraints on hardware.",
+    "title": "Dynamic Sparsity in Large-Scale Video DiT Training",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xin Tan 0004",
+        "display_name": "Xin Tan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuetao Chen",
+        "display_name": "Yuetao Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yimin Jiang",
+        "display_name": "Yimin Jiang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xing Chen 0009",
+        "display_name": "Xing Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kun Yan 0004",
+        "display_name": "Kun Yan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Nan Duan 0001",
+        "display_name": "Nan Duan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yibo Zhu 0001",
+        "display_name": "Yibo Zhu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Daxin Jiang",
+        "display_name": "Daxin Jiang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Hong Xu 0001",
+        "display_name": "Hong Xu",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

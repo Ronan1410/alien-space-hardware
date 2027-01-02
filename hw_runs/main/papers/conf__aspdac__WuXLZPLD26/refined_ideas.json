@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Heuristic workload-sensitive Gaussian density control to balance point distributions by removing redundant elements in dense regions and filling gaps in sparse areas.",
+      "rationale": "Technical Mechanism. It describes a method for balancing data distributions to optimize workload, but the use of the term 'heuristic' without further specification of the rules or logic makes the mechanism underspecified.",
+      "quality": "medium",
+      "revised_idea": "A workload-sensitive Gaussian density control mechanism that balances point distributions by selectively removing redundant elements in high-density regions and filling gaps in sparse areas to normalize computational demand."
+    },
+    {
+      "idea": "Similarity-based Gaussian sampling and merging for adaptive workload distribution, which replaces static thread-to-pixel mapping with a mechanism where threads dynamically process variable numbers of Gaussians based on local cluster density.",
+      "rationale": "Technical Mechanism. It defines a specific architectural change (replacing static mapping with dynamic processing) and the criteria for doing so (local cluster density via similarity-based sampling), making it a clear and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reordering-based memory access mapping strategy that restructures data storage to enable batch loading into shared memory, improving data locality and reducing fragmented memory access.",
+      "rationale": "Technical Mechanism. This is a concrete optimization technique for memory subsystems. It identifies the method (reordering-based mapping), the implementation detail (restructuring for batch loading), and the targeted hardware benefit (reduced fragmentation/improved locality).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__WuXLZPLD26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes algorithm-system co-design optimizations specifically targeting GPU performance, including adaptive workload distribution for thread balancing and memory access reordering to optimize shared memory usage and data locality.",
+    "title": "BalanceGS: Algorithm-System Co-design for Efficient 3D Gaussian Splatting Training on GPU",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junyi Wu",
+        "display_name": "Junyi Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaming Xu",
+        "display_name": "Jiaming Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jinhao Li 0006",
+        "display_name": "Jinhao Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yongkang Zhou",
+        "display_name": "Yongkang Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiayi Pan",
+        "display_name": "Jiayi Pan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xingyang Li",
+        "display_name": "Xingyang Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

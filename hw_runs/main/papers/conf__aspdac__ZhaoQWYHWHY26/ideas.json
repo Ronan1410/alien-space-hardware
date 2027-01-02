@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on mitigating the CPU-GPU interconnect bandwidth bottleneck through a specific memory offloading and prefetching strategy for Mixture-of-Experts (MoE) models on consumer GPU systems.",
+  "ideas": [
+    "A 'mixture of big-little experts' mechanism that dynamically adjusts the number of active experts based on token importance, utilizing a reduced set of experts (little experts) for unimportant tokens to decrease data transfer requirements while retaining full experts (big experts) for important tokens to maintain model quality.",
+    "A dedicated fallback and prefetching mechanism designed to manage the transition between reduced (little) and full (big) expert sets, optimizing memory efficiency and reducing the latency associated with switching expert scales during inference."
+  ]
+}

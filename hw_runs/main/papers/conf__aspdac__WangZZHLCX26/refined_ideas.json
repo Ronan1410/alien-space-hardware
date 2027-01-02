@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid storage architecture for QLoRA-based LLM accelerators that partitions weight storage between Read-Only Memory (ROM) for stable, quantized base models and SRAM for dynamic LoRA weights and the KV cache.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific architectural approach (hybrid storage partitioning) and the logic behind the partitioning (stability vs. dynamism of data) for a specific application (QLoRA-based LLM accelerators).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized B-ROM design aimed at reducing the physical area required to store large-scale quantized base models on-chip.",
+      "rationale": "This is a weak idea because it primarily states an objective or motivation (reducing area) rather than describing the technical mechanism of the B-ROM itself. It does not explain how the design achieves area reduction.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fused cell architectural approach that integrates a specialized ROM (B-ROM) directly with the compute unit to optimize chip resource utilization.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware structure (fused cell architecture) and the integration method (ROM integrated directly with the compute unit).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__WangZZHLCX26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator (ROMA) featuring a specific hybrid memory architecture, a novel ROM design (B-ROM), and a fused memory-compute cell architecture.",
+    "title": "ROMA: A Read-Only-Memory-based Accelerator for QLoRA-based On-Device LLM",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenqiang Wang",
+        "display_name": "Wenqiang Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yijia Zhang",
+        "display_name": "Yijia Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zikai Zhang",
+        "display_name": "Zikai Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guanting Huo",
+        "display_name": "Guanting Huo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hao Liang 0003",
+        "display_name": "Hao Liang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shijie Cao",
+        "display_name": "Shijie Cao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ningyi Xu",
+        "display_name": "Ningyi Xu",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

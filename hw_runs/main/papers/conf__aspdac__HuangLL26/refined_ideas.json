@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU-resident expert caching mechanism for Mixture of Experts (MoE) models designed to reduce data transfer requirements and latency between the CPU and GPU during inference.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific architecture (GPU-resident expert caching) applied to a specific problem (MoE inference) with a clear technical objective (reducing CPU-GPU data transfer).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation offloading strategy that handles expert cache misses by delegating tasks to the CPU, utilizing CPU multithreading to mitigate the latency associated with cache miss handling.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific implementation strategy (CPU multithreading for task delegation) to solve a specific technical challenge (latency from expert cache misses). It is distinct from the first idea, which focuses on the cache itself rather than the recovery strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__HuangLL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses hardware-level constraints (memory limitations on consumer hardware) and optimizes system performance through a collaborative strategy between the CPU and GPU, specifically focusing on managing data transfer latency and cache-miss overhead.",
+    "title": "Efficient CPU-GPU Collaborative Inference for MoE-based LLMs on Memory-Limited Systems",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:En-Ming Huang",
+        "display_name": "En-Ming Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Li-Shang Lin",
+        "display_name": "Li-Shang Lin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chun-Yi Lee",
+        "display_name": "Chun-Yi Lee",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

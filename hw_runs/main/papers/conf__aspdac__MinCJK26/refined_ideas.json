@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An evolutionary framework for RTL generation that evolves a population of design candidates, where each candidate is defined by a combination of a design strategy, the resulting RTL implementation, and evaluation feedback to avoid local-search limitations.",
+      "rationale": "This is a technical mechanism (A) describing the structure of the evolutionary search space. However, it is rated medium because it functions primarily as a high-level description of the framework and its candidate representation, lacking the specific algorithmic depth of the other ideas.",
+      "quality": "medium",
+      "revised_idea": "An evolutionary framework for RTL generation where each candidate in the population is represented by a tripartite structure consisting of a design strategy, the corresponding RTL implementation, and evaluation feedback."
+    },
+    {
+      "idea": "A dual-population algorithm that partitions candidates into distinct 'Fail' and 'Success' groups, allowing the framework to apply decoupled optimization paths: focusing on bug fixing for the Fail group and PPA optimization for the Success group.",
+      "rationale": "This is a strong technical mechanism (A). It describes a specific, identifiable algorithm (dual-population partitioning) with a clear, functional implementation detail (decoupled optimization paths for different candidate states).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive mechanism for prompt strategy optimization that dynamically adjusts the selection probability of various prompt strategies based on their empirical success rates to improve the efficiency of the design search.",
+      "rationale": "This is a strong technical mechanism (A). It identifies a concrete optimization technique (adaptive selection probability adjustment) driven by a specific metric (empirical success rates).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__MinCJK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the automatic generation and optimization of Register-Transfer Level (RTL) code, specifically targeting functional correctness and Power, Performance, and Area (PPA) optimization for hardware design.",
+    "title": "REvolution: An Evolutionary Framework for RTL Generation driven by Large Language Models",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kyungjun Min",
+        "display_name": "Kyungjun Min",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kyumin Cho",
+        "display_name": "Kyumin Cho",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Junhwan Jang",
+        "display_name": "Junhwan Jang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Seokhyeong Kang",
+        "display_name": "Seokhyeong Kang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

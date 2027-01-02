@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A Bidirectional ROM Array architecture that increases storage density by storing two ternary weights per single transistor.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete architectural change (Bidirectional ROM Array) and the exact method used to achieve the improvement (two ternary weights per transistor), making it understandable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Tri-Mode Local Accumulator specifically optimized to perform computations using ternary-weight quantization.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the component, the 'Tri-Mode' functionality is not explained, leaving the actual mechanism for optimization unclear.",
+      "quality": "medium",
+      "revised_idea": "A local accumulator hardware architecture featuring three operational modes optimized for ternary-weight quantized computations."
+    },
+    {
+      "idea": "An integrated Decode-Refresh (DR) eDRAM mechanism for on-die Key-Value (KV) cache management, designed to minimize external memory bandwidth requirements during the LLM decoding phase.",
+      "rationale": "This is a strong technical mechanism. It proposes a specific hardware mechanism (Decode-Refresh eDRAM) applied to a specific problem (KV cache management in LLMs) with a clear technical objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of LoRA-based (Low-Rank Adaptation) adapters within a Compute-in-Read-Only-Memory (CiROM) architecture to support efficient transfer learning for downstream tasks without requiring full weight updates.",
+      "rationale": "This represents a technical contribution (integrating LoRA into CiROM), but the description is currently a high-level objective. It lacks the specific architectural details of how the integration is implemented.",
+      "quality": "medium",
+      "revised_idea": "A Compute-in-Read-Only-Memory (CiROM) architecture that integrates Low-Rank Adaptation (LoRA) adapters to enable hardware-efficient transfer learning."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__aspdac__ZhangLAY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a complete hardware accelerator architecture (BitROM) including specific circuit designs (Bidirectional ROM Array, Tri-Mode Local Accumulator) and on-chip memory architectures (DR eDRAM) for LLM inference.",
+    "title": "BitROM: Weight Reload-Free CiROM Architecture Towards Billion-Parameter 1.58-bit LLM Inference",
+    "conference": "ASPDAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenlun Zhang",
+        "display_name": "Wenlun Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinyu Li",
+        "display_name": "Xinyu Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shimpei Ando",
+        "display_name": "Shimpei Ando",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kentaro Yoshioka",
+        "display_name": "Kentaro Yoshioka",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research addresses GPU resource utilization and execution bottlenecks in LLM training, specifically employing CUDAGraphs and idle GPU scavenging to optimize hardware performance and memory efficiency.",
+  "ideas": [
+    "A mechanism for continuous auxiliary model training that utilizes idle GPU resources during the 'long-tail' phase of generation (where a few long sequences dominate execution time), allowing a draft model to maintain alignment with a target model without adding to the total training time.",
+    "An adaptive execution engine that optimizes speculative decoding by maintaining a memory-efficient pool of pre-captured CUDAGraphs and dynamically selecting decoding strategies based on the characteristics of each input batch to reduce kernel launch overhead."
+  ]
+}
