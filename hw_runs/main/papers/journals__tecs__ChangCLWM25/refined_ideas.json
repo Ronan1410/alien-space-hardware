@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A binary-level encoding strategy for FAST feature point detection designed to accelerate the identification of candidate points.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific optimization target (FAST detection) and a method (binary-level encoding), but it is rated medium because it does not explain the nature of the encoding (e.g., bit-masking, LUTs, or specific bit-manipulation logic), making the mechanism underspecified.",
+      "quality": "medium",
+      "revised_idea": "A binary-level encoding strategy for FAST feature point detection that optimizes the identification of candidate points by representing pixel intensities or comparison results in a compact binary format for faster processing."
+    },
+    {
+      "idea": "A separable Harris corner detection strategy that utilizes low-level, hardware-specific GPU instructions to optimize the efficiency of feature point refinement.",
+      "rationale": "This is a Technical Mechanism. It combines an algorithmic optimization (separability of the Harris operator) with hardware-specific implementation (GPU instructions). It is rated medium because it does not specify which GPU instructions or architectural features are leveraged to achieve the optimization.",
+      "quality": "medium",
+      "revised_idea": "A separable Harris corner detection strategy that decomposes the 2D corner detection operator into 1D passes and leverages low-level, hardware-specific GPU instructions to accelerate feature point refinement."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__ChangCLWM25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on accelerating feature detection algorithms by utilizing hardware-specific optimizations, specifically binary-level encoding and low-level GPU hardware-specific instructions on the NVIDIA Jetson TX2 platform.",
+    "title": "Faster than Fast: Accelerating Oriented FAST Feature Detection on Low-end Embedded GPUs",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qiong Chang",
+        "display_name": "Qiong Chang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinyuan Chen",
+        "display_name": "Xinyuan Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiang Li 0110",
+        "display_name": "Xiang Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Weimin Wang 0007",
+        "display_name": "Weimin Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jun Miyazaki",
+        "display_name": "Jun Miyazaki",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A security coprocessor architecture for autonomous UAVs that isolates security-critical functions, such as root-of-trust establishment and runtime monitoring, from the main flight control processing unit.",
+      "rationale": "Technical Mechanism. This describes a concrete architectural approach to security via isolation. However, it is rated medium because it is underspecified; it does not explain the specific hardware mechanism used to achieve the isolation (e.g., separate memory domains, a secure interconnect, or a physical air-gap).",
+      "quality": "medium",
+      "revised_idea": "A security coprocessor architecture for autonomous UAVs that implements hardware-level isolation of security-critical functions, such as root-of-trust establishment and runtime monitoring, from the main flight control processing unit."
+    },
+    {
+      "idea": "A hardware-based runtime security inference mechanism that continuously monitors the operational state of a UAV to detect anomalies and maintain security without disrupting mission-critical functions.",
+      "rationale": "Technical Mechanism. This represents a specific functional block for anomaly detection. It is rated medium because the technical approach to the 'inference' is not identified (e.g., whether it is based on a state machine, a hardware-accelerated neural network, or timing analysis), making it more of a functional description than a detailed mechanism.",
+      "quality": "medium",
+      "revised_idea": "A hardware-based runtime security inference mechanism for the continuous monitoring of UAV operational states to detect security anomalies without interrupting mission-critical processing."
+    },
+    {
+      "idea": "A specialized Hardware-in-the-Loop (HITL) simulation framework designed to validate hardware-centric security modules by replicating realistic adversarial operational conditions for autonomous systems.",
+      "rationale": "Experimental Procedure. This describes a test setup and evaluation framework used to validate other modules. It does not introduce a novel technical mechanism or analytical method, but rather a configuration for simulation and testing.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__AgarwalR25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a security coprocessor-integrated platform, which involves processor architecture, embedded hardware security, and the implementation of a dedicated hardware module to establish a root of trust and perform runtime monitoring.",
+    "title": "SecuPilot: A Security Coprocessor-Integrated Platform for Autonomous UAV Security",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yatharth Agarwal",
+        "display_name": "Yatharth Agarwal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vijay Raghunathan",
+        "display_name": "Vijay Raghunathan",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

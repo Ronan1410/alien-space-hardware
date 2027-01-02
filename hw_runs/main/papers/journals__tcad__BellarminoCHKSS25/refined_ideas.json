@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A semi-supervised learning framework for hardware performance screening that utilizes deep feature extractors to transform ring oscillator data into higher-dimensional embeddings, enabling accurate Fmax prediction via simple linear regression with minimal labeled samples.",
+      "rationale": "This is a Technical Mechanism. It describes a complete and identifiable technical pipeline (semi-supervised learning -> deep feature extraction -> embeddings -> linear regression) applied to a specific hardware problem (Fmax prediction from ring oscillators). It is specific and understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An intrafamily transfer learning mechanism that reuses pre-trained deep feature extractors for new microcontroller products that share the same set of ring oscillators but possess slightly different physical characteristics, reducing the labeled data required for deployment.",
+      "rationale": "This is a Technical Mechanism, but it is largely redundant with Idea 1. The 'mechanism' described is simply the reuse of the pre-trained model from the original framework when the hardware configuration (ring oscillators) remains the same. This is a standard application of the first idea rather than a distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An interfamily transfer learning approach for heterogeneous hardware screening that adapts the feature set and fine-tunes deep feature extractors trained on legacy product data to predict performance for new microcontroller products with completely distinct characteristics.",
+      "rationale": "This is a Technical Mechanism. It proposes a distinct method for handling heterogeneous hardware (adapting the feature set and fine-tuning) compared to the simple extraction/regression in Idea 1. However, it is rated medium because the specific method for 'adapting the feature set' is underspecified, making the mechanism incomplete.",
+      "quality": "medium",
+      "revised_idea": "An interfamily transfer learning approach for heterogeneous hardware screening that predicts performance for microcontroller products with distinct characteristics by adapting the input feature set and fine-tuning deep feature extractors pre-trained on legacy product data."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__BellarminoCHKSS25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the performance screening of microcontrollers by predicting their maximum operating frequency (Fmax) using on-chip ring oscillators, which is a core task in physical design, timing verification, and semiconductor quality control.",
+    "title": "Deep Learning Strategies for Labeling and Accuracy Optimization in Microcontroller Performance Screening",
+    "conference": "TCAD",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nicolò Bellarmino",
+        "display_name": "Nicolò Bellarmino",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Riccardo Cantoro",
+        "display_name": "Riccardo Cantoro",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Martin Huch",
+        "display_name": "Martin Huch",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tobias Kilian",
+        "display_name": "Tobias Kilian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ulf Schlichtmann",
+        "display_name": "Ulf Schlichtmann",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Giovanni Squillero",
+        "display_name": "Giovanni Squillero",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
