@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A network abstraction method using 'fusion nodes' to divide computational workloads into generic pre-fusion and post-fusion streams, decoupling acceleration strategies from specific network architectures.",
+      "rationale": "This is a strong technical mechanism (Type A) that describes a specific architectural design method (fusion nodes) to achieve workload decoupling, providing enough detail to be understood as a structural abstraction.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An intra-step caching mechanism, optimized by a specific algorithm (CPS), applied to pre-fusion computational streams to reduce the computational load within a single inference step.",
+      "rationale": "This is a strong technical mechanism (Type A) that specifies the target (pre-fusion streams), the technique (intra-step caching), and the optimization driver (CPS algorithm).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel computing strategy for post-fusion streams that leverages inter-step output correlations to enable parallel execution and increase computational density.",
+      "rationale": "This is a strong technical mechanism (Type A) describing a specific dataflow/scheduling strategy (leveraging inter-step correlations) for a specific workload (post-fusion streams).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An error correction mechanism based on the inherent linear correlations of models to mitigate accumulated errors and resolve non-orthogonality issues arising from the integration of caching with other acceleration techniques.",
+      "rationale": "This is a strong technical mechanism (Type A) that identifies a specific method (utilizing linear correlations) to solve a technical problem (error accumulation/non-orthogonality) caused by system integration.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LyuNXJYML26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on inference acceleration, parallel computing, and increasing computational density for diffusion models, and was published at DAC, a premier hardware and design automation conference.",
+    "title": "CacheParallel: Comprehensively Exploring Multi-level Acceleration for Diffusion Models",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qianru Lyu",
+        "display_name": "Qianru Lyu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Di Niu 0001",
+        "display_name": "Di Niu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jinwei Xu",
+        "display_name": "Jinwei Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jingfei Jiang",
+        "display_name": "Jingfei Jiang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiangrui Yang 0002",
+        "display_name": "Xiangrui Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sheng Ma",
+        "display_name": "Sheng Ma",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dongsheng Li 0001",
+        "display_name": "Dongsheng Li",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

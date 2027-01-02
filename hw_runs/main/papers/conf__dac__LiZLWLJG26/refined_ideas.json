@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "A blending transformation mechanism that reformulates the 3D Gaussian Splatting blending process into a General Matrix Multiplication (GEMM) compatible form, enabling the use of specialized GPU Tensor Cores for acceleration.",
+      "rationale": "This is a technical mechanism (Type A) that identifies a specific algorithmic reformulation (GEMM-compatible form) to achieve a clear hardware-driven optimization goal (Tensor Core utilization). It is specific and understandable without the paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A CUDA kernel implementation utilizing a three-stage double-buffered pipeline to overlap computation and memory access, reducing stalls and improving throughput during the rendering process.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific implementation technique (a three-stage double-buffered pipeline) to optimize the dataflow between memory and computation. It is sufficiently specific to distinguish it from generic optimizations.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiZLWLJG26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the mapping of a rendering algorithm (3D Gaussian Splatting) to specific GPU hardware features (Tensor Cores) and implementing CUDA kernel-level memory/computation overlapping strategies.",
+    "title": "GEMM-GS: Accelerating 3D Gaussian Splatting on Tensor Cores with GEMM-Compatible Blending",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haomin Li 0002",
+        "display_name": "Haomin Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bowen Zhu",
+        "display_name": "Bowen Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fangxin Liu",
+        "display_name": "Fangxin Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zongwu Wang",
+        "display_name": "Zongwu Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xinran Liang",
+        "display_name": "Xinran Liang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Li Jiang 0002",
+        "display_name": "Li Jiang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Haibing Guan",
+        "display_name": "Haibing Guan",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

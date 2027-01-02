@@ -1,0 +1,91 @@
+{
+  "ratings": [
+    {
+      "idea": "Distribution-Aware Pruning (DAP): An algorithmic method that partitions weights using a hyperparameter to maximize the exploitation of lossless sparsity in the most significant bits (MSBs).",
+      "rationale": "This is a technical mechanism (algorithm) with a clearly identified approach (weight partitioning via hyperparameter) and a specific objective (lossless sparsity in MSBs). It is a standalone, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fixed Redundant Hierarchical Search (FRHS): A compression mechanism used to optimally handle remaining weight data after initial pruning.",
+      "rationale": "This is a technical mechanism (compression), but it is underspecified. The phrase 'optimally handle' is vague and does not explain the actual mechanism of the hierarchical search.",
+      "quality": "medium",
+      "revised_idea": "Fixed Redundant Hierarchical Search (FRHS): A weight compression mechanism that utilizes a hierarchical search structure to encode and store the remaining weight data following a pruning process."
+    },
+    {
+      "idea": "Two-Level Shifter: An architectural component designed to resolve bit significance mismatches occurring in specialized bit-serial encoding formats.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware component and the precise technical problem it solves (bit significance mismatches in bit-serial encoding).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Parallel Metadata-Weight Pipelines: A hardware pipeline structure that supports variable bitwidths and hides metadata processing overhead through parallel execution.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural structure and the technical means (parallel execution) used to achieve its goal (hiding metadata overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Activation Sum Generator: A hardware module designed to support the operation of a time-multiplexed metadata pipeline.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes the module's purpose (supporting a pipeline) rather than how the module actually functions or what makes its implementation novel.",
+      "quality": "medium",
+      "revised_idea": "Activation Sum Generator: A specialized hardware module that generates activation sums to coordinate and drive the data flow of a time-multiplexed metadata pipeline."
+    },
+    {
+      "idea": "Dual-mode accelerator operation: An architectural capability that enables a single hardware unit to handle both linear and attention layers within Transformer models.",
+      "rationale": "This is a weak contribution. It describes a general architectural capability or objective (unified compute for linear and attention layers) rather than a specific technical mechanism or method to achieve that capability.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiaoZSZSLW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of the 'Duet' accelerator, detailing specific hardware architectural components such as two-level shifters, parallel pipelines, and activation sum generators to optimize bit-serial Transformer execution.",
+    "title": "Duet: Exploiting High-Order Lossless Sparsity for Bit-Serial Transformer Acceleration via Distribution-Aware Pruning",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Heng Liao",
+        "display_name": "Heng Liao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Runzhou Zhang",
+        "display_name": "Runzhou Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Faxian Sun",
+        "display_name": "Faxian Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yifan Zhang",
+        "display_name": "Yifan Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kejia Shi",
+        "display_name": "Kejia Shi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haodong Lu 0001",
+        "display_name": "Haodong Lu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Kun Wang 0005",
+        "display_name": "Kun Wang",
+        "position": 6
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research targets the vulnerabilities of GPU-centric MoE offloading acceleration strategies, specifically focusing on how adversarial inputs can disrupt hardware-level optimizations like expert caching (temporal locality) and prefetching.",
+  "ideas": [
+    "A gradient-based universal adversarial attack that utilizes a hidden prefix embedding to disrupt the performance of GPU-centric Mixture-of-Experts (MoE) offloading acceleration systems.",
+    "A Cache Temporal Locality Minimization (TLM) mechanism designed to model and break the temporal locality of expert access in MoE models, thereby increasing the frequency of expert replacements in the cache.",
+    "A Prefetch Expert Prediction Misleading (EPM) mechanism that models and disrupts the predictability of expert prefetching, forcing the system to load incorrect experts and increase inference latency.",
+    "A scheduler designed to balance attack targets to effectively disable hardware acceleration across various MoE models and device configurations."
+  ]
+}

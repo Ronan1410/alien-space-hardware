@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A matrix restructuring method that utilizes column-wise energy distribution to create compressed matrix formats aligned with the execution granularity of a hardware processing element (PE) array.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete method (column-wise energy distribution) to achieve a specific hardware-aligned goal (compressed formats matching PE granularity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Metadata-guided operand scheduling for managing data flow and execution in compressed general matrix-matrix multiplication (GEMM) acceleration.",
+      "rationale": "This is a technical mechanism but is underspecified. While it identifies the use of metadata for scheduling in GEMM, it does not explain the actual scheduling logic or the nature of the metadata.",
+      "quality": "medium",
+      "revised_idea": "An operand scheduling mechanism that utilizes metadata to manage data flow and execution sequences specifically for compressed general matrix-matrix multiplication (GEMM) accelerators."
+    },
+    {
+      "idea": "A reconfigurable systolic PE array architecture designed to support energy-aware compressed GEMM execution at a PE-granular level.",
+      "rationale": "This is a technical mechanism but lacks sufficient detail on the reconfiguration method or how 'energy-awareness' is implemented at the PE-granular level.",
+      "quality": "medium",
+      "revised_idea": "A reconfigurable systolic PE array architecture that enables energy-aware compressed GEMM execution through reconfiguration at the granularity of individual processing elements."
+    },
+    {
+      "idea": "Dedicated hardware support for partial-sum accumulation integrated with RISC-V ISA extensions to facilitate the control and processing of compressed matrix kernels.",
+      "rationale": "This is a strong technical mechanism. It clearly defines the contribution: a combination of specific hardware (partial-sum accumulation) and software interface (RISC-V ISA extensions) for a specific workload.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiYXLWZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes an ASIC implementation (PEACE-Hw) featuring a reconfigurable systolic PE array, RISC-V ISA extensions, and specific hardware mechanisms for GEMM acceleration.",
+    "title": "PEACE: Algorithm-Hardware Co-Design for PE-Granular Energy-Aware Compressed GEMM Acceleration",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yueting Li 0001",
+        "display_name": "Yueting Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Terry Tao Ye",
+        "display_name": "Terry Tao Ye",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:He Xiao",
+        "display_name": "He Xiao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhengwu Liu",
+        "display_name": "Zhengwu Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ngai Wong 0001",
+        "display_name": "Ngai Wong",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weisheng Zhao 0001",
+        "display_name": "Weisheng Zhao",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

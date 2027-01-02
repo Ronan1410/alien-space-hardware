@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A token-stationary dataflow that abstracts the multiplication between expert parameters and input tensors of varying sizes, designed to handle the sparse activation patterns of Mixture-of-Experts (MoE) models.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a specific architectural approach (token-stationary dataflow) and a specific method (abstraction of variable-sized multiplication) to address a known challenge in MoE hardware (sparse activation patterns).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reconfigurable systolic array designed to eliminate redundant computations caused by the padding required when processing experts with varying token counts.",
+      "rationale": "Type A (Technical Mechanism). It identifies a specific hardware structure (reconfigurable systolic array) and a clearly defined mechanism (reconfigurability to eliminate padding-induced redundancy) to solve a specific problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive memory subsystem designed to reduce the energy waste and computational overhead associated with padding-induced redundancies in MoE model inference.",
+      "rationale": "Type A (Technical Mechanism). While it identifies a component (adaptive memory subsystem) and a problem (padding-induced redundancies), it is underspecified because it does not explain the mechanism of adaptation (e.g., dynamic allocation, compression, or tiling) that enables the reduction in overhead.",
+      "quality": "medium",
+      "revised_idea": "An adaptive memory subsystem designed to reduce the energy waste and computational overhead associated with padding-induced redundancies in MoE model inference."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiWQXHYLLZLJ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware accelerator (FineMoE) specifically designed for MoE model inference, incorporating architectural components such as a reconfigurable systolic array and an adaptive memory subsystem.",
+    "title": "An Energy-Efficient Dataflow Architecture for Efficient MoE Model Inference",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kexin Li",
+        "display_name": "Kexin Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qinggang Wang",
+        "display_name": "Qinggang Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chuanhui Qi",
+        "display_name": "Chuanhui Qi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shaoxian Xu",
+        "display_name": "Shaoxian Xu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wenkan Huang",
+        "display_name": "Wenkan Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xiangzheng Yang",
+        "display_name": "Xiangzheng Yang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ruoshi Li",
+        "display_name": "Ruoshi Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Bo Liu 0057",
+        "display_name": "Bo Liu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Long Zheng 0003",
+        "display_name": "Long Zheng",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A defense mechanism against transient execution attacks and control-flow hijacking on ARM64 that integrates speculative execution and control-flow dependencies with Pointer Authentication (PA) modifiers and Branch Target Identification (BTI) hardware primitives.",
+      "rationale": "This is a strong technical mechanism (Type A) because it describes a specific architectural approach (integrating speculative/control-flow dependencies with specific ARM64 hardware primitives) to solve identifiable security problems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A performance optimization technique termed 'modifier fusion' that reduces security overhead by merging defense operations across different protection layers.",
+      "rationale": "This is a medium technical mechanism (Type A). While it names a specific technique ('modifier fusion'), it is underspecified regarding how the 'merging' of operations is actually implemented (e.g., at the instruction level, microarchitectural level, or via logic minimization).",
+      "quality": "medium",
+      "revised_idea": "A performance optimization technique termed 'modifier fusion' that reduces security overhead by merging defense operations across different protection layers."
+    },
+    {
+      "idea": "A register-level optimization technique termed 'carrier reuse' that minimizes overhead by reusing registers associated with protected variables.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific optimization name, the level of granularity (register-level), and the specific method (reusing registers associated with protected variables).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__OuyangLHMH26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a compiler-based security framework that explicitly leverages ARM64 microarchitectural features (Pointer Authentication and Branch Target Identification) to mitigate hardware-level transient execution attacks.",
+    "title": "Janus: Compiler-Based Defense Against Transient Execution Attacks Using ARM Hardware Primitives",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ciyan Ouyang",
+        "display_name": "Ciyan Ouyang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Peinan Li",
+        "display_name": "Peinan Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yubiao Huang",
+        "display_name": "Yubiao Huang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Meng 0002",
+        "display_name": "Dan Meng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rui Hou 0001",
+        "display_name": "Rui Hou",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

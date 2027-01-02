@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific heterogeneous computer architecture (GPU-CPU-NDP) and memory-centric compute mapping to optimize Mixture-of-Experts (MoE) inference, involving DIMM-NDP (Near-Data Processing) and CPU AMX (Advanced Matrix Extensions).",
+  "ideas": [
+    "A GPU-CPU-NDP hybrid architecture that optimizes Mixture-of-Experts (MoE) inference by partitioning experts into three categories (hot, warm, and cold) and mapping them to the most appropriate compute unit: the GPU, an AMX-enabled CPU, or DIMM-based Near-Data Processing (NDP) units.",
+    "A bottleneck-aware expert scheduling policy designed to manage the execution of experts across a heterogeneous GPU-CPU-NDP compute hierarchy.",
+    "A prediction-driven dynamic relayout and rebalancing scheme that adjusts the placement of MoE experts across different hardware compute units based on predicted access patterns."
+  ]
+}

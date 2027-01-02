@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A row-aligned data placement mechanism for sparse attention that colocates required key-value (KV) cache entries within a single DRAM row to prevent irregular memory accesses and minimize unnecessary DRAM row activations and rewrites.",
+      "rationale": "This is a technical mechanism (Type A) that provides a specific implementation method (row-aligned placement/colocation) and identifies the direct hardware-level benefits (reduction in DRAM row activations and rewrites).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An activation-aware scheduling strategy for Processing-in-Memory (PIM) systems designed to optimize the execution of sparse attention during large language model decoding.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It identifies the concept (activation-aware scheduling) and the application (PIM/sparse attention), but does not explain the specific logic or how the activation information is utilized to guide the scheduling.",
+      "quality": "medium",
+      "revised_idea": "An activation-aware scheduling strategy for Processing-in-Memory (PIM) systems designed to optimize the execution of sparse attention during large language model decoding."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ParkHYCK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing memory access patterns and scheduling specifically for Processing-in-Memory (PIM) architectures, addressing DRAM row activation and data movement constraints.",
+    "title": "REFLEX: Rewrite-Free Row-Aligned Sparse Attention for Efficient LLM Execution on PIM",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Juhong Park",
+        "display_name": "Juhong Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yintao He",
+        "display_name": "Yintao He",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sangheum Yeon",
+        "display_name": "Sangheum Yeon",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jong Hwan Ko",
+        "display_name": "Jong Hwan Ko",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing the mapping of a rendering algorithm (3D Gaussian Splatting) to specific GPU hardware features (Tensor Cores) and implementing CUDA kernel-level memory/computation overlapping strategies.",
+  "ideas": [
+    "A blending transformation mechanism that reformulates the 3D Gaussian Splatting blending process into a General Matrix Multiplication (GEMM) compatible form, enabling the use of specialized GPU Tensor Cores for acceleration.",
+    "A CUDA kernel implementation utilizing a three-stage double-buffered pipeline to overlap computation and memory access, reducing stalls and improving throughput during the rendering process."
+  ]
+}

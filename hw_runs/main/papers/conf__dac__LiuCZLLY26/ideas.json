@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper describes a specialized inference engine (SPADE) designed to accelerate video diffusion transformers. It involves hardware-aware optimizations including a custom executor with flash block-sparse attention, kernel grouping, and runtime scheme generation, and was published at DAC, a premier hardware and design automation venue.",
+  "ideas": [
+    "A training-free mechanism for input-adaptive sparsity in video diffusion transformers that utilizes 3D blocking candidates and Summarizer/Estimator expressions to formalize dynamic attention masks.",
+    "A runtime scheme generation process that employs a head-wise policy to determine optimal execution strategies for sparse attention based on the input data.",
+    "An inference executor for sparse attention that combines low-overhead index searching, flash block-sparse attention kernels, and kernel grouping to minimize the computational and memory overhead of executing sparse patterns."
+  ]
+}

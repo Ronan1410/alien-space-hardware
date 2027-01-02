@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a specific FPGA accelerator architecture featuring a mode-switchable processing element array, specialized hardware units (top-k unit, routable adder tree), and a kernel offloading mechanism (DALO).",
+  "ideas": [
+    "A unified layer mapping strategy that abstracts diverse multimodal workloads (such as ViTs, CNNs, and GNNs) into common mathematical primitives, specifically DDMM, SDDMM, and SpMM, to support them on a single-bitstream accelerator.",
+    "A runtime-adaptive hardware engine that employs a shared processing element (PE) array capable of switching between weight-stationary systolic, output-stationary systolic, and SIMD modes, as well as a routable adder tree (RADT).",
+    "A width-matched, two-stage top-k hardware unit designed for in-stream token pruning to reduce computational overhead in transformer-based pipelines.",
+    "Dependency-aware layer offloading (DALO), a scheduling mechanism that overlaps the execution of independent kernels across reconfigurable processing units to maximize hardware utilization."
+  ]
+}

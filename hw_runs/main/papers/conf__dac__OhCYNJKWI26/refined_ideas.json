@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified layer mapping strategy that abstracts diverse multimodal workloads (such as ViTs, CNNs, and GNNs) into common mathematical primitives, specifically DDMM, SDDMM, and SpMM, to support them on a single-bitstream accelerator.",
+      "rationale": "This is a technical mechanism (design method). It specifies the exact mathematical primitives used for abstraction to enable hardware flexibility, making it a specific and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime-adaptive hardware engine that employs a shared processing element (PE) array capable of switching between weight-stationary systolic, output-stationary systolic, and SIMD modes, as well as a routable adder tree (RADT).",
+      "rationale": "This is a technical mechanism (architecture). It clearly identifies the hardware components (PE array, RADT) and the specific operational modes it supports, providing a concrete structural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A width-matched, two-stage top-k hardware unit designed for in-stream token pruning to reduce computational overhead in transformer-based pipelines.",
+      "rationale": "This is a technical mechanism (hardware structure). It describes a specific circuit implementation (two-stage, width-matched) for a concrete task (top-k token pruning), which is a distinct architectural component.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dependency-aware layer offloading (DALO), a scheduling mechanism that overlaps the execution of independent kernels across reconfigurable processing units to maximize hardware utilization.",
+      "rationale": "This is a technical mechanism (scheduling algorithm). It identifies a specific method (dependency-aware overlapping of independent kernels) to improve hardware utilization, which is a reusable technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__OhCYNJKWI26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific FPGA accelerator architecture featuring a mode-switchable processing element array, specialized hardware units (top-k unit, routable adder tree), and a kernel offloading mechanism (DALO).",
+    "title": "TRINE: A Token-Aware, Runtime-Adaptive FPGA Inference Engine for Multimodal AI",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunwoo Oh",
+        "display_name": "Hyunwoo Oh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hanning Chen",
+        "display_name": "Hanning Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sanggeon Yun",
+        "display_name": "Sanggeon Yun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Ni 0001",
+        "display_name": "Yang Ni",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Suyeon Jang",
+        "display_name": "Suyeon Jang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Behnam Khaleghi",
+        "display_name": "Behnam Khaleghi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Fei Wen 0003",
+        "display_name": "Fei Wen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

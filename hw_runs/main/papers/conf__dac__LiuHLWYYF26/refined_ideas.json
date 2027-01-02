@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Use of erasure coding instead of replication to distribute hot prefix KV cache blocks (organized as profile-guided objects) across multiple nodes to improve load balancing and reduce storage overhead.",
+      "rationale": "Type A (Technical Mechanism). This is a strong contribution because it specifies a concrete technical approach (erasure coding), a specific data organization (profile-guided objects), and a clear application (hot prefix KV cache blocks) to solve specific distributed system problems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive striping of encoded cache blocks to optimize the distribution and access patterns of distributed KV cache data.",
+      "rationale": "Type A (Technical Mechanism). While it identifies a mechanism (adaptive striping), it is underspecified because it does not explain the logic of the adaptation or what parameters are being adjusted.",
+      "quality": "medium",
+      "revised_idea": "Adaptive striping of encoded cache blocks to optimize the distribution and access patterns of distributed KV cache data."
+    },
+    {
+      "idea": "Pipelined reading optimizations for the retrieval of erasure-coded prefix caches to reduce the time to first token (TTFT) in LLM serving.",
+      "rationale": "Type A (Technical Mechanism). It identifies a technique (pipelined reading/retrieval), but lacks the necessary detail regarding which stages of the retrieval process (e.g., network, decoding, or reconstruction) are being pipelined.",
+      "quality": "medium",
+      "revised_idea": "Pipelined reading optimizations for the retrieval of erasure-coded prefix caches to reduce the time to first token (TTFT) in LLM serving."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiuHLWYYF26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a distributed storage and retrieval framework for KV caches in LLM serving, specifically focusing on data placement (erasure coding and adaptive striping) and communication optimizations (pipelined reading) to improve system load balancing and latency.",
+    "title": "ECPrefix: Erasure-Coded Prefix KV Cache for Optimizing Load Balancing in Large Language Model Serving",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Feifan Liu",
+        "display_name": "Feifan Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuchong Hu",
+        "display_name": "Yuchong Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mingqi Li",
+        "display_name": "Mingqi Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lin Wang",
+        "display_name": "Lin Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chenxuan Yao",
+        "display_name": "Chenxuan Yao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhenghao Yu",
+        "display_name": "Zhenghao Yu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

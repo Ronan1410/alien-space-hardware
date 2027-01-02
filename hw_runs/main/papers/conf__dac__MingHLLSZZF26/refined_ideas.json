@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "Asymmetric partitioning for pipelined checkpointing, which employs small partition sizes during the forward pass to prevent bandwidth stalls and large partition sizes during the backward pass to minimize startup overhead.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (asymmetric partitioning), details the implementation logic (small sizes in forward pass vs. large sizes in backward pass), and explains the technical motivation for each (preventing bandwidth stalls vs. minimizing startup overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Selective partition compression to reduce the amount of data transferred during the checkpointing process.",
+      "rationale": "This is a weak idea because it describes a research topic or objective rather than a specific technical mechanism. While it mentions 'selective compression,' it fails to explain the criteria, algorithm, or logic used to perform the selection, making it a generic statement of intended improvement.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Batched flushing of checkpoint partitions to optimize the efficiency of writing data to persistent storage.",
+      "rationale": "This is a weak idea. It describes a common optimization technique and its goal, but lacks the specific implementation details, scheduling policies, or hardware structures that would make it a distinct and identifiable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__MingHLLSZZF26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses distributed training efficiency by optimizing checkpointing mechanisms to mitigate hardware-level constraints such as memory bandwidth stalls and startup overhead on GPU clusters.",
+    "title": "AsymCheck: Asymmetric Partitioned Checkpointing for Efficient Large Language Model Training",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhangqiang Ming",
+        "display_name": "Zhangqiang Ming",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuchong Hu",
+        "display_name": "Yuchong Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhiyuan Luo",
+        "display_name": "Zhiyuan Luo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Patrick P. C. Lee",
+        "display_name": "Patrick P. C. Lee",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuanhao Shu",
+        "display_name": "Yuanhao Shu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xinjue Zheng",
+        "display_name": "Xinjue Zheng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wenxiang Zhou",
+        "display_name": "Wenxiang Zhou",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Dan Feng 0001",
+        "display_name": "Dan Feng",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

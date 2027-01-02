@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a distributed storage and retrieval framework for KV caches in LLM serving, specifically focusing on data placement (erasure coding and adaptive striping) and communication optimizations (pipelined reading) to improve system load balancing and latency.",
+  "ideas": [
+    "Use of erasure coding instead of replication to distribute hot prefix KV cache blocks (organized as profile-guided objects) across multiple nodes to improve load balancing and reduce storage overhead.",
+    "Adaptive striping of encoded cache blocks to optimize the distribution and access patterns of distributed KV cache data.",
+    "Pipelined reading optimizations for the retrieval of erasure-coded prefix caches to reduce the time to first token (TTFT) in LLM serving."
+  ]
+}

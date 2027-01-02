@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A generalization of adaptive-precision quantization (APQ) that utilizes per-group dynamic zero-points to support asymmetric quantization, allowing the technique to be applied to activation data that does not naturally cluster near zero.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific algorithm (generalization of APQ), the concrete method (per-group dynamic zero-points), and the specific problem it solves (asymmetric quantization for non-zero-centered data).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A workload balancing mechanism for adaptive-precision computation that employs an intra-channel grouping strategy and data reordering to mitigate the computational imbalance caused by variable precision.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly defines a scheduling/workload balancing strategy (intra-channel grouping and data reordering) to address a specific hardware challenge (computational imbalance in variable precision).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual-precision protection scheme for weight quantization that identifies and applies higher precision to vulnerable channels to maintain accuracy in low-precision (4-5 bit) post-training quantization.",
+      "rationale": "This is a technical mechanism (Type A) but is rated medium because it is underspecified. While it identifies the goal and the general approach, it does not explain the specific mechanism or metric used to 'identify' the vulnerable channels, making the contribution incomplete.",
+      "quality": "medium",
+      "revised_idea": "A dual-precision protection scheme for weight quantization that identifies and applies higher precision to vulnerable channels to maintain accuracy in low-precision (4-5 bit) post-training quantization."
+    },
+    {
+      "idea": "A bit-serial hardware accelerator architecture featuring a lightweight reorder engine designed to efficiently handle the variable precision and data reordering requirements of adaptive-precision quantization.",
+      "rationale": "This is a strong technical architecture (Type A). It specifies the hardware type (bit-serial), a specific architectural component (lightweight reorder engine), and the technical requirement it addresses (variable precision and data reordering).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LuoGJLH26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel bit-serial hardware accelerator architecture and a corresponding quantization scheme to optimize the execution of Deep Neural Networks (DNNs).",
+    "title": "HAP: Efficient Quantization Harnessing Adaptive Precision for DNN Hardware Acceleration",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Erjing Luo",
+        "display_name": "Erjing Luo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinkuang Geng",
+        "display_name": "Xinkuang Geng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Honglan Jiang",
+        "display_name": "Honglan Jiang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Leibo Liu",
+        "display_name": "Leibo Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jie Han 0001",
+        "display_name": "Jie Han",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

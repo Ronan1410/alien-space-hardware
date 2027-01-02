@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPU-CPU-NDP hybrid architecture that optimizes Mixture-of-Experts (MoE) inference by partitioning experts into three categories (hot, warm, and cold) and mapping them to the most appropriate compute unit: the GPU, an AMX-enabled CPU, or DIMM-based Near-Data Processing (NDP) units.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach (GPU-CPU-NDP hybrid) and a concrete methodology for data mapping (partitioning experts by 'temperature'—hot, warm, cold) to specific hardware targets. The mechanism is clearly identifiable and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bottleneck-aware expert scheduling policy designed to manage the execution of experts across a heterogeneous GPU-CPU-NDP compute hierarchy.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. While it identifies the goal (scheduling across a hierarchy), the term 'bottleneck-aware' is a generic descriptor and does not explain the actual mechanism used to identify or resolve those bottlenecks.",
+      "quality": "medium",
+      "revised_idea": "A scheduling policy for MoE expert execution across a heterogeneous GPU-CPU-NDP hierarchy that dynamically adjusts execution order or mapping based on identified hardware bottlenecks."
+    },
+    {
+      "idea": "A prediction-driven dynamic relayout and rebalancing scheme that adjusts the placement of MoE experts across different hardware compute units based on predicted access patterns.",
+      "rationale": "This is a Technical Mechanism. It defines a specific operation (dynamic relayout and rebalancing) driven by a specific trigger (predicted access patterns) to optimize expert placement across a heterogeneous system. It is a distinct contribution from the initial mapping and the execution scheduling.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__PanHHLZCWLHW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific heterogeneous computer architecture (GPU-CPU-NDP) and memory-centric compute mapping to optimize Mixture-of-Experts (MoE) inference, involving DIMM-NDP (Near-Data Processing) and CPU AMX (Advanced Matrix Extensions).",
+    "title": "TriMoE: Augmenting GPU with AMX-Enabled CPU and DIMM-NDP for High-Throughput MoE Inference via Offloading",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yudong Pan",
+        "display_name": "Yudong Pan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yintao He",
+        "display_name": "Yintao He",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tianhua Han",
+        "display_name": "Tianhua Han",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Lian Liu",
+        "display_name": "Lian Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shixin Zhao",
+        "display_name": "Shixin Zhao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhirong Chen",
+        "display_name": "Zhirong Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mengdi Wang 0004",
+        "display_name": "Mengdi Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Cangyuan Li",
+        "display_name": "Cangyuan Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yinhe Han 0001",
+        "display_name": "Yinhe Han",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Ying Wang 0001",
+        "display_name": "Ying Wang",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

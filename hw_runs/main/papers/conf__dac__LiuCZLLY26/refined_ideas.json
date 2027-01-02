@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A training-free mechanism for input-adaptive sparsity in video diffusion transformers that utilizes 3D blocking candidates and Summarizer/Estimator expressions to formalize dynamic attention masks.",
+      "rationale": "This is a technical mechanism that identifies a specific method (training-free, 3D blocking, Summarizer/Estimator expressions) for a specific task (input-adaptive sparsity in video diffusion transformers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime scheme generation process that employs a head-wise policy to determine optimal execution strategies for sparse attention based on the input data.",
+      "rationale": "This is a technical mechanism (a head-wise policy for runtime scheme generation), but it is underspecified because it does not define the nature or types of the execution strategies being selected.",
+      "quality": "medium",
+      "revised_idea": "A runtime scheme generation process that employs a head-wise policy to select execution strategies for sparse attention based on the input data."
+    },
+    {
+      "idea": "An inference executor for sparse attention that combines low-overhead index searching, flash block-sparse attention kernels, and kernel grouping to minimize the computational and memory overhead of executing sparse patterns.",
+      "rationale": "This is a technical mechanism describing a concrete implementation/executor that combines specific techniques (index searching, flash kernels, and kernel grouping) to achieve a hardware-related optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiuCZLLY26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper describes a specialized inference engine (SPADE) designed to accelerate video diffusion transformers. It involves hardware-aware optimizations including a custom executor with flash block-sparse attention, kernel grouping, and runtime scheme generation, and was published at DAC, a premier hardware and design automation venue.",
+    "title": "SPADE: An Input-Adaptive Sparse Attention Engine for Fast Video Diffusion Models Inference",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shanghao Liu",
+        "display_name": "Shanghao Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Renze Chen",
+        "display_name": "Renze Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Size Zheng 0001",
+        "display_name": "Size Zheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuanqiang Liu",
+        "display_name": "Yuanqiang Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yun Liang 0001",
+        "display_name": "Yun Liang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hailong Yang 0002",
+        "display_name": "Hailong Yang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

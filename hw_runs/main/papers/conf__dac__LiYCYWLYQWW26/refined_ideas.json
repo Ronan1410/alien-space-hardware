@@ -1,0 +1,100 @@
+{
+  "ratings": [
+    {
+      "idea": "Greedy G-shuffle, a lightweight, general-purpose quantization method designed to reduce the bit-width of convolution-heavy Vision Transformers (ViTs) for edge dense prediction tasks.",
+      "rationale": "Technical Mechanism. It identifies a specific named method, but it is underspecified as it describes the purpose and target rather than the actual mechanism of the 'greedy' or 'shuffle' operations.",
+      "quality": "medium",
+      "revised_idea": null
+    },
+    {
+      "idea": "A PCA-based, channel-wise weight assignment mechanism tailored for lightweight ViTs to optimize weight distribution prior to quantization.",
+      "rationale": "Technical Mechanism. It identifies the tool (PCA) and the target (channel-wise weights), but the specific mechanism of how PCA is used to perform the assignment is not fully explained.",
+      "quality": "medium",
+      "revised_idea": "A channel-wise weight assignment mechanism using Principal Component Analysis (PCA) to optimize weight distribution in lightweight ViTs prior to quantization."
+    },
+    {
+      "idea": "A reconfigurable LUT-based compute-in-memory (CiM) macro architecture capable of accelerating both static and dynamic matrix operations.",
+      "rationale": "Technical Mechanism. This is a concrete hardware architecture with a specific implementation (LUT-based CiM) and a clearly defined technical capability.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-utilization pipeline- and tensor-parallel dataflow designed to handle the heterogeneous workloads of different Vision Transformer (ViT) layers.",
+      "rationale": "Technical Mechanism. It describes a dataflow strategy, but it is underspecified; 'high-utilization' is a performance goal, and the specific way pipeline and tensor parallelism are combined for ViT heterogeneity is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A pipeline- and tensor-parallel dataflow architecture specifically designed to map the heterogeneous workloads of different Vision Transformer (ViT) layers."
+    },
+    {
+      "idea": "A circuit-level implementation utilizing high-density 1TnR VRRAM (Vertical RRAM) with flexible read paths and channel-wise hardware remapping to support mixed-precision INT4/2/1 weights while minimizing area overhead.",
+      "rationale": "Technical Mechanism. This is a highly specific circuit contribution that identifies the technology (1TnR VRRAM), the structural mechanisms (flexible read paths, hardware remapping), and the precise supported precision (INT4/2/1).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__LiYCYWLYQWW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a full-stack hardware accelerator involving circuit-level design (1TnR VRRAM), architecture-level design (reconfigurable LUT-based CiM macro), and a specialized dataflow for Vision Transformers.",
+    "title": "Reconfigurable 3D-VRRAM LUT-CiM with Greedy G-shuffle Quantization for End-to-End 4-bit ViTs in Edge Dense Prediction",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yi Li 0049",
+        "display_name": "Yi Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zijian Ye",
+        "display_name": "Zijian Ye",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhaori Cong",
+        "display_name": "Zhaori Cong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shengzhe Yan",
+        "display_name": "Shengzhe Yan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Songqi Wang",
+        "display_name": "Songqi Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ning Lin",
+        "display_name": "Ning Lin",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jinshan Yue",
+        "display_name": "Jinshan Yue",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xiaojuan Qi 0001",
+        "display_name": "Xiaojuan Qi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zhongrui Wang",
+        "display_name": "Zhongrui Wang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Han Wang 0008",
+        "display_name": "Han Wang",
+        "position": 9
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
