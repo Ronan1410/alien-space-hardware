@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A host–FPGA co-design that transforms irregular sparse matrix-dense matrix multiplication (SpMM) computations into streamable, tile-level execution units to mitigate irregular control flow and fragmented memory accesses.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural approach (host–FPGA co-design) and a clear, identifiable transformation (irregular SpMM to streamable, tile-level execution units) to achieve a specific technical goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sparsity-aware data reordering mechanism designed to facilitate more regular data movement and improve hardware utilization during sparse computations.",
+      "rationale": "This is a weak idea. It is an underspecified implementation detail of the transformation described in the first idea. It describes the intended motivation/goal (regular data movement) rather than a specific, identifiable technical method or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An execution-oriented sparse representation that, when used in conjunction with data reordering, optimizes data structures to improve memory access efficiency in sparse workloads.",
+      "rationale": "This is a weak idea. It is a redundant and underspecified implementation detail of the first idea. It provides a generic description of a data structure without specifying the actual mechanism or structural characteristics that make it 'execution-oriented.'",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__LiPV26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific FPGA-based architecture and a host-FPGA co-design to optimize sparse matrix multiplication, focusing on hardware-level concerns like pipeline efficiency, memory access patterns, and data movement.",
+    "title": "A Streaming FPGA Architecture for Sparse Matrix Multiplication with Sparsity-Aware Data Reordering",
+    "conference": "FCCM",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuxuan Li",
+        "display_name": "Shuxuan Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nikela Papadopoulou",
+        "display_name": "Nikela Papadopoulou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wim Vanderbauwhede",
+        "display_name": "Wim Vanderbauwhede",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

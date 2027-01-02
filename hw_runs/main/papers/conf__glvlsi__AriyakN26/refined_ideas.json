@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-signal, ADC-less temporal sensor front-end that employs odd/even phased analog state reuse and in-pixel temporal differencing to extract motion-relevant information via pulse-width modulation (PWM).",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete architecture (ADC-less front-end) and the precise methods used to achieve the goal (odd/even phased analog state reuse and in-pixel temporal differencing), making it a distinct and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compact, counter-based digital readout path designed to digitize PWM-encoded temporal difference signals into a digital interface qualified by a DATA_VALID signal.",
+      "rationale": "This is a technical mechanism, but it is rated medium because using counters to digitize PWM signals is a standard digital design pattern. The contribution is underspecified; it does not explain what makes this specific counter-based path novel or 'compact' compared to conventional PWM-to-digital converters.",
+      "quality": "medium",
+      "revised_idea": "A digital readout architecture that employs counters to digitize PWM-encoded temporal difference signals, utilizing a DATA_VALID signal to synchronize the output interface."
+    },
+    {
+      "idea": "A sensor-to-photonic interface architecture that enables near-sensor photonic processing by converting temporally preprocessed sensor outputs directly into optical activations, reducing the need to export raw image data.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural interface that bridges temporal sensing and photonic processing, clearly stating the method (converting preprocessed outputs to optical activations) and the technical objective (reducing raw data export).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__AriyakN26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper details the mixed-signal implementation of a sensor front-end, including circuit-level mechanisms (ADC-less readout, counter-based digitization), CMOS fabrication context (TSMC 0.18 μm), and hardware-to-photonic interface design.",
+    "title": "A Mixed-Signal Implementation of an ADC-Less Ping-Pong Temporal Front-End for Sensor-to-Photonic Processing",
+    "conference": "GLVLSI",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Goker Ariyak",
+        "display_name": "Goker Ariyak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mahdi Nikdast",
+        "display_name": "Mahdi Nikdast",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

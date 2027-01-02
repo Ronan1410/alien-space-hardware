@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A structured parallelization method for scaling computational graphs across a 2D array of processing elements that exploits dedicated memory tiles to facilitate entirely on-chip data movement.",
+      "rationale": "This is a strong technical mechanism (Category A). It identifies a specific architectural approach (structured parallelization) and a concrete hardware implementation detail (dedicated memory tiles) used to achieve a specific goal (on-chip data movement for graph scaling).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A graph placement and search algorithm designed to derive deterministic, compact, and topology-optimized mappings of multi-layer implementations onto a physical 2D hardware grid.",
+      "rationale": "This is a strong technical mechanism (Category A). It describes a specific algorithm for a concrete task (graph placement/mapping) and specifies the properties of the resulting mapping (deterministic, compact, topology-optimized).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A generalized linear-layer kernel implementation that incorporates intrinsic support for fused bias addition and ReLU activation to optimize execution efficiency.",
+      "rationale": "This is a technical mechanism (Category A), but it is rated weak because operator fusion (fusing bias and ReLU into a linear layer) is a generic and standard optimization technique in deep learning hardware and software. It lacks a specific, novel technical approach to distinguish it from common implementation practice.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__DanopoulosLSDKLP26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research presents a compilation framework that specifically addresses hardware-level constraints, including VLIW execution, 2D array scaling, memory tile exploitation, and physical 2D grid placement for a specific accelerator architecture.",
+    "title": "AIE4ML: An End-to-End Framework for Compiling Neural Networks for the Next Generation of AMD AI Engines",
+    "conference": "FCCM",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dimitrios Danopoulos",
+        "display_name": "Dimitrios Danopoulos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Enrico Lupi",
+        "display_name": "Enrico Lupi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chang Sun",
+        "display_name": "Chang Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sebastian Dittmeier",
+        "display_name": "Sebastian Dittmeier",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Michael Kagan",
+        "display_name": "Michael Kagan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Vladimir Loncar",
+        "display_name": "Vladimir Loncar",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Maurizio Pierini",
+        "display_name": "Maurizio Pierini",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

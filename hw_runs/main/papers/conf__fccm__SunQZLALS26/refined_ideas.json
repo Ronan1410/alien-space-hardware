@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A training-to-hardware mapping mechanism using LUT-Dense and LUT-Conv layers that utilize regular, accelerator-efficient tensor operations during GPU training and are subsequently compiled into logic-based Look-Up Tables (LUTs) for FPGA implementation.",
+      "rationale": "Technical Mechanism. The idea describes a concrete architectural mapping strategy using specific layer types (LUT-Dense/LUT-Conv) to bridge the gap between GPU training and FPGA implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Fine-grained, element-wise heterogeneous quantization that incorporates zero-bit pruning to optimize the trade-off between model accuracy and hardware resource consumption.",
+      "rationale": "Technical Mechanism. While it identifies a specific technique (heterogeneous quantization with zero-bit pruning), it lacks the underlying algorithmic details required to be understood as a standalone technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained, element-wise heterogeneous quantization mechanism that incorporates zero-bit pruning to optimize the trade-off between model accuracy and hardware resource consumption."
+    },
+    {
+      "idea": "A LUT-aware resource surrogate used during training to enable the automatic exploration of accuracy-versus-resource trade-offs without requiring manual bit-width tuning.",
+      "rationale": "Technical Mechanism. It describes a specific technical component (a LUT-aware resource surrogate) used to automate a specific optimization task during the training process.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified design, compilation, and bit-exact verification workflow for hybrid architectures that integrate LUT-based logic with conventional arithmetic hardware blocks.",
+      "rationale": "Experimental Procedure. This describes a development and verification workflow/process rather than a specific, reusable technical mechanism or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__SunQZLALS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing the implementation of neural networks on FPGA hardware by mapping operations to logic Look-Up Tables (LUTs) and developing specialized layers and toolchains for hardware-efficient deployment.",
+    "title": "HGQ-LUT: Fast LUT-Aware Training and Efficient Architectures for DNN Inference",
+    "conference": "FCCM",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chang Sun",
+        "display_name": "Chang Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhiqiang Que",
+        "display_name": "Zhiqiang Que",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bakhtiar Zadeh",
+        "display_name": "Bakhtiar Zadeh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qibin Liu",
+        "display_name": "Qibin Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kevin H. Alvarez",
+        "display_name": "Kevin H. Alvarez",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wayne Luk",
+        "display_name": "Wayne Luk",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Maria Spiropulu",
+        "display_name": "Maria Spiropulu",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

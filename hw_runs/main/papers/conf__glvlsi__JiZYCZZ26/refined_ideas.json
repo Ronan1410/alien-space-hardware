@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A direct inter-layer communication mechanism for DNN layers within an AI Engine (AIE) array that bypasses the FPGA fabric and shared memory tiles to reduce communication latency.",
+      "rationale": "Technical Mechanism: It identifies a specific architectural modification (bypassing the FPGA fabric and shared memory) to achieve a technical goal (reducing latency), which is a concrete and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-bandwidth 512-bit/cycle cascade connection architecture for inter-layer data transfer, designed to replace traditional lower-bandwidth (e.g., 32-bit/cycle) DMA-based connections.",
+      "rationale": "Weak: This is a redundant restatement of the first idea. It describes the same underlying communication improvement but focuses on specific implementation parameters (512-bit, cascade) and comparative results.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An overhead-aware performance model for design space exploration that incorporates hardware-specific latencies, such as synchronization and VLIW processor prologues, and adapts to varying neural network layer sizes to optimize end-to-end latency.",
+      "rationale": "Analytical Contribution: It describes a reusable analytical framework (a performance model) that incorporates specific hardware-level constraints and adapts to architectural variables to optimize a design metric.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware mapping strategy that implements non-matrix multiplication (non-MM) kernels, including bias, ReLU, and global aggregation, directly on the AI Engine (AIE) array to support diverse model architectures like DeepSets and MLP.",
+      "rationale": "Technical Mechanism: It describes a specific design method/algorithm (a mapping strategy) for enabling a defined set of non-MM kernels on specific hardware to support new model architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__glvlsi__JiZYCZZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing a heterogeneous hardware accelerator (AMD ACAP) by proposing new communication mechanisms (cascade connections), architectural dataflow optimizations (direct inter-layer AIE communication), and hardware-aware performance modeling to reduce latency.",
+    "title": "μ-ORCA: Optimizing Acceleration for Microsecond-Scale Deep Neural Network Inference on ACAP",
+    "conference": "GLVLSI",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shixin Ji",
+        "display_name": "Shixin Ji",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jinming Zhuang",
+        "display_name": "Jinming Zhuang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhuoping Yang",
+        "display_name": "Zhuoping Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xingzhen Chen",
+        "display_name": "Xingzhen Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wei Zhang 0062",
+        "display_name": "Wei Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Peipei Zhou 0001",
+        "display_name": "Peipei Zhou",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

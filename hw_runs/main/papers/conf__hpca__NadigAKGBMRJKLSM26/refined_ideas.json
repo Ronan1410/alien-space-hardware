@@ -1,0 +1,92 @@
+{
+  "ratings": [
+    {
+      "idea": "A compiler-driven mechanism that vectorizes application code segments into single-instruction multiple-data (SIMD) operations aligned with SSD page layouts, embedding operational metadata (e.g., operation type and operand sizes) directly into the instructions to facilitate runtime offloading decisions.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a concrete method (compiler-driven SIMD vectorization) with a specific optimization goal (alignment with SSD page layouts) and a supporting technique (embedding operational metadata in instructions) to enable a downstream process.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime offloading framework that performs instruction-granularity task distribution across heterogeneous SSD compute resources—including In-Storage Processing (ISP), Processing using DRAM in the SSD (PuD-SSD), and In-Flash Processing (IFP)—using a cost function that evaluates factors such as operation type, resource utilization, and data dependence delay.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific runtime framework for task distribution, identifies the specific heterogeneous hardware resources targeted, and defines the components of the decision-making cost function, making it a complete and identifiable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__NadigAKGBMRJKLSM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on near-data processing (NDP) architectures within Solid State Drives (SSDs), specifically addressing the management and utilization of heterogeneous compute resources like embedded cores, DRAM, and NAND flash.",
+    "title": "Conduit: Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rakesh Nadig",
+        "display_name": "Rakesh Nadig",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vamanan Arulchelvan",
+        "display_name": "Vamanan Arulchelvan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mayank Kabra",
+        "display_name": "Mayank Kabra",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Harshita Gupta",
+        "display_name": "Harshita Gupta",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Nika Mansouri-Ghiasi",
+        "display_name": "Nika Mansouri-Ghiasi",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Nanditha Rao",
+        "display_name": "Nanditha Rao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Qingcai Jiang",
+        "display_name": "Qingcai Jiang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Andreas Kosmas Kakolyris",
+        "display_name": "Andreas Kosmas Kakolyris",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yu Liang 0004",
+        "display_name": "Yu Liang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 11
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research describes the design and implementation of a custom FPGA accelerator, including specific hardware engines (linear and SSM), hardware-aware quantization schemes, and the use of LUTs to optimize arithmetic operations.",
+  "ideas": [
+    "A hardware-aware quantization scheme for Vision Mamba models that combines dynamic per-token activation quantization and per-channel smoothing to mitigate activation outliers, paired with 4-bit per-block Additive Power-of-Two (APoT) weight quantization.",
+    "A linear engine architecture that utilizes a Lookup-Table (LUT) unit to replace traditional multiplications with computationally cheaper shift-add operations.",
+    "A fine-grained pipelined State Space Model (SSM) engine designed for FPGAs that parallelizes the state dimension while preserving the sequential recurrence necessary for the model's operation.",
+    "A runtime-parameterizable FPGA accelerator architecture that supports dynamic configuration to adapt to varying model dimensions and input resolutions across a model family."
+  ]
+}

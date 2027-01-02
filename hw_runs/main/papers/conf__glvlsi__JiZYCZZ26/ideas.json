@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing a heterogeneous hardware accelerator (AMD ACAP) by proposing new communication mechanisms (cascade connections), architectural dataflow optimizations (direct inter-layer AIE communication), and hardware-aware performance modeling to reduce latency.",
+  "ideas": [
+    "A direct inter-layer communication mechanism for DNN layers within an AI Engine (AIE) array that bypasses the FPGA fabric and shared memory tiles to reduce communication latency.",
+    "A high-bandwidth 512-bit/cycle cascade connection architecture for inter-layer data transfer, designed to replace traditional lower-bandwidth (e.g., 32-bit/cycle) DMA-based connections.",
+    "An overhead-aware performance model for design space exploration that incorporates hardware-specific latencies, such as synchronization and VLIW processor prologues, and adapts to varying neural network layer sizes to optimize end-to-end latency.",
+    "A hardware mapping strategy that implements non-matrix multiplication (non-MM) kernels, including bias, ReLU, and global aggregation, directly on the AI Engine (AIE) array to support diverse model architectures like DeepSets and MLP."
+  ]
+}

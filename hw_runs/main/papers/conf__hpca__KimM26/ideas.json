@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research addresses resource contention on GPUs between memory-intensive vector search and compute/memory-intensive LLM inference, proposing specific mechanisms for hardware resource partitioning and data placement across CPU and GPU architectures. It was published at HPCA, a premier computer architecture venue.",
+  "ideas": [
+    "A resource partitioning mechanism that determines an optimal index split point between CPU and GPU by jointly modeling search latency and query hit-rate distributions to minimize hardware contention and stabilize batching behavior.",
+    "A latency-aware orchestration strategy for co-located retrieval and inference tasks that uses access-pattern analysis and performance estimation to regulate retrieval variability and maintain end-to-end service level objectives (SLOs).",
+    "A low-overhead online index update mechanism that dynamically adjusts data placement across hardware resources to adapt to evolving request distributions and preserve system throughput."
+  ]
+}

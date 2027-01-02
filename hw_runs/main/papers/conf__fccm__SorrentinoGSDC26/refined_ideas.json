@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for designing single-bitstream, runtime-adaptable AIE–PL accelerators that avoids the overhead of reconfiguration by utilizing the Programmable Logic (PL) to generate and stream compact metadata packets. These packets distribute workload configurations across a directed AI Engine (AIE) graph, allowing for flexibility in discrete host environments without relying on Processing System (PS) orchestrated Runtime Parameters (RTPs).",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural approach to avoid reconfiguration overhead in AIE-PL systems by shifting configuration orchestration from the PS to the PL via metadata packets. The mechanism is clearly identified and sufficiently specific.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A software-based heuristic for informative sub-volume selection designed to maximize accelerator utilization in multi-stage pipelines. This mechanism ensures the accelerator remains continuously fed with data, thereby preventing input-side stalls during tasks such as pyramidal 3D image registration.",
+      "rationale": "This is a Technical Mechanism (heuristic). While it identifies the goal and the application (3D image registration), it is underspecified because it does not explain the logic or criteria used by the heuristic to determine what constitutes an 'informative' sub-volume. It describes the 'what' and 'why' but not the 'how'.",
+      "quality": "medium",
+      "revised_idea": "A software-based heuristic for informative sub-volume selection that prevents input-side stalls in multi-stage pipelines by ensuring a continuous data supply to the accelerator during pyramidal 3D image registration."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__SorrentinoGSDC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on AIE-PL (AI Engine - Programmable Logic) architectures, bitstream reconfiguration overhead, and the design of hardware accelerators for specific computational workloads.",
+    "title": "Adaptive AIE-PL Systems for Efficient End-to-End Pyramidal 3D Image Registration",
+    "conference": "FCCM",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Giuseppe Sorrentino",
+        "display_name": "Giuseppe Sorrentino",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Paolo Salvatore Galfano",
+        "display_name": "Paolo Salvatore Galfano",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Claudio Di Salvo",
+        "display_name": "Claudio Di Salvo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Eleonora D'Arnese",
+        "display_name": "Eleonora D'Arnese",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Davide Conficconi",
+        "display_name": "Davide Conficconi",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory-based computation paradigm for LLM inference that replaces arithmetic-heavy operations with table lookups to leverage the abundant distributed on-chip memory available in FPGAs.",
+      "rationale": "This is a strong technical mechanism (architectural paradigm). It identifies a specific, identifiable approach—replacing arithmetic operations with table lookups—and explains the technical motivation and hardware target.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An activation-weight vector co-quantization scheme specifically optimized to enable efficient table-lookup-based inference in large language models.",
+      "rationale": "This is a strong technical mechanism (optimization technique). It describes a specific method (activation-weight vector co-quantization) and its intended application.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bandwidth-aware parallel centroid search mechanism designed to reduce decoding latency during quantized model inference.",
+      "rationale": "This is a strong technical mechanism (algorithm/hardware structure). It specifies an identifiable technique (parallel centroid search) with a specific constraint (bandwidth-aware) and objective (reducing decoding latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A spatial-temporal hybrid design for table lookups that reduces data caching requirements to facilitate higher throughput.",
+      "rationale": "This is a medium technical mechanism. While it proposes a design, the term 'spatial-temporal hybrid' is underspecified and does not explain the actual technical mechanism or how the spatial and temporal components interact.",
+      "quality": "medium",
+      "revised_idea": "A spatial-temporal hybrid design for table lookups that reduces data caching requirements to facilitate higher throughput."
+    },
+    {
+      "idea": "A model training methodology that converts existing language models into a format optimized for high-accuracy, memory-based table lookup execution.",
+      "rationale": "This is a weak idea. It describes a research objective or a general process (converting models into an optimized format) rather than identifying the specific, reusable technical mechanism or algorithm used to perform the conversion.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__HeYMWC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new FPGA-based hardware accelerator architecture (LUT-LLM) that utilizes on-chip distributed memory and specialized hardware mechanisms (like 2D table lookups and spatial-temporal hybrid designs) to optimize Large Language Model inference.",
+    "title": "LUT-LLM: Efficient Language Model Inference with Memory-based Computations on FPGAs",
+    "conference": "FCCM",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zifan He",
+        "display_name": "Zifan He",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shengyu Ye",
+        "display_name": "Shengyu Ye",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rui Ma 0021",
+        "display_name": "Rui Ma",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Wang 0053",
+        "display_name": "Yang Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jason Cong",
+        "display_name": "Jason Cong",
+        "position": 4
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

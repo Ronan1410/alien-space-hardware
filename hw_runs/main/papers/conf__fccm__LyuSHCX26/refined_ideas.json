@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-aware quantization scheme for Vision Mamba models that combines dynamic per-token activation quantization and per-channel smoothing to mitigate activation outliers, paired with 4-bit per-block Additive Power-of-Two (APoT) weight quantization.",
+      "rationale": "This is a strong technical mechanism. It provides a specific, multi-part optimization strategy (per-token activation quantization, per-channel smoothing, and 4-bit per-block APoT weight quantization) that is clearly identifiable and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A linear engine architecture that utilizes a Lookup-Table (LUT) unit to replace traditional multiplications with computationally cheaper shift-add operations.",
+      "rationale": "This is a medium technical mechanism. While it describes a concrete arithmetic optimization (replacing multiplication with LUT-based shift-add), it is underspecified because it lacks details on the specific LUT mapping, the structure of the 'linear engine', or how this implementation differs from standard logarithmic or LUT-based multipliers.",
+      "quality": "medium",
+      "revised_idea": "A linear engine architecture that utilizes a Lookup-Table (LUT) unit to replace traditional multiplications with computationally cheaper shift-add operations."
+    },
+    {
+      "idea": "A fine-grained pipelined State Space Model (SSM) engine designed for FPGAs that parallelizes the state dimension while preserving the sequential recurrence necessary for the model's operation.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware architecture (fine-grained pipelined SSM engine) and identifies the exact technical challenge/method (parallelizing state dimensions while maintaining sequential recurrence).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime-parameterizable FPGA accelerator architecture that supports dynamic configuration to adapt to varying model dimensions and input resolutions across a model family.",
+      "rationale": "This is a medium technical mechanism. It describes a design capability or objective (runtime parameterization for varying dimensions), but it does not specify the underlying technical mechanism (e.g., partial reconfiguration, programmable interconnects, or a specific control logic) used to achieve that flexibility.",
+      "quality": "medium",
+      "revised_idea": "A runtime-parameterizable FPGA accelerator architecture that supports dynamic configuration to adapt to varying model dimensions and input resolutions across a model family."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__LyuSHCX26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and implementation of a custom FPGA accelerator, including specific hardware engines (linear and SSM), hardware-aware quantization schemes, and the use of LUTs to optimize arithmetic operations.",
+    "title": "ViM-Q: Scalable Algorithm-Hardware Co-Design for Vision Mamba Model Inference on FPGA",
+    "conference": "FCCM",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shengzhe Lyu",
+        "display_name": "Shengzhe Lyu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuhan She",
+        "display_name": "Yuhan She",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Patrick S. Y. Hung",
+        "display_name": "Patrick S. Y. Hung",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ray C. C. Cheung",
+        "display_name": "Ray C. C. Cheung",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weitao Xu",
+        "display_name": "Weitao Xu",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

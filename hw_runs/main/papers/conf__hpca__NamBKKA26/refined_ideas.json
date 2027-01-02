@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A row-granularity DRAM access architecture that eliminates columns, bank groups, and pseudo channels from the memory interface to reduce memory controller scheduling complexity and control overhead.",
+      "rationale": "This is a Technical Mechanism. It describes a specific architectural change to the DRAM interface (moving to row-granularity) and identifies exactly which components are removed to achieve a specific technical benefit (reduced scheduling complexity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bandwidth-enhancement mechanism that aggregates pins freed by a simplified memory interface to instantiate additional memory channels, increasing aggregate bandwidth with minimal hardware overhead.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete method for resource reallocation (repurposing pins) to increase the number of memory channels, which is a distinct contribution from the interface simplification itself.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__NamBKKA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new DRAM memory architecture (RoMe) that modifies the memory interface (removing bank groups, pseudo channels, and columns) and changes the access granularity to optimize for specific computational workloads.",
+    "title": "RoMe: Row Granularity Access Memory System for Large Language Models",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hwayong Nam",
+        "display_name": "Hwayong Nam",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seungmin Baek",
+        "display_name": "Seungmin Baek",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jumin Kim",
+        "display_name": "Jumin Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael Jaemin Kim",
+        "display_name": "Michael Jaemin Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

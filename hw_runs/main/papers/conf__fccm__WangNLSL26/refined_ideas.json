@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A reconfigurable Floating-Point Unit (FPU) architecture that unifies multi-precision SIMD Fused Multiply-Accumulate (FMA) and trans-precision Dot-Product Accumulation (DPA) within a single, shared datapath to improve resource utilization.",
+      "rationale": "This is a technical mechanism (Type A). It provides a specific, identifiable architecture (reconfigurable FPU) and a clear method for the contribution (unifying FMA and DPA via a shared datapath). It is sufficiently detailed to be understood as a distinct hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism using reconfigurable subcomponents to enable variable-length dot-product accumulation of different precisions (such as 2-term FP16, 4-term FP8, and 8-term FP4) into a single higher-precision (FP32) accumulator.",
+      "rationale": "This idea is redundant with the first. While it provides more granular detail about the dot-product accumulation (DPA) mechanism, it describes a specific implementation detail of the 'trans-precision DPA' component of the broader architecture already identified in the first idea. According to the redundancy rule, the more informative (comprehensive) idea is retained.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fccm__WangNLSL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture (a reconfigurable Floating-Point Unit) designed for FPGA-based AI engines, focusing on digital circuit design, datapath reconfiguration, and area efficiency.",
+    "title": "TransDot: An Area-efficient Reconfigurable Floating-Point Unit for Trans-Precision Dot-Product Accumulation for FPGA AI Engines",
+    "conference": "FCCM",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiayi Wang",
+        "display_name": "Jiayi Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Maohua Nie",
+        "display_name": "Maohua Nie",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sin-Chen Lin",
+        "display_name": "Sin-Chen Lin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chuanjin Richard Shi",
+        "display_name": "Chuanjin Richard Shi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ang Li 0011",
+        "display_name": "Ang Li",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

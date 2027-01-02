@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "An online reinforcement learning (RL) framework for the joint coordination of multiple data prefetchers across various cache levels and an off-chip predictor (OCP). The agent observes system-level features, such as prefetcher/OCP accuracy and bandwidth usage, to dynamically enable or disable these mechanisms and adjust prefetcher aggressiveness.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific architecture for prefetcher coordination. It identifies the controlled components (multiple prefetchers and an OCP), the observation space (accuracy and bandwidth), and the action space (enable/disable and aggressiveness adjustment).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A composite reward framework for RL-based hardware control that isolates the impact of the agent's actions by separating system-level metrics directly influenced by the agent (e.g., last-level cache misses) from metrics primarily driven by inherent workload phase changes (e.g., branch mispredictions).",
+      "rationale": "This is a technical mechanism/method (Type A) focused on reward shaping. It provides a specific, reusable methodology for designing reward functions in hardware RL to solve the credit assignment problem by decoupling agent-driven metrics from workload-driven noise.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__BeraLHKKSM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a reinforcement learning framework to coordinate hardware mechanisms (prefetchers and off-chip predictors) within a processor's memory hierarchy to reduce memory access latency.",
+    "title": "Athena: Synergizing Data Prefetching and Off-Chip Prediction via Online Reinforcement Learning",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhenrong Lang",
+        "display_name": "Zhenrong Lang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Caroline Hengartner",
+        "display_name": "Caroline Hengartner",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rakesh Kumar 0003",
+        "display_name": "Rakesh Kumar",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

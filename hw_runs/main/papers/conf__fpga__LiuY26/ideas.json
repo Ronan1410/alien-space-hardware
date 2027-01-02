@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hardware architecture utilizing FPGA accelerators and Compute Express Link (CXL) interconnects to implement memory disaggregation and hardware-accelerated compression for LLM KV-caches.",
+  "ideas": [
+    "A CXL-based memory disaggregation framework that offloads Large Language Model (LLM) key-value (KV) caches from GPU memory to remote FPGA-attached memory to alleviate GPU memory constraints.",
+    "A speculative KV-cache prefetching mechanism that predicts and preloads cache entries for future tokens to hide the latency associated with retrieving data from disaggregated memory during autoregressive decoding.",
+    "An FPGA-accelerated compression and decompression engine specifically for KV-caches, designed to reduce the memory bandwidth requirements for transferring cache data between the processor and disaggregated memory."
+  ]
+}

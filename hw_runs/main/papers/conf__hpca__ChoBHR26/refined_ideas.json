@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A phase-aware scheduling strategy for LLM inference that distinguishes between reasoning and answering phases to prioritize reasoning and reduce Time-To-First-Token (TTFT).",
+      "rationale": "This is a technical mechanism. It identifies a specific scheduling approach (phase-aware) and the concrete logic used (distinguishing reasoning vs. answering phases) to achieve a specific hardware-related performance goal (reducing TTFT).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical scheduler architecture that combines instance-level placement with intra-instance execution management.",
+      "rationale": "This is a technical mechanism. It describes a specific structural organization (hierarchical) and the two distinct levels of management it coordinates, making it a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic migration mechanism that enables task migration at reasoning-to-answering phase boundaries to balance system load and minimize interference.",
+      "rationale": "This is a technical mechanism. It specifies the action (dynamic migration), the precise trigger (phase boundaries), and the intended system-level benefit (load balancing and interference reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Resource management techniques for the answering phase of LLM inference using controlled preemption and token pacing to preserve Quality-of-Experience (QoE) under GPU memory constraints.",
+      "rationale": "This is a technical mechanism. It identifies two specific techniques (controlled preemption and token pacing) applied to a specific phase and constraint (GPU memory), providing a concrete method for resource management.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__ChoBHR26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a scheduling algorithm designed to manage LLM inference workloads specifically under GPU memory constraints, making it a system-level contribution relevant to computer architecture and hardware resource management.",
+    "title": "PASCAL: A Phase-Aware Scheduling Algorithm for Serving Reasoning-based Large Language Models",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Eunyeong Cho",
+        "display_name": "Eunyeong Cho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jehyeon Bang",
+        "display_name": "Jehyeon Bang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ranggi Hwang",
+        "display_name": "Ranggi Hwang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Minsoo Rhu",
+        "display_name": "Minsoo Rhu",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

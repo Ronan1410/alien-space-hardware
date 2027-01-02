@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper describes a specialized FPGA accelerator architecture for Vision Graph Neural Networks, including specific hardware design principles such as layer pipelining, overlapping execution engines, and optimized on-chip dataflows.",
+  "ideas": [
+    "A reformulation for dynamic graph neural networks that decouples graph construction from feature updates via a one-layer lookahead mechanism. By constructing the graph for the current layer using features from the previous layer, the system enables the concurrent execution of graph construction and message passing.",
+    "A streaming, layer-pipelined FPGA architecture for Vision GNNs that overlaps a k-nearest neighbor (kNN) graph construction engine with a feature update engine. This design utilizes node and channel-level parallelism and an efficient on-chip dataflow that avoids the explicit materialization of edge features."
+  ]
+}

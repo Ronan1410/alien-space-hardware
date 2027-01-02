@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A CXL-based memory disaggregation framework that offloads Large Language Model (LLM) key-value (KV) caches from GPU memory to remote FPGA-attached memory to alleviate GPU memory constraints.",
+      "rationale": "The idea describes a system-level architecture (Technical Mechanism), but it is underspecified because it focuses on the system components and the motivation (alleviating constraints) rather than the specific technical method or management logic that makes the framework novel.",
+      "quality": "medium",
+      "revised_idea": "A CXL-based memory disaggregation framework for offloading Large Language Model (LLM) key-value (KV) caches from GPU memory to remote FPGA-attached memory."
+    },
+    {
+      "idea": "A speculative KV-cache prefetching mechanism that predicts and preloads cache entries for future tokens to hide the latency associated with retrieving data from disaggregated memory during autoregressive decoding.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific approach (speculative prefetching via token prediction) to solve a clearly defined problem (latency in disaggregated memory).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An FPGA-accelerated compression and decompression engine specifically for KV-caches, designed to reduce the memory bandwidth requirements for transferring cache data between the processor and disaggregated memory.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete hardware structure (an FPGA-accelerated compression/decompression engine) tailored for a specific data type (KV-caches) to address a specific bottleneck (bandwidth).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__fpga__LiuY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hardware architecture utilizing FPGA accelerators and Compute Express Link (CXL) interconnects to implement memory disaggregation and hardware-accelerated compression for LLM KV-caches.",
+    "title": "CXL-SpecKV: A Disaggregated FPGA Speculative KV-Cache for Datacenter LLM Serving",
+    "conference": "FPGA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dong Liu 0049",
+        "display_name": "Dong Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yanxuan Yu",
+        "display_name": "Yanxuan Yu",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

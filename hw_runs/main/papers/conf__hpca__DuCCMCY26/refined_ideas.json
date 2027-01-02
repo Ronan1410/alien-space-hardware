@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A software-defined execution pipeline designed to coordinate the simultaneous use of CUDA Cores and Tensor Cores for performing mix-precision dequantization operations.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architecture (software-defined pipeline) and a specific purpose (simultaneous CUDA/Tensor Core coordination for dequantization). It is rated medium because the specific mechanism of 'coordination' is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A software-defined execution pipeline that coordinates the concurrent execution of CUDA Cores and Tensor Cores to perform mixed-precision dequantization."
+    },
+    {
+      "idea": "A method for automatically inducing optimized data layouts that enable low-bit quantized workloads to be processed by Tensor Cores.",
+      "rationale": "This is a Technical Mechanism. It describes a method for automatic data layout induction for a specific target hardware. It is rated medium because the 'how' of the induction process (e.g., heuristic, cost-model, or template-based) is not specified.",
+      "quality": "medium",
+      "revised_idea": "A method for the automatic generation of optimized data layouts tailored for processing low-bit quantized workloads on Tensor Cores."
+    },
+    {
+      "idea": "Warp-level parallelization strategies specifically designed to accelerate the dequantization of low-bit quantized tensors.",
+      "rationale": "This is a Technical Mechanism, but it is phrased as a broad research objective or topic. 'Strategies' is too generic and does not identify a specific technical approach or mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Architecture-specific optimization techniques that leverage specialized hardware features, such as warpgroup tensor instructions and native low-precision tensor formats, to maximize decoding throughput.",
+      "rationale": "This is a generic statement of implementation. Leveraging existing hardware features (like warpgroup instructions) is standard practice and does not constitute a reusable research contribution unless a novel method for using them is described.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__DuCCMCY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research optimizes the coordination and utilization of specific hardware execution units (CUDA Cores and Tensor Cores) and leverages architecture-specific instructions (warpgroup tensor instructions) and low-precision formats (MXFP4) to accelerate computing tasks.",
+    "title": "BitDecoding: Unlocking Tensor Cores for Long-Context LLMs with Low-Bit KV Cache",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dayou Du",
+        "display_name": "Dayou Du",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shijie Cao",
+        "display_name": "Shijie Cao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jianyi Cheng",
+        "display_name": "Jianyi Cheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Luo Mai",
+        "display_name": "Luo Mai",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ting Cao 0003",
+        "display_name": "Ting Cao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mao Yang 0004",
+        "display_name": "Mao Yang",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A circular hardware topology for Quantum Charge Coupled Devices (QCCDs) that replaces traditional 2D grids to eliminate shuttling 'roadblocks' and enable higher inter-trap parallelism for non-topological CSS codes.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural change (circular topology instead of 2D grids) and explains its technical purpose (eliminating roadblocks and enabling parallelism for a specific class of codes).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synchronization mechanism for QCCDs where ancilla qubits move in lockstep within a ring topology to reduce execution latency and minimize error accumulation from decoherence and heating.",
+      "rationale": "This is a technical mechanism (Type A) regarding a control/synchronization strategy. However, it is rated medium because the 'how' of the synchronization (the actual implementation of the lockstep movement, such as the timing controller or pulse sequencing) is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A synchronization mechanism for QCCDs where ancilla qubits move in lockstep within a ring topology to reduce execution latency and minimize error accumulation from decoherence and heating."
+    },
+    {
+      "idea": "A QCCD hardware architecture that optimizes resource scaling by utilizing a constant number of Digital-to-Analog Converters (DACs) regardless of the number of traps, contrasting with grid architectures where DAC count scales linearly.",
+      "rationale": "This is a technical mechanism (Type A) concerning resource scaling. It is rated medium because while it identifies the goal (constant DAC count), it does not describe the underlying mechanism used to achieve this scaling (e.g., multiplexing or time-division sharing).",
+      "quality": "medium",
+      "revised_idea": "A QCCD hardware architecture that optimizes resource scaling by utilizing a constant number of Digital-to-Analog Converters (DACs) regardless of the number of traps, contrasting with grid architectures where DAC count scales linearly."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__KhanABB26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific architectural redesign of Quantum Charge Coupled Device (QCCD) hardware, focusing on topology (ring vs. grid), hardware resource scaling (DAC counts), and the physical mapping of quantum codes to hardware.",
+    "title": "Cyclone: Designing Efficient and Highly Parallel QCCD Architectural Codesigns for Fault Tolerant Quantum Memory",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sahil Khan",
+        "display_name": "Sahil Khan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abhinav Anand",
+        "display_name": "Abhinav Anand",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kenneth R. Brown",
+        "display_name": "Kenneth R. Brown",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jonathan M. Baker",
+        "display_name": "Jonathan M. Baker",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a compiler framework specifically designed to exploit Distributed Shared Memory (DSM), a hardware inter-core connection mechanism in modern GPUs, to overcome physical memory capacity constraints during kernel fusion.",
+  "ideas": [
+    "A communication abstraction for Distributed Shared Memory (DSM) that formalizes cluster-based data exchange patterns—specifically reduce, shuffle, and multiply—to enable kernel fusion for workloads that exceed local scratchpad memory capacity.",
+    "A dataflow analysis mechanism for distributed memory hierarchies that optimizes loop scheduling, resource mapping, and tile selection by quantifying data movement across different memory levels to determine optimal execution orders and tile sizes.",
+    "A search engine for optimizing kernel execution plans that utilizes analytical cost modeling and DSM-aware pruning strategies to efficiently map compute-intensive operators to a distributed on-chip memory pool."
+  ]
+}

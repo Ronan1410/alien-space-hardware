@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A resource partitioning mechanism that determines an optimal index split point between CPU and GPU by jointly modeling search latency and query hit-rate distributions to minimize hardware contention and stabilize batching behavior.",
+      "rationale": "This is a strong technical mechanism (Type A) and analytical contribution (Type B). It specifies a clear, identifiable method—joint modeling of latency and hit-rate distributions—to solve a specific resource partitioning problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A latency-aware orchestration strategy for co-located retrieval and inference tasks that uses access-pattern analysis and performance estimation to regulate retrieval variability and maintain end-to-end service level objectives (SLOs).",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific orchestration strategy using identifiable techniques (access-pattern analysis and performance estimation) for a defined system context.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A low-overhead online index update mechanism that dynamically adjusts data placement across hardware resources to adapt to evolving request distributions and preserve system throughput.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the trigger (evolving request distributions) and the action (adjusting data placement), it lacks the specific algorithmic or modeling detail present in the other ideas to justify a strong rating.",
+      "quality": "medium",
+      "revised_idea": "A low-overhead online index update mechanism that dynamically adjusts data placement across hardware resources to adapt to evolving request distributions and preserve system throughput."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__KimM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses resource contention on GPUs between memory-intensive vector search and compute/memory-intensive LLM inference, proposing specific mechanisms for hardware resource partitioning and data placement across CPU and GPU architectures. It was published at HPCA, a premier computer architecture venue.",
+    "title": "VectorLiteRAG: Latency-Aware and Fine-Grained Resource Partitioning for Efficient RAG",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junkyum Kim",
+        "display_name": "Junkyum Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Divya Mahajan 0001",
+        "display_name": "Divya Mahajan",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
