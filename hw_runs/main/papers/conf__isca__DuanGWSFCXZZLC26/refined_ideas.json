@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A computation transformation mechanism for vector-quantized LLM decoding that computes dot products between input vectors and the weight codebook directly, effectively converting memory-bound GEMV (General Matrix-Vector multiplication) operations into compute-bound GEMM (General Matrix-Matrix multiplication) operations.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific computational transformation (GEMV to GEMM via direct codebook dot products) and explains the technical benefit (changing memory-bound to compute-bound operations).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A structured output buffer mechanism for vector-quantized weight lookups that organizes intermediate results to eliminate memory bank conflicts during codebook retrieval.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware structure (a structured output buffer) designed to solve a specific hardware problem (memory bank conflicts) in a specific context (codebook retrieval).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-software co-optimized architecture for LLM decoding that integrates the aforementioned computation and memory access strategies while maintaining compatibility with standard prefill execution phases.",
+      "rationale": "This is a weak idea because it is redundant. It acts as a high-level summary of the two previously described mechanisms (the computation transformation and the buffer mechanism) rather than providing a new, distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__DuanGWSFCXZZLC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware-software co-optimized architecture (EVA) designed to resolve memory bandwidth and computational bottlenecks in LLM decoding by modifying the underlying dataflow and memory access patterns.",
+    "title": "EVA: Accelerating LLM Decoding via an Efficient Vector Quantization Architecture",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bowen Duan 0003",
+        "display_name": "Bowen Duan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cong Guo 0003",
+        "display_name": "Cong Guo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chiyue Wei",
+        "display_name": "Chiyue Wei",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haoxuan Shan",
+        "display_name": "Haoxuan Shan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuzhe Fu",
+        "display_name": "Yuzhe Fu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xinhua Chen",
+        "display_name": "Xinhua Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yifan Xu",
+        "display_name": "Yifan Xu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ziyue Zhang",
+        "display_name": "Ziyue Zhang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Changchun Zhou 0001",
+        "display_name": "Changchun Zhou",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Hai Li 0001",
+        "display_name": "Hai Li",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yiran Chen 0001",
+        "display_name": "Yiran Chen",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "ratings": [
+    {
+      "idea": "Block-based fixed-length encoding scheme for model weights: A compression framework designed to improve throughput on hardware accelerators by organizing data into fixed-length blocks to facilitate efficient processing.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific structural approach to data organization for hardware-level processing. It is sufficiently well-defined as a technical mechanism to be considered a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hierarchical halving bit-packing: A quantization-aware bit-packing technique that reduces the memory footprint and data transmission overhead of model weights by adjusting bit-width representations.",
+      "rationale": "Category A (Technical Mechanism). The mechanism (hierarchical halving) is identifiable and distinct. It provides a specific technical method for weight representation that is reusable in other quantization frameworks.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Vectorized branch-free integer transformation: A computational technique to optimize decompression throughput on hardware accelerators by eliminating conditional branches, thereby reducing pipeline stalls during integer manipulation.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined architectural optimization technique. It describes a concrete approach to improving instruction throughput by targeting specific pipeline hazards.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dependency-decoupled intra-segment scan: A parallelization strategy that removes inter-dependency constraints within compressed data segments, allowing for higher parallelism during the scan and decompression phases on NPU architectures.",
+      "rationale": "Category A (Technical Mechanism). This describes a specific parallelization strategy. While it overlaps in purpose with the other techniques, it represents a distinct algorithmic contribution to decompression logic independent of the encoding or packing schemes.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__YangWLMZGHLHWXMZAHLZLTT26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on a compression algorithm (ENEC) specifically optimized for the architectural constraints of Huawei Ascend NPUs to mitigate weight transfer bottlenecks, which are central to hardware-software co-design for AI inference.",
+    "title": "ENEC: A Lossless AI Model Compression Method Enabling Fast Inference on Ascend NPUs",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinwu Yang",
+        "display_name": "Jinwu Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaan Wu",
+        "display_name": "Jiaan Wu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zedong Liu",
+        "display_name": "Zedong Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xinyang Ma",
+        "display_name": "Xinyang Ma",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hairui Zhao 0002",
+        "display_name": "Hairui Zhao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yida Gu",
+        "display_name": "Yida Gu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yuanhong Huang",
+        "display_name": "Yuanhong Huang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xingchen Liu",
+        "display_name": "Xingchen Liu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Wenjing Huang 0002",
+        "display_name": "Wenjing Huang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zheng Wei",
+        "display_name": "Zheng Wei",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Jing Xing",
+        "display_name": "Jing Xing",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Yili Ma",
+        "display_name": "Yili Ma",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Qingyi Zhang",
+        "display_name": "Qingyi Zhang",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Baoyi An 0002",
+        "display_name": "Baoyi An",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Zhongzhe Hu",
+        "display_name": "Zhongzhe Hu",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Shaoteng Liu",
+        "display_name": "Shaoteng Liu",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Xia Zhu",
+        "display_name": "Xia Zhu",
+        "position": 16
+      },
+      {
+        "author_id": "dblp:Jiaxun Lu",
+        "display_name": "Jiaxun Lu",
+        "position": 17
+      },
+      {
+        "author_id": "dblp:Guangming Tan",
+        "display_name": "Guangming Tan",
+        "position": 18
+      },
+      {
+        "author_id": "dblp:Dingwen Tao",
+        "display_name": "Dingwen Tao",
+        "position": 19
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

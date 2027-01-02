@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for deriving hardware-specific optimization guidelines through the systematic characterization of the ARM Scalable Matrix Extension (SME) architecture.",
+      "rationale": "This is classified as an experimental procedure/research objective. It describes the process of characterizing an architecture to find guidelines, rather than presenting a specific, reusable technical mechanism or analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cache-aware partitioning strategies for General Matrix Multiplication (GEMM) to optimize data locality and memory hierarchy usage.",
+      "rationale": "This is a technical mechanism, but it is underspecified. It describes a general approach (cache-aware partitioning) without explaining the specific algorithm, mathematical model, or partitioning logic that constitutes the unique contribution.",
+      "quality": "medium",
+      "revised_idea": "Cache-aware partitioning strategies for General Matrix Multiplication (GEMM) to optimize data locality and memory hierarchy usage."
+    },
+    {
+      "idea": "Data packing mechanisms that incorporate on-the-fly transposition to optimize matrix data layout for hardware-specific consumption.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific implementation technique (on-the-fly transposition within data packing) and its purpose (optimizing data layout for hardware consumption).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Specialized matrix micro-kernels designed to maximize throughput by utilizing multi-vector loads and the full occupancy of architectural tile registers.",
+      "rationale": "This is a strong technical mechanism. It specifies the exact architectural features being leveraged (multi-vector loads and tile register occupancy) to achieve the performance goal in the micro-kernels.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__DengYFD26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research develops an optimized linear algebra library by systematically characterizing and exploiting specific architectural features of the ARM Scalable Matrix Extension (SME), such as tile registers and multi-vector loads.",
+    "title": "Demystifying ARM SME to Optimize General Matrix Multiplications",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chencheng Deng",
+        "display_name": "Chencheng Deng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weiling Yang",
+        "display_name": "Weiling Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jianbin Fang",
+        "display_name": "Jianbin Fang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dezun Dong",
+        "display_name": "Dezun Dong",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

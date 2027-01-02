@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Fine-grained spine/token-wise pipeline architecture: A dataflow mechanism that forwards individual spikes immediately upon production instead of waiting for layer-level synchronization, enabling continuous streaming for early response in SNN inference.",
+      "rationale": "This is a strong contribution (Type A). It defines a specific architectural dataflow modification that addresses a well-known synchronization bottleneck in SNN hardware, providing a clear mechanism that is independent of specific experimental results.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bundled Address Event Representation (AER) protocol: A communication protocol designed to reduce Network-on-Chip (NoC) traffic by grouping event data to support efficient, low-latency transmission in SNN-specific hardware.",
+      "rationale": "This is a medium contribution (Type A). While it identifies a technical mechanism, it lacks sufficient detail on the 'bundling' logic—specifically, how the protocol manages flow control or packetization without negating the low-latency benefits of AER.",
+      "quality": "medium",
+      "revised_idea": "Bundled Address Event Representation (AER) protocol: A NoC communication protocol that packetizes multiple spiking events into a single transmission unit to reduce overhead, utilizing an aggregation mechanism that balances traffic reduction against latency constraints in SNN architectures."
+    },
+    {
+      "idea": "Mini-batch spiking Gustavson-product: A memory access strategy that exploits the inherent sparsity of SNNs and optimizes memory utilization during the computation of spike-based matrix operations.",
+      "rationale": "This is a strong contribution (Type A). It proposes a concrete algorithmic/memory-access mapping based on a specific sparse matrix-multiplication variant (Gustavson-product) adapted for the SNN domain, which is a reusable architectural strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__YouNYWZXFJH26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents ELSA, a novel near-SRAM dataflow hardware architecture designed specifically for spiking neural network (SNN) acceleration, including custom communication protocols and memory access optimizations.",
+    "title": "ELSA: An Elastic Snn Inference Architecture for Efficient Neuromorphic Computing",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kang You",
+        "display_name": "Kang You",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chen Nie",
+        "display_name": "Chen Nie",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lee Jun Yan",
+        "display_name": "Lee Jun Yan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ziling Wei",
+        "display_name": "Ziling Wei",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Cheng Zou",
+        "display_name": "Cheng Zou",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zekai Xu",
+        "display_name": "Zekai Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yu Feng 0007",
+        "display_name": "Yu Feng",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Honglan Jiang",
+        "display_name": "Honglan Jiang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zhezhi He",
+        "display_name": "Zhezhi He",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An end-to-end tracing infrastructure designed to characterize ReAct-style agentic workloads by capturing the interplay between LLM reasoning processes and tool-execution behaviors.",
+      "rationale": "This is an experimental procedure/setup. It describes a tool used to collect data for the paper's analysis rather than a reusable technical mechanism or a novel architectural contribution. It does not specify the implementation details of the infrastructure.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A workload model for agentic AI that identifies a decode-dominated execution pattern and an increased requirement for long-lived, persistent KV-cache state due to high context reuse across multi-turn executions.",
+      "rationale": "This is an experimental finding that identifies a specific technical relationship between agentic AI workloads and hardware resource pressure (KV-cache and decode patterns). While meaningful for systems design, it is a description of a measured result rather than a formal analytical model or mechanism.",
+      "quality": "medium",
+      "revised_idea": "A workload characterization of agentic AI identifying a decode-dominated execution pattern and a requirement for persistent, long-lived KV-cache state driven by high context reuse in multi-turn interactions."
+    },
+    {
+      "idea": "A temporal characterization of agentic tool-use behavior that distinguishes between early-stage 'read/explore' patterns and late-stage 'execute/write' patterns to inform workload-dependent serving and resource management.",
+      "rationale": "This is an experimental finding that establishes a reusable technical observation regarding the temporal phases of a workload. It provides a basis for resource management but remains a description of a measured behavior.",
+      "quality": "medium",
+      "revised_idea": "A temporal analysis of agentic tool-use identifying a transition from early-stage 'read/explore' behaviors to late-stage 'execute/write' behaviors to enable workload-dependent resource management."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__YuanNKT26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research provides a technical characterization of agentic AI workloads, specifically identifying their unique compute patterns (decode-dominated) and memory requirements (long-lived, persistent KV-cache state), which are critical for designing LLM inference accelerators and memory architectures.",
+    "title": "Agentic AI Workload Characterization",
+    "conference": "IISWC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yichao Yuan",
+        "display_name": "Yichao Yuan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ankita Nayak",
+        "display_name": "Ankita Nayak",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Souvik Kundu 0002",
+        "display_name": "Souvik Kundu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Nishil Talati",
+        "display_name": "Nishil Talati",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

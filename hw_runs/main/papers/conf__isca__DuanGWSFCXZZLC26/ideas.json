@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a specific hardware-software co-optimized architecture (EVA) designed to resolve memory bandwidth and computational bottlenecks in LLM decoding by modifying the underlying dataflow and memory access patterns.",
+  "ideas": [
+    "A computation transformation mechanism for vector-quantized LLM decoding that computes dot products between input vectors and the weight codebook directly, effectively converting memory-bound GEMV (General Matrix-Vector multiplication) operations into compute-bound GEMM (General Matrix-Matrix multiplication) operations.",
+    "A structured output buffer mechanism for vector-quantized weight lookups that organizes intermediate results to eliminate memory bank conflicts during codebook retrieval.",
+    "A hardware-software co-optimized architecture for LLM decoding that integrates the aforementioned computation and memory access strategies while maintaining compatibility with standard prefill execution phases."
+  ]
+}

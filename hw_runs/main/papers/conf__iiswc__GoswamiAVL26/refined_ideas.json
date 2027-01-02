@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A full-system simulation framework integrated with gem5 to model RowHammer vulnerabilities, enabling the analysis of complex interactions between operating system effects and cross-layer hardware mitigations.",
+      "rationale": "This is classified as an Experimental Procedure. It describes the integration of an existing simulator (gem5) to create a test environment for analysis, which constitutes an experimental setup rather than a novel technical mechanism or analytical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A probability-driven bitflip modeling mechanism designed to realistically simulate the stochastic occurrence of RowHammer-induced memory errors within an architectural simulator.",
+      "rationale": "This is a Technical Mechanism. It proposes a specific approach to modeling stochastic errors. However, it is rated medium because the internal logic of the 'probability-driven' aspect is underspecified, making it difficult to implement without further details from the paper.",
+      "quality": "medium",
+      "revised_idea": "A stochastic bitflip modeling mechanism that utilizes a probability-driven approach to simulate the occurrence of RowHammer-induced memory errors within an architectural simulator."
+    },
+    {
+      "idea": "A validation methodology for hardware vulnerability models that utilizes JS divergence to quantitatively compare simulated bitflip distributions against empirical data obtained from physical memory modules.",
+      "rationale": "This is an Analytical Contribution. It introduces a specific, reusable technical method (using Jensen-Shannon divergence) to quantitatively validate the accuracy of hardware vulnerability simulations against physical empirical data.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__GoswamiAVL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a system-level simulation framework specifically for modeling RowHammer, a hardware vulnerability in memory architecture, and evaluates hardware-level mitigations like TRR and ECC.",
+    "title": "HammerSim: A System-Level Tool to Model RowHammer",
+    "conference": "IISWC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kaustav Goswami 0002",
+        "display_name": "Kaustav Goswami",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ayaz Akram",
+        "display_name": "Ayaz Akram",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hari Venugopalan",
+        "display_name": "Hari Venugopalan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jason Lowe-Power",
+        "display_name": "Jason Lowe-Power",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

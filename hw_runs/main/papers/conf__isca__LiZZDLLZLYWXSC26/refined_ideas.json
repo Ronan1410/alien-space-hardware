@@ -1,0 +1,103 @@
+{
+  "ratings": [
+    {
+      "idea": "An intra-GPU sharing engine that manages Streaming Multiprocessor (SM) and High Bandwidth Memory (HBM) allocation between encoder and decoder tasks. It exploits the hardware complementarity of compute-bound kernels (vision encoder) and memory-bound kernels (LLM decoder) to perform work-conserving scheduling on the same GPU.",
+      "rationale": "This describes a concrete technical mechanism (a scheduling engine) that uses a specific resource-management strategy based on kernel hardware-affinity characteristics. It is well-defined and clearly actionable as a hardware/systems design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic inter-GPU parallelism engine that selects the optimal data-parallel and tensor-parallel configuration for vision encoders at runtime. The selection is driven by input resolution and batch composition to minimize overhead and maximize hardware utilization.",
+      "rationale": "This is a technical mechanism (a runtime parallelism configuration engine). It identifies the criteria for optimization (input resolution, batch composition) and the target objectives, representing a reusable algorithmic/systems contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of a 'Performance Atlas,' a lightweight profiling-based mechanism used to guide runtime scheduling decisions for switching between different hardware parallelism plans with near-zero overhead.",
+      "rationale": "This is a medium-rated contribution. While it describes a 'mechanism,' it is currently underspecified. It describes a component (the 'Atlas') that facilitates the decisions mentioned in the second idea. It is distinct enough to not be redundant, but lacks details on how the 'profiling-based mechanism' functions beyond the high-level description.",
+      "quality": "medium",
+      "revised_idea": "A lightweight 'Performance Atlas' that utilizes runtime profiling data to store and retrieve metadata, enabling the selection of optimal hardware parallelism configurations with minimal overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiZZDLLZLYWXSC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on GPU resource management, specifically the fine-grained scheduling of Streaming Multiprocessors (SMs) and High Bandwidth Memory (HBM) to optimize the execution of heterogeneous multimodal workloads. It is published in a top-tier computer architecture venue (ISCA).",
+    "title": "Symbiotic MLLM Serving: Dynamically Balancing Parallelism Across GPUs and Resources Within GPUs",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhicheng Li",
+        "display_name": "Zhicheng Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiacheng Zhao",
+        "display_name": "Jiacheng Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yangyu Zhang",
+        "display_name": "Yangyu Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhaolin Duan",
+        "display_name": "Zhaolin Duan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xinyu Liu",
+        "display_name": "Xinyu Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Siqi Li",
+        "display_name": "Siqi Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shuoming Zhang",
+        "display_name": "Shuoming Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shuaijiang Li",
+        "display_name": "Shuaijiang Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Donglin Yu",
+        "display_name": "Donglin Yu",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Yuan Wen",
+        "display_name": "Yuan Wen",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Chunwei Xia",
+        "display_name": "Chunwei Xia",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Xiyu Shi",
+        "display_name": "Xiyu Shi",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Huimin Cui",
+        "display_name": "Huimin Cui",
+        "position": 12
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

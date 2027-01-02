@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents an architecture-algorithm co-design for 3D Gaussian Splatting acceleration, introducing hardware-level mechanisms such as axis-shared rasterization to reduce MAC operations, a lightweight MLP-based transmittance method to remove explicit sorting, and a unified reconfigurable processing element (PE) array.",
+  "ideas": [
+    "Axis-shared rasterization for 3D Gaussian Splatting hardware, which precomputes and reuses common terms along the X- and Y-axes to reduce multiply-and-accumulate (MAC) operations.",
+    "An order-independent transmittance calculation method using a lightweight multilayer perceptron (MLP) to directly approximate Gaussian transmittance, eliminating the need for explicit sorting hardware during alpha blending.",
+    "A unified reconfigurable processing element (PE) array architecture designed to support both rasterization and MLP inference operations without requiring specialized sorting hardware."
+  ]
+}

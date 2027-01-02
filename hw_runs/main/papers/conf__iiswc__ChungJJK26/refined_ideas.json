@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "Characterization of CPU-induced GPU underutilization in multi-GPU LLM inference, where CPU resource constraints manifest as delayed kernel launches, stalled communication, and increased tokenization latency.",
+      "rationale": "This is an experimental finding (Category C). It describes a measured observation and the symptoms of a performance bottleneck. It does not provide a reusable technical mechanism, algorithm, or analytical framework; it is a description of a measured result.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism for workload-driven bottleneck shifting in agentic LLM serving, where the increasing CPU-side tokenization load from long accumulated contexts, combined with reduced GPU-side prefill requirements from prefix-cache reuse, shifts the performance bottleneck from the GPU to the CPU.",
+      "rationale": "Despite the use of the word 'mechanism,' this is an experimental finding (Category C). It describes a causal relationship and a behavioral phenomenon observed under specific workload conditions (prefix-cache reuse). It does not propose a designed technical solution, architecture, or method to manage or solve this shift.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__ChungJJK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research characterizes the performance interaction between CPUs and GPUs in multi-GPU systems, specifically investigating how CPU resource constraints affect GPU utilization and system-level latency in LLM workloads.",
+    "title": "Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference",
+    "conference": "IISWC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Euijun Chung",
+        "display_name": "Euijun Chung",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuxiao Jia",
+        "display_name": "Yuxiao Jia",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aaron Jezghani",
+        "display_name": "Aaron Jezghani",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hyesoon Kim",
+        "display_name": "Hyesoon Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

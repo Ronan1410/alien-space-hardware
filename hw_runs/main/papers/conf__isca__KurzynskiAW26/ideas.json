@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper investigates multi-GPU computer architecture and hardware power/thermal management, specifically analyzing how per-GPU thermal throttling and node-level power limits (GPU TDP, GPU power capping, and CPU power sloshing) impact multi-GPU execution.",
+  "ideas": [
+    "Analytical performance and power modeling for multi-GPU nodes that captures how thermal imbalance across GPUs couples with concurrent computation and communication overlap. The models quantify how hotter, slower straggler GPUs propagate execution delays to cooler, faster peer GPUs, enabling estimation of system-level performance and power trade-offs.",
+    "Detection and mitigation of thermally induced multi-GPU straggling through coordinated device- and node-level power management. To counteract performance degradation and power inefficiency caused by coupled thermal imbalance, the approach applies power optimization under individual GPU thermal design power limits, performance optimization under node-level GPU power capping, and performance optimization via node-level CPU power sloshing."
+  ]
+}

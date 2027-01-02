@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Optimization of Spherical Harmonic Transforms (SHTs) for HEALPix grids using CUDA kernels designed to handle irregular pixel geometry and latitude-dependent alignments on GPUs.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific optimization target (SHTs for HEALPix), the implementation method (CUDA kernels), and the specific technical challenges addressed (irregular pixel geometry and latitude-dependent alignments).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An out-of-core memory management mechanism for spherical harmonic analysis to enable the processing of high-resolution spherical datasets that exceed the available on-device GPU memory.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. While it identifies the problem and the general approach (out-of-core management), it does not describe the specific technical technique (e.g., tiling, asynchronous streaming, or specialized caching) used to achieve this.",
+      "quality": "medium",
+      "revised_idea": "An out-of-core memory management mechanism for spherical harmonic analysis designed to process high-resolution spherical datasets that exceed on-device GPU memory capacity."
+    },
+    {
+      "idea": "Implementation of analytic gradients for spherical harmonic transforms to enable differentiable programming and direct integration with deep learning frameworks.",
+      "rationale": "This is a Technical/Analytical Contribution. Providing analytic gradients for a complex mathematical transform like SHT is a concrete contribution that enables new functional capabilities like differentiable programming.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A GPU-accelerated regridding mechanism for flexible data conversion between different spherical grid formats, such as HEALPix and equiangular grids.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. 'GPU-accelerated' describes the environment rather than a specific algorithmic or architectural approach to the regridding process (e.g., a specific interpolation method or memory access pattern).",
+      "quality": "medium",
+      "revised_idea": "A GPU-accelerated regridding mechanism for converting data between HEALPix and equiangular spherical grid formats."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ChengSWB26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the development of a CUDA library specifically optimized for GPU hardware, addressing hardware-specific constraints such as memory efficiency via out-of-core computation and the mapping of complex spherical grid transforms onto GPU kernels.",
+    "title": "cuHPX: GPU-Accelerated Differentiable Spherical Harmonic Transforms on HEALPix Grids",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaopo Cheng",
+        "display_name": "Xiaopo Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Akshay Subramaniam",
+        "display_name": "Akshay Subramaniam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shixun Wu",
+        "display_name": "Shixun Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Noah D. Brenowitz",
+        "display_name": "Noah D. Brenowitz",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

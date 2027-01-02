@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A task-based programming abstraction layer (FleCSI) that enables the decoupling of application code from diverse parallelization backends, including MPI and asynchronous many-task runtimes, allowing for empirical benchmarking of communication versus computation-focused workloads on distributed hardware.",
+      "rationale": "This describes a technical mechanism (an abstraction layer). It identifies a specific architectural approach (decoupling application logic from execution backends) to solve a concrete problem (performance portability and benchmarking across diverse runtimes). It is rated medium because while it identifies the 'what', it lacks specific detail on the internal structural or algorithmic implementation that facilitates this decoupling.",
+      "quality": "medium",
+      "revised_idea": "A task-based programming abstraction layer that decouples application logic from distributed execution backends (MPI, AMT runtimes) through a unified data-concurrency model, enabling performance-portable benchmarking of communication and computation on distributed hardware."
+    },
+    {
+      "idea": "A methodology for quantifying parallelization overhead by isolating and comparing the performance of asynchronous many-task runtimes (Legion, HPX) against MPI-based implementations across diverse computational motifs, specifically identifying scaling limitations caused by non-optimized collective operations in task-based runtimes.",
+      "rationale": "This is an experimental procedure and finding (Category D/C). It describes a comparison of existing tools and the observation of a known performance bottleneck (collective operations). It does not introduce a novel technical mechanism, architecture, or reusable analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__StrackKP26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the performance characteristics and scalability of different parallelization runtimes (MPI vs. Asynchronous Many-Task Runtimes) on large-scale distributed hardware clusters, specifically evaluating how these abstractions interact with physical hardware performance constraints like communication overhead and computational throughput.",
+    "title": "Radiation Hydrodynamics at Scale: Comparing MPI and Asynchronous Many-Task Runtimes with FleCSI",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Alexander Strack",
+        "display_name": "Alexander Strack",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hartmut Kaiser",
+        "display_name": "Hartmut Kaiser",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dirk Pflüger",
+        "display_name": "Dirk Pflüger",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

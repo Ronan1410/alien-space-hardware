@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on operating system kernel subsystems (scheduling, virtual file system, networking, futexes, block IO) and thread dynamics using eBPF to diagnose hardware and resource contention, establishing a clear connection to low-level system software and hardware resource utilization.",
+  "ideas": [
+    "An application-agnostic performance degradation analysis method that extends Thread State Analysis by capturing fine-grained thread dynamics and inter-thread dependencies to trace how performance issues propagate across subsystems.",
+    "A set of 16 eBPF-based metrics spanning six kernel subsystems (scheduling, virtual file system, networking, futex, multiplexing IO, and block IO) designed to trace thread interactions with specific hardware and system resources like futexes, sockets, and disks.",
+    "A selective thread tracking algorithm that traces performance bottlenecks and contention issues from entry-point threads down to constrained resources by capturing common degradation patterns along inter-thread dependency paths."
+  ]
+}

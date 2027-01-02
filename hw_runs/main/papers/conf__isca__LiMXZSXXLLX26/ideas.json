@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a new hardware prefetching mechanism (ICP) designed for integration into processor architectures to improve memory system performance for irregular workloads.",
+  "ideas": [
+    "Instruction-Correlation Prefetching (ICP): A hardware prefetching mechanism that identifies and exploits stable data-dependency relationships between instructions rather than relying on memory-address recurrence. This allows the prefetcher to handle irregular and indirect memory access patterns where addresses may not repeat but the code structures generating them remain persistent.",
+    "Speculative prefetch generation using predecessor execution results: A technique that computes future irregular memory addresses by capturing the execution results of correlated 'predecessor' instructions and using them to speculatively calculate the targets of subsequent dependent memory operations.",
+    "A compact metadata architecture for indirect prefetching that replaces large temporal address tables with a small instruction-correlation table. By tracking instruction-level dependencies instead of massive address histories, the system enables effective prefetching for irregular access patterns with minimal hardware storage overhead (approximately 2.1 KB)."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ratings": [
+    {
+      "idea": "A profiling-informed scheduling strategy for heterogeneous CPU-GPU systems that utilizes execution time prediction of subtasks to dynamically dispatch compute, maximizing the temporal overlap between CPU-offloaded tasks (such as KV cache management) and GPU-resident execution.",
+      "rationale": "This describes a technical mechanism (scheduling algorithm). While it clearly identifies the objective (temporal overlap) and the general approach (execution time prediction), it is rated medium because it lacks specific details regarding the prediction model itself or the exact logic of the dispatch algorithm (e.g., how it handles resource contention or synchronization), which are necessary to understand the implementation without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A scheduling strategy for heterogeneous CPU-GPU systems that uses profiling-derived execution time predictions to dynamically overlap CPU-side management tasks, such as KV cache operations, with GPU compute kernels to maximize temporal parallelism and hardware utilization."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__FanZLN26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the interaction and task overlap between heterogeneous hardware components (CPU and GPU) to manage memory constraints and maximize throughput during LLM inference.",
+    "title": "APEX: Asynchronous Parallel CPU-GPU Execution for Online LLM Inference on Constrained GPUs",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiakun Fan",
+        "display_name": "Jiakun Fan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yanglin Zhang",
+        "display_name": "Yanglin Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiangchen Li",
+        "display_name": "Xiangchen Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dimitrios S. Nikolopoulos",
+        "display_name": "Dimitrios S. Nikolopoulos",
+        "position": 3
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

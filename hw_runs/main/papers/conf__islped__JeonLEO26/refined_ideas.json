@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Vectorized and overlapped functional module architecture designed to optimize the execution of HERA and Rubato ciphers for hybrid homomorphic encryption.",
+      "rationale": "This is a technical mechanism (architecture). However, 'vectorized and overlapped' are relatively common hardware techniques; the idea does not specify the unique way these are applied to the HERA and Rubato ciphers, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A vectorized and overlapped functional module architecture specifically tailored to the dataflow of HERA and Rubato ciphers for hybrid homomorphic encryption."
+    },
+    {
+      "idea": "Data path optimization using the transposition-invariance property of MixColumns and MixRows functions to enable more efficient hardware mapping.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific mathematical property (transposition-invariance) of specific functions and applies it to achieve a concrete hardware goal (efficient mapping), which is a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Stream key generation reordering strategy that alternates the order of intermediate states to eliminate pipeline bubbles, thereby improving latency and throughput.",
+      "rationale": "This is a strong technical mechanism. It describes a specific scheduling/reordering strategy (alternating intermediate states) to solve a common hardware problem (pipeline bubbles), providing a clear and identifiable method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Decoupled RNG (Random Number Generator) and key computation pipeline that hides RNG latency and reduces the critical path within FIFOs to support higher operating frequencies.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural modification (decoupling the RNG from the computation pipeline) to solve identified latency and critical path issues in the FIFO interface.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__JeonLEO26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design, implementation, and optimization of custom hardware accelerators for specific cryptographic ciphers (HERA and Rubato) on an FPGA platform.",
+    "title": "Presto: Hardware Acceleration of Ciphers for Hybrid Homomorphic Encryption",
+    "conference": "ISLPED",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yeonsoo Jeon",
+        "display_name": "Yeonsoo Jeon",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lewis Liu",
+        "display_name": "Lewis Liu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mattan Erez",
+        "display_name": "Mattan Erez",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michael Orshansky",
+        "display_name": "Michael Orshansky",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

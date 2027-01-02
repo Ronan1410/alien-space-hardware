@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A systematic characterization of attention sparsity in autoregressive image generation, identifying unique properties such as prefill-decode asymmetry and a diagonal sparsity pattern caused by the spatial locality of visual tokens.",
+      "rationale": "This is an experimental finding. While it identifies a specific pattern, it is primarily a descriptive observation and characterization of behavior rather than a reusable technical mechanism or analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A diagonal-aware sparse attention mechanism that reduces KV cache access and computational overhead by selectively skipping Key-Value (KV) entries along the diagonal attention direction within a recent window.",
+      "rationale": "This is a technical mechanism. It defines a concrete optimization method (selectively skipping KV entries) and specifies the technical approach (diagonal direction within a window) to achieve a specific hardware-related goal (reducing cache access and computation).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__KimHOKLP26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research targets the reduction of KV cache memory access and attention computation bottlenecks in GPU-based serving systems for multimodal AI through a novel sparse attention mechanism.",
+    "title": "Understanding and Exploiting Diagonal Attention Sparsity in Autoregressive Image Generation",
+    "conference": "IISWC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daeun Kim",
+        "display_name": "Daeun Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Junwha Hong",
+        "display_name": "Junwha Hong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changhun Oh",
+        "display_name": "Changhun Oh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yoonsung Kim",
+        "display_name": "Yoonsung Kim",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yoonhyeong Lee",
+        "display_name": "Yoonhyeong Lee",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jongse Park",
+        "display_name": "Jongse Park",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

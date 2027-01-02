@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Tree Traversal Prefetcher (TTP): A hardware prefetching mechanism for ray tracing acceleration units that leverages the existing hardware traversal stacks of each thread to generate memory addresses for prefetching Bounding Volume Hierarchy (BVH) nodes.",
+      "rationale": "This is a strong contribution (Type A: Technical Mechanism). It identifies a specific architectural enhancement—utilizing existing traversal stacks—to solve the latency bottleneck of BVH traversal. It is concrete, distinct, and describes a reusable hardware-level optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Stack-Based Prefetch Generation for Depth-First Search: A mechanism that triggers memory prefetches when nodes are popped consecutively from the hardware traversal stack during depth-first search traversal, targeting upward movement through the tree structure to hide memory latency.",
+      "rationale": "This is rated weak due to redundancy. It describes a specific operational detail of the TTP mechanism identified in the first idea. Since the core innovation of using the traversal stack for prefetching is already captured by the TTP definition, this second point represents a refinement rather than a standalone, independent contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__TozluNZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hardware prefetcher (Tree Traversal Prefetcher, TTP) designed for dedicated ray tracing hardware acceleration units to mitigate memory latency bottlenecks.",
+    "title": "TTP: A Hardware-Efficient Design for Precise Prefetching in Ray Tracing",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yavuz Selim Tozlu",
+        "display_name": "Yavuz Selim Tozlu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anshul Naithani",
+        "display_name": "Anshul Naithani",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Huiyang Zhou",
+        "display_name": "Huiyang Zhou",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

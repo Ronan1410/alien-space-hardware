@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical collective communication design for distributed deep learning primitives—specifically all-gather, reduce-scatter, and all-reduce—that structures collective operations to scale efficiently across thousands of GPUs in supercomputing systems.",
+      "rationale": "Type A (Technical Mechanism). The idea describes a structured, hierarchical collective communication design targeting specific deep learning primitives to scale across massive GPU clusters. While high-level, it outlines a concrete architectural/algorithmic approach to collective communication. However, because the exact topological or algorithmic mechanism of the hierarchy is underspecified, it is rated MEDIUM.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical collective communication design for distributed deep learning primitives (all-gather, reduce-scatter, and all-reduce) that structures collective operations into multi-level phases to scale across thousands of GPUs in supercomputing systems."
+    },
+    {
+      "idea": "A learning-based adaptive algorithm selection mechanism for distributed deep learning collectives that selects the highest-performing collective communication algorithm to optimize performance on large-scale GPU supercomputers.",
+      "rationale": "Type A (Technical Mechanism). The idea introduces a learning-based adaptive mechanism for dynamically selecting communication algorithms. Although it touches on software/runtime decision-making, it functions as a system-level optimization mechanism relevant to distributed hardware accelerators. It provides a clear technical intent (adaptive selection using learning) but lacks specific details on the feature space or model architecture, making it MEDIUM.",
+      "quality": "medium",
+      "revised_idea": "A learning-based adaptive algorithm selection mechanism for distributed deep learning collectives that evaluates runtime states to dynamically choose the highest-performing collective communication algorithm."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__SinghPSWB26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a collective communication software library designed to overcome scalability and communication performance bottlenecks across thousands of GPUs/GCDs on modern GPU supercomputers, explicitly connecting collective networking algorithms to large-scale multi-GPU system performance.",
+    "title": "The Big Send-off: Scalable and Performant Collectives for Deep Learning",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Siddharth Singh",
+        "display_name": "Siddharth Singh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Keshav Pradeep",
+        "display_name": "Keshav Pradeep",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mahua Singh",
+        "display_name": "Mahua Singh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cunyang Wei",
+        "display_name": "Cunyang Wei",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Abhinav Bhatele",
+        "display_name": "Abhinav Bhatele",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

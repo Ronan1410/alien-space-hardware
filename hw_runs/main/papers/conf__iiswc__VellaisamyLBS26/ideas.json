@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on the physical energy consumption and power characterization of specific GPU hardware (NVIDIA H100 and H200) during LLM inference, analyzing the impact of architectural features like Mixture-of-Experts (MoE) and sparse routing on energy costs.",
+  "ideas": [
+    "A decomposed energy model for LLM inference that separates total energy consumption into three distinct components: a one-time prefill cost, a fixed generation setup cost, and a marginal energy cost per output-token generation step.",
+    "Characterization of energy overheads in Mixture-of-Experts (MoE) models, specifically identifying how sparse routing and fragmented expert execution increase fixed energy costs at low concurrency, which can be mitigated by batching to distribute these costs across more tokens."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A decision framework for mapping inference workloads to parallelization strategies based on model architecture type (dense vs. sparse MoE) and scale, specifically identifying crossover points where tensor parallelism becomes necessary to manage memory bandwidth and capacity constraints.",
+      "rationale": "This is an analytical contribution (Type B). It proposes a reusable decision framework that uses specific parameters (architecture type and scale) to identify technical crossover points for parallelization strategies, providing a method rather than just an observation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Identification of a 'capacity trap' in data-parallel reasoning workloads, where KV-cache fragmentation forces early throughput throttling, necessitating shifts toward hybrid parallelism strategies for models exceeding standard compute-bound throughput efficiencies.",
+      "rationale": "This is an experimental finding (Type C). While it describes a specific and technically relevant relationship between KV-cache fragmentation and throughput, it is presented as an observation/identification rather than a formal mathematical model or a new mechanism.",
+      "quality": "medium",
+      "revised_idea": "A technical characterization of a 'capacity trap' in data-parallel reasoning workloads, where KV-cache fragmentation induces early throughput throttling, establishing the threshold for transitioning to hybrid parallelism strategies to maintain compute-bound throughput efficiency."
+    },
+    {
+      "idea": "A characterization of performance bottlenecks for frontier-scale models, distinguishing between interconnect/memory-bandwidth constraints in dense models (requiring high-degree tensor parallelism) and routing/synchronization latency constraints in sparse Mixture-of-Experts (MoE) models.",
+      "rationale": "This is an experimental finding (Type C). It is a broad empirical characterization/observation of measured performance differences between model types, which describes a research result rather than a new method or analytical model.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ArifMVN26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper characterizes inference performance and bottleneck identification for LLMs on GPU clusters, focusing on the interplay between parallelism strategies (Data, Tensor, Pipeline) and hardware constraints such as memory bandwidth, interconnect latency, and KV-cache fragmentation.",
+    "title": "Understanding Inference Scaling for LLMS: Bottlenecks, Trade-Offs, and Performance Principles",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Moiz Arif",
+        "display_name": "Moiz Arif",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Avinash Maurya",
+        "display_name": "Avinash Maurya",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sudharshan S. Vazhkudai",
+        "display_name": "Sudharshan S. Vazhkudai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bogdan Nicolae",
+        "display_name": "Bogdan Nicolae",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

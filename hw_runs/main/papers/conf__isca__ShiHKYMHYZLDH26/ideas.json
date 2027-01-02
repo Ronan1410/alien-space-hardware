@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a novel heterogeneous computer architecture (xPU-xMU) specifically designed for hardware acceleration of Fully Homomorphic Encryption (FHE) workloads, including architectural co-design and dataflow optimization.",
+  "ideas": [
+    "A heterogeneous xPU-xMU architecture that integrates ASIC-based compute units (xPU) for compute-intensive operators and Near-Memory Processing (NMP) units (xMU) for memory-intensive operators to balance FHE computational and memory demands.",
+    "A Dataflow Graph (DFG) optimization framework that reduces communication overhead by identifying and fusing parallel keyswitch blocks, specifically targeting the reduction of ModUp/ModDown operations at the interface between memory-intensive and compute-intensive operations.",
+    "A group-level pipelined execution strategy designed to hide heterogeneous communication latency by decomposing tasks into parallel groups and leveraging the inherent parallelism across those groups within the architecture."
+  ]
+}

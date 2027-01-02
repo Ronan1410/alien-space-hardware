@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A data-movement-centric profiling methodology analyzing temporal and spatial patterns of random expert selection in large-scale Mixture of Experts (MoE) models across diverse workloads.",
+      "rationale": "Classification: D (Experimental Procedure). While it describes a profiling methodology, it focuses on the act of measurement rather than a reusable architectural technique or analytical framework. It lacks specific algorithmic or structural details that would allow it to be applied as a design tool.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Lightweight architectural modifications for wafer-scale GPU architectures guided by profiling insights to mitigate data movement overhead during MoE LLM inference.",
+      "rationale": "Classification: A (Technical Mechanism). This proposes a specific hardware-level intervention (architectural modifications) to solve a concrete problem (data movement in MoE). It is a genuine technical contribution, though it remains slightly abstract regarding the specific nature of the modifications.",
+      "quality": "medium",
+      "revised_idea": "A set of lightweight architectural modifications for wafer-scale GPU architectures designed to mitigate data movement overhead during MoE LLM inference by optimizing the handling of expert selection patterns."
+    },
+    {
+      "idea": "A prefill-aware expert placement algorithm designed for existing GPU systems to optimize data movement and improve computation speed on MoE models.",
+      "rationale": "Classification: A (Technical Mechanism). This describes a specific software/algorithmic contribution (expert placement) targeted at existing systems. It is actionable, reusable, and distinct from the hardware-centric modifications in the second idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__YuGYZHPKDT26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper investigates data movement bottlenecks in large-scale Mixture of Experts (MoE) LLM serving systems, evaluating and proposing modifications for future wafer-scale GPU architectures and existing GPU hardware systems.",
+    "title": "Patterns Behind Chaos: Forecasting Data Movement for Efficient Large-Scale Moe LLM Inference",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhongkai Yu",
+        "display_name": "Zhongkai Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yue Guan 0003",
+        "display_name": "Yue Guan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zihao Yu",
+        "display_name": "Zihao Yu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chenyang Zhou",
+        "display_name": "Chenyang Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhengding Hu",
+        "display_name": "Zhengding Hu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shuyi Pei",
+        "display_name": "Shuyi Pei",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yangwook Kang",
+        "display_name": "Yangwook Kang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yufei Ding 0001",
+        "display_name": "Yufei Ding",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Po-An Tsai",
+        "display_name": "Po-An Tsai",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

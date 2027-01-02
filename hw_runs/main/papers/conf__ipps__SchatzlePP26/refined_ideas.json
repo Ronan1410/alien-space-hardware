@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Application of lossless entropy coding to compress sparse matrices stored in standard formats (such as CSR) to reduce memory footprint and memory bandwidth pressure during GPU execution.",
+      "rationale": "Type A (Technical Mechanism / High-level concept). This idea describes a broad research objective and application concept (applying entropy coding to sparse matrices for GPUs) rather than a specific, concrete technical mechanism or architectural algorithm. It lacks the specificity needed to be a standalone strong contribution. Rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "dtansk: a modified asymmetric numeral systems (ANS) entropy coding technique adapted for fast parallel decoding on GPUs to execute in tandem with sparse matrix-vector multiplication (SpMVM) kernels.",
+      "rationale": "Type A (Technical Mechanism). This introduces a specific, identifiable technical contribution ('dtansk', a modified ANS entropy coding technique designed for parallel GPU decoding integrated with SpMVM kernels). It is sufficiently specific to distinguish it from a generic topic. Rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__SchatzlePP26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on accelerating sparse matrix-vector multiplication (SpMVM) on GPUs through specialized parallel decoding and compression techniques (CUDA kernels, asymmetric numeral systems), directly connecting software-level data representation and parallel execution algorithms to hardware acceleration performance.",
+    "title": "Fast Entropy Decoding for Sparse MVM on GPUs",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Emil Schätzle",
+        "display_name": "Emil Schätzle",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tommaso Pegolotti",
+        "display_name": "Tommaso Pegolotti",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Markus Püschel",
+        "display_name": "Markus Püschel",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

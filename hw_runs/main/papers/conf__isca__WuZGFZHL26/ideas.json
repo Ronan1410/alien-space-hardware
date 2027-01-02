@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper introduces a specific LUT-based hardware accelerator architecture (OASIS) and a dedicated hardware engine (Orizuru) for LLM inference, focusing on GEMM optimization, parallelism, and energy efficiency.",
+  "ideas": [
+    "A lookup table (LUT)-based GEMM architecture that utilizes pre-computed Cartesian Product LUTs to perform matrix multiplication on non-uniformly quantized weights and activations without requiring explicit dequantization.",
+    "An outlier-aware quantization scheme that performs concurrent LUT-based GEMM while simultaneously applying error compensation mechanisms to mitigate accuracy degradation caused by aggressive activation quantization.",
+    "The Orizuru top-k detection engine, a hardware module designed for real-time identification of activation outliers within a compute pipeline."
+  ]
+}

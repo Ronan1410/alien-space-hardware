@@ -1,0 +1,97 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic multimem addressing: A co-design of ISA, switch architecture, and runtime that extends existing static in-switch collective operations (like NVLink SHARP) to support dynamic, irregular communication patterns characteristic of Mixture-of-Experts workloads.",
+      "rationale": "This proposal falls under Technical Mechanism as it describes a hardware-software co-design spanning ISA, switch microarchitecture, and runtime for in-switch collectives. However, it is rated medium because it is underspecified: it does not explain the concrete addressing mechanism, hardware routing/aggregation logic, or state management required to handle dynamic and irregular MoE communication without consulting the original paper.",
+      "quality": "medium",
+      "revised_idea": "Dynamic multimem addressing: A co-design of ISA, switch architecture, and runtime that extends existing static in-switch collective operations (like NVLink SHARP) to support dynamic, irregular communication patterns characteristic of Mixture-of-Experts workloads."
+    },
+    {
+      "idea": "Token-centric kernel fusion: A communication-aware scheduling technique that deeply fuses dispatch, computation, and combine pipelines to resolve asymmetric traffic reduction patterns, effectively translating reduced data traffic into end-to-end hardware execution speedup.",
+      "rationale": "This falls under Technical Mechanism, proposing an execution pipeline fusion across dispatch, compute, and combine stages for MoE workloads. It is rated medium because the underlying scheduling mechanics, synchronization primitives, and memory/buffer management strategies enabling this deep fusion are not sufficiently explained to understand the technique independently.",
+      "quality": "medium",
+      "revised_idea": "Token-centric kernel fusion: A communication-aware scheduling technique that deeply fuses dispatch, computation, and combine pipelines to resolve asymmetric traffic reduction patterns, effectively translating reduced data traffic into end-to-end hardware execution speedup."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ZhangZZWZTSXDJLHG26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes modifications to network switch architectures (in-switch computing) and communication primitives, directly impacting hardware interconnect performance for Multi-GPU systems.",
+    "title": "Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qijun Zhang",
+        "display_name": "Qijun Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chen Zhang 0001",
+        "display_name": "Chen Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhuoshan Zhou",
+        "display_name": "Zhuoshan Zhou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haibo Wang",
+        "display_name": "Haibo Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhe Zhou 0002",
+        "display_name": "Zhe Zhou",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhipeng Tu",
+        "display_name": "Zhipeng Tu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Guangyu Sun 0003",
+        "display_name": "Guangyu Sun",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Zhiyao Xie",
+        "display_name": "Zhiyao Xie",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yijia Diao",
+        "display_name": "Yijia Diao",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zhigang Ji",
+        "display_name": "Zhigang Ji",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Jingwen Leng",
+        "display_name": "Jingwen Leng",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Guanghui He 0002",
+        "display_name": "Guanghui He",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Minyi Guo",
+        "display_name": "Minyi Guo",
+        "position": 12
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

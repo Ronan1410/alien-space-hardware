@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An application-agnostic performance degradation analysis method that extends Thread State Analysis by capturing fine-grained thread dynamics and inter-thread dependencies to trace how performance issues propagate across subsystems.",
+      "rationale": "Categorized as a TECHNICAL MECHANISM. This describes an architectural/algorithmic approach to performance analysis. It is distinct and actionable as a reusable method for system monitoring, providing enough detail to be a meaningful contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of 16 eBPF-based metrics spanning six kernel subsystems (scheduling, virtual file system, networking, futex, multiplexing IO, and block IO) designed to trace thread interactions with specific hardware and system resources like futexes, sockets, and disks.",
+      "rationale": "Categorized as an EXPERIMENTAL PROCEDURE. While it lists specific metrics, it is essentially a configuration or a suite of measurement primitives rather than an algorithmic or architectural innovation. It describes the 'what' of an evaluation setup.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A selective thread tracking algorithm that traces performance bottlenecks and contention issues from entry-point threads down to constrained resources by capturing common degradation patterns along inter-thread dependency paths.",
+      "rationale": "Categorized as a TECHNICAL MECHANISM. This provides a specific algorithmic approach (selective tracking of dependency paths) to solve the problem introduced in the first idea. It is the implementation-level mechanism that supports the broader analysis method.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__LandauBS26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on operating system kernel subsystems (scheduling, virtual file system, networking, futexes, block IO) and thread dynamics using eBPF to diagnose hardware and resource contention, establishing a clear connection to low-level system software and hardware resource utilization.",
+    "title": "Beyond Thread States: Diagnosing Performance Degradation with eBPF and Thread Dynamics",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Diogo Landau",
+        "display_name": "Diogo Landau",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jorge G. Barbosa",
+        "display_name": "Jorge G. Barbosa",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Nishant Saurabh",
+        "display_name": "Nishant Saurabh",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

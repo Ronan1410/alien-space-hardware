@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-OS cooperative speculative address translation mechanism in which the operating system uses a tiered hash-based memory allocation policy for both program data and last-level page table entries (PTEs) to establish predictable virtual-to-physical and virtual-to-PTE mappings without relying on large pages, physical contiguity, or large hardware metadata tables. Upon an L2 translation lookaside buffer (TLB) miss, a lightweight hardware speculation engine evaluates these OS hash functions to predict the physical and PTE addresses—including both guest and host physical addresses in virtualized environments—and prefetches the corresponding cache blocks before translation completes, hiding address translation latency and accelerating page table walks.",
+      "rationale": "The idea represents a concrete technical mechanism (Contribution Type A) combining an OS-level tiered hash-based memory allocation policy with a hardware speculation engine. It clearly specifies how predictable mappings are established and how a lightweight hardware engine uses hash functions on an L2 TLB miss to prefetch PTEs and physical data blocks, hiding address translation latency. It is specific, actionable, and detailed enough to be evaluated as a standalone architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__KanellopoulosSSKNGBKKM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a processor microarchitecture and memory-hierarchy mechanism—a hardware speculation engine integrated with L2 TLB miss handling and synthesized in RTL for a server-grade CPU—that cooperates with operating system memory allocation to hide address translation latency and accelerate page table walks.",
+    "title": "Revelator: Rapid Data Fetching Via System-Software-Guided Hash-Based Speculative Address Translation",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Konstantinos Sgouras",
+        "display_name": "Konstantinos Sgouras",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Harsh Songara",
+        "display_name": "Harsh Songara",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Andreas Kosmas Kakolyris",
+        "display_name": "Andreas Kosmas Kakolyris",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Vlad-Petru Nitu",
+        "display_name": "Vlad-Petru Nitu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Spiros Galanopoulos",
+        "display_name": "Spiros Galanopoulos",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Rahul Bera",
+        "display_name": "Rahul Bera",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Konstantina Koliogeorgi",
+        "display_name": "Konstantina Koliogeorgi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Rakesh Kumar 0003",
+        "display_name": "Rakesh Kumar",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 9
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

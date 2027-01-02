@@ -1,0 +1,70 @@
+{
+  "ratings": [
+    {
+      "idea": "A CGRA-based SIMT execution model that replaces traditional SIMD backends with pipelined processing element (PE) arrays, allowing direct data flow between PEs to reduce register file access frequency.",
+      "rationale": "Strong: Identifies a specific hardware architecture/execution model. It clearly defines the structural departure from SIMD and the corresponding design objective (reducing register file traffic).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A grouping strategy that aggregates threads into units larger than standard warps to eliminate warp-level control logic and amortize control overhead across a broader set of threads.",
+      "rationale": "Medium: Describes a high-level optimization objective but lacks detail on the 'grouping strategy' mechanism. It is a valid technical approach but underspecified.",
+      "quality": "medium",
+      "revised_idea": "A thread aggregation strategy that replaces standard warp-level control logic with wider scheduling units to amortize control overhead."
+    },
+    {
+      "idea": "A p-graph compilation strategy that enables static scheduling of operations with runtime dynamism by partitioning dynamic dependence edges across multiple distinct CGRA configurations.",
+      "rationale": "Strong: Describes a specific compilation/scheduling technique (p-graph partitioning) for a defined hardware target (CGRA), bridging static scheduling and runtime dynamism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A double-buffered configuration memory mechanism designed to hide reconfiguration latency during hardware execution.",
+      "rationale": "Strong: A standard but clearly identified and reusable technical mechanism (double-buffering for latency hiding) applied to a specific hardware context (CGRA configuration memory).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Temporal Memory Coalescing Unit (TMCU) that merges memory requests originating from consecutive, pipelined threads into singular requests.",
+      "rationale": "Strong: Identifies a distinct hardware structure (TMCU) and its specific function (temporal request merging) to optimize memory access in a pipelined architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__WangLZL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel computer architecture (DICE) involving specific modifications to processor execution units, register file management, memory coalescing hardware, and control logic for SIMT execution.",
+    "title": "DICE: Enabling Efficient General-Purpose SIMT Execution with Statically Scheduled Coarse-Grained Reconfigurable Arrays",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jiayi Wang",
+        "display_name": "Jiayi Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ang Da Lu",
+        "display_name": "Ang Da Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhichen Zeng 0002",
+        "display_name": "Zhichen Zeng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ang Li",
+        "display_name": "Ang Li",
+        "position": 3
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

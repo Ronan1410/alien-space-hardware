@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents the design, implementation, and optimization of custom hardware accelerators for specific cryptographic ciphers (HERA and Rubato) on an FPGA platform.",
+  "ideas": [
+    "Vectorized and overlapped functional module architecture designed to optimize the execution of HERA and Rubato ciphers for hybrid homomorphic encryption.",
+    "Data path optimization using the transposition-invariance property of MixColumns and MixRows functions to enable more efficient hardware mapping.",
+    "Stream key generation reordering strategy that alternates the order of intermediate states to eliminate pipeline bubbles, thereby improving latency and throughput.",
+    "Decoupled RNG (Random Number Generator) and key computation pipeline that hides RNG latency and reduces the critical path within FIFOs to support higher operating frequencies."
+  ]
+}

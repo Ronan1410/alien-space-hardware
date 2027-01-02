@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A runtime communication orchestration mechanism that adaptively redistributes network traffic across heterogeneous intra-node and inter-node interconnects to balance link utilization and mitigate traffic skew.",
+      "rationale": "This is a Technical Mechanism (Type A). It identifies a specific system-level problem (load balancing across heterogeneous link hierarchies) and a goal. However, it is rated medium because the 'orchestration mechanism' is described primarily by its intended outcome (redistribution) rather than its internal logic or triggering conditions, making it less standalone than the other ideas.",
+      "quality": "medium",
+      "revised_idea": "A runtime communication orchestration framework that monitors link utilization to adaptively redistribute traffic across hierarchical intra-node and inter-node interconnects, mitigating traffic skew in heterogeneous networks."
+    },
+    {
+      "idea": "A capacity-normalized minimum-congestion optimization approach using a fast multiplicative-weights scheme to determine optimal traffic distribution across available network paths.",
+      "rationale": "This is a Technical Mechanism/Algorithm (Type A). It provides a specific, identifiable algorithmic approach (multiplicative-weights) applied to a concrete optimization problem (capacity-normalized congestion). It is sufficiently detailed to be understood as a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A CUDA-aware GPU kernel-based RDMA pipelining technique that enables the routing of communication traffic through intermediate GPUs and rail-matched Network Interface Cards (NICs) to bypass congested links.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a concrete implementation technique using specific hardware-software interactions (CUDA-aware kernels, RDMA, intermediate GPU hops, and rail-matched NICs) to solve a specific network bottleneck problem.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__YaoSRSP26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing the utilization of physical hardware interconnects (NVLink, NVSwitch, InfiniBand rails) in GPU clusters through a runtime orchestration system that manages traffic across intra-node and inter-node communication paths.",
+    "title": "From Skew to Symmetry: Node-Interconnect Multi-Path Balancing with Execution-time Planning for Modern GPU Clusters",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinghan Yao",
+        "display_name": "Jinghan Yao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kaushik Kandadi Suresh",
+        "display_name": "Kaushik Kandadi Suresh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bharath Ramesh 0005",
+        "display_name": "Bharath Ramesh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hari Subramoni",
+        "display_name": "Hari Subramoni",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dhabaleswar K. Panda 0001",
+        "display_name": "Dhabaleswar K. Panda",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

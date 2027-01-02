@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A multithreaded implementation of the Fine-Grained Asynchronous Bulk Synchronous Parallel (FA-BSP) model that utilizes OpenMP to exploit multicore architectures, addressing the scalability limitations of traditional one-process-per-core models.",
+      "rationale": "This idea is classified as weak because it primarily describes an implementation goal and the use of existing tools (OpenMP) to solve a known problem, rather than a novel technical mechanism. Furthermore, it is redundant with the second idea, which provides the specific technical mechanism used to achieve this implementation.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for enhancing computation-communication overlap in asynchronous parallel execution by replacing synchronous MPI collectives with a combination of OpenMP multithreading and fine-grained, zero-copy active messages via the Lightweight Communication Interface (LCI).",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (computation-communication overlap), a concrete method of replacement (MPI collectives with OpenMP and LCI active messages), and the specific nature of the technique (fine-grained, zero-copy), making it a complete and reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ChengYS26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an optimization of the Fine-Grained Asynchronous Bulk Synchronous Parallel (FA-BSP) model specifically designed to exploit multicore architectures and improve the efficiency of computation-communication overlap for irregular workloads.",
+    "title": "Multithreaded Fine-Grained Asynchronous BSP for Integer Sorting with LCI and OpenMP",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Minyu Cheng",
+        "display_name": "Minyu Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiakun Yan",
+        "display_name": "Jiakun Yan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Marc Snir",
+        "display_name": "Marc Snir",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

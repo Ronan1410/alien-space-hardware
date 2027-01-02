@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Analytical performance and power modeling for multi-GPU nodes that captures how thermal imbalance across GPUs couples with concurrent computation and communication overlap. The models quantify how hotter, slower straggler GPUs propagate execution delays to cooler, faster peer GPUs, enabling estimation of system-level performance and power trade-offs.",
+      "rationale": "This is a strong analytical contribution. It identifies a specific modeling challenge (thermal imbalance coupled with computation/communication overlap) and describes the mechanism by which the model operates (quantifying delay propagation from straggler GPUs). It is a reusable framework for system-level estimation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Detection and mitigation of thermally induced multi-GPU straggling through coordinated device- and node-level power management. To counteract performance degradation and power inefficiency caused by coupled thermal imbalance, the approach applies power optimization under individual GPU thermal design power limits, performance optimization under node-level GPU power capping, and performance optimization via node-level CPU power sloshing.",
+      "rationale": "This is a strong technical mechanism. It provides a clear, multi-tiered optimization strategy (individual TDP limits, node-level capping, and CPU-to-GPU power sloshing) to address a specific hardware problem (thermally induced straggling in multi-GPU systems). The components of the solution are well-defined and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__KurzynskiAW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper investigates multi-GPU computer architecture and hardware power/thermal management, specifically analyzing how per-GPU thermal throttling and node-level power limits (GPU TDP, GPU power capping, and CPU power sloshing) impact multi-GPU execution.",
+    "title": "Lit Silicon: A Case Where Thermal Imbalance Couples Concurrent Execution in Multiple GPUs",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Marco Kurzynski",
+        "display_name": "Marco Kurzynski",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shaizeen Aga",
+        "display_name": "Shaizeen Aga",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Di Wu 0016",
+        "display_name": "Di Wu",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

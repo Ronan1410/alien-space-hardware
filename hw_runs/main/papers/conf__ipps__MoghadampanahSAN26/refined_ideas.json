@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A stage-level energy decomposition methodology for multimodal large language model (MLLM) inference that isolates energy consumption into distinct vision encoding, prefill, and decoding stages to identify modality-specific energy bottlenecks.",
+      "rationale": "This is an analytical contribution. It establishes a specific framework for decomposing and attributing energy costs in MLLMs, which differ from standard LLMs due to the inclusion of vision encoders. It is rated medium because, while it defines a reusable framework for analysis (the specific stages), it does not describe the technical mechanism used to achieve 'isolation' (e.g., hardware counters, power modeling, or software-level instrumentation), making it slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A stage-level energy decomposition analytical framework for multimodal large language model (MLLM) inference that partitions energy consumption into vision encoding, prefill, and decoding stages to facilitate modality-specific bottleneck analysis."
+    },
+    {
+      "idea": "A stage-wise Dynamic Voltage and Frequency Scaling (DVFS) optimization technique that adjusts GPU voltage and frequency independently across the different stages of MLLM inference to reduce energy consumption while maintaining acceptable performance.",
+      "rationale": "This is a technical mechanism. It describes a concrete optimization technique (DVFS) applied at a specific granularity (inference stages) to solve a clear problem (MLLM energy efficiency). The approach is identifiable, specific, and reusable for hardware-software co-design in MLLM systems.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MoghadampanahSAN26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on the energy characterization of MLLM inference on GPUs and proposes a hardware-level optimization using Dynamic Voltage and Frequency Scaling (DVFS) based on stage-level power analysis.",
+    "title": "Modality Inflation: Energy Characterization and Optimization Opportunities for MLLM Inference",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mona Moghadampanah",
+        "display_name": "Mona Moghadampanah",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Adib Rezaei Shahmirzadi",
+        "display_name": "Adib Rezaei Shahmirzadi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Farhana Amin",
+        "display_name": "Farhana Amin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dimitrios S. Nikolopoulos",
+        "display_name": "Dimitrios S. Nikolopoulos",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

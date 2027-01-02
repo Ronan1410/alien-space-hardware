@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific FPGA-based accelerator architecture, detailing memory management (BRAM-based persistent state), a specialized pipelined datapath, and parallelism mechanisms to optimize linear attention decoding.",
+  "ideas": [
+    "Persistent on-chip state management that stores the full recurrent state in BRAM to mitigate memory-bound bottlenecks caused by external HBM round-trips.",
+    "A five-phase pipelined datapath for linear attention recurrence designed to perform only a single read and single write pass over the state matrix per token.",
+    "Grouped Value Attention to exploit parallelism across multiple value-heads during the attention mechanism.",
+    "Dataflow pipelining that overlaps the preparation, computation, and output storage stages of the attention decoding process."
+  ]
+}

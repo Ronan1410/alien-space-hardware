@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A decomposed energy model for LLM inference that separates total energy consumption into three distinct components: a one-time prefill cost, a fixed generation setup cost, and a marginal energy cost per output-token generation step.",
+      "rationale": "Analytical Contribution: The idea proposes a specific, reusable analytical framework for modeling LLM energy consumption by partitioning it into three distinct, identifiable components, rather than simply reporting a total measurement.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Characterization of energy overheads in Mixture-of-Experts (MoE) models, specifically identifying how sparse routing and fragmented expert execution increase fixed energy costs at low concurrency, which can be mitigated by batching to distribute these costs across more tokens.",
+      "rationale": "Experimental Finding: The idea describes a specific, reusable technical relationship/trade-off between MoE architectural behavior and energy efficiency, but it is primarily an observation/characterization of existing behavior rather than a novel mechanism or model.",
+      "quality": "medium",
+      "revised_idea": "Characterization of energy overheads in Mixture-of-Experts (MoE) models, specifically identifying how sparse routing and fragmented expert execution increase fixed energy costs at low concurrency, and the corresponding mitigation through token batching to amortize these costs."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__VellaisamyLBS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the physical energy consumption and power characterization of specific GPU hardware (NVIDIA H100 and H200) during LLM inference, analyzing the impact of architectural features like Mixture-of-Experts (MoE) and sparse routing on energy costs.",
+    "title": "Characterization of Request and Token Energy Costs for LLM Inference Workloads on GPU Platforms",
+    "conference": "IISWC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Prabhu Vellaisamy",
+        "display_name": "Prabhu Vellaisamy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vanessa Lam",
+        "display_name": "Vanessa Lam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:R. D. (Shawn) Blanton",
+        "display_name": "R. D. (Shawn) Blanton",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:John Paul Shen",
+        "display_name": "John Paul Shen",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

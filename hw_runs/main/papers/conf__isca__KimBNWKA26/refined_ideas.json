@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A victim-based counting mechanism for DRAM Rowhammer mitigation that increments counters for victim rows while resetting the counter of the activated row, aligning tracking with the physical disturbance mechanism to prevent counter saturation during benign refreshes.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong idea because it clearly specifies a concrete microarchitectural tracking mechanism (victim-based counting with activation resets) tailored to the physical dynamics of Rowhammer, distinguishing it from generic mitigation strategies.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dedicated counter subarray (CSA) architecture that performs counter increments and resets concurrently with normal memory accesses to eliminate timing overhead associated with Rowhammer tracking.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This is a strong idea as it defines a distinct hardware structure (counter subarray) and execution property (concurrent updates with normal accesses) aimed at a specific performance bottleneck.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An energy-efficient physical layout for a counter subarray specifically designed to minimize the frequency of counter accesses triggered by memory refresh operations.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / C (Experimental Finding). This idea describes an energy-optimized physical layout to reduce refresh-triggered counter accesses. While it touches on layout, it lacks sufficient architectural or circuit-level detail to be fully evaluated as a strong standalone mechanism, making it medium.",
+      "quality": "medium",
+      "revised_idea": "An energy-efficient physical layout for a counter subarray designed to reduce power overhead by minimizing counter accesses triggered during memory refresh operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__KimBNWKA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new DRAM architecture (PVAC) and a specific hardware structure (Counter Subarray) to mitigate the Rowhammer vulnerability in DDR5 memory.",
+    "title": "PVAC: A Rowhammer Mitigation Architecture Exploiting Per-Victim-Row Counting",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jumin Kim",
+        "display_name": "Jumin Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seungmin Baek",
+        "display_name": "Seungmin Baek",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hwayong Nam",
+        "display_name": "Hwayong Nam",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Minbok Wi",
+        "display_name": "Minbok Wi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

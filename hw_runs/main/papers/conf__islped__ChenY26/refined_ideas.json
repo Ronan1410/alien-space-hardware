@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An algorithm-hardware co-design framework (SpikON) for online supervised spiking neural network learning, integrating learnable threshold through time and scaled weight centralization through time techniques to replace hardware-unfriendly operations.",
+      "rationale": "This describes a technical mechanism combining specific algorithmic adaptations (learnable threshold through time and scaled weight centralization through time) to facilitate hardware-friendly online training. However, it is underspecified as it does not define the mathematical mechanisms of these techniques or identify the specific hardware-unfriendly operations they replace.",
+      "quality": "medium",
+      "revised_idea": "An online supervised spiking neural network training framework that eliminates hardware-unfriendly operations by incorporating learnable threshold through time and scaled weight centralization through time techniques."
+    },
+    {
+      "idea": "A training dataflow and cascade computation reuse scheme for spiking neural networks that enables concurrent forward-backward computation and temporal reuse across timesteps to reduce latency and energy consumption.",
+      "rationale": "This represents a concrete technical mechanism (a specialized training dataflow with concurrent forward-backward pipelining and inter-timestep reuse). While the high-level operational concept is identifiable, the specific scheduling details and the exact cascade reuse mechanism remain underspecified.",
+      "quality": "medium",
+      "revised_idea": "A spiking neural network training dataflow that overlaps forward and backward computations concurrently while exploiting temporal cascade computation reuse across consecutive timesteps to reduce latency and energy consumption."
+    },
+    {
+      "idea": "A dedicated spiking neural network accelerator architecture featuring a dual-parallel engine and a customized SIMD-based core designed to support efficient end-to-end online learning at the edge.",
+      "rationale": "This is a generic architectural description. Terms like 'dual-parallel engine' and 'customized SIMD-based core' represent high-level architectural categories rather than concrete, identifiable microarchitectural or circuit-level mechanisms.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__islped__ChenY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware co-design framework, a dedicated spiking neural network accelerator featuring a dual-parallel engine, and a customized SIMD-based core for edge deployment.",
+    "title": "SpikON: A Dual-Parallel and Efficient Accelerator for Online Spiking Neural Networks Learning",
+    "conference": "ISLPED",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Peilin Chen",
+        "display_name": "Peilin Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaoxuan Yang 0001",
+        "display_name": "Xiaoxuan Yang",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

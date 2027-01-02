@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A lookup table (LUT)-based hardware accelerator architecture designed for ternary-weight large language model inference, which replaces multiplications with conditional additions to bypass the lack of native ternary arithmetic support in conventional platforms.",
+      "rationale": "Classified as A (Technical Mechanism). It proposes a concrete hardware architecture replacing multiplications with conditional additions via LUTs for ternary-weight LLMs, providing a clear, identifiable, and reusable technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical cost model coupled with an open-source hardware generator for ternary LUT-based accelerators, enabling rapid design space exploration and systematic evaluation validated against 16 nm technology synthesis.",
+      "rationale": "Classified as B (Analytical Contribution) / methodological tooling. The analytical cost model and hardware generator provide a reusable analytical and design framework, not merely an experimental procedure.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design space exploration framework demonstrating that architectural optimality is governed by activation data types—yielding significant reuse gains for high-cost arithmetic like FP16 while showing diminishing returns for small integer types—and that maximizing core size consistently improves area density over highly tiled approaches.",
+      "rationale": "Classified as C (Experimental Finding) / empirical design insight. While it contains reusable observations regarding trade-offs, it reads primarily as a summary of experimental findings and design space exploration outcomes rather than a standalone technical mechanism or analytical model.",
+      "quality": "medium",
+      "revised_idea": "A design space exploration framework establishing that architectural optimality is governed by activation data types (yielding reuse gains for FP16 versus diminishing returns for small integers) and that maximizing core size improves area density over highly tiled approaches."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispass__GeensHDV26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the hardware generation, architectural design space exploration, analytical cost modeling, and physical technology synthesis (TSMC 16 nm) of lookup table (LUT)-based hardware accelerators for ternary-weight large language model inference.",
+    "title": "Hardware Generation and Exploration of Lookup Table-Based Accelerators for 1.58-bit LLM Inference",
+    "conference": "ISPASS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Robin Geens",
+        "display_name": "Robin Geens",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Joran Heldens",
+        "display_name": "Joran Heldens",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joren Dumoulin",
+        "display_name": "Joren Dumoulin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Marian Verhelst",
+        "display_name": "Marian Verhelst",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

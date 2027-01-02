@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "Instruction-Correlation Prefetching (ICP): A hardware prefetching mechanism that identifies and exploits stable data-dependency relationships between instructions rather than relying on memory-address recurrence. This allows the prefetcher to handle irregular and indirect memory access patterns where addresses may not repeat but the code structures generating them remain persistent.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It clearly defines the core concept of shifting from address-based correlation to instruction-dependency correlation, providing a distinct architectural approach for irregular memory access patterns. It is strong because it defines both the problem, the solution, and the foundational logic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Speculative prefetch generation using predecessor execution results: A technique that computes future irregular memory addresses by capturing the execution results of correlated 'predecessor' instructions and using them to speculatively calculate the targets of subsequent dependent memory operations.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). While closely related to the first idea, it provides the specific operational logic (capture of predecessor results for speculative calculation) that implements the dependency tracking. It is a necessary functional refinement of the high-level concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compact metadata architecture for indirect prefetching that replaces large temporal address tables with a small instruction-correlation table. By tracking instruction-level dependencies instead of massive address histories, the system enables effective prefetching for irregular access patterns with minimal hardware storage overhead (approximately 2.1 KB).",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It details the specific architectural structure (the correlation table) and the hardware efficiency trade-off (replacing address tables with metadata). It is a strong architectural contribution describing how to implement the previous theoretical concepts efficiently.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiMXZSXXLLX26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new hardware prefetching mechanism (ICP) designed for integration into processor architectures to improve memory system performance for irregular workloads.",
+    "title": "ICP: Exploiting Instruction Correlation for Prefetching Irregular Memory Accesses",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mengming Li",
+        "display_name": "Mengming Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chenlu Miao",
+        "display_name": "Chenlu Miao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Buqing Xu",
+        "display_name": "Buqing Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qijun Zhang",
+        "display_name": "Qijun Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiangfeng Sun",
+        "display_name": "Xiangfeng Sun",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ceyu Xu",
+        "display_name": "Ceyu Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yuan Xie 0001",
+        "display_name": "Yuan Xie",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Wenkai Li",
+        "display_name": "Wenkai Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Shang Liu 0006",
+        "display_name": "Shang Liu",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zhiyao Xie",
+        "display_name": "Zhiyao Xie",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

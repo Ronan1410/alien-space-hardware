@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A datatype-adaptive microarchitecture that unifies integer, floating-point, and mixed-precision operations into a single hardware structure.",
+      "rationale": "This represents an overarching architectural goal or topic rather than a concrete technical mechanism. It does not explain how the unification is achieved, acting primarily as a high-level summary that is redundant with the specific mechanisms described in subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation decomposition strategy that breaks down diverse MAC formats into a shared integer mantissa product combined with lightweight logic for sign and exponent handling.",
+      "rationale": "This is a strong technical mechanism. It clearly identifies the central method—decoupling multi-format MAC operations into a shared integer mantissa datapath and dedicated exponent/sign logic—making it understandable, actionable, and reusable without reference to the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic operand packing mechanism that enables resource sharing across different datatypes within DSP blocks while maintaining a constant latency and initiation interval of one.",
+      "rationale": "This idea describes a genuine technical mechanism and specifies key operational constraints (constant latency and II=1). However, it is underspecified because it does not detail how the dynamic packing and data routing are structured. Because additional architectural details cannot be added without speculation, the idea remains medium.",
+      "quality": "medium",
+      "revised_idea": "A dynamic operand packing mechanism that enables resource sharing across different datatypes within DSP blocks while maintaining a constant latency and initiation interval of one."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__YuTCWH26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel FPGA-based microarchitecture (XtraMAC) for mixed-precision multiply-accumulate operations, focusing on DSP resource optimization and hardware datapath design.",
+    "title": "XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Feng Yu 0003",
+        "display_name": "Feng Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hongshi Tan",
+        "display_name": "Hongshi Tan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yao Chen 0008",
+        "display_name": "Yao Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Weng-Fai Wong",
+        "display_name": "Weng-Fai Wong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bingsheng He",
+        "display_name": "Bingsheng He",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.8-flash"
+    }
+  }
+}

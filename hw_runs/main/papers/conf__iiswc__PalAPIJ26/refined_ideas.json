@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A finer-grained compute-communication overlap mechanism (FiCCO) that operates below traditional shard granularity, enabling more flexible dataflows and support for a wider variety of network topologies in distributed ML workloads.",
+      "rationale": "This is a strong technical mechanism. It proposes a specific architectural approach (FiCCO) with a clearly defined differentiator (operating below shard granularity) and a specific target application (distributed ML workloads).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heuristic-based framework for selecting execution schedules by correlating statically known compute and communication operator sizes with 'inefficiency signatures' associated with decomposition and contention-based slowdowns.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete algorithmic method (heuristic-based framework) and specifies the exact inputs (operator sizes) and the method of selection (correlation with inefficiency signatures).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication offloading strategy that utilizes GPU DMA (Direct Memory Access) engines to minimize contention inefficiencies that occur when overlapping computation and communication operations.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware resource (GPU DMA engines) and a specific application strategy (offloading) to solve a defined hardware problem (contention during overlap).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__PalAPIJ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing hardware-level communication in GPU clusters, specifically through the use of GPU DMA engines and the design of execution schedules to mitigate communication contention and improve compute-communication overlap.",
+    "title": "FiCCO: Design Space Exploration of DMA-based Finer-Grain Compute Communication Overlap",
+    "conference": "IISWC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shagnik Pal",
+        "display_name": "Shagnik Pal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shaizeen Aga",
+        "display_name": "Shaizeen Aga",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Suchita Pati",
+        "display_name": "Suchita Pati",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Mahzabeen Islam",
+        "display_name": "Mahzabeen Islam",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lizy Kurian John",
+        "display_name": "Lizy Kurian John",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

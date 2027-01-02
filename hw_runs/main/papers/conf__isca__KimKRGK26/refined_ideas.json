@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "Encode-Once, Decode-Many (EODM) architecture: A cross-layer error-correcting code (ECC) strategy that generates a single redundancy block at the controller to be reused by link-level (L-ECC), on-die (O-ECC), and system-level (S-ECC) decoders.",
+      "rationale": "Technical mechanism. It identifies a concrete, understandable architectural approach—performing ECC encoding once at the memory controller and reusing the single resulting redundancy block across link-level, on-die, and system-level decoders—and serves as the primary, most informative statement of the paper's unified ECC mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Integrated Cross-Layer ECC Co-Design: A method for coordinating parity and syndrome structures across device, link, and system layers to prevent miscorrection amplification and enable selective correction within constrained redundancy budgets.",
+      "rationale": "Redundant and underspecified technical mechanism. It overlaps with the Encode-Once, Decode-Many mechanism in the first idea by describing cross-layer ECC coordination across device, link, and system layers, while remaining vague about how parity and syndrome structures are actually coordinated.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Layer-Specific ECC Integration: An approach that maintains distinct operational roles for link-level detection/retry, on-die repair on reads, and end-to-end recovery while unifying the underlying redundancy data to eliminate overlapping or conflicting ECC operations.",
+      "rationale": "Redundant technical mechanism. It restates the same underlying unification of ECC redundancy data across link-level, on-die, and system-level layers already captured more concretely by the first idea, without specifying an independent mechanism beyond maintaining standard layer roles.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__KimKRGK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a cross-layer architecture for memory protection and error correction in DRAM and High-Bandwidth Memory (HBM) systems, directly addressing memory architecture and hardware fault tolerance.",
+    "title": "Cerberus: Cross-Layer ECC Co-Design for Robust and Efficient Memory Protection",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junhwan Kim",
+        "display_name": "Junhwan Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seunghyun Kim",
+        "display_name": "Seunghyun Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yesin Ryu",
+        "display_name": "Yesin Ryu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Saeid Gorgin 0001",
+        "display_name": "Saeid Gorgin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jungrae Kim",
+        "display_name": "Jungrae Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-4-hydrogen"
+    }
+  }
+}

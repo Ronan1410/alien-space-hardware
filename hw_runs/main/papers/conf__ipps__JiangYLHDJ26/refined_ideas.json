@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "LLM-aware lossy compression for KV cache: A framework that applies lossy data reduction specifically tailored to the structural characteristics of KV cache tensors to reduce memory footprint while maintaining inference accuracy.",
+      "rationale": "Contribution Type: A (Technical Mechanism). The idea describes a lossy compression framework tailored to KV cache tensors, but it remains high-level without specifying the exact algorithmic mechanism, quantization/compression technique, or structural mapping used. It represents a genuine technical mechanism but is underspecified.",
+      "quality": "medium",
+      "revised_idea": "LLM-aware lossy compression for KV cache: A framework that applies lossy data reduction tailored to the structural characteristics of KV cache tensors by exploiting tensor sparsity and distribution patterns to reduce memory footprint while maintaining inference accuracy."
+    },
+    {
+      "idea": "Integrated KV cache compression and matrix-vector acceleration: A system architecture co-design that performs KV cache compression to reduce memory bandwidth requirements while simultaneously integrating customized kernels that eliminate decompression overhead, thereby accelerating matrix-vector multiplication on GPU hardware.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a clear architectural co-design (combining KV cache compression with customized compute kernels to bypass explicit decompression overhead). It identifies a specific hardware-software interaction (fusing compression/decompression logic into matrix-vector kernels on GPU hardware) that is sufficiently distinct and technically grounded to be strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__JiangYLHDJ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on system-level architecture and optimization of GPU memory bandwidth utilization for Large Language Model (LLM) inference, specifically addressing the KV cache bottleneck through co-design of compression and system architecture.",
+    "title": "PackKV: Reducing KV Cache Memory Footprint through LLM-Aware Lossy Compression",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Bo Jiang",
+        "display_name": "Bo Jiang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Taolue Yang",
+        "display_name": "Taolue Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Youyuan Liu",
+        "display_name": "Youyuan Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xubin He",
+        "display_name": "Xubin He",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sheng Di",
+        "display_name": "Sheng Di",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Sian Jin",
+        "display_name": "Sian Jin",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

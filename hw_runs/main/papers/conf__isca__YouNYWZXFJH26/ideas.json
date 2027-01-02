@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents ELSA, a novel near-SRAM dataflow hardware architecture designed specifically for spiking neural network (SNN) acceleration, including custom communication protocols and memory access optimizations.",
+  "ideas": [
+    "Fine-grained spine/token-wise pipeline architecture: A dataflow mechanism that forwards individual spikes immediately upon production instead of waiting for layer-level synchronization, enabling continuous streaming for early response in SNN inference.",
+    "Bundled Address Event Representation (AER) protocol: A communication protocol designed to reduce Network-on-Chip (NoC) traffic by grouping event data to support efficient, low-latency transmission in SNN-specific hardware.",
+    "Mini-batch spiking Gustavson-product: A memory access strategy that exploits the inherent sparsity of SNNs and optimizes memory utilization during the computation of spike-based matrix operations."
+  ]
+}

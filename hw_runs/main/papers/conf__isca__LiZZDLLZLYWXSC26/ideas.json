@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper focuses on GPU resource management, specifically the fine-grained scheduling of Streaming Multiprocessors (SMs) and High Bandwidth Memory (HBM) to optimize the execution of heterogeneous multimodal workloads. It is published in a top-tier computer architecture venue (ISCA).",
+  "ideas": [
+    "An intra-GPU sharing engine that manages Streaming Multiprocessor (SM) and High Bandwidth Memory (HBM) allocation between encoder and decoder tasks. It exploits the hardware complementarity of compute-bound kernels (vision encoder) and memory-bound kernels (LLM decoder) to perform work-conserving scheduling on the same GPU.",
+    "A dynamic inter-GPU parallelism engine that selects the optimal data-parallel and tensor-parallel configuration for vision encoders at runtime. The selection is driven by input resolution and batch composition to minimize overhead and maximize hardware utilization.",
+    "The use of a 'Performance Atlas,' a lightweight profiling-based mechanism used to guide runtime scheduling decisions for switching between different hardware parallelism plans with near-zero overhead."
+  ]
+}

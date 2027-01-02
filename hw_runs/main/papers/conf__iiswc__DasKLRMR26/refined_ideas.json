@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A design-space exploration (DSE) framework for heterogeneous neural processing units (NPUs) that enables simultaneous variation of multiple architectural knobs, including tile-type composition, dataflow, and sparsity modes.",
+      "rationale": "This is primarily an experimental procedure or a broad description of a research objective. It identifies the parameters being varied (knobs) but does not describe a novel technical mechanism for how the exploration is performed. It is also largely redundant with the more specific optimization methodology described in the fourth idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware modeling approach for non-MAC specialized functional units—such as FFT, spiking-integrate, and polynomial operators—that incorporates dedicated energy, area, and timing models for heterogeneous tile types.",
+      "rationale": "This is an analytical contribution. It provides a specific, reusable modeling framework for non-standard hardware primitives (non-MAC units) and defines the specific metrics (energy, area, timing) being modeled, distinguishing it from generic hardware modeling.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneity-aware compiler designed to map computational operators across a mix of heterogeneous hardware tiles, such as large (Big), small (Little), and specialized-function units.",
+      "rationale": "This is a generic statement of a research objective. It describes what the compiler is designed to do (mapping operators to tiles) but fails to identify the actual technical mechanism, algorithm, or heuristic used to achieve this mapping.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid design optimization methodology that combines a stratified sweep with genetic algorithm refinement to identify Pareto-optimal hardware configurations in a complex, multi-dimensional design space.",
+      "rationale": "This is a technical mechanism. It describes a specific, identifiable two-stage optimization process (stratified sweep followed by genetic algorithm refinement) to solve a concrete problem (Pareto-optimal hardware configuration), making it a reusable methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__iiswc__DasKLRMR26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a design-space exploration framework and analytical simulator for heterogeneous neural processing unit (NPU) microarchitectures, including modeling of specialized hardware tiles and a compiler for operator mapping.",
+    "title": "TESSERA: A Workload-Driven Simulation and Design-Space Exploration Framework for Heterogeneous NPUs",
+    "conference": "IISWC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Arghadip Das",
+        "display_name": "Arghadip Das",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hoseok Kim",
+        "display_name": "Hoseok Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Soomin Lee",
+        "display_name": "Soomin Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Arnab Raha",
+        "display_name": "Arnab Raha",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Deepak Mathaikutty",
+        "display_name": "Deepak Mathaikutty",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Vijay Raghunathan",
+        "display_name": "Vijay Raghunathan",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

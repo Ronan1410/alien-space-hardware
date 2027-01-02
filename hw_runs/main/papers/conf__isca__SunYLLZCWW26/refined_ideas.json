@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A fully disaggregated distributed data-parallel architecture (DisDP) for model-sharded data-parallel training that separates compute, network, and storage to maximize GPU compute utilization.",
+      "rationale": "This describes a technical mechanism (a system architecture). It is rated medium because while it identifies the 'DisDP' framework and the principle of resource disaggregation, the description of 'separating compute, network, and storage' is a high-level architectural goal that is more effectively detailed in the specific offloading mechanisms listed in other ideas.",
+      "quality": "medium",
+      "revised_idea": "A distributed data-parallel (DisDP) architecture for model-sharded training that decouples compute, network, and storage into independent, independently scalable resource tiers to minimize resource contention and improve accelerator utilization."
+    },
+    {
+      "idea": "A network offloading mechanism that transfers communication collectives (such as AllGather and ReduceScatter) to SmartNICs and SmartSwitch hardware to prevent execution interference with accelerator compute kernels (such as GEMM).",
+      "rationale": "This is a strong technical mechanism. It identifies specific hardware components (SmartNICs, SmartSwitches), specific software operations (AllGather, ReduceScatter), and a clear architectural purpose (preventing interference with GEMM kernels). It is a standalone, reusable optimization strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A storage offloading mechanism utilizing a SmartSwitch-enhanced parameter server to handle optimizer states, enabling linear scalability across massive worker nodes.",
+      "rationale": "This is a strong technical mechanism. it specifies the use of a SmartSwitch as a hardware-enhanced parameter server specifically for managing optimizer states. It addresses a specific bottleneck in distributed training with a identifiable hardware-software partitioning strategy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__SunYLLZCWW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a distributed data-parallel hardware-software architecture (DisDP) that disaggregates compute, network, and storage by offloading network communication collectives to SmartNICs and SmartSwitch, and storage handling to a SmartSwitch-enhanced parameter server, directly interfacing with underlying network and accelerator hardware constraints.",
+    "title": "Disdp: Disaggregating Compute, Network, and Storage for Model-Sharded Data-Parallel Training",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mo Sun 0001",
+        "display_name": "Mo Sun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zihan Yang 0004",
+        "display_name": "Zihan Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changyue Liao",
+        "display_name": "Changyue Liao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yingtao Li 0001",
+        "display_name": "Yingtao Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jie Zhang 0081",
+        "display_name": "Jie Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kaiqi Chen 0002",
+        "display_name": "Kaiqi Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Fei Wu 0001",
+        "display_name": "Fei Wu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Zeke Wang",
+        "display_name": "Zeke Wang",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3-flash-preview"
+    }
+  }
+}

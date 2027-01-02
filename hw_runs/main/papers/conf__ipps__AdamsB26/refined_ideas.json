@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "An extension of the lane-aware algorithm designed to optimize large-scale inter-GPU all-reduce operations within heterogeneous architectures.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a generic statement of a goal. It mentions an extension of an existing algorithm but does not describe the actual mechanism, modification, or method used to achieve the optimization.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-CPU-accelerated communication strategy for GPU-aware all-reduces that utilizes multiple CPU cores per GPU, leveraging GPUDirect RDMA and host copy communications to better utilize available compute resources in heterogeneous nodes.",
+      "rationale": "This is a Strong Technical Mechanism. It identifies a specific architectural approach (multi-CPU core acceleration) and the specific technologies used (GPUDirect RDMA and host copy communications) to optimize a specific operation (GPU-aware all-reduce).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__AdamsB26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses communication bottlenecks in heterogeneous architectures by optimizing how GPU-aware all-reduce operations interact with available CPU resources and interconnects (GPUDirect RDMA).",
+    "title": "Optimizing Allreduce Operations for Modern Heterogeneous Architectures with Multiple Processes per GPU",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Adams",
+        "display_name": "Michael Adams",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Amanda Bienz",
+        "display_name": "Amanda Bienz",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An intersection-based probabilistic mitigation mechanism for DRAM RowHammer defense called PrISM, which correlates sampled rows across mitigation windows using a Sampled History Queue (SHQ) rather than relying on per-row hardware counter cells or globally increasing fixed mitigation rates.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware structure (SHQ) and a clear method (intersection-based correlation across windows) to solve a well-defined problem (RowHammer defense), while explicitly distinguishing itself from existing approaches like counters.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism that requests additional row mitigation through the existing JEDEC Alert Back-Off protocol when a sampled row reappears within the Sampled History Queue history, restricting increased mitigation exclusively to persistent row activity.",
+      "rationale": "This is a technical mechanism (Type A), but it is redundant. It describes the actuation/signaling phase of the PrISM mechanism already detailed in the first idea. It is an implementation detail of the SHQ-based system rather than a distinct research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__WooKJN26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on mitigating the RowHammer vulnerability in DRAM memory architectures, specifically addressing the hardware limitations of Per Row Activation Counting (PRAC) and proposing a memory defense mechanism (PrISM) utilizing a Sampled History Queue.",
+    "title": "Loaded Dice: Solving the Non-Selection Problem for Scalable Probabilistic RowHammer Defense",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jeonghyun Woo",
+        "display_name": "Jeonghyun Woo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Junsu Kim",
+        "display_name": "Junsu Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Prashant J. Nair",
+        "display_name": "Prashant J. Nair",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

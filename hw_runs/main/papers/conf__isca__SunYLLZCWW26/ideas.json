@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper proposes a distributed data-parallel hardware-software architecture (DisDP) that disaggregates compute, network, and storage by offloading network communication collectives to SmartNICs and SmartSwitch, and storage handling to a SmartSwitch-enhanced parameter server, directly interfacing with underlying network and accelerator hardware constraints.",
+  "ideas": [
+    "A fully disaggregated distributed data-parallel architecture (DisDP) for model-sharded data-parallel training that separates compute, network, and storage to maximize GPU compute utilization.",
+    "A network offloading mechanism that transfers communication collectives (such as AllGather and ReduceScatter) to SmartNICs and SmartSwitch hardware to prevent execution interference with accelerator compute kernels (such as GEMM).",
+    "A storage offloading mechanism utilizing a SmartSwitch-enhanced parameter server to handle optimizer states, enabling linear scalability across massive worker nodes."
+  ]
+}

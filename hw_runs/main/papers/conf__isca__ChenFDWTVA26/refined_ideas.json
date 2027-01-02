@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneous accelerator architecture that integrates a Neural Processing Unit (NPU) with DRAM-based Processing-in-Memory (PIM) to mitigate memory bandwidth bottlenecks during edge LLM inference.",
+      "rationale": "Category A (Technical Mechanism). This describes a high-level system-level architectural approach. It is currently a design objective/topic rather than a specific, reproducible mechanism, making it medium-quality as it lacks detail on the integration interface or control logic.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous architecture integrating a Neural Processing Unit (NPU) with DRAM-based Processing-in-Memory (PIM) via a unified memory interface to reduce off-chip data movement during edge LLM inference."
+    },
+    {
+      "idea": "A mixed-precision quantization scheme utilizing hybrid numerical formats specifically tailored for different Large Language Model (LLM) operands, such as weights, activations, and KV-cache, to balance compression and accuracy.",
+      "rationale": "Category A (Technical Mechanism). While it identifies the 'what' (hybrid numerical formats for specific operands), it is a high-level strategy. It requires more detail on the format selection criteria or the mapping strategy to be strong.",
+      "quality": "medium",
+      "revised_idea": "A mixed-precision quantization scheme that assigns distinct numerical formats (e.g., INT4/FP8) to weights, activations, and KV-cache operands based on their distinct sensitivity profiles to optimize the trade-off between model accuracy and compression."
+    },
+    {
+      "idea": "Hardware-software co-design of low-precision PIM compute units optimized for hybrid numerical formats, allowing for increased computational throughput within the strict area constraints of DRAM technology.",
+      "rationale": "Category A (Technical Mechanism). This focuses on the implementation level. It describes a specific co-design goal but lacks the actual circuit-level or logic-level methodology used to achieve the throughput gain within DRAM constraints.",
+      "quality": "medium",
+      "revised_idea": "A hardware-software co-design methodology for PIM units that maps hybrid numerical format operations to specialized DRAM-internal compute macros to maximize throughput under DRAM-specific area and power constraints."
+    },
+    {
+      "idea": "A low-precision dataflow optimization that applies operator fusion to minimize the performance overhead caused by runtime dequantization between different LLM modules and compute units.",
+      "rationale": "Category A (Technical Mechanism). This is the strongest idea as it proposes a specific, actionable optimization technique (operator fusion) to solve a concrete bottleneck (dequantization overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__ChenFDWTVA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel NPU-PIM (Neural Processing Unit and Processing-In-Memory) integrated hardware accelerator architecture, specifically detailing the design of compute units within DRAM technology and architectural dataflow optimizations.",
+    "title": "$\\mathrm{P}^{3}$-LLM: An Integrated NPU-PIM Accelerator for Edge LLM Inference Using Hybrid Numerical Formats",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuzong Chen 0001",
+        "display_name": "Yuzong Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chao Fang 0005",
+        "display_name": "Chao Fang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xilai Dai",
+        "display_name": "Xilai Dai",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuheng Wu",
+        "display_name": "Yuheng Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Thierry Tambe",
+        "display_name": "Thierry Tambe",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Marian Verhelst",
+        "display_name": "Marian Verhelst",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mohamed S. Abdelfattah",
+        "display_name": "Mohamed S. Abdelfattah",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

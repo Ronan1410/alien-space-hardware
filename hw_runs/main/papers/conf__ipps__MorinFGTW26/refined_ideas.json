@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A greedy adaptive task-splitting strategy (GASPP) that utilizes runtime execution time predictions to dynamically decompose recursive tasks into sub-graphs (subDAGs) to optimize granularity for heterogeneous processing units.",
+      "rationale": "Classification: A (Technical Mechanism). This idea presents a specific, identifiable algorithmic mechanism (GASPP) utilizing runtime execution predictions and task decomposition to optimize granularity for heterogeneous processing. It is sufficiently specific and constitutes a reusable technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for integrating task placement decisions and scheduling constraints directly into the task decomposition process, ensuring that fine-grained tasks are assigned to CPU cores to prevent long-duration stalls while maintaining coarse-grained tasks for GPU efficiency.",
+      "rationale": "Classification: A (Technical Mechanism). This idea describes a concrete methodological approach—co-designing task placement/scheduling constraints directly within task decomposition—with clear criteria (CPU for fine-grained to avoid stalls, GPU for coarse-grained efficiency). It represents a distinct, coherent technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An alternative to Linear Programming (LP) based task splitting that leverages a greedy heuristic to reduce the computational overhead of determining optimal task granularity at runtime in heterogeneous parallel systems.",
+      "rationale": "Classification: A (Technical Mechanism / Optimization). This idea is redundant with the first idea (GASPP), which also introduces the greedy adaptive task-splitting strategy as an alternative to heavier optimization approaches like LP to reduce runtime overhead. Because it substantially overlaps with the first and more informative idea, it is rated weak due to redundancy.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__MorinFGTW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing task scheduling and granularity management for heterogeneous hardware systems (CPUs and GPUs), specifically addressing the performance constraints and efficiency requirements inherent to different processor architectures.",
+    "title": "Greedy Adaptive Task Splitting with Prediction and Placement for Heterogeneous Systems",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Thomas Morin",
+        "display_name": "Thomas Morin",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nathalie Furmento",
+        "display_name": "Nathalie Furmento",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Abdou Guermouche",
+        "display_name": "Abdou Guermouche",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Samuel Thibault",
+        "display_name": "Samuel Thibault",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pierre-André Wacrenier",
+        "display_name": "Pierre-André Wacrenier",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

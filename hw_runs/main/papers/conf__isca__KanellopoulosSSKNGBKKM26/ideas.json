@@ -1,0 +1,7 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a processor microarchitecture and memory-hierarchy mechanism—a hardware speculation engine integrated with L2 TLB miss handling and synthesized in RTL for a server-grade CPU—that cooperates with operating system memory allocation to hide address translation latency and accelerate page table walks.",
+  "ideas": [
+    "A hardware-OS cooperative speculative address translation mechanism in which the operating system uses a tiered hash-based memory allocation policy for both program data and last-level page table entries (PTEs) to establish predictable virtual-to-physical and virtual-to-PTE mappings without relying on large pages, physical contiguity, or large hardware metadata tables. Upon an L2 translation lookaside buffer (TLB) miss, a lightweight hardware speculation engine evaluates these OS hash functions to predict the physical and PTE addresses—including both guest and host physical addresses in virtualized environments—and prefetches the corresponding cache blocks before translation completes, hiding address translation latency and accelerating page table walks."
+  ]
+}

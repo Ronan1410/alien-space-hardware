@@ -1,0 +1,89 @@
+{
+  "ratings": [
+    {
+      "idea": "A Disaggregated Roofline Model (DRM) used to characterize the performance of Attention-FC Disaggregated (AFD) systems by analyzing the trade-offs and constraints between memory bandwidth and memory capacity.",
+      "rationale": "Classified as an analytical contribution. It provides a specific analytical framework (the DRM) to characterize disaggregated system performance by analyzing bandwidth-capacity trade-offs, making it a reusable and identifiable modeling technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An Attention-FC Disaggregated (AFD) architecture that offloads memory-bound attention operations to DIMM-PIM (Processing-In-Memory) while keeping compute-bound fully-connected operations on GPUs to balance scalable capacity and bandwidth.",
+      "rationale": "Classified as a technical mechanism. It presents a concrete system architecture and workload partitioning strategy (offloading memory-bound attention to DIMM-PIM and keeping compute-bound FC on GPUs) that is specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synchronization mechanism for distributed DRAM chips in DIMM-PIM that utilizes bubble-free pipelining and hybrid-grained re-layout to improve the efficiency of attention computations.",
+      "rationale": "Classified as a technical mechanism. It describes specific techniques (bubble-free pipelining and hybrid-grained re-layout) for synchronizing distributed DRAM chips to improve attention computation efficiency.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A system-level optimization strategy for disaggregated devices that employs rankset-granular communication-computation overlapping and alignment-predicting scheduling to maximize cross-device resource utilization.",
+      "rationale": "Classified as a technical mechanism. It details specific optimization techniques (rankset-granular communication-computation overlapping and alignment-predicting scheduling) to improve cross-device resource utilization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__isca__LiuCWYDMJXC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on computer architecture, specifically proposing a system (CHIME) that utilizes DIMM-PIM (Processing-In-Memory) as a hardware accelerator for LLM inference and introduces specific hardware-level synchronization and scheduling mechanisms.",
+    "title": "CHIME: A Case for Efficient Long-Context Attention-FC Disaggregated Inference with DIMM-PIM",
+    "conference": "ISCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qingyuan Liu",
+        "display_name": "Qingyuan Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Liyan Chen",
+        "display_name": "Liyan Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haocheng Wang",
+        "display_name": "Haocheng Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yanning Yang",
+        "display_name": "Yanning Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Dong Du 0003",
+        "display_name": "Dong Du",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhigang Mao",
+        "display_name": "Zhigang Mao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Naifeng Jing",
+        "display_name": "Naifeng Jing",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yubin Xia",
+        "display_name": "Yubin Xia",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Haibo Chen 0001",
+        "display_name": "Haibo Chen",
+        "position": 8
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

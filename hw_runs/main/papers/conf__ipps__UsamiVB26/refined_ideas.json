@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "A phase-aware hardware benchmarking methodology for large language model (LLM) inference that separately evaluates the compute-intensive Prefill phase (measured via time to first token) and the Decode phase (measured via time per output token and throughput across varying batch sizes) to isolate phase- and batch-dependent performance advantages between GPUs and emerging AI accelerators.",
+      "rationale": "This idea describes an experimental procedure, evaluation framework, and performance metric definition rather than a concrete technical mechanism or analytical framework. Under strict criteria, measurement frameworks and benchmarking setups that apply existing performance metrics to isolate workloads fall under Contribution Type D (Experimental Procedure). Therefore, it is rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical methodology for heterogeneous Prefill/Decode disaggregation across different AI accelerator platforms that evaluates executing Prefill and Decode on distinct hardware types to determine the workload parameters and network conditions under which cross-platform disaggregation yields net inference performance gains.",
+      "rationale": "This idea describes a high-level analytical methodology and evaluation procedure for partitioning workloads across heterogeneous hardware based on network conditions and parameters. It lacks a specific mathematical model, algorithm, or technical mechanism, functioning instead as a system-level evaluation approach. It falls under Contribution Type D (Experimental Procedure) rather than a reusable technical or analytical contribution, and is thus rated weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__UsamiVB26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a systems-level performance evaluation and disaggregation analysis of large language model inference across GPUs and emerging AI accelerators, explicitly connecting phase-dependent workload characteristics, batching, and network conditions to hardware platform performance.",
+    "title": "Prefill/Decode-Aware Evaluation of LLM Inference on Emerging AI Accelerators",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shun Usami",
+        "display_name": "Shun Usami",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Venkatram Vishwanath",
+        "display_name": "Venkatram Vishwanath",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:E. Wes Bethel",
+        "display_name": "E. Wes Bethel",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-4-hydrogen",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

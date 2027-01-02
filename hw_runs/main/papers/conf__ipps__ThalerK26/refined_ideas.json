@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "A space-filling curve (SFC) based memory layout for neighbor list construction that optimizes GPU cache locality and memory footprint, achieving a density of approximately 200 neighbors per particle within 4 bytes of memory.",
+      "rationale": "Type A (Technical Mechanism). The idea presents a specific, identifiable technique (SFC-based memory layout) used to solve a concrete hardware-related problem (GPU cache locality and memory footprint optimization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical data organization strategy that maps particle neighbor lists to octree-based domain decomposition, allowing for the seamless integration of short-range particle-particle interactions with long-range multipole-based gravitational or electrostatic solvers.",
+      "rationale": "Type A (Technical Mechanism). It describes a specific method for data organization (mapping neighbor lists to octree-based decomposition) to achieve a technical objective (integration of multi-scale solvers).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A GPU-native neighbor list construction mechanism that supports varying interaction radii per particle, enabling efficient computation in systems with high density contrasts such as astrophysical simulations.",
+      "rationale": "Type A (Technical Mechanism). While it identifies a specific functional capability (supporting varying radii on a GPU), it is underspecified because it does not describe the actual technical method or algorithm used to implement this support without incurring performance penalties (e.g., thread divergence).",
+      "quality": "medium",
+      "revised_idea": "A GPU-native neighbor list construction mechanism that supports varying interaction radii per particle, enabling efficient computation in systems with high density contrasts such as astrophysical simulations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ipps__ThalerK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GPU-based memory layouts and data structures for particle simulation, specifically addressing memory footprint constraints and integration with hardware-level domain decomposition techniques.",
+    "title": "GPU-Native Compressed Neighbor Lists with a Space-Filling-Curve Data Layout",
+    "conference": "IPPS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Felix Thaler",
+        "display_name": "Felix Thaler",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sebastian Keller",
+        "display_name": "Sebastian Keller",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
