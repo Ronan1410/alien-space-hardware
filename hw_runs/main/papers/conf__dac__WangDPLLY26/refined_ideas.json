@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A four-level intermediate representation (IR) for sparse tensor code generation that decomposes the lowering process into four distinct stages: algebraic lowering, tiling, micro-kernel construction, and heterogeneous kernel assembly.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, multi-stage compiler IR design for a clear target (sparse tensor code generation), with identifiable stages that make the contribution reusable and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified GPU kernel architecture that integrates both WMMA-based Tensor Core micro-kernels and coordinate-indexed FMA (Fused Multiply-Add) kernels under a consistent memory and warp layout to ensure stable register and shared-memory usage regardless of sparsity irregularities.",
+      "rationale": "This is a Technical Mechanism. It provides a concrete hardware/software architectural solution (unified memory and warp layout) to address a specific technical problem (resource stability under sparsity), making it a distinct and strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A runtime data-aware load balancing mechanism that utilizes lightweight tile descriptors to perform constant-time, per-tile selection between Tensor Core (WMMA) and CUDA Core (FMA) execution paths, eliminating the need for manual tuning or kernel regeneration.",
+      "rationale": "This is a Technical Mechanism. It describes a specific algorithmic approach to runtime load balancing (lightweight descriptors for constant-time selection) with a clear utility, distinguishing it from a general objective.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WangDPLLY26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a compiler-runtime framework specifically designed to optimize the mapping of sparse tensor operations onto GPU hardware, focusing on the utilization of Tensor Cores, CUDA cores, register files, and shared memory.",
+    "title": "STCG: Sparse Tensor Code Generation via Adaptive Tile Scheduling on GPUs with Tensor Cores",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haotian Wang 0006",
+        "display_name": "Haotian Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yan Ding 0004",
+        "display_name": "Yan Ding",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Huilong Pi",
+        "display_name": "Huilong Pi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Keqin Li 0001",
+        "display_name": "Keqin Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kenli Li 0001",
+        "display_name": "Kenli Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Wangdong Yang",
+        "display_name": "Wangdong Yang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

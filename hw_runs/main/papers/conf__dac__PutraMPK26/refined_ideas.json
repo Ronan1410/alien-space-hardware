@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "Hardware- and workload-aware software optimizers for polynomial (POLY) and elliptic-curve (EC) operations that select algorithms based on the underlying hardware capabilities and current workload demands.",
+      "rationale": "Contribution type: Technical Mechanism. This is a generic statement of a design goal (selecting algorithms based on hardware and workload) rather than a specific mechanism. It does not explain how the selection is performed, making it a research objective rather than a concrete contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-precision arithmetic core (TCore) based on the Toom-Cook multiplication algorithm, designed to handle diverse and large-precision modular multiplications.",
+      "rationale": "Contribution type: Technical Mechanism. This is a strong contribution as it specifies a concrete hardware architecture (TCore), a specific underlying algorithm (Toom-Cook), and a clear application target (large-precision modular multiplications).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A flexible Network-on-Chip (NoC) architecture designed to maintain high hardware utilization during dynamic transitions between different computational stages, such as polynomial and elliptic-curve workloads.",
+      "rationale": "Contribution type: Technical Mechanism. It identifies a specific architectural component (NoC) and a specific operational challenge (transitions between workloads). However, the term 'flexible' is underspecified, and the mechanism for maintaining utilization is not clearly described.",
+      "quality": "medium",
+      "revised_idea": "A Network-on-Chip (NoC) architecture designed to sustain high hardware utilization during dynamic transitions between polynomial and elliptic-curve computational workloads."
+    },
+    {
+      "idea": "A linked-list memory mechanism that improves hardware parallelism under conditions of limited memory capacity.",
+      "rationale": "Contribution type: Technical Mechanism. This is too generic. It describes a common data structure (linked-list) and a desired outcome (parallelism) without explaining the specific hardware implementation or logic that enables this improvement over standard memory structures.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__PutraMPK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a hardware-software co-designed framework (ZK-Flex) that includes a specific multi-precision arithmetic core (TCore), a reconfigurable Network-on-Chip (NoC), and a specialized linked-list memory mechanism for hardware acceleration.",
+    "title": "ZK-Flex: A Flexible and Scalable Framework for Accelerating Zero-Knowledge Proofs",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Adiwena Putra",
+        "display_name": "Adiwena Putra",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cuong Duong Manh",
+        "display_name": "Cuong Duong Manh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Anh Quang Pham",
+        "display_name": "Anh Quang Pham",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

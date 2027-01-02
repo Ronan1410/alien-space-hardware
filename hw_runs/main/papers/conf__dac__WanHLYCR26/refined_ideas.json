@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "A log schema extraction framework that synthesizes reusable parser code using a Large Language Model (LLM) to handle unstructured and nested data (such as timing updates and performance tables) without relying on manual regular-expression design.",
+      "rationale": "This is a high-level description of the overall research objective and framework. It is redundant as the specific technical mechanisms that enable this framework (Q-Trees and the evolutionary optimizer) are described in the subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Question-Tree (Q-Tree) pattern code generation process used to systematically identify and generate the pattern codes required for log parsing.",
+      "rationale": "This represents a technical mechanism (Type A). It introduces a specific structure (Q-Tree) for a specific task. However, it is rated medium because it does not explain the internal logic of the Q-Tree or how the generation process actually utilizes the tree structure.",
+      "quality": "medium",
+      "revised_idea": "A Question-Tree (Q-Tree) based process for the systematic identification and generation of pattern codes required for log parsing."
+    },
+    {
+      "idea": "A textual residual evolutionary optimizer that iteratively refines parser code in an inner loop using extracted raw contents, enabling schema extraction without a gold labeled dataset.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the algorithm (evolutionary optimizer), the specific input used for refinement (textual residuals/raw contents), the structural implementation (inner loop), and the specific technical advantage (removal of the need for a gold labeled dataset).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A residual Q-Tree boosting mechanism that operates in an outer loop to iteratively identify additional pattern codes and refine the synthesized parser code.",
+      "rationale": "This is a technical mechanism (Type A) that complements the inner loop optimizer. While it identifies its role (outer loop boosting) and goal (identifying additional codes), the specific 'boosting' logic is underspecified, making it a medium contribution.",
+      "quality": "medium",
+      "revised_idea": "A residual Q-Tree boosting mechanism that operates in an outer loop to iteratively identify additional pattern codes and refine synthesized parser code."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WanHLYCR26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research is specifically applied to Electronic Design Automation (EDA) tool chains, which are fundamental to hardware physical design, timing analysis, and verification.",
+    "title": "SchemaCoder: Automatic Log Schema Extraction Coder with Residual Q-Tree Boosting",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lily Jiaxin Wan",
+        "display_name": "Lily Jiaxin Wan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chia-Tung Ho",
+        "display_name": "Chia-Tung Ho",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rongjian Liang",
+        "display_name": "Rongjian Liang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cunxi Yu",
+        "display_name": "Cunxi Yu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Deming Chen",
+        "display_name": "Deming Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haoxing Ren",
+        "display_name": "Haoxing Ren",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a file system architecture specifically optimized for the physical constraints and capabilities of Zoned Namespace (ZNS) SSDs, focusing on exploiting the hardware's native support for arbitrary-sized writes to improve performance.",
+  "ideas": [
+    "A range-based file mapping mechanism that replaces traditional fixed-size block abstractions with flexible ranges, allowing arbitrary-sized file segments to be mapped directly to device addresses to eliminate block-alignment requirements and read-modify-write operations.",
+    "An enhanced B+ tree structure for managing range-based file mappings, designed to facilitate efficient lookups while reducing the overhead of cascading address updates and structural modifications associated with flexible range sizes.",
+    "A range-augmented page cache that supports partial-page writes and range-based writeback, removing the traditional page-granularity constraint to enable the transmission of arbitrary-sized writes from the cache to the storage device."
+  ]
+}

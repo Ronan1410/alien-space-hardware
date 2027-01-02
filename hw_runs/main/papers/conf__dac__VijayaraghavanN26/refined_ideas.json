@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Stepwise Reasoning Trajectory Modeling: A methodology for constructing training data for hardware description languages where reasoning is decomposed into discrete steps, each containing a rationale and an incremental code modification to address multi-step dependencies.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a specific, reusable method for data synthesis (decomposing reasoning into rationale and incremental modifications) tailored for the complexities of HDLs. It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Process-Reward Guided Fine-Tuning: A training mechanism that utilizes a Process Reward Model (PRM) to provide dense feedback on intermediate reasoning steps, enabling reinforcement-style updates to improve the functional correctness and long-horizon reasoning of code generation models.",
+      "rationale": "This is a Technical Mechanism (Type A). While it identifies a training approach, it is somewhat underspecified because it does not detail how the reward is derived for hardware-specific reasoning (e.g., via simulation or formal verification), making it slightly generic compared to the other contributions.",
+      "quality": "medium",
+      "revised_idea": "Process-Reward Guided Fine-Tuning: A training mechanism that employs a Process Reward Model (PRM) to provide dense, step-level feedback on intermediate reasoning trajectories, utilizing reinforcement-style updates to improve the functional correctness and long-horizon reasoning of hardware code generation models."
+    },
+    {
+      "idea": "MCTS-based Trajectory Exploration: A technique using Monte Carlo Tree Search (MCTS) to explore alternative reasoning paths, which is used to identify and enrich training datasets with high-quality, successful trajectories for hardware design automation.",
+      "rationale": "This is a Technical Mechanism (Type A). It specifies a concrete algorithm (MCTS) and a clear objective (exploring and identifying successful reasoning trajectories for data enrichment) within the hardware design domain.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__VijayaraghavanN26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on automating RTL (Register Transfer Level) code generation for digital hardware design using Verilog and VHDL.",
+    "title": "StepPRM-RTL: Stepwise Process-Reward Guided LLM Fine-Tuning for Enhanced RTL Synthesis",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Prashanth Vijayaraghavan",
+        "display_name": "Prashanth Vijayaraghavan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Apoorva Nitsure",
+        "display_name": "Apoorva Nitsure",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luyao Shi",
+        "display_name": "Luyao Shi",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:David Beymer",
+        "display_name": "David Beymer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ehsan Degan",
+        "display_name": "Ehsan Degan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Vandana V. Mukherjee",
+        "display_name": "Vandana V. Mukherjee",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing I/O coordination by explicitly leveraging the physical topology of NUMA (Non-Uniform Memory Access) servers and distributed NVMe storage to minimize cross-node memory traffic and performance degradation.",
+  "ideas": [
+    "Storage-topology-aware page cache placement that co-locates cache pages with their corresponding backing NVMe devices to reduce inefficient cross-node cache placement in NUMA systems.",
+    "Storage-topology-aware I/O thread scheduling that aligns the placement of I/O threads with the physical distribution of the cache to minimize cross-node memory accesses.",
+    "A workload-aware adaptive page caching mechanism that automatically selects cache eviction policies based on observed application access patterns to adapt to diverse workloads without manual tuning."
+  ]
+}

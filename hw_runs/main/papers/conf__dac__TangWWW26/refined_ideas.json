@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Storage-topology-aware page cache placement that co-locates cache pages with their corresponding backing NVMe devices to reduce inefficient cross-node cache placement in NUMA systems.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a concrete method (co-locating cache pages with backing NVMe devices) to solve a specific architectural problem (cross-node placement in NUMA systems).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Storage-topology-aware I/O thread scheduling that aligns the placement of I/O threads with the physical distribution of the cache to minimize cross-node memory accesses.",
+      "rationale": "This is a technical mechanism (Type A). It describes a distinct method from the first idea—aligning execution (threads) rather than data (pages)—to address memory access latency.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A workload-aware adaptive page caching mechanism that automatically selects cache eviction policies based on observed application access patterns to adapt to diverse workloads without manual tuning.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It describes the general goal and a broad approach (selecting policies based on patterns) without providing the specific logic or methodology used to perform the selection or pattern observation.",
+      "quality": "medium",
+      "revised_idea": "A workload-aware adaptive page caching mechanism that selects cache eviction policies based on observed application access patterns."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__TangWWW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing I/O coordination by explicitly leveraging the physical topology of NUMA (Non-Uniform Memory Access) servers and distributed NVMe storage to minimize cross-node memory traffic and performance degradation.",
+    "title": "Cache Where It Counts: Towards Workload-Aware I/O Coordination for NUMA Storage Systems",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenda Tang",
+        "display_name": "Wenda Tang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yanwen Wang 0002",
+        "display_name": "Yanwen Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yiduo Wang 0002",
+        "display_name": "Yiduo Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jie Wu 0001",
+        "display_name": "Jie Wu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

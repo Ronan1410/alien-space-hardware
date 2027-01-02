@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A data-locality-aware reordering mechanism designed to improve data access patterns and reuse during Sparse Matrix-Vector Multiplication (SpMV) on GPU architectures.",
+      "rationale": "This is a technical mechanism (optimization technique). However, it is rated medium because it describes the goal and the target (locality-aware reordering for SpMV on GPU) without specifying the actual method or algorithm used to achieve the reordering, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A data-locality-aware reordering mechanism for Sparse Matrix-Vector Multiplication (SpMV) on GPU architectures that optimizes data access patterns to improve data reuse."
+    },
+    {
+      "idea": "A memory-efficient tiling strategy for SpMV that optimizes memory utilization and bandwidth efficiency for parallel execution on GPU cores.",
+      "rationale": "This is a technical mechanism (optimization technique). It is rated medium because 'tiling strategy' is a broad approach; the specific logic or constraints that make this particular strategy 'memory-efficient' are not provided.",
+      "quality": "medium",
+      "revised_idea": "A memory-efficient tiling strategy for Sparse Matrix-Vector Multiplication (SpMV) that optimizes memory utilization and bandwidth efficiency during parallel execution on GPU cores."
+    },
+    {
+      "idea": "A sparsity-aware load balancing mechanism that distributes computational workloads across parallel processing units based on the specific sparsity patterns of the matrix to prevent core idling.",
+      "rationale": "This is a technical mechanism (scheduling/load balancing). It is rated medium because while it identifies the trigger (sparsity patterns), it does not explain the mapping function or the mechanism used to distribute the workload to prevent idling.",
+      "quality": "medium",
+      "revised_idea": "A sparsity-aware load balancing mechanism that distributes Sparse Matrix-Vector Multiplication (SpMV) workloads across parallel processing units based on matrix sparsity patterns to prevent core idling."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__TangXWZWW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a computational kernel (SpMV) by implementing techniques such as data reordering, tiling, and load balancing to address hardware-specific constraints like data locality and memory bandwidth on NVIDIA GPU CUDA cores.",
+    "title": "Acc-SpMV: Accelerating General-purpose Sparse Matrix-Vector Multiplication with GPU CUDA Cores",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Lei Tang",
+        "display_name": "Lei Tang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhikuang Xin",
+        "display_name": "Zhikuang Xin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zijian Wang",
+        "display_name": "Zijian Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chunbao Zhou",
+        "display_name": "Chunbao Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jue Wang 0013",
+        "display_name": "Jue Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yangang Wang 0002",
+        "display_name": "Yangang Wang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

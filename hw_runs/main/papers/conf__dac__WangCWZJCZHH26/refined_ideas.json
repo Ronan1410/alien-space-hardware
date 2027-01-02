@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "Hierarchical Gaussian reuse, a mechanism to shorten rasterization latency by eliminating redundant computations, specifically targeting the reduction of pipeline bubbles caused by the latency gap between sorting and rasterization stages.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a specific method (hierarchical reuse) to solve a concrete hardware problem (pipeline bubbles due to latency gaps between specific stages), making it a strong and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic orthogonal partitioning, a technique used to break global serial dependencies during preprocessing to hide latency and enable fuller pipeline overlap in hardware execution.",
+      "rationale": "This is a Technical Mechanism (Type A). It identifies a specific technique (dynamic orthogonal partitioning) and its technical purpose (breaking serial dependencies for pipeline overlap), providing enough detail to be understood as a reusable method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A customized layer-wise pipelined hardware architecture that enables concurrent execution across different processing stages of 3D Gaussian Splatting.",
+      "rationale": "This is a Technical Mechanism (Type A), but it is too generic. Describing a 'customized pipelined architecture' to enable 'concurrent execution' is a standard design objective rather than a specific technical innovation. It lacks the detail necessary to distinguish it from a general research goal.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WangCWZJCZHH26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a customized hardware accelerator (PipeGS) using 28nm technology, specifically focusing on pipelined architecture and algorithm-architecture co-design.",
+    "title": "PipeGS: Unlocking 3DGS Pipeline Parallelism via Hierarchical Reuse and Dynamic Partitioning",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xueling Wang",
+        "display_name": "Xueling Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuzhou Chen",
+        "display_name": "Yuzhou Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhican Wang",
+        "display_name": "Zhican Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pan Zhao",
+        "display_name": "Pan Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Renda Jian",
+        "display_name": "Renda Jian",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yitian Chen",
+        "display_name": "Yitian Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Chen Zhang 0001",
+        "display_name": "Chen Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yang Hu 0001",
+        "display_name": "Yang Hu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Guanghui He 0002",
+        "display_name": "Guanghui He",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

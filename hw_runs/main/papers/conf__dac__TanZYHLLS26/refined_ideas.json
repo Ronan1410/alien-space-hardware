@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A range-based file mapping mechanism that replaces traditional fixed-size block abstractions with flexible ranges, allowing arbitrary-sized file segments to be mapped directly to device addresses to eliminate block-alignment requirements and read-modify-write operations.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific architectural change (replacing fixed-size blocks with flexible ranges) and clearly states the technical purpose and the mechanism's effect (eliminating block-alignment and RMW operations).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An enhanced B+ tree structure for managing range-based file mappings, designed to facilitate efficient lookups while reducing the overhead of cascading address updates and structural modifications associated with flexible range sizes.",
+      "rationale": "This is a technical mechanism (Type A) but is rated medium because it is underspecified. While it identifies the target data structure (B+ tree) and the design goals, it does not explain the specific 'enhancement' or the actual technical method used to achieve those goals.",
+      "quality": "medium",
+      "revised_idea": "An enhanced B+ tree structure for managing range-based file mappings, designed to facilitate efficient lookups while reducing the overhead of cascading address updates and structural modifications associated with flexible range sizes."
+    },
+    {
+      "idea": "A range-augmented page cache that supports partial-page writes and range-based writeback, removing the traditional page-granularity constraint to enable the transmission of arbitrary-sized writes from the cache to the storage device.",
+      "rationale": "This is a strong technical mechanism (Type A). It defines a specific hardware/software structure (range-augmented page cache) and identifies the concrete techniques (partial-page writes and range-based writeback) used to solve a specific problem (page-granularity constraints).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__TanZYHLLS26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a file system architecture specifically optimized for the physical constraints and capabilities of Zoned Namespace (ZNS) SSDs, focusing on exploiting the hardware's native support for arbitrary-sized writes to improve performance.",
+    "title": "From Block to Range: Rethinking the Fundamental Unit of Log-Structured File Systems for ZNS SSDs",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhenhua Tan",
+        "display_name": "Zhenhua Tan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kan Zhong",
+        "display_name": "Kan Zhong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhiwang Yu",
+        "display_name": "Zhiwang Yu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Haorui He",
+        "display_name": "Haorui He",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Linbo Long",
+        "display_name": "Linbo Long",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Duo Liu 0002",
+        "display_name": "Duo Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jingcheng Shen",
+        "display_name": "Jingcheng Shen",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

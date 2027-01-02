@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a compiler-runtime framework specifically designed to optimize the mapping of sparse tensor operations onto GPU hardware, focusing on the utilization of Tensor Cores, CUDA cores, register files, and shared memory.",
+  "ideas": [
+    "A four-level intermediate representation (IR) for sparse tensor code generation that decomposes the lowering process into four distinct stages: algebraic lowering, tiling, micro-kernel construction, and heterogeneous kernel assembly.",
+    "A unified GPU kernel architecture that integrates both WMMA-based Tensor Core micro-kernels and coordinate-indexed FMA (Fused Multiply-Add) kernels under a consistent memory and warp layout to ensure stable register and shared-memory usage regardless of sparsity irregularities.",
+    "A runtime data-aware load balancing mechanism that utilizes lightweight tile descriptors to perform constant-time, per-tile selection between Tensor Core (WMMA) and CUDA Core (FMA) execution paths, eliminating the need for manual tuning or kernel regeneration."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A coalescing-aware orchestration policy for MoE inference that replaces micro-batching with ordinary batching for expert computation and utilizes selective attention offloading to increase operational intensity and mitigate memory-bound execution.",
+      "rationale": "This is a technical mechanism (orchestration policy). It describes a specific method for managing MoE inference by modifying batching strategies and implementing selective attention offloading to address memory bandwidth constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A static expert-aware stratification scheme that pre-assigns frequently activated experts to the GPU to minimize PCIe transfer overhead and balance the computational workload between the CPU and GPU during inference.",
+      "rationale": "This is a technical mechanism (stratification/scheduling scheme). It defines a clear method for expert placement based on activation frequency to optimize data movement and workload distribution between heterogeneous processors.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__SonCYCK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a system for CPU-GPU co-execution that optimizes throughput by addressing hardware-specific bottlenecks such as PCIe transfer overhead, memory-bound execution caused by fragmented workloads, and the utilization of specialized hardware extensions (AMX).",
+    "title": "CoX-MoE: Coalesced Expert Execution for High-Throughput MoE Inference with AMX-Enabled CPU-GPU Co-Execution",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Muyoung Son",
+        "display_name": "Muyoung Son",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yi Chen 0035",
+        "display_name": "Yi Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seungjae Yoo",
+        "display_name": "Seungjae Yoo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Soongyu Choi",
+        "display_name": "Soongyu Choi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
