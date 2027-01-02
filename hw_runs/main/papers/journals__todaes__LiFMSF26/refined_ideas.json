@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "An ADC-aware training algorithm for DNNs that integrates hardware-specific analog-to-digital converter (ADC) overhead into the quantization process, allowing for the optimization of accuracy alongside energy-related hardware constraints.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This is a clearly specified algorithm that integrates hardware ADC overhead directly into the training and quantization process for DNNs. It provides an identifiable technical mechanism addressing cross-layer hardware-software co-optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lookup table (LUT)-based activation quantization module designed to provide a low-cost, hardware-efficient implementation for managing activation value quantization within ReRAM-based PIM architectures.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This describes a specific hardware structure and module (LUT-based activation quantization) targeted at a specific architecture (ReRAM-based PIM). The mechanism and its purpose are sufficiently distinct and concrete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive operation unit (OU) size assignment scheme that reduces the required number of analog-to-digital conversions by dynamically adjusting the processing scale based on the specific characteristics of activation sparsity and weight distributions in the neural network.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rationale: This describes an adaptive assignment scheme (dynamic processing scale adjustment based on activation sparsity and weight distribution) aimed at reducing ADC overhead. It is a distinct technical optimization method and is not redundant with the training-time ADC-aware algorithm or the static LUT module.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__LiFMSF26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a ReRAM-based PIM (Processing-In-Memory) hardware accelerator architecture and introduces specific design modifications—namely, a lookup table-based quantization module and an adaptive operation unit size assignment scheme—to improve hardware efficiency.",
+    "title": "RedPIM: An Efficient PIM Accelerator Design with Reduced Analog-to-Digital Conversions",
+    "conference": "TODAES",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiale Li",
+        "display_name": "Jiale Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yulin Fu",
+        "display_name": "Yulin Fu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Longyu Ma",
+        "display_name": "Longyu Ma",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chiu-Wing Sham",
+        "display_name": "Chiu-Wing Sham",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chong Fu 0001",
+        "display_name": "Chong Fu",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

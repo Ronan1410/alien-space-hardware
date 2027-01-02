@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A step-wise post-training quantization (PTQ) method for diffusion models designed to maintain high accuracy with minimal calibration data.",
+      "rationale": "Identified as a Technical Mechanism (Category A). It describes a concrete algorithmic optimization technique (step-wise PTQ for diffusion models) aimed at a specific objective. However, it lacks sufficient architectural or algorithmic specificity regarding the exact mechanism of the step-wise approach to be rated strong. It serves as a medium-quality technical method.",
+      "quality": "medium",
+      "revised_idea": "A step-wise post-training quantization (PTQ) method applied across diffusion model denoising steps to maintain accuracy with minimal calibration data."
+    },
+    {
+      "idea": "A diffusion model hardware architecture utilizing group-wise parallelism to mitigate computational latency associated with long iteration reverse denoising processes.",
+      "rationale": "Identified as a Technical Mechanism (Category A). It outlines a specific hardware architectural feature (group-wise parallelism) mapped to a clear hardware bottleneck (computational latency in reverse denoising iterations). It is sufficiently specific to distinguish it as a reusable hardware design concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A micro-architectural design technique that decouples data dependencies within the diffusion model computation flow, integrated with specialized computational transformations to reduce overhead.",
+      "rationale": "Identified as a Technical Mechanism (Category A). It proposes a concrete micro-architectural technique (data dependency decoupling combined with specialized computational transformations) to address overhead. While somewhat high-level, it outlines a distinct structural and transformational hardware/flow mechanism.",
+      "quality": "medium",
+      "revised_idea": "A micro-architectural design technique that decouples data dependencies within the diffusion model computation flow using specialized computational transformations to reduce execution overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__TangCLLZLL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents the design and implementation of a custom FPGA accelerator (Diff-Acc) for diffusion models, including architectural innovations and hardware-level optimizations.",
+    "title": "Diff-Acc: An Efficient FPGA Accelerator for Unconditional Diffusion Models",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Shidi Tang",
+        "display_name": "Shidi Tang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ruiqi Chen 0001",
+        "display_name": "Ruiqi Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Rui Liu",
+        "display_name": "Rui Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuxuan Lv",
+        "display_name": "Yuxuan Lv",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Pengwei Zheng",
+        "display_name": "Pengwei Zheng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:He Li 0008",
+        "display_name": "He Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ming Ling",
+        "display_name": "Ming Ling",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

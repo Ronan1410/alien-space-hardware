@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on optimizing KV cache memory usage and inference latency in VLMs by addressing hardware inefficiencies associated with mixed-precision quantization, specifically through reordering techniques and window-level computation to improve execution on GPU architectures.",
+  "ideas": [
+    "Window-level quantization search: A methodology that determines optimal bit-width configurations for KV cache windows by calculating similarity scores between visual token windows and text prompts, enabling fine-grained precision assignment without exhaustive token-level search.",
+    "Window-level KV cache reordering: A memory management technique that reorders KV cache windows prior to quantization to align data structures for hardware-efficient computation, mitigating the overhead typically associated with mixed-precision quantization in inference execution."
+  ]
+}

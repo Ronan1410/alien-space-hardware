@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "TaxBreak, a trace-driven methodology for decomposing host-visible LLM inference overhead into three specific layers: framework translation time, CUDA library translation time, and kernel launch-path time.",
+      "rationale": "This is an analytical contribution (Type B). It provides a specific taxonomy for decomposing system overhead, which is a reusable diagnostic method. It is rated medium because while the decomposition layers are clear, the specific 'trace-driven' mechanism for achieving this separation is underspecified.",
+      "quality": "medium",
+      "revised_idea": "TaxBreak, a trace-driven analytical framework that decomposes host-visible LLM inference overhead into three distinct components—framework translation time, CUDA library translation time, and kernel launch-path time—to isolate bottlenecks within the software orchestration stack."
+    },
+    {
+      "idea": "Host-Device Balance Index (HDBI), a summary metric that quantifies the relationship between device-active execution time and host-visible orchestration overhead to categorize workload boundedness.",
+      "rationale": "This is a strong analytical contribution (Type B). It introduces a specific, identifiable metric (HDBI) with defined inputs (device-active time and host overhead) and a clear objective (categorizing workload boundedness), making it a reusable technical tool.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of kernel-per-output-token metrics to diagnose host-CPU sensitivity in Mixture-of-Experts (MoE) models, identifying the CPU single-thread performance as a primary factor in reducing software-stack orchestration overhead.",
+      "rationale": "This is an experimental finding (Type C). It describes an observation (CPU single-thread performance impact on MoE) and the use of a simple metric to reach that conclusion, rather than proposing a novel technical mechanism or a complex analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispass__VellaisamyTNTBS26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on the performance interaction between software orchestration layers (frameworks/CUDA) and hardware execution units (NVIDIA H100/H200), providing a methodology to diagnose host-side versus device-side bottlenecks.",
+    "title": "TaxBreak: Unmasking the Hidden Costs of LLM Inference Through Overhead Decomposition",
+    "conference": "ISPASS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Prabhu Vellaisamy",
+        "display_name": "Prabhu Vellaisamy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shreesh Tripathi",
+        "display_name": "Shreesh Tripathi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Vignesh Natarajan",
+        "display_name": "Vignesh Natarajan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Surya Santhan Thenarasu",
+        "display_name": "Surya Santhan Thenarasu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:R. D. (Shawn) Blanton",
+        "display_name": "R. D. (Shawn) Blanton",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:John Paul Shen",
+        "display_name": "John Paul Shen",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes DepAsync, a hardware accelerator architecture designed for Spiking Neural Networks (SNNs) that utilizes a core-dependency asynchronous mechanism to eliminate inter-core global synchronization.",
+  "ideas": [
+    "An asynchronous many-core accelerator architecture for Spiking Neural Networks that eliminates explicit global synchronization among all cores after each timestep, utilizing predetermined inter-core dependencies to improve scalability, running speed, and energy efficiency.",
+    "A localized scheduling mechanism (DepAsync scheduler) assigned to each neuromorphic core that traces the running state of its pre-determined dependencies at compile time, controlling the core to safely advance to the subsequent timestep independently without waiting for other cores to complete their tasks."
+  ]
+}

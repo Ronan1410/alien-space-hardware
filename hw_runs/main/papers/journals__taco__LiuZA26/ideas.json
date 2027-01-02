@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a novel hardware accelerator architecture (MatrixFlow) and a co-designed system simulation framework for transformer inference, directly addressing hardware-level data movement and memory hierarchy bottlenecks.",
+  "ideas": [
+    "A loosely-coupled systolic-array accelerator architecture (MatrixFlow) that utilizes a block-based matrix multiplication method, employing page-aligned (4 KB) tiles and minimal on-chip buffering to prioritize standard DMA-driven streaming over large local reuse.",
+    "A hardware-system co-design strategy for transformer inference that enforces explicit overlap of computation and data transfer by pipelining DMA operations with matrix compute schedules to maximize interconnect bandwidth utilization.",
+    "Gem5-AcceSys, a full-system simulation framework extension that enables the modeling of configurable memory hierarchies—including Direct-Memory, Direct-Cache, and Device-Memory modes—alongside SMMU/TLB effects to evaluate system-level interconnect performance for hardware accelerators."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific hardware architecture (TRACE) for CXL memory controllers, including a new internal memory layout and a SystemVerilog implementation with detailed ASIC metrics (7nm, area, power, latency).",
+  "ideas": [
+    "A channel-major, disaggregated bit-plane memory layout for device-internal tensor storage, which enables higher compression efficiency and selective data retrieval compared to standard word-major layouts.",
+    "A KV-specific transformation mechanism that converts mixed-field tensor words into low-entropy plane streams, allowing commodity lossless compression codecs to effectively compress LLM KV cache data.",
+    "A precision-proportional fetch mechanism that reduces memory bandwidth and energy consumption by reading only the specific bit-planes required to meet the target numerical precision of a request."
+  ]
+}

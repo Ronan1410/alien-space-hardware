@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Microarchitectural analysis of the CKKS FHE scheme identifying an 'inner memory wall' at the L2 cache level, where kernel performance is constrained by on-chip cache bandwidth and utilization rather than solely by off-chip DRAM bandwidth.",
+      "rationale": "Identified as an Experimental Finding (Type C). It reports an empirical observation and performance bottleneck regarding on-chip cache behavior. While it identifies a specific microarchitectural phenomenon ('inner memory wall'), it describes an analytical observation/finding rather than a standalone technical mechanism or analytical framework.",
+      "quality": "medium",
+      "revised_idea": "Microarchitectural characterization of the CKKS FHE scheme establishing that kernel performance is bounded by on-chip L2 cache bandwidth and utilization rather than off-chip DRAM bandwidth alone."
+    },
+    {
+      "idea": "Theodosian optimization suite, a collection of memory-aware strategies designed to improve L2 cache efficiency and increase intra-kernel parallelism to mitigate performance bottlenecks in GPU-accelerated FHE workloads.",
+      "rationale": "Identified as a Technical Mechanism (Type A). However, it is high-level and underspecified ('a collection of memory-aware strategies designed to improve...'). It names a suite and states its goals, but does not explain the underlying algorithmic or architectural mechanisms used to achieve the improvements, making it incomplete as a reusable technical contribution.",
+      "quality": "medium",
+      "revised_idea": "Theodosian optimization suite, comprising memory-aware strategies targeting L2 cache efficiency and intra-kernel parallelism to mitigate performance bottlenecks in GPU-accelerated FHE workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ispass__ChoiYKJPA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on microarchitectural analysis and memory-hierarchy-centric optimization of GPU hardware for accelerating FHE cryptographic workloads.",
+    "title": "Theodosian: A Deep Dive into Memory-Hierarchy-Centric FHE Acceleration",
+    "conference": "ISPASS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wonseok Choi 0015",
+        "display_name": "Wonseok Choi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyunah Yu",
+        "display_name": "Hyunah Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jongmin Kim 0007",
+        "display_name": "Jongmin Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hyesung Ji",
+        "display_name": "Hyesung Ji",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jaiyoung Park",
+        "display_name": "Jaiyoung Park",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

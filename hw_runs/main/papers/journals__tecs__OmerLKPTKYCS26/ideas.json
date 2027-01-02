@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware accelerator (Sspnna) featuring a specialized microarchitecture, a front-end for workload regularization, a compute engine with systolic grouping, and specific interconnects to handle spatially sparse 3D convolutions.",
+  "ideas": [
+    "A co-designed algorithm and dataflow mechanism that utilizes surface orientation-aware point cloud reordering and a locality-aware metadata structure to enable data reuse among spatially proximate points.",
+    "A technique for spatial sparsity-aware selection of optimal data tiles that models sparsity-induced variations in point clouds with minimal latency overhead.",
+    "A hardware front-end architecture designed to regularize irregular workloads by converting a varying number of operations per point into a stream of dense work dispatches for a backend compute engine.",
+    "A hardware compute engine that employs dynamic systolic grouping and multicast interconnects to maximize weight and input feature data reuse during sparse convolution."
+  ]
+}

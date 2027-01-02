@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "The eCRT-Paillier decryption algorithm, which reduces modular multiplications and judgment operations in the post-processing phase by utilizing precomputed parameters and eliminating redundant judgment operations inherent in Montgomery modular multiplication.",
+      "rationale": "This idea represents a clear technical mechanism (Category A: Technical Mechanism). It specifies an algorithmic optimization (eCRT-Paillier decryption) that targets a concrete computational inefficiency (redundant judgment operations and modular multiplications in Montgomery multiplication) using a identifiable technique (precomputed parameters). It is sufficiently specific to stand as a reusable cryptographic hardware/algorithm contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A full-pipeline hardware architecture for Paillier decryption that utilizes multi-core instantiation and exponent segmentation to parallelize data flow and eliminate stalls caused by resource contention in modular exponentiation units.",
+      "rationale": "This idea describes a concrete hardware architecture and design methodology (Category A: Technical Mechanism). It clearly outlines the structural techniques used (full-pipeline, multi-core instantiation, exponent segmentation) and maps them directly to the hardware performance bottleneck they resolve (stalls from resource contention in modular exponentiation). It is well-specified, understandable on its own, and distinct from the algorithmic optimization in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__HuangDSST26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of a hardware accelerator (MESA) on an FPGA for the Paillier cryptosystem, specifically detailing architectural optimizations for modular exponentiation and data flow.",
+    "title": "Cost-Effective Optimization and Implementation of the CRT-Paillier Decryption Algorithm for Enhanced Performance",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Z. W. Huang",
+        "display_name": "Z. W. Huang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ding Deng",
+        "display_name": "Ding Deng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:P. Y. Sun",
+        "display_name": "P. Y. Sun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guangfu Sun",
+        "display_name": "Guangfu Sun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaomei Tang",
+        "display_name": "Xiaomei Tang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical framework for processor design that decouples instruction specification from hardware implementation through a functional description layer and a hardware implementation layer.",
+      "rationale": "Contribution type: A (Technical Mechanism). This idea introduces a specific architectural design methodology (decoupling instruction specification via two distinct layers). However, it remains somewhat abstract as a high-level system concept without detailing the interface or mechanics between the layers, placing it on the boundary of strong and medium.",
+      "quality": "medium",
+      "revised_idea": "A hierarchical processor design framework that decouples instruction specification from hardware implementation using a functional description layer and a hardware implementation layer."
+    },
+    {
+      "idea": "A nano-operator (nOP)-based intermediate representation (IR) that abstracts basic instruction operations to bridge the semantic gap between natural language ISA specifications and hardware RTL code.",
+      "rationale": "Contribution type: A (Technical Mechanism). This is a concrete technical mechanism—a specific intermediate representation (nOP-based IR) designed to abstract instruction operations for translation between ISA specs and RTL. It is specific, clearly defined in its purpose, and stands as a reusable compiler/synthesis contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-level abstraction methodology for hardware implementation (instruction, ISA, and processor levels) utilizing rule-based primitives to systematically synthesize optimized processor RTL from an nOP-based IR.",
+      "rationale": "Contribution type: A (Technical Mechanism). This describes a rule-based synthesis methodology operating across specific abstraction levels to lower an IR to RTL. It is a genuine technical contribution, though it overlaps conceptually with the framework in idea 1 and the IR in idea 2. However, it introduces a distinct synthesis/lowering mechanism using rule-based primitives.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A PPA-aware (power, performance, and area) automated optimization strategy for generated processor designs by leveraging a decoupled hardware implementation layer that enforces correctness-by-construction during the lowering of IR to RTL.",
+      "rationale": "Contribution type: A (Technical Mechanism). This presents an automated optimization strategy utilizing a correctness-by-construction lowering approach. It provides enough specific mechanism (correctness-by-construction during IR-to-RTL lowering) to be a strong standalone technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__LiHJMHCHZXDZLWHG26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a framework (AGON) for the automated generation of processor RTL from ISA documents, directly addressing computer architecture design and hardware implementation methodologies.",
+    "title": "AGON: Automated Design Framework for Customizing Processors From ISA Documents",
+    "conference": "TCAD",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Chongxiao Li",
+        "display_name": "Chongxiao Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Di Huang",
+        "display_name": "Di Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pengwei Jin",
+        "display_name": "Pengwei Jin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tianyun Ma",
+        "display_name": "Tianyun Ma",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Husheng Han",
+        "display_name": "Husheng Han",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shuyao Cheng",
+        "display_name": "Shuyao Cheng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yifan Hao 0001",
+        "display_name": "Yifan Hao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yongwei Zhao 0001",
+        "display_name": "Yongwei Zhao",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Guanglin Xu",
+        "display_name": "Guanglin Xu",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zidong Du",
+        "display_name": "Zidong Du",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Rui Zhang 0040",
+        "display_name": "Rui Zhang",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Xiaqing Li",
+        "display_name": "Xiaqing Li",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Yuanbo Wen 0001",
+        "display_name": "Yuanbo Wen",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Xing Hu 0001",
+        "display_name": "Xing Hu",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Qi Guo 0001",
+        "display_name": "Qi Guo",
+        "position": 14
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

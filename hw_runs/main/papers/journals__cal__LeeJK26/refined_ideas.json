@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "3D Logic-Stacked Chiplet Architecture: A hardware organization that utilizes logic-on-logic 3D stacking to provide physically isolated communication paths for different traffic classes in disaggregated LLM serving systems.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. The idea describes a concrete architectural hardware organization (logic-on-logic 3D stacking for physical traffic isolation in LLM serving). It is sufficiently specific, clearly identifies the technical approach, and stands alone as a reusable hardware concept. It is rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Traffic Isolation through Vertical and Lateral Interconnect Partitioning: A technique that separates data flows by routing KV-cache transfers through vertical interconnects (TSVs or similar) while maintaining tensor parallelism collectives on a lateral die-to-die (D2D) fabric to eliminate contention on the decode critical path.",
+      "rationale": "Contribution Type: A. TECHNICAL MECHANISM. This idea details a specific routing and partitioning mechanism (vertical interconnects for KV-cache vs. lateral D2D fabric for tensor parallelism) to mitigate bus/interconnect contention. While it shares context with the first idea, it specifies a distinct routing and interface-level implementation strategy. It is detailed enough to be a strong standalone technical contribution. However, checking for redundancy, it provides the concrete execution mechanism that complements the architectural concept in idea 1, yet it is distinct enough in its routing/fabric allocation to stand on its own as a specific technique. It is rated strong.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__LeeJK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific 3D-stacked chiplet architecture and a physical-level traffic isolation mechanism to optimize interconnect performance for LLM serving.",
+    "title": "3DLS: A 3D Logic-Stacked Architecture for Disaggregated LLM Serving",
+    "conference": "CAL",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jaehun Lee",
+        "display_name": "Jaehun Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:In-Jun Jung",
+        "display_name": "In-Jun Jung",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

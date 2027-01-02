@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid RDMA communication paradigm for concurrent skiplists that combines one-sided and two-sided RDMA operations to balance scalability and high throughput while avoiding the performance penalties of frequent remote accesses under pure memory semantics.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific architectural approach (hybrid one-sided and two-sided RDMA operations) applied to a specific data structure (concurrent skiplists) to solve a well-defined problem (performance penalties of pure memory semantics).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A client-side coherent cache mechanism utilizing pull-based synchronization integrated into a distributed skiplist to reduce expensive network round trips.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete hardware/software structure (client-side coherent cache) and the specific method used for synchronization (pull-based), targeting a specific performance bottleneck (network round trips in distributed skiplists).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A semi-continuous memory allocator designed to enhance RDMA access locality for distributed data structures.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific component (semi-continuous memory allocator) and its purpose (RDMA access locality), it is rated medium because the 'semi-continuous' nature of the allocator is not sufficiently explained to understand how the mechanism actually works without the original paper.",
+      "quality": "medium",
+      "revised_idea": "A semi-continuous memory allocator that enhances RDMA access locality for distributed data structures by managing memory layout to reduce remote access overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LuMHYWWK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on distributed systems and data structures utilizing Remote Direct Memory Access (RDMA) hardware capabilities, memory semantics, and network round-trip optimizations in data center environments, establishing a direct connection to networking and memory access hardware architectures.",
+    "title": "HybridSkipList+: Rethinking Distributed Skiplist With Hybrid RDMA and Caching",
+    "conference": "TC",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yilei Lu 0002",
+        "display_name": "Yilei Lu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Teng Ma 0006",
+        "display_name": "Teng Ma",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Dongbiao He",
+        "display_name": "Dongbiao He",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xian Yu",
+        "display_name": "Xian Yu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhe Wang 0015",
+        "display_name": "Zhe Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Cédric Westphal",
+        "display_name": "Cédric Westphal",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Linghe Kong",
+        "display_name": "Linghe Kong",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

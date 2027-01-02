@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "An offline scheduling mechanism that adapts Deep Neural Network (DNN) models to fit within the physical resource constraints of a limited-capacity ReRAM-based accelerator.",
+      "rationale": "This is a WEAK idea. It describes an objective or a high-level research goal rather than a specific technical mechanism (e.g., a specific graph-partitioning algorithm or mapping heuristic).",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A latency-hiding technique that overlaps the analog computation of a current neural network layer with the weight-writing process of several subsequent layers to mitigate the high writing latency of ReRAM cells.",
+      "rationale": "This is a STRONG idea. It proposes a specific architectural/scheduling technique (pipelined overlap of computation and reconfiguration) to solve a well-defined hardware constraint (ReRAM write latency). It identifies both the mechanism and the target architectural problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A weight re-encoding method designed to increase bitwise similarity between the weights of successive layers, reducing the energy required to overwrite ReRAM cells by minimizing the number of state changes needed during updates.",
+      "rationale": "This is a STRONG idea. It describes a concrete algorithmic/encoding technique (re-encoding for bitwise similarity) and a clear, causal link to a hardware benefit (reduction of ReRAM state changes/energy).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__jsa__SabriRG26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a ReRAM-based hardware accelerator, specifically focusing on analog crossbar arrays, memory writing latency, and energy optimizations for hardware implementation.",
+    "title": "ARAS: Adaptive low-cost ReRAM-based accelerator for DNNs",
+    "conference": "JSA",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mohammad Sabri",
+        "display_name": "Mohammad Sabri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marc Riera",
+        "display_name": "Marc Riera",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Antonio González 0001",
+        "display_name": "Antonio González",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

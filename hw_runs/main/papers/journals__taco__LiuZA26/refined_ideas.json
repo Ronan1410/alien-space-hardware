@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A loosely-coupled systolic-array accelerator architecture (MatrixFlow) that utilizes a block-based matrix multiplication method, employing page-aligned (4 KB) tiles and minimal on-chip buffering to prioritize standard DMA-driven streaming over large local reuse.",
+      "rationale": "Classified as a Technical Mechanism (Type A). The idea presents a specific architectural approach (page-aligned 4 KB tiles, minimal on-chip buffering, DMA-driven streaming for matrix multiplication) that is sufficiently detailed, distinct, and reusable as a hardware accelerator design method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-system co-design strategy for transformer inference that enforces explicit overlap of computation and data transfer by pipelining DMA operations with matrix compute schedules to maximize interconnect bandwidth utilization.",
+      "rationale": "Classified as a Technical Mechanism (Type A). It clearly outlines a co-design strategy (pipelining DMA operations with matrix compute schedules to overlap computation and data transfer) that constitutes a concrete, understandable, and reusable systems-level optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Gem5-AcceSys, a full-system simulation framework extension that enables the modeling of configurable memory hierarchies—including Direct-Memory, Direct-Cache, and Device-Memory modes—alongside SMMU/TLB effects to evaluate system-level interconnect performance for hardware accelerators.",
+      "rationale": "Classified as a Technical Mechanism / Evaluation Methodology (Type A). While it is an evaluation framework/tool extension rather than a silicon circuit mechanism, it introduces an identifiable, reusable technical methodology (modeling specific memory hierarchy modes and SMMU/TLB effects in full-system simulation) with sufficient specificity.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__LiuZA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a novel hardware accelerator architecture (MatrixFlow) and a co-designed system simulation framework for transformer inference, directly addressing hardware-level data movement and memory hierarchy bottlenecks.",
+    "title": "Mitigating the Bandwidth Wall via Data-Streaming System-Accelerator Co-Design",
+    "conference": "TACO",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qunyou Liu",
+        "display_name": "Qunyou Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Marina Zapater",
+        "display_name": "Marina Zapater",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:David Atienza 0001",
+        "display_name": "David Atienza",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

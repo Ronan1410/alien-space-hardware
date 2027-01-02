@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-software co-design framework (GPUArmor) that combines compiler analysis with lightweight hardware support to prevent spatial and temporal memory violations in GPU workloads.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a high-level co-design framework combining compiler analysis and hardware support for GPU memory safety. However, as stated, it functions primarily as a high-level architectural concept or research objective rather than a fully specified technical mechanism, making it medium-quality due to its lack of specific architectural details.",
+      "quality": "medium",
+      "revised_idea": "A hardware-software co-design framework (GPUArmor) that integrates compiler analysis to instrument memory access checks with lightweight hardware structures to detect and prevent spatial and temporal memory violations in GPU workloads."
+    },
+    {
+      "idea": "An allocation-based memory safety mechanism optimized using workload characteristics derived from differences between GPU and CPU applications (such as memory access patterns, footprint, and active working sets) to reduce overhead.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea outlines an optimization technique for memory safety based on specific workload characteristics. While it identifies a technical approach, it remains somewhat vague on how these workload characteristics are concretely mapped into the allocation-based mechanism to reduce overhead.",
+      "quality": "medium",
+      "revised_idea": "An allocation-based memory safety mechanism that leverages GPU-specific workload characteristics—including memory access patterns, footprint, and active working sets—to tailor bounds checking and reduce overhead."
+    },
+    {
+      "idea": "A binary-only variation of the memory safety framework (GPUArmor-Binary) that eliminates the requirement for recompilation while maintaining reduced storage overheads compared to traditional memory tagging approaches.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This represents a distinct deployment mode (binary-only analysis/instrumentation) for the memory safety framework. Similar to the other ideas, it names the mechanism and its high-level benefit but lacks details on how binary-only enforcement is achieved without source code access.",
+      "quality": "medium",
+      "revised_idea": "A binary-only variation of the memory safety framework (GPUArmor-Binary) that performs binary rewriting or runtime inspection to enforce memory safety without requiring application recompilation, while minimizing storage overhead compared to traditional memory tagging."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__ZiadDSKJ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents GPUArmor, a hardware-software co-design framework combining compiler analysis and lightweight hardware support to enforce memory safety on GPUs.",
+    "title": "GPUArmor: A Hardware-Software Co-Design for Efficient and Scalable Memory Safety on GPUs",
+    "conference": "TACO",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:M. Tarek Ibn Ziad",
+        "display_name": "M. Tarek Ibn Ziad",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sana Damani",
+        "display_name": "Sana Damani",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mark Stephenson",
+        "display_name": "Mark Stephenson",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Stephen W. Keckler",
+        "display_name": "Stephen W. Keckler",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Aamer Jaleel",
+        "display_name": "Aamer Jaleel",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "ratings": [
+    {
+      "idea": "A CMOS Look-Up Table (LUT)-based architecture for neural accelerators that replaces traditional digital multiply-accumulate (MAC) units with precomputed LUT access to reduce power consumption and area overhead while avoiding the noise and reliability issues of analog implementations.",
+      "rationale": "Identified as a technical mechanism (Type A). It clearly defines a specific hardware architectural alternative (CMOS LUT-based precomputation instead of digital MACs) and states its explicit design goals and trade-offs. It is specific, actionable, and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A divide-and-conquer (D&C) based approach to resolve the scalability issues of LUT-based computation by decomposing high-precision multiply-accumulate (MAC) operations into multiple lower-precision MAC operations.",
+      "rationale": "Identified as a technical mechanism (Type A). It presents a concrete algorithmic/architectural decomposition technique (divide-and-conquer for high-precision LUT MACs) to address scalability. It complements the first idea without being redundant, as it addresses a distinct sub-problem (precision scaling for LUTs).",
+      "quality": "strong",
+      "revised_idea": null,
+      "idea_as_returned": "A divide-and-conquer (D&C) based approach to resolution of the scalability issues of LUT-based computation by decomposing high-precision multiply-accumulate (MAC) operations into multiple lower-precision MAC operations."
+    },
+    {
+      "idea": "A mixed precision analysis framework for neural accelerators that enables the optimization of computation precision for both unpruned and Lottery Ticket Pruned (LTP) models to minimize hardware area and energy per inference.",
+      "rationale": "Identified as a technical mechanism/analytical contribution (Type A/B). It proposes a specific framework for mixed-precision optimization tailored to both unpruned and pruned models. While bordering on a high-level framework description, it contains enough specificity regarding its target inputs (unpruned and pruned models) and objectives to qualify as a reusable technical method.",
+      "quality": "medium",
+      "revised_idea": "A mixed-precision analysis framework for neural accelerators that optimizes computation precision profiles across unpruned and Lottery Ticket Pruned (LTP) models to minimize hardware area and energy per inference.",
+      "idea_as_returned": "A mixed precision analysis framework for neural accelerators that enables the optimization of computation precision for both unpruned and Lottery Ticket Pruned (TTP) models to minimize hardware area and energy per inference."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__SenODDBPC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a CMOS-based hardware architecture (LANA) specifically designed to optimize the area and energy efficiency of neural network accelerators by replacing digital MAC units with Look-Up Tables (LUTs).",
+    "title": "Look-Up Table-Based Energy-Efficient Architecture for Neural Accelerators (LANA)",
+    "conference": "TCAD",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Ovishake Sen",
+        "display_name": "Ovishake Sen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chukwufumnanya Ogbogu",
+        "display_name": "Chukwufumnanya Ogbogu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Peyman Dehghanzadeh",
+        "display_name": "Peyman Dehghanzadeh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Janardhan Rao Doppa",
+        "display_name": "Janardhan Rao Doppa",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Swarup Bhunia",
+        "display_name": "Swarup Bhunia",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Partha Pratim Pande",
+        "display_name": "Partha Pratim Pande",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Baibhab Chatterjee",
+        "display_name": "Baibhab Chatterjee",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

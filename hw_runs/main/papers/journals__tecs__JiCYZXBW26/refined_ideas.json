@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "Constant-time modular inversion algorithms (CT-IMI and CT-CMMI) that utilize a fixed number of iteration rounds to ensure execution time is independent of input data, providing resistance against timing-based side-channel attacks.",
+      "rationale": "Classified as A (Technical Mechanism). It defines a clear algorithmic approach using a fixed number of iteration rounds for modular inversion to enforce execution time independence, serving as a reusable countermeasure against timing side-channel attacks.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cross-domain modular inversion mechanism (CT-CMMI) that operates directly on data within the Montgomery domain, eliminating the computational overhead of converting between the integer and Montgomery domains in applications such as Elliptic Curve Cryptography (ECC).",
+      "rationale": "Classified as A (Technical Mechanism). It describes a distinct architectural/algorithmic optimization—operating directly within the Montgomery domain to avoid inter-domain conversion overhead—which is specific and well-defined.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "FPGA-based hardware architectures optimized for constant-time modular inversion, designed to minimize the product of computational latency and hardware resource consumption (specifically LUTs and Flip-Flops).",
+      "rationale": "Classified as A (Technical Mechanism). While it targets a specific optimization metric (latency-resource product), it acts as an architectural implementation of the previously described algorithms rather than introducing a distinct, independent hardware mechanism or structure beyond what is covered by CT-IMI/CT-CMMI. It is treated as overlapping/redundant with the algorithmic mechanism of the first two ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__JiCYZXBW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design and implementation of FPGA-based hardware architectures and accelerators for cryptographic arithmetic operations, specifically modular inversion.",
+    "title": "High-Performance Accelerator for Constant-Time Cross-Domain Integer and Montgomery Inversion on FPGA",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xiaoyu Ji",
+        "display_name": "Xiaoyu Ji",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cheng Chen 0076",
+        "display_name": "Cheng Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Gangqiang Yang",
+        "display_name": "Gangqiang Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hongchao Zhou",
+        "display_name": "Hongchao Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hailiang Xiong",
+        "display_name": "Hailiang Xiong",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xianye Ben",
+        "display_name": "Xianye Ben",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zhiguo Wan",
+        "display_name": "Zhiguo Wan",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

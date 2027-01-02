@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "MaGrIP (Magnitude and Gradient-Informed Pruning) framework: A task-agnostic model pruning technique that utilizes a dual-threshold strategy—combining magnitude-based and gradient-based saliency measures—to identify and remove redundant neurons in Large Language Models.",
+      "rationale": "Classified as A (Technical Mechanism). The idea describes a specific dual-threshold pruning technique combining magnitude and gradient saliency measures for LLMs. However, it remains slightly high-level regarding the exact mathematical formulation of the dual-threshold combination, placing it as a well-defined but incomplete technical mechanism.",
+      "quality": "medium",
+      "revised_idea": "MaGrIP (Magnitude and Gradient-Informed Pruning) framework: A task-agnostic model pruning technique that utilizes a dual-threshold strategy combining magnitude-based and gradient-based saliency measures to identify and remove redundant neurons in Large Language Models."
+    },
+    {
+      "idea": "FFN Layer Computational Complexity Reduction: A structured pruning approach that reduces the computational complexity of feed-forward network (FFN) layers from O(d · h) to O((d - q) · h) by pruning neurons, thereby lowering both memory footprint and runtime resource requirements for edge deployment.",
+      "rationale": "Classified as C (Experimental Finding / Application Effect) or a restatement of an asymptotic outcome rather than a distinct new technical mechanism independent of the pruning method itself. It essentially describes the theoretical complexity reduction resulting from the pruning mechanism defined in the first idea, making it largely redundant with the algorithmic framework presented in MaGrIP.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__KallakuriHRM26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents a model compression algorithm (MaGrIP) specifically optimized for deployment on edge hardware (Nvidia Jetson Orin Nano), explicitly quantifying improvements in throughput and performance in a hardware-constrained context.",
+    "title": "MaGrIP: Magnitude and Gradient-Informed Pruning for Task-Agnostic Large Language Models",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Uttej Kallakuri",
+        "display_name": "Uttej Kallakuri",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Edward Humes",
+        "display_name": "Edward Humes",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hasib-Al Rashid",
+        "display_name": "Hasib-Al Rashid",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tinoosh Mohsenin",
+        "display_name": "Tinoosh Mohsenin",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

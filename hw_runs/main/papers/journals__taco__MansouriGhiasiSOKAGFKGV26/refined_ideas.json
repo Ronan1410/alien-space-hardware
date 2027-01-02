@@ -1,0 +1,104 @@
+{
+  "ratings": [
+    {
+      "idea": "Removal of the shared last-level cache (LLC) in M3D-based systems, utilizing the reclaimed area to scale processor pipeline structures to enhance instruction-level parallelism.",
+      "rationale": "Category A (Technical Mechanism). This proposes a specific architectural trade-off. While the motivation (ILP scaling) is clear, the mechanism for managing memory consistency or latency in the absence of the LLC is underspecified, making it a medium-quality contribution.",
+      "quality": "medium",
+      "revised_idea": "A processor architecture that removes the shared last-level cache (LLC) in an M3D-integrated system, reallocating the vacated die area to increase the width and depth of processor pipeline structures to enhance instruction-level parallelism."
+    },
+    {
+      "idea": "L1 cache latency reduction achieved by leveraging M3D physical layout characteristics to minimize wire lengths between cache components and the processor core.",
+      "rationale": "Category C (Experimental Finding). This describes an observation of performance improvement based on physical placement rather than proposing a specific, reusable circuit-level or architectural mechanism for achieving that placement.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained synchronization mechanism for thread-level parallelism that utilizes the high-density inter-layer connectivity inherent to Monolithic 3D (M3D) integration.",
+      "rationale": "Category A (Technical Mechanism). This is a well-defined conceptual mechanism. However, it lacks the specific implementation details (e.g., how the inter-layer signals are mapped to hardware primitives like locks or barriers) required to be considered strong.",
+      "quality": "medium",
+      "revised_idea": "A synchronization hardware architecture for thread-level parallelism that uses high-density M3D inter-layer vias to reduce the latency of cross-core communication signals for fine-grained synchronization primitives."
+    },
+    {
+      "idea": "A processor frontend design that memoizes fetched, decoded, and reordered instructions directly into M3D main memory, allowing the processor to power down core components when redundant instruction sequences are encountered.",
+      "rationale": "Category A (Technical Mechanism). This is a strong, concrete architectural proposal. It clearly defines the mechanism (memoization), the storage location (M3D memory), and the resulting optimization (power gating components for redundant sequences).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__MansouriGhiasiSOKAGFKGV26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes specific architectural modifications to processor cores, cache hierarchies, and memory integration strategies within Monolithic 3D (M3D) integrated systems.",
+    "title": "RevaMp3D: Architecting the Processor Core and Cache Hierarchy for Systems with Monolithically-Integrated Logic and Memory",
+    "conference": "TACO",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Nika Mansouri-Ghiasi",
+        "display_name": "Nika Mansouri-Ghiasi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Geraldo F. Oliveira",
+        "display_name": "Geraldo F. Oliveira",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Konstantinos Kanellopoulos",
+        "display_name": "Konstantinos Kanellopoulos",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rachata Ausavarungnirun",
+        "display_name": "Rachata Ausavarungnirun",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Juan Gómez-Luna",
+        "display_name": "Juan Gómez-Luna",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:João Dinis Ferreira",
+        "display_name": "João Dinis Ferreira",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jeremie S. Kim",
+        "display_name": "Jeremie S. Kim",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Christina Giannoula",
+        "display_name": "Christina Giannoula",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Nandita Vijaykumar",
+        "display_name": "Nandita Vijaykumar",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Jisung Park 0001",
+        "display_name": "Jisung Park",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 11
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

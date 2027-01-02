@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "idea": "Configurable mixed-precision ALU architecture that supports 2-, 4-, and 8-bit arithmetic operations for weights and activations to reduce computational redundancy.",
+      "rationale": "Type A (Technical Mechanism). It defines a specific architectural component (ALU) with clear operational parameters (2-, 4-, and 8-bit mixed precision) addressing a specific hardware inefficiency. It is sufficiently concrete to serve as a reusable hardware contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-level multi-pumping mechanism integrated into the ALU to reduce execution latency for mixed-precision neural network inference.",
+      "rationale": "Type A (Technical Mechanism). It proposes a specific circuit- or microarchitectural technique (multi-pumping) integrated into the ALU to target latency reduction. It is distinct from the ALU configuration itself and is actionable as a hardware design concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Soft SIMD (Single Instruction, Multiple Data) implementation within the processor architecture to facilitate efficient execution of 2-bit operations.",
+      "rationale": "Type A (Technical Mechanism). It describes a specific architectural implementation (Soft SIMD) tailored for ultra-low precision (2-bit) execution. While concise, it outlines a clear, identifiable design approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "ISA extensions designed to natively support mixed-precision operations, reducing overhead associated with data packing and unpacking in embedded processors.",
+      "rationale": "Type A (Technical Mechanism). It introduces instruction set architecture extensions aimed at a well-defined overhead bottleneck (packing/unpacking data). This represents a distinct hardware-software interface contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Greedy-based design space exploration (DSE) method for identifying Pareto-optimal model configurations in terms of precision levels and hardware resource utilization.",
+      "rationale": "Type A/B (Technical Mechanism / Method). It specifies an algorithmic approach (greedy-based DSE) mapping model configurations to hardware constraints. Although high-level, it outlines a reusable optimization methodology for hardware-software co-design.",
+      "quality": "medium",
+      "revised_idea": "Greedy-based design space exploration (DSE) algorithm for identifying Pareto-optimal configurations balancing precision levels and hardware resource utilization."
+    },
+    {
+      "idea": "Pruning-aware fine-tuning methodology integrated with hardware-software co-design to optimize model compression specifically for mixed-precision execution.",
+      "rationale": "Type W (Weak). This is primarily a software-level algorithmic/training methodology (pruning and fine-tuning) rather than a distinct hardware architecture, circuit, or hardware-specific mechanism within the strict scope of hardware/VLSI research, making it a broad research objective in this context.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tcad__ArmeniakosMXS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a cross-layer framework for RISC-V architectures, including specific hardware modifications to the ALU, ISA extensions for mixed-precision arithmetic, and architectural implementations for hardware acceleration.",
+    "title": "MaRVIn: A Cross-Layer Mixed-Precision RISC-V Framework for DNN Inference From ISA Extension to Hardware Acceleration",
+    "conference": "TCAD",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Giorgos Armeniakos",
+        "display_name": "Giorgos Armeniakos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alexis Maras",
+        "display_name": "Alexis Maras",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sotirios Xydis",
+        "display_name": "Sotirios Xydis",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dimitrios Soudris",
+        "display_name": "Dimitrios Soudris",
+        "position": 3
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-pronged preprocessing architecture that distributes deep learning data preprocessing tasks between the CPU and Computable Storage Devices (CSDs) to maximize computational overlap.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). The idea presents a concrete architectural partitioning approach for deep learning data preprocessing across the CPU and CSDs. It is sufficiently specific to identify the mechanism (task distribution for overlap), though it borders on medium due to high-level wording. However, enough architectural intent is specified to be understandable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Adaptive dynamic selection strategies that control the accelerator’s data ingestion source, balancing task consistency and throughput efficiency between host and storage-side processing.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a control/management strategy for data ingestion routing. While it is a technical mechanism, it lacks sufficient detail on *how* the adaptation or selection is performed (e.g., control loop, metric thresholds), making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "Adaptive dynamic selection strategies that control the accelerator’s data ingestion source by balancing task consistency and throughput efficiency between host and storage-side processing."
+    },
+    {
+      "idea": "A direct storage data transfer mechanism enabling the path from SSD-based storage devices directly to accelerators to minimize CPU and DRAM overhead during data loading.",
+      "rationale": "Contribution Type: A (TECHNICAL MECHANISM). This describes a peer-to-peer or direct memory access (DMA) style data transfer path from SSD to accelerators. However, it heavily overlaps with the architectural concepts introduced in the first idea (offloading data paths to storage/accelerators) and describes a standard direct-path concept without a distinct unique mechanism that separates it from standard storage-to-accelerator bypass techniques.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__WeiZPWZ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses hardware-level bottlenecks in heterogeneous computing systems involving CPU, accelerators, and Computable Storage Devices (CSDs) through data processing and transfer optimization.",
+    "title": "Dual-Pronged Deep Learning Preprocessing on Heterogeneous Platforms With CPU, Accelerator and CSD",
+    "conference": "TC",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jia Wei 0002",
+        "display_name": "Jia Wei",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xingjun Zhang",
+        "display_name": "Xingjun Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Witold Pedrycz",
+        "display_name": "Witold Pedrycz",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Longxiang Wang",
+        "display_name": "Longxiang Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jie Zhao 0002",
+        "display_name": "Jie Zhao",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

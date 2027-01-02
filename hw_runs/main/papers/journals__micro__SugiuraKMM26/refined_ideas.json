@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An adapter-based parameter-efficient fine-tuning (PEFT) mechanism for Convolutional Neural Networks (CNNs) that employs low-rank adapters combined with skip-connections to reduce backpropagation costs and enable the caching and reuse of intermediate activations.",
+      "rationale": "This is a technical mechanism (Category A). It clearly defines the structural components (low-rank adapters, skip-connections) and the targeted functional outcome (reducing backpropagation overhead and enabling activation caching), making it a specific, reusable architectural optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dedicated FPGA-based hardware accelerator designed to perform runtime, sub-second fine-tuning of CNN models, enabling on-the-fly adaptation to non-stationary data distributions in edge machine learning environments.",
+      "rationale": "This is a technical mechanism (Category A). It defines the target platform (FPGA) and the specific application-level mechanism (on-the-fly, sub-second fine-tuning). While it relies on the PEFT mechanism mentioned in the first idea for feasibility, it describes a distinct hardware system design for implementing that mechanism, making it a valid, independent contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__micro__SugiuraKMM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a specific hardware accelerator implemented on Xilinx Kria FPGAs to enable runtime fine-tuning of CNNs.",
+    "title": "InstantFT: A Field-Programmable Gate Array-Based Runtime Subsecond Fine-Tuning of Convolutional Neural Network Models",
+    "conference": "MICRO",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Keisuke Sugiura",
+        "display_name": "Keisuke Sugiura",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Masaaki Kondo",
+        "display_name": "Masaaki Kondo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Radu Marculescu",
+        "display_name": "Radu Marculescu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hiroki Matsutani",
+        "display_name": "Hiroki Matsutani",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

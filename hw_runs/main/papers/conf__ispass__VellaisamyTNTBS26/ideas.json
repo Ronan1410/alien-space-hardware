@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper focuses on the performance interaction between software orchestration layers (frameworks/CUDA) and hardware execution units (NVIDIA H100/H200), providing a methodology to diagnose host-side versus device-side bottlenecks.",
+  "ideas": [
+    "TaxBreak, a trace-driven methodology for decomposing host-visible LLM inference overhead into three specific layers: framework translation time, CUDA library translation time, and kernel launch-path time.",
+    "Host-Device Balance Index (HDBI), a summary metric that quantifies the relationship between device-active execution time and host-visible orchestration overhead to categorize workload boundedness.",
+    "The use of kernel-per-output-token metrics to diagnose host-CPU sensitivity in Mixture-of-Experts (MoE) models, identifying the CPU single-thread performance as a primary factor in reducing software-stack orchestration overhead."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "Expert-Aware Adaptive Compression for MoE: A compression framework that applies differentiated levels of structured sparsity across mixture-of-experts components based on profiling per-layer activation distributions, prioritizing high-fidelity storage for frequently activated experts while aggressively compressing infrequent ones.",
+      "rationale": "Classified as A (Technical Mechanism). This is a strong contribution because it presents a specific architectural/algorithmic optimization framework (differentiated structured sparsity based on activation profiling for MoE) with a clearly identifiable mechanism and rationale.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-Compatible Sparse Routing Mapping: A technique for achieving differentiated model compression that maintains compatibility with native 2:4 Sparse Tensor Core hardware execution models by mapping adaptive sparsity patterns directly onto the hardware's existing structured sparsity requirements.",
+      "rationale": "Classified as A (Technical Mechanism). This is a strong contribution because it outlines a concrete mapping technique to align adaptive sparsity with rigid hardware execution constraints (2:4 Sparse Tensor Cores), which is a specific, reusable hardware-software co-design mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__UmeikeA26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a software-level compression framework (Xami) specifically engineered to interface with and exploit native 2:4 Sparse Tensor Core (SpTC) hardware execution models, bridging the gap between algorithmic model compression and fixed-function hardware acceleration constraints.",
+    "title": "Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores",
+    "conference": "CAL",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Johnson Umeike",
+        "display_name": "Johnson Umeike",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bahar Asgari",
+        "display_name": "Bahar Asgari",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

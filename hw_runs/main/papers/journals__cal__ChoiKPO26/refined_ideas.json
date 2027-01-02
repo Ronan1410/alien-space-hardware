@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An embedding-aware NPU simulator (EONSim) that models input-dependent and skewed memory access behaviors driven by runtime index sequences, addressing the limitations of matrix-operation-centric simulators.",
+      "rationale": "Contribution Type: A (Technical Mechanism / Tool Architecture). The idea introduces a specific simulation tool (EONSim) with identifiable capabilities (modeling input-dependent and skewed memory access from runtime index sequences). While it is an evaluation/simulation methodology, it provides a reusable and identifiable technical approach addressing matrix-operation limitations, qualifying it as a strong contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-agnostic index trace representation methodology designed to capture and simulate embedding workloads in neural processing units.",
+      "rationale": "Contribution Type: A (Technical Mechanism / Methodology). This describes a specific intermediate representation (hardware-agnostic index trace) tailored for capturing embedding workloads for simulation. Although somewhat high-level, it defines a distinct technical artifact and method.",
+      "quality": "medium",
+      "revised_idea": "A hardware-agnostic index trace representation methodology designed to capture and serialize runtime index sequences to simulate embedding workloads across different neural processing unit architectures."
+    },
+    {
+      "idea": "A detailed on-chip memory simulation model supporting diverse management policies, including software prefetching and hardware caching, to analyze reuse behavior in embedding-heavy workloads.",
+      "rationale": "Contribution Type: A (Technical Mechanism). It outlines a specific component of the simulator (on-chip memory simulation model supporting software prefetching and hardware caching policies). It overlaps conceptually with the EONSim simulator framework (Idea 1), but describes a distinct architectural submodule (memory/cache modeling). However, as a standalone reusable mechanism, it borders on medium-to-strong detail level.",
+      "quality": "medium",
+      "revised_idea": "A detailed on-chip memory simulation model supporting diverse management policies, including software prefetching and hardware caching, to analyze data reuse behavior in embedding-heavy workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__ChoiKPO26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents EONSim, an embedding-aware neural processing unit (NPU) simulator designed to model on-chip memory management, memory access patterns, and embedding vector operations within hardware accelerators.",
+    "title": "EONSim: An NPU Simulator for On-Chip Memory and Embedding Vector Operations",
+    "conference": "CAL",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sangun Choi",
+        "display_name": "Sangun Choi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jongmin Kim",
+        "display_name": "Jongmin Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jaeyong Park",
+        "display_name": "Jaeyong Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yunho Oh",
+        "display_name": "Yunho Oh",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

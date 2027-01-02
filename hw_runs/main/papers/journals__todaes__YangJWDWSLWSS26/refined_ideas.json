@@ -1,0 +1,82 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-mode digital SRAM-CIM macro architecture capable of switching between input-stationary and weight-stationary dataflows to optimize resource utilization.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a concrete architectural feature (a multi-mode SRAM-CIM macro with dynamic dataflow switching). The central technical approach is identifiable and specific enough to distinguish it as a reusable hardware mechanism for optimizing resource utilization, fulfilling all criteria for a strong rating.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware support for versatile convolution kernel operations (1×1, 3×3, 5×5, and 7×7) and matrix multiplication within a single CIM macro structure to reduce data relocation overhead.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific hardware feature embedded within a CIM macro structure to handle multiple kernel sizes and matrix multiplication natively, aiming to reduce data relocation. It outlines a clear structural and functional capability. However, it heavily overlaps with the first idea's focus on the macro architecture's versatility and multi-mode capability, representing an additional functional mode of the same underlying macro design. While technically a mechanism, in the context of the macro described in Idea 1, it represents a specific configuration/mode of that architecture. Treating it as a distinct mechanism without further circuit/structural distinction makes it slightly underspecified regarding *how* these diverse kernels are supported efficiently within the same structure, placing it in the medium category.",
+      "quality": "medium",
+      "revised_idea": "Hardware support integrated within a single CIM macro structure that configures compute paths for versatile convolution kernel operations (1×1, 3×3, 5×5, and 7×7) and matrix multiplication to reduce data relocation overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__YangJWDWSLWSS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a digital SRAM-based computing-in-memory (CIM) macro architecture designed for neural network acceleration, focusing on hardware-level dataflow and computation support.",
+    "title": "C-CIM: A Multi-Mode Convolution-Capable SRAM-CIM",
+    "conference": "TODAES",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Renyu Yang 0002",
+        "display_name": "Renyu Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xin Ju 0005",
+        "display_name": "Xin Ju",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mei Wen",
+        "display_name": "Mei Wen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jinjin Deng",
+        "display_name": "Jinjin Deng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yi Wen",
+        "display_name": "Yi Wen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Junzhong Shen",
+        "display_name": "Junzhong Shen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bin Liang",
+        "display_name": "Bin Liang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tianyu Wang 0003",
+        "display_name": "Tianyu Wang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Zhaoyan Shen",
+        "display_name": "Zhaoyan Shen",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zili Shao",
+        "display_name": "Zili Shao",
+        "position": 9
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

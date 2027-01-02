@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid ASIC+eFPGA architecture for edge transformer inference that integrates the performance efficiency of ASIC-based accelerators with the flexibility of embedded reconfigurable logic (eFPGA) to implement security countermeasures.",
+      "rationale": "This idea describes a high-level architectural concept (Category A) but lacks the technical specificity required to define a concrete mechanism. It identifies the 'what' and 'why' but not the 'how' regarding the architectural integration or the specific way the eFPGA logic interfaces with the ASIC data path.",
+      "quality": "medium",
+      "revised_idea": "A hybrid ASIC+eFPGA architecture for edge transformer inference, where the ASIC performs high-throughput tensor operations and the eFPGA logic is coupled to the data path to implement real-time, field-updatable security countermeasures."
+    },
+    {
+      "idea": "The use of integrated eFPGA logic to implement adaptive runtime monitoring and side-channel mitigation techniques to protect ASIC accelerators from power, electromagnetic, and timing analysis, as well as fault injection attacks.",
+      "rationale": "This idea describes a technical mechanism (Category A). While it identifies the application (security), it is functionally redundant with the first idea, as the use of eFPGA for security in a hybrid ASIC is the core mechanism already introduced. It is more specific about the security functions, but the architectural contribution remains the same.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-based post-deployment patching mechanism leveraging eFPGA logic to address supply-chain security threats, such as hardware Trojans or vulnerabilities in untrusted third-party IPs, after chip fabrication.",
+      "rationale": "This identifies a technical mechanism (Category A) for post-silicon security remediation. It is distinct from the runtime monitoring/mitigation mechanism because it addresses persistent supply-chain vulnerabilities rather than runtime analysis/attacks. It is sufficiently specific to be considered a reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__vts__DasKVAK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hybrid ASIC+eFPGA hardware architecture specifically designed for edge LLM inference and hardware security, focusing on circuit-level countermeasures against side-channel and fault injection attacks.",
+    "title": "Secure eFPGA-Enabled Edge LLM Inference: Architectural and Hardware Countermeasures",
+    "conference": "VTS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Voktho Das",
+        "display_name": "Voktho Das",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:M. Zafir Sadik Khan",
+        "display_name": "M. Zafir Sadik Khan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jafar Vafaei",
+        "display_name": "Jafar Vafaei",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kimia Zamiri Azar",
+        "display_name": "Kimia Zamiri Azar",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hadi Mardani Kamali",
+        "display_name": "Hadi Mardani Kamali",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

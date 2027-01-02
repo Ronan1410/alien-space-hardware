@@ -1,0 +1,11 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a custom FPGA-based overlay hardware architecture (FireFly-T) specifically designed to accelerate spiking transformers, involving novel engine design, memory manipulation, and parallel execution strategies.",
+  "ideas": [
+    "A dual-engine overlay architecture comprising a sparse engine for activation sparsity and a binary engine for spiking attention, managed by an orchestrator that dynamically adapts to diverse network topologies.",
+    "A high-throughput sparse decoder mechanism that facilitates fine-grained sparsity exploitation by concurrently extracting multiple non-zero spikes.",
+    "A load-balancing mechanism for sparse computations that employs weight dispatch and out-of-order execution to mitigate bank conflicts and enable scalable multidimensional parallelism.",
+    "A binary engine design that utilizes byte-level SRAM write capabilities to perform 3D dataflow manipulation for spiking attention with reduced resource overhead.",
+    "An optimized AND-PopCount operation implementation using LUT6-based logic to enhance timing closure and improve resource utilization on FPGA hardware."
+  ]
+}

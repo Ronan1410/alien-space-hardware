@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper proposes a memory management architecture for agentic LLM serving that specifically targets hardware constraints, focusing on the integration of HBM and 3D-NAND flash (HBF) as a tiered memory hierarchy.",
+  "ideas": [
+    "A tiered Key-Value (KV) cache memory architecture that splits data across HBM and high-bandwidth 3D-NAND flash (HBF) based on access frequency to optimize memory capacity and energy efficiency in agentic LLM workloads.",
+    "A data placement strategy for LLM serving that identifies 'hot' KV states (accessed during decoding) for HBM residence and 'cold' KV states (associated with paused sessions) for HBF storage to mitigate the write-endurance constraints and energy overheads of flash memory."
+  ]
+}

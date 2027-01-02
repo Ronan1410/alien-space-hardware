@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "Window-level quantization search: A methodology that determines optimal bit-width configurations for KV cache windows by calculating similarity scores between visual token windows and text prompts, enabling fine-grained precision assignment without exhaustive token-level search.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea defines a specific, identifiable algorithmic mechanism (similarity-based bit-width assignment using visual-text window similarity scores) that achieves a clear engineering objective (avoiding exhaustive token-level search). It is self-contained, specific, and represents a reusable optimization method for KV cache quantization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Window-level KV cache reordering: A memory management technique that reorders KV cache windows prior to quantization to align data structures for hardware-efficient computation, mitigating the overhead typically associated with mixed-precision quantization in inference execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete memory management and data-alignment technique designed to address a specific hardware/execution bottleneck (mixed-precision quantization overhead). It is sufficiently distinct from the first idea (focusing on layout/reordering rather than search/quantization bit-width determination) and stands as a valid technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__TaoQWLWLW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on optimizing KV cache memory usage and inference latency in VLMs by addressing hardware inefficiencies associated with mixed-precision quantization, specifically through reordering techniques and window-level computation to improve execution on GPU architectures.",
+    "title": "WindowQuant: Mixed-Precision KV Cache Quantization Based on Window-Level Similarity for VLMs Inference Optimization",
+    "conference": "TACO",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Wei Tao",
+        "display_name": "Wei Tao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiaoyang Qu",
+        "display_name": "Xiaoyang Qu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Peiqiang Wang",
+        "display_name": "Peiqiang Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Guokuan Li",
+        "display_name": "Guokuan Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiguang Wan 0001",
+        "display_name": "Jiguang Wan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kai Lu 0002",
+        "display_name": "Kai Lu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jianzong Wang",
+        "display_name": "Jianzong Wang",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

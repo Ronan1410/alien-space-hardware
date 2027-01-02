@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Softtide: A deterministic real-time middleware that exposes a global logical clock via an API to serve as the foundation for scheduling task executions and message transmissions in distributed systems.",
+      "rationale": "This describes a functional objective (real-time scheduling via a logical clock) rather than the technical mechanism of how the clock is maintained or synchronized. It functions more as a high-level system concept than a reusable architectural mechanism.",
+      "quality": "medium",
+      "revised_idea": "A middleware architecture for distributed systems that abstracts a synchronized global logical clock through an API, enabling deterministic task scheduling and message transmission based on logical time rather than local physical time."
+    },
+    {
+      "idea": "A decentralized temporal synchronization mechanism, inspired by the bittide protocol, that maintains a stable relation between a global logical clock and physical time to limit device jitters while supporting dynamic device joining and leaving, logical synchrony with constant transmission delays, and deterministic behavior under network delays, clock frequency differences, and faults.",
+      "rationale": "This is a technical mechanism (Category A). It identifies a specific decentralized approach to solve the problem of temporal synchronization and deterministic behavior, distinguishing it from general middleware. It is the primary technical contribution of the system described.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__WangSR26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper presents Softtide, a middleware for distributed real-time systems that maps logical clocks to physical time and schedules task executions and message transmissions, explicitly dealing with timing synchronization, network delays, and clock frequencies in distributed environments.",
+    "title": "Softtide: A Deterministic Middleware for Real-Time Systems",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiajie Wang",
+        "display_name": "Jiajie Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Saumya Shankar",
+        "display_name": "Saumya Shankar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Partha S. Roop",
+        "display_name": "Partha S. Roop",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

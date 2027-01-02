@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A tiered Key-Value (KV) cache memory architecture that splits data across HBM and high-bandwidth 3D-NAND flash (HBF) based on access frequency to optimize memory capacity and energy efficiency in agentic LLM workloads.",
+      "rationale": "This describes a concrete architectural mechanism (Category A). It identifies the structural innovation—a tiered memory hierarchy using HBM and HBF—and the policy driver (access frequency) for data migration. It is distinct and specifies the objective.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A data placement strategy for LLM serving that identifies 'hot' KV states (accessed during decoding) for HBM residence and 'cold' KV states (associated with paused sessions) for HBF storage to mitigate the write-endurance constraints and energy overheads of flash memory.",
+      "rationale": "This idea describes the placement policy (Category A) for the architecture proposed in the first idea. It is redundant because the 'tiered architecture' already implies a placement strategy based on frequency/state. Since the first idea captures the architectural scope, this is relegated to weak as it is an implementation detail of the same mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__BaekJYK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a memory management architecture for agentic LLM serving that specifically targets hardware constraints, focusing on the integration of HBM and 3D-NAND flash (HBF) as a tiered memory hierarchy.",
+    "title": "Hot-Cold Tiering of HBM and High Bandwidth Flash for Agentic LLM Serving",
+    "conference": "CAL",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jongjin Baek",
+        "display_name": "Jongjin Baek",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Won Ji",
+        "display_name": "Won Ji",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Seungjae Yoo",
+        "display_name": "Seungjae Yoo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Development of a methodology for reverse-engineering the numerical behavior of hardware matrix multipliers by utilizing test vectors designed to trigger sensitivity to bit-level implementation differences, such as rounding modes, accumulator widths, and normalization points.",
+      "rationale": "Contribution Type: D (Experimental Procedure) / A (Technical Mechanism). This describes an evaluation methodology and test-vector generation procedure for reverse-engineering hardware numerical behavior. While a methodological framework can sometimes be a contribution, here it reads primarily as an experimental process and setup used to build the software models mentioned in the other ideas. It lacks the concrete algorithmic or architectural specification needed for a strong rating.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A semi-exhaustive verification process for hardware modeling that iteratively compares simulated outputs against actual GPU matrix-multiply instruction execution using randomized input vectors, ensuring the resulting software models achieve bit-accuracy.",
+      "rationale": "Contribution Type: D (Experimental Procedure). This is a description of a verification and comparison process (using randomized input vectors to check simulated vs. actual hardware outputs). It outlines an experimental flow rather than an independent technical mechanism, architectural block, or analytical model.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A set of bit-accurate MATLAB-based software models for NVIDIA Tensor Core architectures (V100, A100, H100, and B200) that replicate inner-product behavior for 8-bit, 16-bit, and 19-bit floating-point formats to assist in the development and verification of mixed-precision algorithms.",
+      "rationale": "Contribution Type: A (Technical Mechanism / Artifact). This represents a concrete software artifact/tool (bit-accurate MATLAB models for specific major commercial hardware architectures supporting specific non-standard formats like 19-bit floating-point). It provides a reusable, highly specific technical utility for mixed-precision verification, satisfying the criteria for a strong technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__taco__KhattakM26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on creating bit-accurate software models of hardware matrix-multiply units (NVIDIA Tensor Cores) to enable numerical verification and development, bridging the gap between proprietary hardware behavior and software-based algorithm development.",
+    "title": "Accurate Models of NVIDIA Tensor Cores",
+    "conference": "TACO",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Faizan A. Khattak",
+        "display_name": "Faizan A. Khattak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mantas Mikaitis",
+        "display_name": "Mantas Mikaitis",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

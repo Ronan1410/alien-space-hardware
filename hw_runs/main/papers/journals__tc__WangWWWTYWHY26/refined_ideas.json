@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A leading-zero-based sparsity prediction mechanism utilizing log-domain add-only operations to reduce prediction overhead in sparse attention workloads.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It describes a specific, identifiable architectural method to address overhead in a well-defined workload. It provides enough detail regarding the hardware approach (leading-zero-based prediction, log-domain add-only operations) to be considered a self-contained, reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A coordinated tiling strategy employing distributed sorting and a sorted updating attention mechanism to enable fine-grained stage interaction and improve memory efficiency across pipeline stages.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It proposes a specific algorithmic/architectural strategy for memory management. It is distinct from the other ideas and provides enough specificity on the technique (coordinated tiling with distributed sorting) to constitute a reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dedicated spatial hardware accelerator architecture designed for Transformer inference with large-scale token parallelism, featuring optimized dataflow and execution orchestration for multi-core spatial deployment.",
+      "rationale": "This is categorized as WEAK. While it identifies a design goal (Transformer inference accelerator), the description is too generic ('optimized dataflow', 'execution orchestration') to be a distinct technical mechanism. It lacks the specific hardware implementation details necessary to distinguish it from a broad research objective or an existing class of accelerators.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__WangWWWTYWHY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an algorithm-hardware co-design and dedicated spatial hardware accelerator architecture (STAR and Spatial-STAR) targeting sparse attention mechanisms for large language model inference.",
+    "title": "Designing Spatial Architectures for Sparse Attention: STAR Accelerator via Cross-Stage Tiling",
+    "conference": "TC",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Huizheng Wang",
+        "display_name": "Huizheng Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Taiquan Wei",
+        "display_name": "Taiquan Wei",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hongbin Wang",
+        "display_name": "Hongbin Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zichuan Wang",
+        "display_name": "Zichuan Wang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xinru Tang",
+        "display_name": "Xinru Tang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhiheng Yue",
+        "display_name": "Zhiheng Yue",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Shaojun Wei",
+        "display_name": "Shaojun Wei",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yang Hu 0001",
+        "display_name": "Yang Hu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Shouyi Yin",
+        "display_name": "Shouyi Yin",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A technique for packing multiple low-bitwidth arithmetic operations into a single SIMD instruction to enable sub-byte and mixed-precision computation on MCU ISAs that lack native support for these widths.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, identifiable optimization technique (packing low-bitwidth operations into standard SIMD instructions) that serves as a reusable technical mechanism for microcontrollers lacking native sub-byte support. It is sufficiently distinct and concrete.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A convolution operator for MCUs that maximizes throughput by concurrently exploiting data parallelism and computing parallelism in conjunction with SIMD instruction packing.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific operator design leveraging both data and computing parallelism combined with the SIMD packing technique. However, it relies heavily on the mechanism introduced in the first idea and borders on a systems-level integration or application of that mechanism. Given the overlap with the SIMD packing technique, it represents a dependent architectural component. Rating it medium due to slight underspecification of the exact mapping.",
+      "quality": "medium",
+      "revised_idea": "A convolution operator for microcontrollers that maximizes throughput by concurrently exploiting data parallelism and computing parallelism using packed SIMD instructions."
+    },
+    {
+      "idea": "A hardware-software co-design framework that utilizes Neural Architecture Search (NAS) to jointly optimize neural network quantization (data width) and implementation efficiency to balance accuracy and performance under strict MCU resource constraints.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a hardware-software co-design framework utilizing NAS for joint quantization and efficiency optimization. While it mentions standard components (NAS, quantization, co-design), framing it as an optimization framework provides a recognizable technical contribution structure, though high-level. It is distinct from the low-level SIMD packing mechanism.",
+      "quality": "medium",
+      "revised_idea": "A hardware-software co-design framework utilizing Neural Architecture Search (NAS) to jointly optimize neural network data width quantization and execution efficiency for microcontroller resource constraints."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__GongCNLL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the mapping of mixed-precision neural networks to microcontroller (MCU) hardware by leveraging SIMD instruction sets and managing physical resource constraints through hardware-software co-design.",
+    "title": "MCU-MixQ: A HW/SW Co-optimized Mixed-precision Neural Network Design Framework for MCUs",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Junfeng Gong",
+        "display_name": "Junfeng Gong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Long Cheng 0003",
+        "display_name": "Long Cheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiawei Nian",
+        "display_name": "Jiawei Nian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cheng Liu 0008",
+        "display_name": "Cheng Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Huawei Li 0001",
+        "display_name": "Huawei Li",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

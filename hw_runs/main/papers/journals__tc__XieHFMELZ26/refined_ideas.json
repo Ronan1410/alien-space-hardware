@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A channel-major, disaggregated bit-plane memory layout for device-internal tensor storage, which enables higher compression efficiency and selective data retrieval compared to standard word-major layouts.",
+      "rationale": "This is a Technical Mechanism (A). It specifies a concrete architectural design (channel-major, disaggregated bit-plane layout) for a specific application (tensor storage) and identifies the specific technical advantages (compression and selective retrieval).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A KV-specific transformation mechanism that converts mixed-field tensor words into low-entropy plane streams, allowing commodity lossless compression codecs to effectively compress LLM KV cache data.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific data transformation algorithm/method (converting mixed-field tensor words to low-entropy plane streams) designed to solve a specific problem (compressing LLM KV cache using commodity codecs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A precision-proportional fetch mechanism that reduces memory bandwidth and energy consumption by reading only the specific bit-planes required to meet the target numerical precision of a request.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific hardware control mechanism (precision-proportional fetch) and explains the functional logic (reading specific bit-planes based on precision requirements) and the resulting optimization (bandwidth and energy reduction).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__XieHFMELZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture (TRACE) for CXL memory controllers, including a new internal memory layout and a SystemVerilog implementation with detailed ASIC metrics (7nm, area, power, latency).",
+    "title": "TRACE: Unlocking Effective CXL Bandwidth via Lossless Compression and Precision Scaling",
+    "conference": "TC",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Rui Xie 0006",
+        "display_name": "Rui Xie",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Asad Ul Haq",
+        "display_name": "Asad Ul Haq",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yunhua Fang",
+        "display_name": "Yunhua Fang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Linsen Ma",
+        "display_name": "Linsen Ma",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zirak Burzin Engineer",
+        "display_name": "Zirak Burzin Engineer",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Liu Liu 0017",
+        "display_name": "Liu Liu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tong Zhang 0002",
+        "display_name": "Tong Zhang",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

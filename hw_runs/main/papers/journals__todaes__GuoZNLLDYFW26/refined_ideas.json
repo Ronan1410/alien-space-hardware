@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid PIM architecture that integrates RRAM-based analog PIM for matrix-vector multiplications and 3D-SRAM-based digital PIM for element-wise and depth-wise convolution operations to improve device utilization and energy efficiency.",
+      "rationale": "Classified as A (Technical Mechanism). This idea presents a concrete architectural proposal combining two distinct processing-in-memory (PIM) technologies (RRAM-based analog and 3D-SRAM-based digital) mapped to specific neural network operations. It is specific, understandable on its own, and provides a clear technical mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A PIM-oriented exponent-free non-uniform (PN) data format that utilizes bit-slicing to perform full integer-based operations, allowing analog RRAM PIM to approximate floating-point accuracy for quantization-insensitive operations.",
+      "rationale": "Classified as A (Technical Mechanism). It introduces a specific data format (exponent-free non-uniform) and a corresponding technique (bit-slicing for full integer-based operations) to address accuracy limitations in analog PIM. The technical approach is identifiable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multiplication-free approximation technique for floating-point operations specifically applied to quantization-sensitive neural network operators like element-wise multiplication and depth-wise convolution to reduce hardware overhead.",
+      "rationale": "Classified as A (Technical Mechanism). It describes a concrete technical approach (multiplication-free approximation) targeted at specific operators. However, it lacks detail on *how* the approximation is performed (e.g., bit-shifting, algebraic simplification), making it slightly underspecified, but it remains a clear technical contribution concept.",
+      "quality": "medium",
+      "revised_idea": "A multiplication-free approximation technique for floating-point operations using bit-shifts or alternative arithmetic substitutions, applied to quantization-sensitive neural network operators like element-wise multiplication and depth-wise convolution to reduce hardware overhead."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__GuoZNLLDYFW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a novel hybrid PIM (Processing-In-Memory) hardware architecture utilizing RRAM and 3D-SRAM, alongside specific data formatting and computational techniques designed to address hardware-level bottlenecks in neural network acceleration.",
+    "title": "Towards Floating Point-Based AI Acceleration: Hybrid PIM with Non-Uniform Data Format and Reduced Multiplications",
+    "conference": "TODAES",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Lidong Guo",
+        "display_name": "Lidong Guo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhenhua Zhu 0002",
+        "display_name": "Zhenhua Zhu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xuefei Ning",
+        "display_name": "Xuefei Ning",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tengxuan Liu",
+        "display_name": "Tengxuan Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shiyao Li",
+        "display_name": "Shiyao Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Guohao Dai 0001",
+        "display_name": "Guohao Dai",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Huazhong Yang",
+        "display_name": "Huazhong Yang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Wangyang Fu",
+        "display_name": "Wangyang Fu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yu Wang 0002",
+        "display_name": "Yu Wang",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

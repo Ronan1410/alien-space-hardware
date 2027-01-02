@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A tool-augmented ReAct agent framework (ProofLoop) that translates natural-language hardware specifications into SystemVerilog Assertions (SVA) using a solver-in-the-loop approach.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific, identifiable system-level framework (ProofLoop) combining a ReAct agent with a solver-in-the-loop approach for translation. It describes a concrete technical mechanism rather than just a goal. However, it lacks fine-grained details on the inner prompt structure or solver feedback loop execution, making it complete enough to be a high-level technical mechanism but borderline. Given it captures the core architecture of the paper, it qualifies as strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-phase assertion generation process consisting of Phase A for autonomous design context gathering via AST-indexed vector database semantic search and structural queries, and Phase B for iterative assertion refinement utilizing formal proof feedback.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea details a concrete algorithmic workflow (Phase A context gathering with AST-indexed vector search + Phase B iterative refinement via formal proof). It is specific, distinguishes itself from broad research topics, and outlines a reusable design automation method. It is strong.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An iterative verification refinement loop that utilizes formal tool feedback (such as JasperGold proof results) over a fixed number of rounds to correct timing constraints, signal references, and formal correctness of generated assertions.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea substantially overlaps with the second phase (Phase B) of the previous idea, describing the iterative formal tool feedback loop. Under the redundancy check rules, when two ideas substantially overlap, we retain the more informative one (the two-phase breakdown) and mark the redundant/subset candidate as weak.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__vts__MashnoorKA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper directly addresses digital hardware formal verification through the automated generation of SystemVerilog Assertions (SVA) using a tool-augmented ReAct agent and solver-in-the-loop refinement.",
+    "title": "From Language to Logic: Bridging LLMs & Formal Representations for RTL Assertion Generation",
+    "conference": "VTS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nowfel Mashnoor",
+        "display_name": "Nowfel Mashnoor",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hadi Mardani Kamali",
+        "display_name": "Hadi Mardani Kamali",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kimia Zamiri Azar",
+        "display_name": "Kimia Zamiri Azar",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

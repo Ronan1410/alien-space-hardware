@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "Recoverable encoding for addition: A coding mechanism designed to represent numbers as intervals to prevent the amplification of imprecision caused by unstable, metastable bits during addition operations.",
+      "rationale": "This describes a concrete technical mechanism (Type A). It defines the purpose (preventing imprecision/metastability) and the method (interval representation), making it a reusable architectural contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Rate bound for uncertainty-preserving codes: A theoretical upper bound on the code rate for preserving and recoverable codes, determined by the combined uncertainty of the input addends.",
+      "rationale": "This is a clear analytical contribution (Type B). It establishes a formal mathematical relationship (upper bound) as a function of specific input parameters (combined uncertainty), which is a reusable theoretical result.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Asymptotically optimal uncertainty-preserving code: A specific encoding design that asymptotically optimizes the preservation of the combined uncertainty of addends during addition.",
+      "rationale": "This is a refinement of the first idea. It describes a specific property (asymptotic optimality) of the encoding. It is redundant with the first idea as they refer to the same coding mechanism; therefore, it is marked weak.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware adders for recoverable codes: A methodology for implementing adder circuits that are compatible with recoverable codes to contain the effects of metastability in input measurements.",
+      "rationale": "This describes a technical mechanism (Type A). However, it is slightly underspecified as it describes a 'methodology' without detailing the structural change required for the adder. It sits between medium and strong; given the context of the first idea, it is a necessary hardware implementation companion.",
+      "quality": "medium",
+      "revised_idea": "Methodology for designing adder hardware compatible with recoverable interval-based encoding to suppress metastability propagation during addition."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__BundLM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research addresses metastability in analog-to-digital conversion and proposes specific encoding schemes and adder architectures to prevent imprecision amplification in circuit-level computations.",
+    "title": "Codes for Metastability-Containing Addition",
+    "conference": "TC",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Johannes Bund",
+        "display_name": "Johannes Bund",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christoph Lenzen 0001",
+        "display_name": "Christoph Lenzen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Moti Medina",
+        "display_name": "Moti Medina",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Hard-gated Mixture-of-Experts (MoE) neural receiver architecture that dynamically selects between multiple SNR-specific expert networks at runtime to reduce computational complexity based on instantaneous channel conditions.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It identifies a specific architectural strategy—runtime dynamic selection of neural experts based on channel SNR—which is a concrete, reusable design approach for neural receivers.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Optimization of the MoE gating network loss function to enforce expert activation within designated signal-to-noise ratio regions, thereby simplifying the gating logic and enhancing selection accuracy.",
+      "rationale": "This is a TECHNICAL MECHANISM (Category A). It provides a specific method for training a gating network to satisfy hardware-friendly constraints (discrete region activation), which directly impacts the complexity of the hardware implementation of the gate.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Gate-level hardware implementation of a dynamic neural receiver synthesized in 22nm FD-SOI technology using a custom High-Level Synthesis (HLS) framework for evaluation of power and silicon area trade-offs.",
+      "rationale": "This is an EXPERIMENTAL PROCEDURE (Category D). The idea describes the methodology and technology node used for evaluation rather than providing a reusable architectural or circuit innovation. It is an account of the work done to validate the other ideas rather than a contribution itself.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__BolderikMGG26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a specific hardware architecture (MEAN) for a neural receiver, including a gate-level implementation synthesized in 22nm FD-SOI technology with associated power and area evaluations using a custom HLS framework.",
+    "title": "MEAN: Mixture-of-Experts Neural Receiver - Architecture and Performance Analysis",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Bram Van Bolderik",
+        "display_name": "Bram Van Bolderik",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Vlado Menkovski",
+        "display_name": "Vlado Menkovski",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sonia M. Heemstra de Groot",
+        "display_name": "Sonia M. Heemstra de Groot",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Manil Dev Gomony",
+        "display_name": "Manil Dev Gomony",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

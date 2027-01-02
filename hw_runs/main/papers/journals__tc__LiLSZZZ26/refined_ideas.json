@@ -1,0 +1,80 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-engine overlay architecture comprising a sparse engine for activation sparsity and a binary engine for spiking attention, managed by an orchestrator that dynamically adapts to diverse network topologies.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly defines a high-level architecture, identifies its constituent components (sparse engine, binary engine, orchestrator), and describes their specific technical roles and management logic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-throughput sparse decoder mechanism that facilitates fine-grained sparsity exploitation by concurrently extracting multiple non-zero spikes.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It describes the functional behavior (concurrent extraction) and a performance goal (high-throughput) rather than the specific architectural or algorithmic structure used to achieve it.",
+      "quality": "medium",
+      "revised_idea": "A sparse decoder mechanism that facilitates fine-grained sparsity exploitation through the concurrent extraction of multiple non-zero spikes."
+    },
+    {
+      "idea": "A load-balancing mechanism for sparse computations that employs weight dispatch and out-of-order execution to mitigate bank conflicts and enable scalable multidimensional parallelism.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific problem (bank conflicts), a concrete method (weight dispatch and out-of-order execution), and the technical goal (multidimensional parallelism).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A binary engine design that utilizes byte-level SRAM write capabilities to perform 3D dataflow manipulation for spiking attention with reduced resource overhead.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific design approach (3D dataflow manipulation) enabled by a particular hardware capability (byte-level SRAM write) for a specific application.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An optimized AND-PopCount operation implementation using LUT6-based logic to enhance timing closure and improve resource utilization on FPGA hardware.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware implementation technique (LUT6-based logic) for a specific operation (AND-PopCount) on a specific platform (FPGA).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__LiLSZZZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a custom FPGA-based overlay hardware architecture (FireFly-T) specifically designed to accelerate spiking transformers, involving novel engine design, memory manipulation, and parallel execution strategies.",
+    "title": "FireFly-T: High-Throughput Sparsity Exploitation for Spiking Transformer Acceleration With Dual-Engine Overlay Architecture",
+    "conference": "TC",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Tenglong Li",
+        "display_name": "Tenglong Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jindong Li 0001",
+        "display_name": "Jindong Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Guobin Shen",
+        "display_name": "Guobin Shen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dongcheng Zhao",
+        "display_name": "Dongcheng Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Qian Zhang 0080",
+        "display_name": "Qian Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yi Zeng 0001",
+        "display_name": "Yi Zeng",
+        "position": 5
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

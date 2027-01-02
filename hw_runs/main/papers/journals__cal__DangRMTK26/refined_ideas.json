@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for calibrating cycle-accurate systolic GEMM (General Matrix Multiply) simulators by establishing a linear correlation between simulated cycle counts and real-world hardware latency measurements.",
+      "rationale": "Contribution Type: D (Experimental Procedure) / A (Technical Mechanism). Although evaluation methodologies can sometimes constitute contributions, this describes a standard calibration procedure (establishing linear correlation between simulation and hardware) rather than a novel, reusable technical mechanism or algorithm. It outlines an experimental alignment flow.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Lightweight learned latency models for estimating the execution time of non-systolic elementwise operations in accelerators, utilizing tensor size and shape as the primary input features to improve end-to-end performance estimation.",
+      "rationale": "Contribution Type: A (Technical Mechanism) / B (Analytical Contribution). The idea proposes a specific predictive modeling approach (learned latency models using tensor size and shape as features) for non-systolic elementwise operations to aid end-to-end performance estimation. However, it lacks sufficient detail on the model architecture, training, or formulation to be fully actionable, making it an underspecified technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A lightweight learned latency modeling technique for estimating execution time of non-systolic elementwise operations in accelerators, using tensor size and shape features as primary inputs for end-to-end performance estimation."
+    },
+    {
+      "idea": "A unified simulation frontend based on StableHLO (a compiler Intermediate Representation) that enables the direct mapping of workloads from high-level ML frameworks, such as JAX and PyTorch, to a cycle-accurate hardware simulator.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete system architecture/mechanism—a StableHLO-based unified simulation frontend that bridges high-level ML frameworks directly to a cycle-accurate hardware simulator. It is identifiable, specific, and serves as a reusable software/hardware simulation infrastructure component.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__cal__DangRMTK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the development, validation, and extension of a cycle-accurate simulator for TPU-style hardware accelerators, specifically addressing systolic array performance and hardware latency mapping.",
+    "title": "SCALE-Sim TPU: Validating and Extending SCALE-Sim for TPUs",
+    "conference": "CAL",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jingtian Dang",
+        "display_name": "Jingtian Dang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ritik Raj",
+        "display_name": "Ritik Raj",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Changhai Man",
+        "display_name": "Changhai Man",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jianming Tong",
+        "display_name": "Jianming Tong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tushar Krishna",
+        "display_name": "Tushar Krishna",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

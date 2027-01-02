@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Truncated Singular Value Decomposition (SVD) adaptation for Federated Parameter-Efficient Fine-Tuning, which enhances cross-client feature representation to mitigate data heterogeneity in distributed training.",
+      "rationale": "This describes a Technical Mechanism (Category A). It specifies a concrete method (truncated SVD adaptation) to address a specific system challenge (data heterogeneity in federated learning). The mechanism is sufficiently distinct and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic rank allocation mechanism that identifies and updates critical model ranks during federated learning rounds to optimize communication efficiency.",
+      "rationale": "This is a Technical Mechanism (Category A). It describes a policy for resource management (rank allocation) to achieve a performance goal. It is distinct from the SVD adaptation method and provides a clear, reusable algorithmic approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Rank-based module pruning framework that automatically removes inactive parameters during the fine-tuning process to reduce local computational load and memory footprint on edge hardware.",
+      "rationale": "This is a Technical Mechanism (Category A). While it relates to the previous rank-based ideas, it addresses a different phase of the pipeline (local parameter management/pruning) to solve a different problem (edge hardware constraints). It is a well-defined mechanism for hardware-aware model optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tc__WuHMW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper addresses resource-constrained edge device performance, specifically targeting energy consumption and computational/memory overheads in distributed machine learning, which directly relates to hardware implementation constraints.",
+    "title": "Adaptive Rank Allocation for Federated Parameter-Efficient Fine-Tuning of Language Models",
+    "conference": "TC",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Fei Wu",
+        "display_name": "Fei Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jia Hu 0001",
+        "display_name": "Jia Hu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Geyong Min",
+        "display_name": "Geyong Min",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shiqiang Wang 0001",
+        "display_name": "Shiqiang Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

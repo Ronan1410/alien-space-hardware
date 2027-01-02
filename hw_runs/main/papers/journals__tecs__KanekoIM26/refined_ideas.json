@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A SIMD architecture that utilizes tag-based precision detection and redundant bit-width compression (implemented as compression packing) to support fine-grained mixed-precision and sparse-matrix formats.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a concrete architectural approach combining tag-based precision detection and bit-width compression for mixed-precision and sparse workloads. It is specific, identifiable, and stands as a complete technical mechanism without redundancy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tagged vector load instruction (tvl) that retrieves quantized vectors from memory while simultaneously appending bit-width metadata as tags to enable precision-aware processing.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a specific microarchitectural instruction (`tvl`) and its precise function (retrieving quantized vectors and appending bit-width metadata tags). It represents a distinct, reusable instruction-level mechanism that supports the broader architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A packing dot-product instruction (pdotp) that detects the individual precision levels of elements within a vector and packs them into suitable multipliers to optimize computational throughput.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Similar to the previous idea, this specifies a concrete instruction (`pdotp`) with an identifiable execution behavior (detecting element precision and packing into appropriate multipliers). It is a distinct, complementary execution-unit mechanism rather than a redundant restatement.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__KanekoIM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new SIMD architecture (SIMD-CP) and specific hardware instructions (tvl and pdotp) designed to improve the efficiency of executing quantized deep neural networks on edge devices.",
+    "title": "SIMD-CP: SIMD with Redundant Bits Compression and Mixed-Precision Packing for Quantized DNNs",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Hayata Kaneko",
+        "display_name": "Hayata Kaneko",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ryuto Ishibashi",
+        "display_name": "Ryuto Ishibashi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lin Meng 0001",
+        "display_name": "Lin Meng",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

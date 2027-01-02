@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "An end-to-end SoC-level architectural fault-tolerance methodology that combines protection mechanisms across individual components, interconnects, and voting logic to eliminate single points of failure.",
+      "rationale": "This idea describes a high-level objective rather than a specific technical mechanism. It lacks the architectural details (e.g., specific protocols, voting structures, or integration logic) necessary to be considered a reproducible contribution. It falls into Category A but is currently too generic.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault-tolerance overlapping technique that enforces coverage between multiple component-level protection methods to ensure complete design hardening without coverage gaps while reducing implementation area overhead compared to global fine-grained triplication.",
+      "rationale": "This describes a specific technical strategy (coverage overlapping) to address a known design trade-off (area vs. fault coverage). It is a Category A contribution. While the specific mechanism for 'enforcing coverage' is not fully detailed, it identifies a novel design approach that is more specific than the first idea. It is rated medium because it describes the approach well but lacks the specific implementation details (e.g., the overlap logic) required for a 'strong' rating.",
+      "quality": "medium",
+      "revised_idea": "A fault-tolerance architectural technique that minimizes area overhead by enforcing logical overlap between multiple component-level protection methods, ensuring cumulative coverage without the need for redundant global fine-grained triplication."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__vts__RogenmoserSWGB26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on component-level architectural Single-Event Upset (SEU) fault tolerance for Systems-on-Chip (SoCs), including voting logic, interconnects, and component-level hardening demonstrated on a RISC-V microcontroller through physical implementation and fault injection.",
+    "title": "Who Checks the Checker? Enhancing Component-level Architectural SEU Fault Tolerance for End-to-End SoC Protection",
+    "conference": "VTS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Michael Rogenmoser",
+        "display_name": "Michael Rogenmoser",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Philippe Sauter",
+        "display_name": "Philippe Sauter",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chen Wu",
+        "display_name": "Chen Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Angelo Garofalo",
+        "display_name": "Angelo Garofalo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

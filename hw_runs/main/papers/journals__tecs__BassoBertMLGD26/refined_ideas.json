@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A fully-binarized neural network design and training procedure adapted for class-incremental learning without relying on real-valued layers at inputs, outputs, or for batch normalization.",
+      "rationale": "Category: A (Technical Mechanism). This proposes a specific architectural constraint and a corresponding training procedure. It is a genuine technical contribution defining the scope of the binarization method for incremental learning.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A loss balancing method designed to trade off model performance between past and current classes in incremental learning scenarios.",
+      "rationale": "Category: A (Technical Mechanism). While the mechanism itself is described at a high level, it represents a specific algorithmic contribution (loss function design) distinct from the architectural design.",
+      "quality": "medium",
+      "revised_idea": "A weighted loss function for incremental learning that modulates gradients between past and current classes to mitigate catastrophic forgetting in binary neural networks."
+    },
+    {
+      "idea": "A semi-supervised pre-training method for the feature extractor of a fully-binary network to generate transferable representations.",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific procedural contribution (pre-training strategy) to enhance feature extraction, which is distinct from the end-to-end incremental learning architecture.",
+      "quality": "medium",
+      "revised_idea": "A semi-supervised pre-training framework that utilizes unlabeled data to initialize feature extractor weights for a fully-binary network to improve representation transferability."
+    },
+    {
+      "idea": "An empirical comparison framework evaluating latent replay and native replay methods for class-incremental learning in binary neural networks.",
+      "rationale": "Category: D (Experimental Procedure). This is an evaluation methodology. Per the criteria, comparing configurations or reporting results does not constitute a reusable technical contribution unless a novel methodology is defined, which is not evidenced here.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__BassoBertMLGD26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on implementing neural networks on ultra-low power edge devices by developing fully-binary networks and class-incremental learning techniques tailored for hardware-constrained execution.",
+    "title": "Towards Experience Replay for Class-Incremental Learning in Fully-Binary Networks",
+    "conference": "TECS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yanis Basso-Bert",
+        "display_name": "Yanis Basso-Bert",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Anca Mariana Molnos",
+        "display_name": "Anca Mariana Molnos",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Romain Lemaire",
+        "display_name": "Romain Lemaire",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:William Guicquero",
+        "display_name": "William Guicquero",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Antoine Dupret",
+        "display_name": "Antoine Dupret",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

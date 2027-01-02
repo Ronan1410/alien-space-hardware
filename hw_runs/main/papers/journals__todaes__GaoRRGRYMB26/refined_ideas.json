@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "A TCAD-machine learning coupling methodology utilizing Charon (TCAD tool) and Dakota (uncertainty quantification tool) to calibrate physics-based semiconductor device models using experimental TID-induced threshold voltage shift data.",
+      "rationale": "This is an experimental procedure. It describes a software workflow utilizing existing tools (Charon and Dakota) to perform a calibration task rather than proposing a novel technical mechanism or analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Bayesian calibration and surrogate modeling framework to extract internal device parameters (such as hole trap density and capture cross-section) for COTS devices where structural or doping data is otherwise unavailable.",
+      "rationale": "This is an analytical contribution. It provides a reusable framework for parameter extraction in 'blind' scenarios (COTS devices). It is rated medium because while the objective and method are clear, 'Bayesian calibration and surrogate modeling' are broad techniques; the specific formulation for this hardware problem is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A Bayesian calibration framework employing surrogate models to extract internal device parameters, such as hole trap density and capture cross-section, for COTS devices lacking available structural or doping data."
+    },
+    {
+      "idea": "A noise-quantification technique that integrates into the TCAD-ML workflow to isolate and distinguish between inherent device measurement variability and uncertainties not captured by the underlying physics-based TCAD models.",
+      "rationale": "This is a strong technical mechanism. It addresses a specific, non-trivial problem in hardware modeling: the disambiguation of measurement noise from model deficiency. The approach and its purpose are clearly identifiable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A physics-informed compact modeling methodology that translates calibrated, high-fidelity TCAD simulation data into simplified, reusable TID models for predicting threshold voltage shift saturation in power semiconductor devices.",
+      "rationale": "This is a strong technical mechanism. It describes a specific model-reduction process (physics-informed translation) and defines both the input (calibrated TCAD data) and the target output (simplified saturation models) for a specific hardware application.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__GaoRRGRYMB26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the physics-informed modeling and calibration of semiconductor device behavior (SiC MOSFETs) under radiation-induced total ionizing dose (TID) effects, which directly pertains to hardware reliability and semiconductor characterization.",
+    "title": "TCAD-Machine Learning Enabled TID Compact Model Development for Commercial SiC MOSFET",
+    "conference": "TODAES",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xujiao Gao",
+        "display_name": "Xujiao Gao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaideep Ray",
+        "display_name": "Jaideep Ray",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Brian Rummel",
+        "display_name": "Brian Rummel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Caleb Glaser",
+        "display_name": "Caleb Glaser",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Elaine Rhoades",
+        "display_name": "Elaine Rhoades",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Joshua Young",
+        "display_name": "Joshua Young",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Larry Musson",
+        "display_name": "Larry Musson",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Thomas Buchheit",
+        "display_name": "Thomas Buchheit",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
