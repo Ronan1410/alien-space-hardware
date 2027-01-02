@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A compilation framework for quantum low-density parity-check (qLDPC) codes that minimizes syndrome extraction circuit depth by encoding the scheduling problem into an SMT (Satisfiability Modulo Theories) solver, leveraging parity-check matrix sparsity and the commutativity of X and Z stabilizer measurement subroutines.",
+      "rationale": "This is a technical mechanism (A). It specifies a clear problem (minimizing syndrome extraction depth), a concrete method (encoding scheduling into an SMT solver), and the specific technical levers used (matrix sparsity and X/Z commutativity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for certifying the lower bound of circuit depth for specific quantum code constructions (such as bivariate bicycle codes) by using an SMT-based compiler to prove the non-existence of satisfying assignments for depths below a certain threshold.",
+      "rationale": "This is an analytical contribution (B). It describes a formal method for proving a theoretical property (circuit depth lower bounds) using a specific technique (proving non-existence of satisfying assignments via SMT), which is distinct from the optimization task in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An end-to-end evaluation methodology for quantum circuit compilation that optimizes scheduling parameters by assessing the resulting circuits under a circuit-level noise model to minimize logical error rates.",
+      "rationale": "This is an experimental procedure (D). It describes an evaluation flow (optimizing parameters via noise model assessment) rather than a novel technical mechanism or analytical framework. It functions as a description of how the performance was measured/validated.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ZhangGYZLJC26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on a compilation framework designed to optimize the circuit depth of syndrome extraction for quantum LDPC codes, which directly addresses physical hardware constraints such as qubit connectivity and circuit-level noise in quantum computer implementations.",
+    "title": "Optimal Compilation of Syndrome Extraction Circuits for General Quantum LDPC Codes",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Kai Zhang",
+        "display_name": "Kai Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dingchao Gao",
+        "display_name": "Dingchao Gao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhaohui Yang",
+        "display_name": "Zhaohui Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Runshi Zhou",
+        "display_name": "Runshi Zhou",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Fangming Liu",
+        "display_name": "Fangming Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zheng-Feng Ji",
+        "display_name": "Zheng-Feng Ji",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jianxin Chen",
+        "display_name": "Jianxin Chen",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

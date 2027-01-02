@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A tensor parallelism mechanism for Mixture-of-Experts (MoE) inference that partitions and computes large expert parameters across multiple near-data processing (NDP) units simultaneously to optimize performance in low-batch edge scenarios.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific technique (tensor parallelism), a specific implementation (partitioning expert parameters across NDP units), and a specific target application (low-batch edge MoE inference).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A load-balancing-aware scheduling algorithm that distributes expert computations between NDP units and the GPU to maximize resource utilization and mitigate imbalances caused by non-uniform expert selection.",
+      "rationale": "This is a strong technical mechanism (Type A). It defines a specific scheduling approach (load-balancing-aware) and the specific hardware context (distribution between NDP and GPU) to address a known problem in MoE (non-uniform expert selection).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dataset-free pre-fetching strategy that proactively loads frequently accessed experts into processing units to minimize activation delays without requiring extensive data pre-profiling.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific type of memory management (dataset-free, proactive pre-fetching) and defines its functional constraints (no pre-profiling required) and objective (minimizing activation delays).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__WuFCLZBDD26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing Mixture-of-Experts (MoE) inference on GPU systems with Near-Data Processing (NDP) capabilities, specifically addressing hardware-level challenges such as resource utilization, load balancing across processing units, and memory pre-fetching within a specialized computer architecture.",
+    "title": "A Scheduling Framework for Efficient MoE Inference on Edge GPU-NDP Systems",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Qi Wu",
+        "display_name": "Qi Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chao Fang 0005",
+        "display_name": "Chao Fang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiayuan Chen",
+        "display_name": "Jiayuan Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ye Lin",
+        "display_name": "Ye Lin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yueqi Zhang",
+        "display_name": "Yueqi Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yichuan Bai",
+        "display_name": "Yichuan Bai",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yuan Du",
+        "display_name": "Yuan Du",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Li Du",
+        "display_name": "Li Du",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "ratings": [
+    {
+      "idea": "Hierarchy-aware mixed-precision quantization and structural pruning applied specifically to transformer blocks and MLP channels to reduce the computational and memory footprint of multimodal foundation models.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies specific optimization techniques (hierarchy-aware mixed-precision quantization and structural pruning) and specifies exactly where they are applied (transformer blocks and MLP channels).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A model cascading routing mechanism that directs queries through a sequence of models (small-to-large), employing lightweight self-tests to determine when a query requires escalation to a larger model.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete algorithm/routing logic (cascading models) and a specific mechanism for decision-making (lightweight self-tests for escalation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A co-optimization strategy that simultaneously tunes sequence length, visual resolution, and stride, integrated with graph-level operator fusion to optimize model operations.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a specific set of parameters being optimized (sequence length, resolution, stride) and a specific integration technique (graph-level operator fusion).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Hardware-architecture-aware optimization of processing dataflows combined with memory-efficient attention mechanisms to meet specific on-chip bandwidth and latency constraints.",
+      "rationale": "This is a weak idea. It functions as a research topic or a high-level objective rather than a specific technical mechanism. 'Hardware-architecture-aware optimization' is a generic research goal, and the idea lacks a specific, identifiable method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized hardware accelerator for transformer workloads that supports both expert-led design and an LLM-aided design methodology.",
+      "rationale": "This is a medium idea. While it proposes a design methodology (which can be a contribution), it is underspecified. It does not explain how the LLM-aided design methodology actually functions or how it integrates with the expert-led design.",
+      "quality": "medium",
+      "revised_idea": "An LLM-aided design methodology for specialized transformer hardware accelerators that integrates expert-led design processes."
+    },
+    {
+      "idea": "The implementation of spiking multimodal foundation models (spiking-MFMs) as a technique for increasing energy efficiency.",
+      "rationale": "This is a weak idea. It describes a research approach or topic (using spiking models for efficiency) rather than a novel, identifiable technical mechanism or architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ShafiqueBHMPS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a hardware-software co-design approach for accelerating multimodal foundation models, including the development of a specialized hardware accelerator, optimization of on-chip dataflows, and management of on-chip bandwidth and latency budgets.",
+    "title": "Focus Session: Hardware and Software Techniques for Accelerating Multimodal Foundation Models",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Muhammad Shafique 0001",
+        "display_name": "Muhammad Shafique",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Abdul Basit 0013",
+        "display_name": "Abdul Basit",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Muhammad Abdullah Hanif",
+        "display_name": "Muhammad Abdullah Hanif",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alberto Marchisio",
+        "display_name": "Alberto Marchisio",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Rachmad Vidya Wicaksana Putra",
+        "display_name": "Rachmad Vidya Wicaksana Putra",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Minghao Shao",
+        "display_name": "Minghao Shao",
+        "position": 5
+      }
+    ],
+    "idea_count": 6,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

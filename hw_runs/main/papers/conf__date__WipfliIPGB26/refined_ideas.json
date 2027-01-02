@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "VMXDOTP: A RISC-V Vector (RVV) 1.0 ISA extension designed to accelerate Microscaling (MX) dot product operations by aligning block-based scaling semantics with vector execution pipelines.",
+      "rationale": "This is a strong technical mechanism. It defines a specific ISA extension (VMXDOTP) for a concrete purpose (MX dot products) and specifies the technical approach used to achieve the acceleration (aligning block-based scaling semantics with vector execution pipelines).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mixed-precision execution mechanism within the VMXDOTP extension that supports low-precision MXFP8 and MXFP4 inputs with higher-precision FP32 or BF16 accumulation.",
+      "rationale": "This is a technical detail of the VMXDOTP extension rather than a standalone research contribution. Mixed-precision accumulation is a standard architectural pattern for dot-product units; describing the specific formats supported is a specification of the mechanism in Idea 1, making this redundant.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An architectural support for software-defined, variable block sizes within Microscaling (MX) data formats, providing flexibility in how block-based scaling is applied during vector processing.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural feature (software-defined variable block sizes) that addresses a particular problem (flexibility in block-based scaling), distinguishing it from the general ISA extension mentioned in Idea 1.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__WipfliIPGB26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new RISC-V Instruction Set Architecture (ISA) extension (VMXDOTP) and discusses its hardware implementation in FinFET, architecture for vector processing element (VPE) clusters, and specific hardware-level performance metrics like area and energy efficiency.",
+    "title": "Vmxdotp: A RISC-V Vector ISA Extension for Efficient Microscaling (MX) Format Acceleration",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Max Wipfli",
+        "display_name": "Max Wipfli",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gamze Islamoglu",
+        "display_name": "Gamze Islamoglu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Navaneeth Kunhi Purayil",
+        "display_name": "Navaneeth Kunhi Purayil",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Angelo Garofalo",
+        "display_name": "Angelo Garofalo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

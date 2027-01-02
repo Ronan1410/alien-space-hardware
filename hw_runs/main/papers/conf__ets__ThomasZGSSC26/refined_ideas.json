@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A 'Bit Mask' mechanism designed to mitigate accuracy degradation caused by hardware-induced bit-flip errors within the hidden states of Transformer-Encoder models.",
+      "rationale": "This is a technical mechanism (Type A) aimed at improving hardware resilience. It is rated medium because while it identifies a specific approach ('Bit Mask'), it does not explain the logic of how the mask is generated or applied, making it underspecified as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A Bit Mask mechanism for mitigating accuracy degradation in Transformer-Encoder models by masking hardware-induced bit-flip errors within hidden states."
+    },
+    {
+      "idea": "The application of fine-grained and coarse-grained thresholding methods to improve the resilience of Transformer-Encoder hidden states against bit-flip errors.",
+      "rationale": "This describes a technical mechanism (Type A). It is rated medium because it specifies the types of thresholding (fine-grained vs. coarse-grained) but lacks the technical detail regarding how these thresholds are defined or implemented to achieve resilience.",
+      "quality": "medium",
+      "revised_idea": "Fine-grained and coarse-grained thresholding methods designed to improve the resilience of Transformer-Encoder hidden states against hardware-induced bit-flip errors."
+    },
+    {
+      "idea": "A fault injection analysis methodology for Transformer-Encoder weight matrices (Query, Key, and Value) to identify critical vulnerability points, specifically pinpointing the third exponent bit of the Value weight matrix as a high-impact location for hardware faults.",
+      "rationale": "This is primarily an experimental procedure (Type D) combined with an experimental finding (Type C). Fault injection is a standard evaluation technique, and the identification of a specific bit as critical is a measurement result, not a reusable technical mechanism or analytical framework.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ets__ThomasZGSSC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on fault tolerance and error mitigation for hardware-induced transient and permanent faults (specifically bit-flip errors) in Transformer-Encoder architectures, which is a core aspect of hardware reliability and fault tolerance.",
+    "title": "Towards Resilient Transformer-Encoders: Fault Injection and Hardware Agnostic Error Mitigation",
+    "conference": "ETS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Vishal Thomas",
+        "display_name": "Vishal Thomas",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ussama Zahid",
+        "display_name": "Ussama Zahid",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Giulio Gambardella",
+        "display_name": "Giulio Gambardella",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sumeet Sapkal",
+        "display_name": "Sumeet Sapkal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haralampos-G. D. Stratigopoulos",
+        "display_name": "Haralampos-G. D. Stratigopoulos",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Brian Clerkin",
+        "display_name": "Brian Clerkin",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

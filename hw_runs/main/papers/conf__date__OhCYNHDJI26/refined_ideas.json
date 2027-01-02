@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A query scheduling mechanism that reorders queries based on spatial proximity (Distance-based Out-of-Order Querying) to enable look-ahead, double-buffered prefetching, which overlaps memory access with computation to mitigate irregular memory access.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific approach (distance-based out-of-order querying) and a complementary hardware strategy (double-buffered prefetching) to solve a concrete problem (irregular memory access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fused computational pipeline for deformable attention that integrates interpolation, Softmax, aggregation, and output projection into a single-pass execution to minimize intermediate data spills and keep small tensors on-chip.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete architecture (a fused pipeline) and specifies the exact operations being integrated to achieve a clear optimization goal (minimizing data spills/on-chip data movement).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__OhCYNHDJI26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an RTL-implemented hardware accelerator (QUILL) specifically designed using algorithm-architecture co-design to optimize the memory access patterns and dataflow of deformable attention mechanisms.",
+    "title": "QUILL: An Algorithm-Architecture Co-Design for Cache-Local Deformable Attention",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunwoo Oh",
+        "display_name": "Hyunwoo Oh",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hanning Chen",
+        "display_name": "Hanning Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sanggeon Yun",
+        "display_name": "Sanggeon Yun",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Ni 0001",
+        "display_name": "Yang Ni",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wenjun Huang 0001",
+        "display_name": "Wenjun Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tamoghno Das",
+        "display_name": "Tamoghno Das",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Suyeon Jang",
+        "display_name": "Suyeon Jang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

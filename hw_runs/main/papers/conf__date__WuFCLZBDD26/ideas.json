@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing Mixture-of-Experts (MoE) inference on GPU systems with Near-Data Processing (NDP) capabilities, specifically addressing hardware-level challenges such as resource utilization, load balancing across processing units, and memory pre-fetching within a specialized computer architecture.",
+  "ideas": [
+    "A tensor parallelism mechanism for Mixture-of-Experts (MoE) inference that partitions and computes large expert parameters across multiple near-data processing (NDP) units simultaneously to optimize performance in low-batch edge scenarios.",
+    "A load-balancing-aware scheduling algorithm that distributes expert computations between NDP units and the GPU to maximize resource utilization and mitigate imbalances caused by non-uniform expert selection.",
+    "A dataset-free pre-fetching strategy that proactively loads frequently accessed experts into processing units to minimize activation delays without requiring extensive data pre-profiling."
+  ]
+}

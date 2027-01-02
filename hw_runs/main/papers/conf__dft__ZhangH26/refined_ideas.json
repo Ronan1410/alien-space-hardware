@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An end-to-end software pipeline for DRAM address mapping reverse engineering that utilizes latency histograms and threshold sweeping to identify candidate same-bank address pairs from latency datasets.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific algorithmic pipeline with identifiable techniques (latency histograms and threshold sweeping) used to solve a specific problem (identifying same-bank address pairs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mathematical method for recovering DRAM bank masks by applying a linear-constraint solver to identified address pairs and calculating the final masks using GF(2) reduced row echelon form (RREF).",
+      "rationale": "This is an analytical contribution (Type B). It provides a concrete, reusable mathematical method involving a linear-constraint solver and GF(2) RREF to achieve a specific technical goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-stage verification framework for address mapping functions consisting of group verification (matching bank partitions to observed timing behavior) and single function verification (measuring the change in verification pass rate when removing individual addressing functions).",
+      "rationale": "This is a technical methodology. While it describes a reusable framework, it leans toward an experimental evaluation procedure (Type D) because the 'single function verification' is essentially an ablation study. It is rated medium as it is a specific methodology but lacks the fundamental algorithmic or mathematical depth of the previous ideas.",
+      "quality": "medium",
+      "revised_idea": "A two-stage verification framework for address mapping functions that employs group verification to match bank partitions to observed timing behavior and single-function verification to assess the necessity of individual addressing functions by measuring changes in the verification pass rate."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dft__ZhangH26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on DRAM address mapping, memory architectures (LPDDR5), and Rowhammer analysis, which are central to memory hardware security and architecture.",
+    "title": "Verified DRAM Address Mapping Reverse Engineering with Threshold Sweep",
+    "conference": "DFT",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hewen Zhang",
+        "display_name": "Hewen Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Ian G. Harris",
+        "display_name": "Ian G. Harris",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

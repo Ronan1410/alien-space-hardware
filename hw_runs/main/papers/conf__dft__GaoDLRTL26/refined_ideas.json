@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Identification of critical bit-positions within half-precision floating-point representations in KV caches, specifically finding that the first two exponent bits are the most critical for maintaining LLM dependability.",
+      "rationale": "This is an experimental finding (Type C) that identifies a specific, reusable technical relationship (the importance of specific bit-positions). It is rated medium because, while highly specific and useful for designing error-protection mechanisms, it describes a measured result rather than a new technical mechanism or analytical model.",
+      "quality": "medium",
+      "revised_idea": "Identification of critical bit-positions within half-precision floating-point representations in KV caches, specifically finding that the first two exponent bits are the most critical for maintaining LLM dependability."
+    },
+    {
+      "idea": "Analysis of the temporal vulnerability of the KV cache, establishing that memory errors occurring during the prefilling stage have a more severe impact on model performance than errors occurring during the decoding stage.",
+      "rationale": "This is an experimental finding (Type C) that describes a comparison between two execution stages. It is rated weak because it is a broad observation of a measured result without providing a new methodology, a formal analytical model, or a specific technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dft__GaoDLRTL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on soft errors (bit-flips) and dependability in memory structures (KV caches), which falls under hardware fault tolerance and memory architecture.",
+    "title": "On the Dependable Operation of Key-Value Caches in Large Language Models (LLMs)",
+    "conference": "DFT",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zhen Gao 0005",
+        "display_name": "Zhen Gao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jie Deng",
+        "display_name": "Jie Deng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shanshan Liu 0001",
+        "display_name": "Shanshan Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pedro Reviriego",
+        "display_name": "Pedro Reviriego",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaochen Tang",
+        "display_name": "Xiaochen Tang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Fabrizio Lombardi",
+        "display_name": "Fabrizio Lombardi",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

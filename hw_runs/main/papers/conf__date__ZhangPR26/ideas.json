@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a custom hardware accelerator implemented on a CXL Type-2 device and addresses memory architecture challenges (far-memory, tiered memory) to optimize vector search performance.",
+  "ideas": [
+    "A progressive distance estimation mechanism that refines coarse search scores by streaming compact residuals from far memory, eliminating the need to fetch full-precision vectors from slow storage.",
+    "An early-stopping refinement strategy that terminates the distance calculation for a candidate as soon as it is mathematically proven to fall outside the top-k results.",
+    "Tiered residual quantization that employs ternary encoding to store residuals efficiently in far memory, providing a compact representation for vector refinement.",
+    "A hardware acceleration architecture deployed on a CXL Type-2 device designed to perform low-latency vector refinement locally to minimize data movement overhead."
+  ]
+}

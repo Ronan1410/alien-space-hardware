@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "Logarithmic Class-Axis Reduction: A compression mechanism for Hyperdimensional Computing (HDC) that replaces $C$ per-class prototypes with $n \\approx \\lceil\\log_k C\rceil$ bundle hypervectors (where $k$ is the alphabet size). This reduces memory complexity from $O(CD)$ to $O(D\\log_k C)$ while preserving the dimensionality $D$ to maintain model robustness.",
+      "rationale": "This is a strong technical mechanism (Algorithm). It defines a concrete method for dimensionality/complexity reduction, provides the specific mathematical transformation, and clearly states the complexity benefit.",
+      "quality": "strong",
+      "revised_idea": null,
+      "idea_as_returned": "Logarithmic Class-Axis Reduction: A compression mechanism for Hyperdimensional Computing (HDC) that replaces $C$ per-class prototypes with $n \\approx \\lceil\\log_k C\\rceil$ bundle hypervectors (where $k$ is the alphabet size). This reduces memory complexity from $O(CD)$ to $O(D\\log_k C)$ while preserving the dimensionality $D$ to maintain model robustness."
+    },
+    {
+      "idea": "Profile-Based Decoding in Activation Space: A decoding method that recovers class identities by operating within an $n$-dimensional activation space (corresponding to the number of bundle hypervectors) using a capacity-aware codebook.",
+      "rationale": "This is a technical mechanism (Algorithm), but it is medium quality because it is underspecified. While it identifies the domain (n-dimensional activation space), it does not explain how the 'capacity-aware codebook' is constructed or utilized to perform the recovery.",
+      "quality": "medium",
+      "revised_idea": "Profile-Based Decoding in Activation Space: A decoding method that recovers class identities by operating within an $n$-dimensional activation space (corresponding to the number of bundle hypervectors) using a capacity-aware codebook."
+    },
+    {
+      "idea": "Composite HDC Model Compression: A strategy that combines logarithmic class-axis reduction with feature-axis sparsification to reduce storage and compute requirements while providing higher resilience to bit-flip errors compared to feature-axis compression alone.",
+      "rationale": "This is a weak contribution. It functions as a high-level summary of a combined strategy and includes an undefined technique ('feature-axis sparsification'). It also emphasizes a comparative result rather than a standalone, identifiable mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__YunOMMBI26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves the design and instantiation of an ASIC accelerator for Hyperdimensional Computing (HDC) and evaluates its energy efficiency and speedup against CPUs and GPUs.",
+    "title": "LogHD: Robust Compression of Hyperdimensional Classifiers via Logarithmic Class-Axis Reduction",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Sanggeon Yun",
+        "display_name": "Sanggeon Yun",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyunwoo Oh",
+        "display_name": "Hyunwoo Oh",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ryozo Masukawa",
+        "display_name": "Ryozo Masukawa",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pietro Mercati",
+        "display_name": "Pietro Mercati",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nathaniel D. Bastian",
+        "display_name": "Nathaniel D. Bastian",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

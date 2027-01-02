@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "idea": "An expert-level mixed-precision quantization strategy for Mix-of-Experts (MoE) architectures designed to maintain model performance compatibility across multiple diverse datasets.",
+      "rationale": "This is a technical mechanism (quantization strategy) with a specific granularity (expert-level). However, it is underspecified as it describes the goal (maintaining performance) rather than the actual logic or algorithm used to determine the precision levels.",
+      "quality": "medium",
+      "revised_idea": "A mixed-precision quantization strategy for Mix-of-Experts (MoE) architectures that employs expert-level precision assignment to maintain performance across diverse datasets."
+    },
+    {
+      "idea": "A channel-level dynamic switching mechanism for quantized MoE models that enables runtime adaptation to novel data distributions or datasets.",
+      "rationale": "This is a technical mechanism (dynamic switching) targeting a specific granularity (channel-level). While it identifies the purpose (runtime adaptation), it lacks detail on the switching trigger or the specific parameters being switched, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A runtime dynamic switching mechanism for quantized MoE models that operates at the channel level to adapt the model to novel data distributions."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ZhengCZLCLC26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on quantization strategies for Mix-of-Experts (MoE) models specifically to achieve inference acceleration. This is a critical area for optimizing the deployment and execution of large-scale neural networks on hardware, and the research was presented at DATE, a hardware-centric conference.",
+    "title": "DynaMo: Runtime Switchable Quantization for MoE with Cross-Dataset Adaptation",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zihao Zheng",
+        "display_name": "Zihao Zheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiuping Cui",
+        "display_name": "Xiuping Cui",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Size Zheng 0001",
+        "display_name": "Size Zheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Maoliang Li",
+        "display_name": "Maoliang Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jiayu Chen",
+        "display_name": "Jiayu Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yun Liang 0001",
+        "display_name": "Yun Liang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xiang Chen 0010",
+        "display_name": "Xiang Chen",
+        "position": 6
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

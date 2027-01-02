@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive floating-point microscaling format (MX-SAFE) that dynamically allocates bits between the exponent and mantissa by switching between a wider mantissa mode (FP8_E2M5) and a subnormal floating-point mode (FP5_E3M2) to support both training and direct-cast inference.",
+      "rationale": "This is a strong Technical Mechanism. It defines a specific, identifiable data format and a clear mechanism for adaptation (switching between two specific bit-configurations) to achieve a defined goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A tile-based hardware block design specifically optimized for microscaling formats to reduce the hardware overhead and computational burden of the re-quantization process during deep learning training.",
+      "rationale": "This is a Technical Mechanism, but it is rated medium because it is underspecified. While it identifies the architecture (tile-based) and the goal (reducing re-quantization overhead), it does not explain the specific hardware mechanism or optimization technique used to achieve that reduction.",
+      "quality": "medium",
+      "revised_idea": "A tile-based hardware architecture optimized for microscaling formats to reduce the area overhead and computational complexity of the re-quantization process during deep learning training."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ParkKHK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a new hardware-friendly data format (MX-SAFE) and a specific hardware implementation (tile-based block design and a training-inference accelerator) to improve energy efficiency and accuracy in deep learning hardware.",
+    "title": "MX-SAFE: Versatile Inference-and Training-Proof Microscaling Format with On-the-Fly Exponent and Mantissa Bit Allocation",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dahoon Park",
+        "display_name": "Dahoon Park",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jahyun Koo 0002",
+        "display_name": "Jahyun Koo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sangwoo Hwang",
+        "display_name": "Sangwoo Hwang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jaeha Kung 0001",
+        "display_name": "Jaeha Kung",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

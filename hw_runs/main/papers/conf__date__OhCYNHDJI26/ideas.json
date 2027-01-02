@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents an RTL-implemented hardware accelerator (QUILL) specifically designed using algorithm-architecture co-design to optimize the memory access patterns and dataflow of deformable attention mechanisms.",
+  "ideas": [
+    "A query scheduling mechanism that reorders queries based on spatial proximity (Distance-based Out-of-Order Querying) to enable look-ahead, double-buffered prefetching, which overlaps memory access with computation to mitigate irregular memory access.",
+    "A fused computational pipeline for deformable attention that integrates interpolation, Softmax, aggregation, and output projection into a single-pass execution to minimize intermediate data spills and keep small tensors on-chip."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A progressive distance estimation mechanism that refines coarse search scores by streaming compact residuals from far memory, eliminating the need to fetch full-precision vectors from slow storage.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, identifiable method for reducing memory bandwidth requirements during distance estimation using a progressive refinement approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An early-stopping refinement strategy that terminates the distance calculation for a candidate as soon as it is mathematically proven to fall outside the top-k results.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete optimization technique based on a mathematical bound to prune unnecessary computations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Tiered residual quantization that employs ternary encoding to store residuals efficiently in far memory, providing a compact representation for vector refinement.",
+      "rationale": "This is a Technical Mechanism. It specifies a particular data representation (ternary encoding) used within a tiered quantization scheme for a specific hardware-related purpose.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware acceleration architecture deployed on a CXL Type-2 device designed to perform low-latency vector refinement locally to minimize data movement overhead.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. While it identifies the platform (CXL Type-2), it describes the goal (low-latency, minimize movement) rather than the specific architectural features or dataflow that achieve this.",
+      "quality": "medium",
+      "revised_idea": "A hardware acceleration architecture integrated into a CXL Type-2 device that offloads vector refinement computations to the device to minimize data movement between far memory and the host."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ZhangPR26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a custom hardware accelerator implemented on a CXL Type-2 device and addresses memory architecture challenges (far-memory, tiered memory) to optimize vector search performance.",
+    "title": "FaTRQ: Tiered Residual Quantization for LLM Vector Search in Far-Memory-Aware ANNS Systems",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Tianqi Zhang",
+        "display_name": "Tianqi Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Flavio Ponzina",
+        "display_name": "Flavio Ponzina",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
