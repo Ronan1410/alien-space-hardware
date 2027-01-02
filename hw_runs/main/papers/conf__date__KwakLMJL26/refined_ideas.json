@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A computational strategy for accelerating Tensor-Train Decomposition (TTD) that decomposes the Singular Value Decomposition (SVD) into two distinct phases—bidiagonalization and diagonalization—to facilitate efficient offloading to specialized hardware.",
+      "rationale": "This is a strong technical mechanism. It provides a specific algorithmic strategy (splitting SVD into bidiagonalization and diagonalization) to enable hardware acceleration for a specific mathematical problem (TTD).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware architecture that tightly integrates a specialized decomposition engine with an existing General Matrix Multiply (GEMM) accelerator to minimize the latency and energy overhead caused by frequent matrix-vector data transfers.",
+      "rationale": "This is a strong technical mechanism. It describes a concrete architectural approach (tight integration of a decomposition engine with a GEMM accelerator) to solve a specific hardware bottleneck (data transfer overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A resource-efficient hardware acceleration design that minimizes area and power overhead by reusing existing GEMM computational resources and employing a shared floating-point unit (FPU).",
+      "rationale": "This is a technical mechanism, but it is redundant. It describes the implementation details (resource reuse and shared FPU) of the hardware architecture already identified in the second idea. It does not provide a distinct enough technical contribution to be rated independently.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__KwakLMJL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves the design of a specialized hardware engine (TTD-Engine), its integration with a GEMM accelerator on a RISC-V processor, and implementation/validation using FPGA prototyping and 45nm power analysis.",
+    "title": "TT-Edge: A Hardware-Software Co-Design for Energy-Efficient Tensor-Train Decomposition on Edge AI",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunseok Kwak",
+        "display_name": "Hyunseok Kwak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kyeongwon Lee",
+        "display_name": "Kyeongwon Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kyeongpil Min",
+        "display_name": "Kyeongpil Min",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Chaebin Jung",
+        "display_name": "Chaebin Jung",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Woojoo Lee",
+        "display_name": "Woojoo Lee",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

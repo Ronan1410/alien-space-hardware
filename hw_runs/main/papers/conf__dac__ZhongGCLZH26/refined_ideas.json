@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Cache-aware attention fusion that optimizes slot-based aggregation through tiled tensor decomposition to improve memory access patterns and enable the use of high-dimensional attention heads on GPUs.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (memory access for slot-based aggregation), a specific technical solution (tiled tensor decomposition), and the target platform (GPUs), making it a reusable and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Sparsity-driven convolution approximation that replaces 3D axial convolutions with lightweight 1D channel operations by leveraging feature redundancy induced by attention mechanisms.",
+      "rationale": "This is a strong technical mechanism. It provides a concrete architectural substitution (3D axial convolutions to 1D channel operations) based on a specific technical observation (feature redundancy from attention), which is sufficiently specific to be implementable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Structure-aware precision reduction using profiling-guided mixed-precision assignment to selectively apply FP16 to high-cost operators that exhibit high tolerance to precision loss while maintaining FP32 for sensitive operators.",
+      "rationale": "This is a strong technical mechanism/design method. It describes a clear, reusable pipeline for precision optimization: profiling operators for cost and sensitivity, and applying a mixed-precision mapping based on those metrics.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhongGCLZH26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on accelerating inference for 3D object detection by optimizing operator execution for GPU hardware, specifically addressing cache awareness, precision reduction, and computational approximation for resource-constrained deployment.",
+    "title": "Operator-Level Acceleration for Sparse 3D Object Detection",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hongjin Zhong",
+        "display_name": "Hongjin Zhong",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jingyu Guo",
+        "display_name": "Jingyu Guo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mingyue Cui",
+        "display_name": "Mingyue Cui",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shuai Liu 0009",
+        "display_name": "Shuai Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuanhai Zhang",
+        "display_name": "Yuanhai Zhang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Kai Huang 0001",
+        "display_name": "Kai Huang",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

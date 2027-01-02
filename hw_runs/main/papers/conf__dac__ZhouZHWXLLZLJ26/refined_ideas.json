@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "idea": "A DAG-based intermediate representation for RTL simulation that explicitly encodes structural commonality and shared subexpressions across multiple input stimuli.",
+      "rationale": "This is a strong technical mechanism. It defines a specific data structure (DAG-based IR) for a specific application (RTL simulation) and identifies the unique property it captures (shared subexpressions across multiple stimuli).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A redundancy elimination method for RTL simulation that employs systematic sub-DAG merging to consolidate shared logic paths across different stimuli.",
+      "rationale": "This idea is redundant with the first one. Sub-DAG merging is the standard mechanism used to construct the DAG-based intermediate representation described in Idea 1; it describes the process of creating the representation rather than a distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A computation-centric execution engine that evaluates shared logic nodes once and amortizes the results across all stimuli that traverse those corresponding states.",
+      "rationale": "This is a strong technical mechanism. It describes a specific execution strategy (evaluate-once and amortize) that leverages the shared structure of the simulation to improve efficiency, distinguishing it from the IR itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight state-reconstruction mechanism that enables per-stimulus correctness in a shared-computation environment with minimal overhead.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (maintaining per-stimulus correctness when computation is shared) and proposes a concrete solution (a state-reconstruction mechanism).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhouZHWXLLZLJ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on RTL (Register Transfer Level) simulation, which is a fundamental component of the digital circuit design and pre-silicon verification workflow.",
+    "title": "Dart: Towards Redundancy-Free RTL Simulation via DAG-Driven Execution",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jingyi Zhou",
+        "display_name": "Jingyi Zhou",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yi Zhang 0191",
+        "display_name": "Yi Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yu Huang 0013",
+        "display_name": "Yu Huang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yang Wu 0010",
+        "display_name": "Yang Wu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chunyan Xu",
+        "display_name": "Chunyan Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shaofei Li",
+        "display_name": "Shaofei Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Xueqi Li 0001",
+        "display_name": "Xueqi Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Long Zheng 0003",
+        "display_name": "Long Zheng",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiaofei Liao",
+        "display_name": "Xiaofei Liao",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Hai Jin 0001",
+        "display_name": "Hai Jin",
+        "position": 9
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

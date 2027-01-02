@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-expert attention architecture for Large Language Models (LLMs) that dynamically routes hardware design specifications to specialized expert networks to enable targeted reasoning across different categories of hardware.",
+      "rationale": "This is a Technical Mechanism. While it describes a concrete architecture, it essentially describes a Mixture-of-Experts (MoE) approach applied to hardware specifications. The 'dynamic routing' is a standard feature of MoE, and the idea does not specify a novel routing algorithm or structural change that distinguishes it from a general MoE application. It is therefore underspecified as a standalone technical contribution.",
+      "quality": "medium",
+      "revised_idea": "A multi-expert attention architecture for LLMs that employs a dynamic routing mechanism to map hardware design specifications to domain-specialized expert networks, enabling targeted reasoning across different hardware categories."
+    },
+    {
+      "idea": "An inference-time intervention (ITI) mechanism that utilizes non-linear probes to detect and correct hardware-specific inaccuracies during the code generation process without requiring retraining of the base model.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific method (non-linear probes) to achieve a concrete goal (detecting and correcting hardware-specific inaccuracies) under a specific constraint (no retraining). The approach is identifiable and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An efficient intervention framework that selectively applies corrections to expert-specific attention heads to reduce the computational overhead of inference-time interventions.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization technique (selective correction of expert-specific attention heads) to address a clear technical problem (computational overhead of ITI). It is distinct from the general ITI mechanism and provides a reusable method for efficiency.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__MashnoorMKA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the automated generation of Register-Transfer Level (RTL) code (Verilog), which is the fundamental representation used in digital circuit design and hardware design automation.",
+    "title": "MeltRTL: Multi-Expert LLMs with Inference-time Intervention for RTL Code Generation",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nowfel Mashnoor",
+        "display_name": "Nowfel Mashnoor",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Avesta Sasan",
+        "display_name": "Avesta Sasan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hadi Mardani Kamali",
+        "display_name": "Hadi Mardani Kamali",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Kimia Zamiri Azar",
+        "display_name": "Kimia Zamiri Azar",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical pruning approach for Mixture-of-Experts (MoE) models that utilizes expert clustering based on similarity to identify redundant experts.",
+      "rationale": "Technical Mechanism: This describes a specific structural approach to pruning MoE models through a hierarchical process using similarity-based clustering.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scoring mechanism based on Kullback-Leibler (KL) divergence that selects the most representative expert within a cluster by jointly capturing local and global functionality.",
+      "rationale": "Technical Mechanism: This defines a specific mathematical scoring method (KL divergence) used for expert selection, specifying the criteria (local and global functionality) it aims to capture.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 'Linear Restore' strategy consisting of a lightweight mapping mechanism that refines the outputs of a pruned MoE layer to approximate the output of the original unpruned layer.",
+      "rationale": "Technical Mechanism: This presents a specific post-pruning recovery mechanism that utilizes a mapping strategy to minimize output error.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhuLPMNWLC26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the physical constraints of storage and latency in deploying large language models and reports a direct inference speedup, and it was published at DAC (Design Automation Conference), which is a hardware-centric venue.",
+    "title": "KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zeyu Zhu",
+        "display_name": "Zeyu Zhu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Gang Li 0015",
+        "display_name": "Gang Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minnan Pei",
+        "display_name": "Minnan Pei",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zitao Mo",
+        "display_name": "Zitao Mo",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Peihuan Ni",
+        "display_name": "Peihuan Ni",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Peisong Wang 0001",
+        "display_name": "Peisong Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Tielong Liu",
+        "display_name": "Tielong Liu",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jian Cheng 0001",
+        "display_name": "Jian Cheng",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

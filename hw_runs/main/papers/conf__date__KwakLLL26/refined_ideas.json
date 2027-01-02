@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "The application of Tensor-Train Singular Value Decomposition (TT-SVD) to pre-trained convolutional layers to enable parameter-efficient low-rank adaptation.",
+      "rationale": "This is a Technical Mechanism (A). While it specifies the algorithm (TT-SVD) and the target (conv layers), it is phrased as an application or objective rather than a specific novel mechanism. It describes a general approach to low-rank adaptation, making it underspecified as a standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A method for parameter-efficient low-rank adaptation of pre-trained convolutional layers by using Tensor-Train Singular Value Decomposition (TT-SVD) to represent weight updates as a sequence of low-rank cores."
+    },
+    {
+      "idea": "A selective training strategy for tensor-train decomposed layers that updates only the output-side core, using zero-initialization to keep the adaptation path inactive at the start of fine-tuning.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific, concrete strategy (updating only the output-side core) and a specific implementation detail (zero-initialization) to achieve a clear goal (inactive adaptation path). It is sufficiently specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A kernel fusion mechanism that merges learned low-rank updates back into dense kernels to ensure that adaptation does not increase inference-time computational cost.",
+      "rationale": "This is a Technical Mechanism (A). It describes a specific architectural/algorithmic step (merging low-rank updates into dense kernels) to solve a concrete hardware/performance problem (inference-time latency). In the context of Tensor-Train decomposition, this represents a distinct implementation mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__KwakLLL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on on-device fine-tuning for edge devices, specifically addressing physical constraints such as memory, compute, and energy budgets, and evaluates the implementation on a Jetson Orin Nano platform.",
+    "title": "LoRA-Edge: Tensor-Train-Assisted LoRA for Practical CNN Fine-Tuning on Edge Devices",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunseok Kwak",
+        "display_name": "Hyunseok Kwak",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kyeongwon Lee",
+        "display_name": "Kyeongwon Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jae-Jin Lee",
+        "display_name": "Jae-Jin Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Woojoo Lee",
+        "display_name": "Woojoo Lee",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "ratings": [
+    {
+      "idea": "A representation of the hardware calibration landscape as a Directed Acyclic Graph (DAG), where nodes represent physical hardware parameters and edges capture inter-parameter dependencies to guide calibration sequencing.",
+      "rationale": "This is a technical mechanism that provides a formal structure (DAG) to solve a specific problem (calibration sequencing). The method is clearly defined and distinguishable from a general research topic.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Modeling of temporal hardware parameter drift using Ornstein-Uhlenbeck or exponential decay processes with integrated uncertainty bounds to predict when recalibration is required.",
+      "rationale": "This is an analytical contribution. It specifies concrete mathematical models (OU and exponential decay) and their application to predict recalibration, providing a reusable framework for drift modeling.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Bayesian Optimization prioritization mechanism that utilizes a time-aware acquisition score to select calibration targets by balancing expected improvement, predictive uncertainty, and the duration of the experiment.",
+      "rationale": "This is a technical mechanism (an algorithmic optimization). It defines a specific modification to the Bayesian Optimization acquisition function by introducing time-awareness and specific balancing factors.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallel Reinforcement Learning (RL) scheduler designed to coordinate cross-qubit calibration and readout tasks, optimizing the sequence to minimize hardware idle time and avoid resource conflicts.",
+      "rationale": "This is a technical mechanism. It defines a specific application of RL to a hardware scheduling problem with clearly defined objectives (idle time reduction and conflict avoidance) in a specific domain (cross-qubit calibration).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A self-triggered autonomous recovery mechanism that initiates recalibration based on real-time hardware health metrics derived from Randomized Benchmarking (RB) and Cross-Entropy Benchmarking (XEB).",
+      "rationale": "This is a technical mechanism. It describes a complete control loop (monitoring $\\rightarrow$ trigger $\\rightarrow$ action) using specific hardware-centric metrics (RB and XEB) to automate system recovery.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhaoLYLY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the active calibration and scheduling of multi-qubit hardware, addressing physical constraints such as parameter drift and resource conflicts in quantum processors.",
+    "title": "Time-Aware Active Calibration and Scheduling for N-Qubit Systems via Bayesian Optimization and Reinforcement Learning",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ziming Zhao 0008",
+        "display_name": "Ziming Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tingting Li 0004",
+        "display_name": "Tingting Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaofei Yue",
+        "display_name": "Xiaofei Yue",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhaoxuan Li",
+        "display_name": "Zhaoxuan Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jianwei Yin",
+        "display_name": "Jianwei Yin",
+        "position": 4
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

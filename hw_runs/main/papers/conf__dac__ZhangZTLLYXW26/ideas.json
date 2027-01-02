@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes an algorithmic framework to mitigate GPU memory capacity constraints through collaborative computation and memory offloading between the GPU and CPU.",
+  "ideas": [
+    "A GPU-CPU collaborative block-wise sparse attention mechanism designed to reduce the computational load on the CPU during KV cache offloading by partitioning the attention workload.",
+    "A layer-ahead CPU pre-computation scheduling algorithm that initiates attention computation for the subsequent layer on the CPU before the GPU completes the current layer, aiming to overlap CPU processing with GPU execution.",
+    "An asynchronous periodic recall mechanism used to retrieve pre-computed attention data, designed to maintain minimal CPU compute load during long-context LLM inference."
+  ]
+}

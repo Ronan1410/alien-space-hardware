@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on on-device fine-tuning for edge devices, specifically addressing physical constraints such as memory, compute, and energy budgets, and evaluates the implementation on a Jetson Orin Nano platform.",
+  "ideas": [
+    "The application of Tensor-Train Singular Value Decomposition (TT-SVD) to pre-trained convolutional layers to enable parameter-efficient low-rank adaptation.",
+    "A selective training strategy for tensor-train decomposed layers that updates only the output-side core, using zero-initialization to keep the adaptation path inactive at the start of fine-tuning.",
+    "A kernel fusion mechanism that merges learned low-rank updates back into dense kernels to ensure that adaptation does not increase inference-time computational cost."
+  ]
+}

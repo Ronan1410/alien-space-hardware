@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a Processing-In-Memory (PIM) architecture based on LPDDR5, introducing circuit-level modifications (segmented global bitlines), hardware accelerator design (pipelined computing units), and specific data mapping strategies for hardware utilization.",
+  "ideas": [
+    "A high-bandwidth processing-in-memory mode that increases memory bandwidth by dividing individual memory banks into four pseudo-banks through the implementation of segmented global bitlines.",
+    "A hardware interleaving mode designed for low-batch workloads that improves component utilization by overlapping General Matrix-Vector Multiplication (GEMV) operations with General Matrix-Matrix Multiplication (GEMM) operations.",
+    "A pipelined computing unit for processing-in-memory that executes GEMV operations by serially feeding weight data into the computing core to increase compute efficiency.",
+    "A specialized cache mapping strategy for large language models that utilizes column-wise mapping for key-cache matrices and row-wise mapping for value-cache matrices to maximize computing unit resource utilization."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A seamless phase-wise plan switching mechanism designed to eliminate resource interference between the prefill and decode phases of LLM serving.",
+      "rationale": "This is categorized as a Technical Mechanism, but it is rated weak because it is essentially a goal statement. It mentions 'plan switching' without explaining what a 'plan' is in this context or how the switching mechanism is implemented, making it a generic statement of intended improvement rather than a specific contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "TopoTree, a tree-based hardware abstraction that enables automated, substructure-aware partial core allocation by accounting for physical hardware components such as Last Level Cache (LLC) slices.",
+      "rationale": "This is a strong Technical Mechanism. It identifies a specific named contribution (TopoTree), the underlying method (tree-based hardware abstraction), the specific hardware components it considers (LLC slices), and the clear application (automated partial core allocation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 'fast-start-then-finetune' approach for generating dynamic-shape tensor programs, which aims to match the performance of static compilers while significantly reducing the computational cost of kernel tuning.",
+      "rationale": "This represents a Technical Mechanism (an algorithmic approach). It is rated medium because while it identifies a specific two-stage pipeline ('fast-start-then-finetune'), it does not explain the technical logic behind how the 'fast-start' or 'finetuning' is actually achieved, leaving the mechanism underspecified.",
+      "quality": "medium",
+      "revised_idea": "A 'fast-start-then-finetune' methodology for generating dynamic-shape tensor programs that reduces kernel tuning costs by utilizing an initial rapid generation phase followed by a refinement phase to match static compiler performance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhaoLW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing LLM serving on CPU hardware by introducing a hardware abstraction for resource allocation (TopoTree) that specifically accounts for sub-NUMA structures like Last Level Cache (LLC) slices, and optimizes kernel generation for hardware performance.",
+    "title": "Sandwich: Joint Configuration Search and Hot-Switching for Efficient CPU LLM Serving",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Juntao Zhao 0002",
+        "display_name": "Juntao Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiuru Li",
+        "display_name": "Jiuru Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chuan Wu 0001",
+        "display_name": "Chuan Wu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

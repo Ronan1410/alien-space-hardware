@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A recursion-aware graph partitioning mechanism that decomposes graphs into vertex tiles to reduce data dependency, enabling in-place execution of shortest-path kernels (such as Floyd-Warshall and Min-Plus) within digital processing-in-memory (PIM) arrays.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific method (recursion-aware graph partitioning via vertex tiling), a specific problem it solves (data dependency for in-place execution), and the specific application/hardware context (shortest-path kernels in digital PIM).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 2.5D processing-in-memory (PIM) stack architecture that integrates phase-change memory (PCM) compute dies, a logic die, and high-bandwidth scratchpad memory within a single unified advanced package.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a concrete hardware architecture/structure with specific, identifiable components (2.5D stack, PCM compute dies, logic die, and scratchpad memory).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical parallel processing strategy that utilizes both tile-level and unit-level parallelism to sustain high throughput for graph-based dynamic programming workloads.",
+      "rationale": "This idea is weak because it is redundant with the first idea. The 'tile-level' parallelism mentioned here is a direct consequence of the 'vertex tiles' created by the partitioning mechanism described in the first idea. It lacks a unique, identifiable technical method of its own, acting instead as a description of the execution benefit of the first contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__date__ChenLFTHXZR26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a co-designed processing-in-memory (PIM) system that includes specific hardware architectural components (2.5D PIM stack, phase-change memory compute dies, logic die, and scratchpad memory) and hardware-aware algorithmic mapping.",
+    "title": "RAPID-Graph: Recursive All-Pairs Shortest Paths Using Processing-in-Memory for Dynamic Programming on Graphs",
+    "conference": "DATE",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yan-Ru Chen",
+        "display_name": "Yan-Ru Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zheyu Li",
+        "display_name": "Zheyu Li",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Keming Fan",
+        "display_name": "Keming Fan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Runyang Tian",
+        "display_name": "Runyang Tian",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:John Hsu",
+        "display_name": "John Hsu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weihong Xu",
+        "display_name": "Weihong Xu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Minxuan Zhou",
+        "display_name": "Minxuan Zhou",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Tajana Rosing",
+        "display_name": "Tajana Rosing",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
