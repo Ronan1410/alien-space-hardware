@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes modifications to the Last-Level Cache (LLC) replacement policy and memory write scheduling to optimize DDR5 bank-parallelism and reduce memory write latency, which is a core computer architecture problem.",
+  "ideas": [
+    "A bank-aware LLC replacement mechanism that prioritizes the eviction or cleansing of dirty cache lines based on the pending write status of their destination DDR5 banks to maximize bank-parallelism and reduce write-induced read stalls.",
+    "An eviction-based replacement strategy (BARD-E) that modifies the cache eviction policy to selectively evict 'low-cost' dirty lines—those mapping to banks without pending writes—to reduce the duration of DRAM write bursts.",
+    "A proactive cleansing mechanism (BARD-C) that writes back low-cost dirty lines to DRAM banks without pending writes independently of the cache's standard eviction decisions, thereby increasing bank-parallelism without altering eviction logic.",
+    "A hybrid write management policy (BARDH) that selectively combines eviction-based and cleansing-based strategies to balance the trade-off between increased cache misses (caused by premature eviction) and increased write traffic (caused by proactive cleansing)."
+  ]
+}

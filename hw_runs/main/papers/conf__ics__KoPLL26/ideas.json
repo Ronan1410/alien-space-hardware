@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific hardware architecture (IBEX) for CXL-based memory expanders, focusing on memory architecture, compression mechanisms, and internal bandwidth optimization.",
+  "ideas": [
+    "A promotion-based block-level compression mechanism for memory expanders that selectively compresses only cold data while keeping hot data uncompressed to mitigate the latency overhead of compression algorithms like LZ77.",
+    "An internal block management system designed to identify cold pages with minimal metadata access overhead to improve bandwidth efficiency in compressed memory expansion.",
+    "A shadowed promotion scheme that temporarily postpones the deallocation of promoted (decompressed) data to reduce the performance penalties incurred by frequent demotion (re-compression).",
+    "A bandwidth optimization technique for memory compression that employs metadata compaction and the co-location of multiple target blocks to improve data transfer efficiency."
+  ]
+}

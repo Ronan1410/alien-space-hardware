@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "idea": "A joint optimization framework for task-to-device assignment and per-GPU Dynamic Voltage and Frequency Scaling (DVFS) that accounts for the interdependence between task placement, frequency selection, and inter-GPU data movement.",
+      "rationale": "Technical Mechanism. This is a high-level description of the optimization objectives. It is redundant as it is a less detailed version of the second idea, which specifies the actual mechanism (cost-model-driven scheduling) used to achieve this joint optimization.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cost-model-driven scheduling strategy that integrates slack and throughput awareness with explicit modeling of task execution costs, inter-GPU communication overheads, and DVFS transition latencies to enable energy-aware decisions at task granularity.",
+      "rationale": "Technical Mechanism. The idea describes a specific scheduling approach and identifies the key variables of its cost model (slack, throughput, execution costs, communication, and DVFS latencies). It is rated medium because the specific algorithmic implementation or mathematical formulation of the cost model is not provided, leaving the mechanism underspecified for a 'strong' rating.",
+      "quality": "medium",
+      "revised_idea": "A cost-model-driven scheduling strategy for energy-aware GPU task execution that incorporates slack and throughput awareness by explicitly modeling task execution costs, inter-GPU communication overheads, and DVFS transition latencies at task granularity."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ChenP26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a runtime scheduling framework that directly manages hardware-level power states (DVFS) and resource allocation (task placement) to optimize energy efficiency on multi-GPU hardware.",
+    "title": "DEFT: Joint Task Placement and DVFS for Energy-Efficient Multi-GPU Runtimes",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jing Chen 0038",
+        "display_name": "Jing Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Miquel Pericàs",
+        "display_name": "Miquel Pericàs",
+        "position": 1
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

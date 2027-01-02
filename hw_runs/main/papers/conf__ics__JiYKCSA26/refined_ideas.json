@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A stage-aware hybrid execution model that dynamically switches between operation-level kernels (executing individual primitives) and stage-level kernels (fusing all operations within a stage) to maximize on-chip data reuse and mitigate DRAM traffic.",
+      "rationale": "This is a Technical Mechanism. It clearly defines a specific method (dynamic switching between operation-level and stage-level kernels) and explains the technical approach to achieving its goal (fusing operations to improve data reuse).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A transposed-layout design combined with fine-grained pipelining to resolve the data layout mismatch between Number-Theoretic Transform (NTT)-driven formats and the requirements of tiled General Matrix Multiplications (GEMMs).",
+      "rationale": "This is a Technical Mechanism. It identifies a specific hardware problem (layout mismatch between NTT and GEMM) and proposes a concrete structural solution (transposed-layout and fine-grained pipelining).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-GPU scaling mechanism for private information retrieval that increases total throughput and database capacity while maintaining negligible communication overhead.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is phrased as a generic statement of intended improvement. It describes the outcomes (increased throughput, capacity, low overhead) rather than the actual mechanism used to achieve those results.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__JiYKCSA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on GPU acceleration, specifically optimizing for the GPU memory hierarchy (L2 cache and DRAM traffic), designing data layouts for tiled GEMMs, and scaling across multi-GPU systems.",
+    "title": "GPIR: Enabling Practical Private Information Retrieval with GPUs",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyesung Ji",
+        "display_name": "Hyesung Ji",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyunah Yu",
+        "display_name": "Hyunah Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jongmin Kim 0007",
+        "display_name": "Jongmin Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wonseok Choi 0015",
+        "display_name": "Wonseok Choi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:G. Edward Suh",
+        "display_name": "G. Edward Suh",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jung Ho Ahn",
+        "display_name": "Jung Ho Ahn",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

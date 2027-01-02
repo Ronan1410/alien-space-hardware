@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A layer-aware prediction mechanism that exploits distinct expert activation patterns across different layer groups (near-input, near-output, and middle layers) to improve the precision of expert selection in sparse models.",
+      "rationale": "Technical Mechanism. This is a strong contribution because it identifies a specific mechanism (layer-aware prediction), the exact logic used (exploiting activation patterns in specific layer groups), and the intended technical outcome (improved expert selection precision).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A cross-layer scheduling strategy that optimizes for global performance gains across all model layers by balancing the trade-off between the costs of prefetching and the overhead of on-demand data loading.",
+      "rationale": "Technical Mechanism. While it describes a specific strategy and its optimization objective, it is underspecified because it does not explain the actual mechanism or algorithm used to perform the balancing (e.g., a cost model, a heuristic, or a hardware controller).",
+      "quality": "medium",
+      "revised_idea": "A cross-layer scheduling strategy that balances the trade-off between prefetching costs and on-demand data loading overhead to optimize global performance across model layers."
+    },
+    {
+      "idea": "An asynchronous I/O optimization technique that decouples data movement from computation, allowing PCIe transfers to be overlapped with GPU and CPU kernel execution to minimize idle periods.",
+      "rationale": "Technical Mechanism. This is a medium contribution because 'decoupling data movement from computation' is a generic description of asynchronous I/O; it lacks a specific, novel implementation detail that distinguishes it from standard asynchronous DMA or stream-based transfers.",
+      "quality": "medium",
+      "revised_idea": "An asynchronous I/O optimization technique that decouples PCIe data transfers from GPU and CPU kernel execution to minimize idle periods."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__YuDZBYWLWL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing software scheduling and I/O to mitigate hardware-level bottlenecks, specifically PCIe latency and memory constraints in CPU-GPU systems.",
+    "title": "LayerScope: Predictive Cross-Layer Scheduling for Efficient Multi-Batch MoE Inference on Legacy Servers",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Enda Yu",
+        "display_name": "Enda Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dezun Dong",
+        "display_name": "Dezun Dong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhaoning Zhang 0001",
+        "display_name": "Zhaoning Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhe Bai",
+        "display_name": "Zhe Bai",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weiling Yang",
+        "display_name": "Weiling Yang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Haojie Wang 0004",
+        "display_name": "Haojie Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Dongsheng Li 0001",
+        "display_name": "Dongsheng Li",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yongwei Wu 0001",
+        "display_name": "Yongwei Wu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiangke Liao",
+        "display_name": "Xiangke Liao",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

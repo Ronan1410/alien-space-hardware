@@ -1,0 +1,92 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-dimensional offloading strategy that jointly controls the weight offloading ratio and the placement of attention computation to manage the trade-off between latency service-level objectives (SLOs) and host memory utilization.",
+      "rationale": "Technical mechanism. The idea identifies specific control variables (weight offloading ratio and attention computation placement) and a clear optimization objective (latency SLO vs. host memory), providing a concrete algorithmic/optimization approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A two-stage configuration approach for memory offloading that utilizes an offline stage to pre-calculate optimal offloading ratios for specific SLOs and an online stage to adjust the strategy at the granularity of individual inference iterations based on real-time hardware status.",
+      "rationale": "Technical mechanism. The idea describes a specific structural design for a control loop, distinguishing between an offline pre-calculation phase and an online real-time adjustment phase, which is a distinct architectural/algorithmic method.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__MaZYYFHZLWWLZ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on memory offloading strategies and the placement of computations between device and host memory to optimize LLM inference performance, which directly relates to memory hierarchy management and hardware resource utilization.",
+    "title": "Latency-SLO-Aware Memory Offloading for Large Language Model Inference",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Chenxiang Ma",
+        "display_name": "Chenxiang Ma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hanyu Zhao",
+        "display_name": "Hanyu Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhisheng Ye 0002",
+        "display_name": "Zhisheng Ye",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zehua Yang",
+        "display_name": "Zehua Yang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tianhao Fu",
+        "display_name": "Tianhao Fu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiaxun Han",
+        "display_name": "Jiaxun Han",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jie Zhang 0048",
+        "display_name": "Jie Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yingwei Luo",
+        "display_name": "Yingwei Luo",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiaolin Wang 0001",
+        "display_name": "Xiaolin Wang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Zhenlin Wang 0003",
+        "display_name": "Zhenlin Wang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yong Li 0045",
+        "display_name": "Yong Li",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Diyu Zhou 0001",
+        "display_name": "Diyu Zhou",
+        "position": 11
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

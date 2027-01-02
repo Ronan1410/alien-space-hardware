@@ -1,0 +1,60 @@
+{
+  "ratings": [
+    {
+      "idea": "A bitmap-oriented reformulation of the pull-based BFS pipeline that utilizes a specialized execution layout to map irregular graph computations onto dense-optimized Tensor Cores.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete method (bitmap-oriented reformulation), a target hardware unit (Tensor Cores), and a specific architectural goal (mapping irregular computations to dense-optimized layouts).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Binarised Virtual Slice Sets (BVSS), a mechanism designed to enforce warp-level load balancing and eliminate frontier-oblivious work assignment during graph processing.",
+      "rationale": "This is a strong technical mechanism. It introduces a specific named structure (BVSS) and explains exactly what hardware-level problem it solves (warp-level load balancing and frontier-oblivious assignment).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual graph reordering methodology that applies compression-oriented ordering for social-like graphs and bandwidth-reducing ordering for non-social graphs to optimize memory efficiency and update locality.",
+      "rationale": "This is a strong technical mechanism. It defines a specific, reusable methodology based on graph characteristics (social vs. non-social) and specifies the target optimization metrics (memory efficiency and locality).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A batched SpMSpV (Sparse Matrix-Sparse Vector) multiplication pattern that utilizes bitwise Tensor Core tiles to perform dot products without wasting output entries, thereby reducing the required number of Matrix-Multiply-Accumulate (MMA) calls.",
+      "rationale": "This is a strong technical mechanism. It describes a specific computational pattern (batched SpMSpV) and a concrete implementation detail (bitwise Tensor Core tiles) to achieve a measurable efficiency gain (reducing MMA calls).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The combination of kernel fusion with a lazy vertex update scheme to reduce host-side synchronization, mitigate atomic operation overhead, and improve cache locality.",
+      "rationale": "This is a medium technical mechanism. While it identifies a concrete strategy (fusion + lazy updates) and clear goals, kernel fusion and lazy updates are general concepts. The contribution is the specific combination, but the idea lacks detail on the unique implementation of these schemes to be rated strong.",
+      "quality": "medium",
+      "revised_idea": "A graph processing optimization scheme that combines kernel fusion with a lazy vertex update mechanism to minimize host-side synchronization and atomic operation overhead while enhancing cache locality."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__ElbekK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a fundamental graph algorithm (BFS) for specialized GPU hardware (Tensor Cores) by developing specific mapping strategies, execution layouts, and computation patterns designed to leverage hardware-specific matrix-multiply-accumulate (MMA) units.",
+    "title": "BLEST: Blazingly Efficient BFS using Tensor Cores",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Deniz Elbek",
+        "display_name": "Deniz Elbek",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Kamer Kaya",
+        "display_name": "Kamer Kaya",
+        "position": 1
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

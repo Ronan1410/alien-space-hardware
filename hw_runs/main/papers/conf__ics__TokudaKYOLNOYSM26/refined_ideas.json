@@ -1,0 +1,99 @@
+{
+  "ratings": [
+    {
+      "idea": "Temporal coding for DRAM-based vector-scalar comparison, which encodes vector values as sequences of leading ones to enable comparison via lookup-based access to DRAM rows.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the encoding method (temporal coding via sequences of leading ones), the target operation (vector-scalar comparison), and the hardware implementation approach (lookup-based access to DRAM rows).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A chunking mechanism for PuD comparison that partitions high-precision operands into multiple multi-bit chunks, enabling independent comparison via compact lookup tables to reduce the memory footprint.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific optimization technique (chunking high-precision operands), the method (multi-bit chunks and lookup tables), and the intended benefit (reduced memory footprint).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A PuD-efficient merge procedure used to combine independent comparison results from multi-bit chunks using the massively parallel bitwise operations inherent to DRAM arrays.",
+      "rationale": "This is a strong technical mechanism (Type A). Although related to the chunking mechanism, it describes a distinct technical step (the recombination/merge procedure) and a specific method (utilizing parallel bitwise operations within DRAM) to solve the problem of combining partitioned results.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mapping methodology for executing decision tree inference on Processing-using-DRAM (PuD) architectures.",
+      "rationale": "This is a weak idea because it describes a research topic or objective rather than a specific technical mechanism. It does not explain the approach or method used for the mapping (e.g., how the tree is structured or how data is moved).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__TokudaKYOLNOYSM26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a novel data representation and comparison algorithm specifically designed for Processing-using-DRAM (PuD) architectures to alleviate memory-bound bottlenecks and command overhead in bit-serial execution.",
+    "title": "Clutch: High Performance Vector-Scalar Comparison using DRAM via Chunked Temporal Coding",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Daichi Tokuda",
+        "display_name": "Daichi Tokuda",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tatsuya Kubo",
+        "display_name": "Tatsuya Kubo",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ismail Emir Yuksel",
+        "display_name": "Ismail Emir Yuksel",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ataberk Olgun",
+        "display_name": "Ataberk Olgun",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haocong Luo",
+        "display_name": "Haocong Luo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tomoya Nagatani",
+        "display_name": "Tomoya Nagatani",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Geraldo F. Oliveira",
+        "display_name": "Geraldo F. Oliveira",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:A. Giray Yaglikçi",
+        "display_name": "A. Giray Yaglikçi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Mohammad Sadrosadati",
+        "display_name": "Mohammad Sadrosadati",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Onur Mutlu",
+        "display_name": "Onur Mutlu",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Shinya Takamaeda-Yamazaki",
+        "display_name": "Shinya Takamaeda-Yamazaki",
+        "position": 10
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

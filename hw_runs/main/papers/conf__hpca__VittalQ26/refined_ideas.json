@@ -1,0 +1,54 @@
+{
+  "ratings": [
+    {
+      "idea": "A bank-aware LLC replacement mechanism that prioritizes the eviction or cleansing of dirty cache lines based on the pending write status of their destination DDR5 banks to maximize bank-parallelism and reduce write-induced read stalls.",
+      "rationale": "This idea is a high-level summary of the entire research work, encompassing the specific eviction, cleansing, and hybrid mechanisms described in the subsequent ideas. It is redundant with the more specific technical contributions.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "An eviction-based replacement strategy (BARD-E) that modifies the cache eviction policy to selectively evict 'low-cost' dirty lines—those mapping to banks without pending writes—to reduce the duration of DRAM write bursts.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific method of modifying cache eviction logic based on DDR5 bank write status to optimize DRAM timing.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A proactive cleansing mechanism (BARD-C) that writes back low-cost dirty lines to DRAM banks without pending writes independently of the cache's standard eviction decisions, thereby increasing bank-parallelism without altering eviction logic.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific proactive write-back approach that is architecturally distinct from the eviction-based method as it operates independently of the replacement policy.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid write management policy (BARDH) that selectively combines eviction-based and cleansing-based strategies to balance the trade-off between increased cache misses (caused by premature eviction) and increased write traffic (caused by proactive cleansing).",
+      "rationale": "This is a technical mechanism (Type A) describing the logic of a hybrid policy that integrates the two previously mentioned methods to manage specific performance trade-offs.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__VittalQ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes modifications to the Last-Level Cache (LLC) replacement policy and memory write scheduling to optimize DDR5 bank-parallelism and reduce memory write latency, which is a core computer architecture problem.",
+    "title": "BARD: Reducing Write Latency of DDR5 Memory by Exploiting Bank-Parallelism",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Suhas K. Vittal",
+        "display_name": "Suhas K. Vittal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Moinuddin K. Qureshi",
+        "display_name": "Moinuddin K. Qureshi",
+        "position": 1
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

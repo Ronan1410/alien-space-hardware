@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchy-aware 2D partitioning scheme for distributed sparse general matrix-matrix multiplication (SpGEMM) that reduces inter-node communication volume by tailoring data decomposition to the bandwidth differences between GPUs within a node and GPUs across different nodes.",
+      "rationale": "This is a Technical Mechanism. It describes a specific algorithmic approach (hierarchy-aware 2D partitioning) and explains the technical logic behind it (tailoring decomposition to bandwidth differences between intra-node and inter-node GPUs) to solve a specific problem (inter-node communication volume).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The application of asynchronous communication and communication-avoiding techniques within a distributed SpGEMM algorithm to exploit the heterogeneous nature of supercomputing interconnects and mitigate synchronization overheads.",
+      "rationale": "This is a Technical Mechanism, but it is rated medium because it is underspecified. 'Asynchronous communication' and 'communication-avoiding techniques' are broad categories of methods in HPC rather than a specific, identifiable novel mechanism. It describes the application of existing paradigms to a problem without specifying the unique implementation details.",
+      "quality": "medium",
+      "revised_idea": "A distributed SpGEMM algorithm incorporating asynchronous communication and communication-avoiding techniques to mitigate synchronization overheads across heterogeneous supercomputing interconnects."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__BellavitaPPVG26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a distributed algorithm specifically designed to optimize performance by addressing the physical bandwidth disparities between intra-node and inter-node GPU interconnects in supercomputing hardware.",
+    "title": "Communication-Avoiding SpGEMM via Trident Partitioning on Hierarchical GPU Interconnect",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Julian Bellavita",
+        "display_name": "Julian Bellavita",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lorenzo Pichetti",
+        "display_name": "Lorenzo Pichetti",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Thomas Pasquali",
+        "display_name": "Thomas Pasquali",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Flavio Vella",
+        "display_name": "Flavio Vella",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Giulia Guidi",
+        "display_name": "Giulia Guidi",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

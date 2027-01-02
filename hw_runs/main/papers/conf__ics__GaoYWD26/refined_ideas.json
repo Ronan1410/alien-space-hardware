@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A zero-copy model weight management mechanism that enables dynamic switching between parallelism configurations (such as Data Parallelism and Tensor Parallelism) by exposing on-demand views of model weight shards to minimize data movement.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the core approach (exposing on-demand views of weight shards) and the intended benefit (minimizing data movement during parallelism switching).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A KV cache adaptation mechanism that preserves the state of Key-Value (KV) caches across different parallelism layouts, allowing seamless transitions during reconfiguration without recomputing request context.",
+      "rationale": "This represents a technical mechanism (Type A), but it is medium quality because it describes the goal and the function (preserving state and enabling transitions) without specifying the technical 'how' (the specific method of adaptation) to the same level of detail as the other ideas.",
+      "quality": "medium",
+      "revised_idea": "A KV cache adaptation mechanism that preserves the state of Key-Value (KV) caches across different parallelism layouts, allowing seamless transitions during reconfiguration without recomputing request context."
+    },
+    {
+      "idea": "An eagerly initialized communicator pool designed to amortize the latency associated with setting up collective communication primitives during online reconfiguration.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific structure (eagerly initialized communicator pool) and the specific optimization target (amortizing collective communication setup latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A deadlock-free scheduler that coordinates safe transitions between parallelism configurations by managing execution skew across distributed system workers.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies the mechanism (managing execution skew) and the specific problem it solves (deadlock-free transitions during reconfiguration).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__GaoYWD26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the distribution of computational workloads (Data Parallelism vs. Tensor Parallelism) and managing memory (KV cache) and communication overhead in a distributed environment, which are core concerns of high-performance system architecture and resource management.",
+    "title": "FLYING SERVING: On-the-Fly Parallelism Switching for Large Language Model Serving",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shouwei Gao",
+        "display_name": "Shouwei Gao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Junqi Yin",
+        "display_name": "Junqi Yin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Feiyi Wang",
+        "display_name": "Feiyi Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Wenqian Dong 0002",
+        "display_name": "Wenqian Dong",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a hardware-software co-designed Near-Memory Processing (NMP) architecture, specifically focusing on processing element (PE) allocation, memory bank organization, and dataflow optimization to accelerate a specific memory-bound kernel.",
+  "ideas": [
+    "A non-uniform Near-Memory Processing (NMP) integration strategy that allocates processing elements (PEs) only in select banks to handle high-frequency ('hot') data entries, while processing low-frequency ('cold') data at the bank-group level to reduce PE idleness and cross-bank data transfers.",
+    "A clustering-and-packing (CAP) software method that improves temporal locality and data reuse for unpredictable sampling patterns by applying clustering to reorganize query processing.",
+    "A host-NMP co-optimization framework that integrates a specialized programming model, customized instructions, and a tailored dataflow to optimize the interface and execution coordination between the host and the NMP accelerator."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A non-uniform Near-Memory Processing (NMP) integration strategy that allocates processing elements (PEs) only in select banks to handle high-frequency ('hot') data entries, while processing low-frequency ('cold') data at the bank-group level to reduce PE idleness and cross-bank data transfers.",
+      "rationale": "Technical Mechanism. The idea identifies a specific architectural strategy (non-uniform NMP integration) and provides a clear, understandable mechanism (frequency-based PE allocation between banks and bank-groups) to solve specific problems (PE idleness and data transfer overhead).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A clustering-and-packing (CAP) software method that improves temporal locality and data reuse for unpredictable sampling patterns by applying clustering to reorganize query processing.",
+      "rationale": "Technical Mechanism. It describes a specific algorithmic approach (clustering-and-packing) with a clear mechanism (clustering-based query reorganization) to address a specific technical challenge (temporal locality in unpredictable sampling).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A host-NMP co-optimization framework that integrates a specialized programming model, customized instructions, and a tailored dataflow to optimize the interface and execution coordination between the host and the NMP accelerator.",
+      "rationale": "Technical Mechanism. While it describes a system-level contribution, the idea is underspecified; it names the components (programming model, instructions, dataflow) but uses qualitative adjectives (specialized, customized, tailored) rather than explaining the specific technical logic that constitutes the contribution.",
+      "quality": "medium",
+      "revised_idea": "A host-NMP co-optimization framework that integrates a specialized programming model, customized instructions, and a tailored dataflow to optimize the interface and execution coordination between the host and the NMP accelerator."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LiWGCHX26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a hardware-software co-designed Near-Memory Processing (NMP) architecture, specifically focusing on processing element (PE) allocation, memory bank organization, and dataflow optimization to accelerate a specific memory-bound kernel.",
+    "title": "DANMP: Accelerating Multi-Scale Deformable Attention Using Near-Memory-Processing Architecture",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Huize Li",
+        "display_name": "Huize Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Qinggang Wang",
+        "display_name": "Qinggang Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bin Gao 0013",
+        "display_name": "Bin Gao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Dan Chen 0006",
+        "display_name": "Dan Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yu Huang 0013",
+        "display_name": "Yu Huang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xin Xin 0008",
+        "display_name": "Xin Xin",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

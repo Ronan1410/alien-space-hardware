@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Colocation of Low-Rank Adaptation (LoRA) trainers within inference nodes to eliminate inter-cluster synchronization overheads for large-scale embedding tables.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific system architecture strategy. It identifies the components (LoRA trainers and inference nodes), the target problem (inter-cluster synchronization for embedding tables), and the specific structural solution (colocation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Dynamic rank adaptation for model updates using singular value monitoring to constrain memory overhead while maintaining update effectiveness.",
+      "rationale": "This is a technical mechanism (Type A) describing an algorithmic optimization. It specifies the method (dynamic rank adaptation), the control mechanism (singular value monitoring), and the optimization objective (memory overhead vs. effectiveness).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "NUMA-aware resource scheduling combined with hardware-enforced QoS to prevent resource contention between background model updates and foreground inference requests.",
+      "rationale": "This is a technical mechanism (Type A) describing a resource management strategy. It identifies the specific architectural techniques (NUMA-aware scheduling and hardware QoS) used to resolve a specific contention problem between two distinct workload types.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__hpca__YuCCZ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper proposes a system that leverages CPU underutilization on inference nodes through NUMA-aware resource scheduling and hardware-enforced Quality of Service (QoS) to manage the colocation of model update and inference workloads.",
+    "title": "Near-Zero-Overhead Freshness for Recommendation Systems via Inference-Side Model Updates",
+    "conference": "HPCA",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Wenjun Yu",
+        "display_name": "Wenjun Yu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sitian Chen",
+        "display_name": "Sitian Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Cheng Chen",
+        "display_name": "Cheng Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Amelie Chi Zhou",
+        "display_name": "Amelie Chi Zhou",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

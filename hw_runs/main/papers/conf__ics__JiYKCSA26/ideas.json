@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on GPU acceleration, specifically optimizing for the GPU memory hierarchy (L2 cache and DRAM traffic), designing data layouts for tiled GEMMs, and scaling across multi-GPU systems.",
+  "ideas": [
+    "A stage-aware hybrid execution model that dynamically switches between operation-level kernels (executing individual primitives) and stage-level kernels (fusing all operations within a stage) to maximize on-chip data reuse and mitigate DRAM traffic.",
+    "A transposed-layout design combined with fine-grained pipelining to resolve the data layout mismatch between Number-Theoretic Transform (NTT)-driven formats and the requirements of tiled General Matrix Multiplications (GEMMs).",
+    "A multi-GPU scaling mechanism for private information retrieval that increases total throughput and database capacity while maintaining negligible communication overhead."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A promotion-based block-level compression mechanism for memory expanders that selectively compresses only cold data while keeping hot data uncompressed to mitigate the latency overhead of compression algorithms like LZ77.",
+      "rationale": "This is a strong technical mechanism. It clearly defines the architectural approach (selective compression based on data temperature), the target hardware (memory expanders), and the specific problem being solved (LZ77 latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An internal block management system designed to identify cold pages with minimal metadata access overhead to improve bandwidth efficiency in compressed memory expansion.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies a goal (identifying cold pages with low overhead), it does not explain the method or structure used to achieve this minimization.",
+      "quality": "medium",
+      "revised_idea": "An internal block management system for compressed memory expansion that identifies cold pages using a mechanism designed to minimize metadata access overhead, thereby improving bandwidth efficiency."
+    },
+    {
+      "idea": "A shadowed promotion scheme that temporarily postpones the deallocation of promoted (decompressed) data to reduce the performance penalties incurred by frequent demotion (re-compression).",
+      "rationale": "This is a strong technical mechanism. It describes a specific technique (shadowed promotion), the operational logic (postponed deallocation), and the performance trade-off it addresses (demotion penalties).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bandwidth optimization technique for memory compression that employs metadata compaction and the co-location of multiple target blocks to improve data transfer efficiency.",
+      "rationale": "This is a strong technical mechanism. It specifies two concrete implementation methods (metadata compaction and block co-location) to achieve a specific technical goal (data transfer efficiency).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__KoPLL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture (IBEX) for CXL-based memory expanders, focusing on memory architecture, compression mechanisms, and internal bandwidth optimization.",
+    "title": "IBEX: Internal Bandwidth‐Efficient Compression Architecture for Scalable CXL Memory Expansion",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Younghoon Ko",
+        "display_name": "Younghoon Ko",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyemin Park",
+        "display_name": "Hyemin Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyuk-Jae Lee",
+        "display_name": "Hyuk-Jae Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hyokeun Lee",
+        "display_name": "Hyokeun Lee",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

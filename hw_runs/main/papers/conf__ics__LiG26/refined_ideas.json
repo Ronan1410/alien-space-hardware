@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "An estimation-based SpGEMM workflow that replaces the traditional exact symbolic pass—used to determine the number of output elements per row—with lightweight HyperLogLog estimators to reduce runtime overhead.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific problem (overhead of the exact symbolic pass in SpGEMM) and proposes a concrete algorithmic solution (HyperLogLog estimators) to solve it. The approach is specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid, hash-based accumulator design for GPUs that leverages both shared and global memory to mitigate the performance impact of irregular memory access patterns.",
+      "rationale": "This is a strong technical mechanism. It describes a specific architectural design (hybrid hash-based accumulator) and the hardware resources it utilizes (shared and global memory) to address a known hardware bottleneck (irregular memory access).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dynamic analysis strategy that selects the optimal SpGEMM execution workflow and guides the configuration of the accumulator based on the specific characteristics of the input matrices.",
+      "rationale": "This is a technical mechanism (a selection/control strategy), but it is underspecified. While it explains the goal (selecting workflow and configuration), it does not describe the actual method of analysis or the criteria used to make these decisions, making it more of a high-level objective than a detailed mechanism.",
+      "quality": "medium",
+      "revised_idea": "A dynamic analysis strategy that selects the optimal SpGEMM execution workflow and guides the configuration of the accumulator based on the specific characteristics of the input matrices."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__LiG26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing a Sparse General Matrix-Matrix Multiplication (SpGEMM) kernel for GPU architectures, specifically addressing hardware-level constraints such as irregular memory access patterns, load imbalance, and the utilization of the GPU memory hierarchy (shared and global memory).",
+    "title": "Ocean: Fast Estimation-Based Sparse General Matrix-Matrix Multiplication on GPU",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yifan Li",
+        "display_name": "Yifan Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Giulia Guidi",
+        "display_name": "Giulia Guidi",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

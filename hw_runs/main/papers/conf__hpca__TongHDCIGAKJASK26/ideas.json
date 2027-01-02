@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a compiler framework specifically designed to optimize the mapping of Homomorphic Encryption (HE) workloads onto AI ASIC architectures (TPUs), focusing on overcoming mismatches between algorithm requirements and hardware constraints like low-precision matrix units and coarse-grained memory.",
+  "ideas": [
+    "Basis-Aligned Transformation (BAT), a technique that converts high-precision modular arithmetic into dense, low-precision (INT8) matrix multiplications, enabling the utilization of high-throughput matrix engines (such as the TPU's MXU) for computations that typically rely on higher-precision integer arithmetic.",
+    "Memory-Aligned Transformation (MAT), a mechanism that eliminates runtime data reordering overhead on coarse-grained memory subsystems by applying offline parameter transformations to embed the required reordering logic directly into the compute kernels."
+  ]
+}

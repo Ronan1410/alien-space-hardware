@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A frequency-aware graph ensemble framework for filtered vector retrieval that decouples high- and low-frequency labels by partitioning the dataset into dedicated indexes for frequent labels and shared graphs for rare labels to mitigate label skew.",
+      "rationale": "This is a technical mechanism (Type A) that provides a specific, identifiable approach (partitioning the dataset into dedicated and shared components) to solve a specific problem (label skew). It is self-contained and sufficiently detailed to be understood without the paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A NUMA-aware data placement strategy for distributed graph ensembles that maps data to specific memory nodes to minimize remote memory access and reduce latency.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it describes the goal and the general approach, it lacks the specific logic or decision-making criteria used to perform the data mapping.",
+      "quality": "medium",
+      "revised_idea": "A NUMA-aware data placement strategy for distributed graph ensembles that maps data to specific memory nodes to minimize remote memory access and reduce latency."
+    },
+    {
+      "idea": "An adaptive inter-graph pruning mechanism that reduces computational overhead by bypassing redundant search traversals across the different graphs within a graph ensemble.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It describes the intent and the effect, but does not explain the actual mechanism for how the pruning is made 'adaptive' or how redundancy is identified.",
+      "quality": "medium",
+      "revised_idea": "An adaptive inter-graph pruning mechanism that reduces computational overhead by bypassing redundant search traversals across the different graphs within a graph ensemble."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__ics__MaYQ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research explicitly introduces a NUMA-aware data placement mechanism to minimize remote memory access, which is a direct optimization based on the physical constraints of Non-Uniform Memory Access hardware architectures.",
+    "title": "GAAF: Fast and Scalable Graph-based Vector Similarity Search with Any-Match Label Filtering",
+    "conference": "ICS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mengyang Ma",
+        "display_name": "Mengyang Ma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xizhe Yin",
+        "display_name": "Xizhe Yin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Junqiao Qiu",
+        "display_name": "Junqiao Qiu",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
