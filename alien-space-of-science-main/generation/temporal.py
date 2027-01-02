@@ -12,6 +12,7 @@ import argparse
 import json
 import sys
 from collections import defaultdict
+import math
 from itertools import combinations
 from pathlib import Path
 
@@ -81,13 +82,21 @@ def main():
     p.add_argument('--batch-size', type=int, default=512)
     p.add_argument('--tt-top-k', type=int, default=10)
     p.add_argument('--device', choices=['auto', 'cpu', 'cuda'], default='auto')
+    p.add_argument('--sample-candidates', type=int, default=0,
+                   help='When there are more candidate sets than this, score the targets plus this many '
+                        'random sets and estimate the full ranking from them (exhaustive scoring of '
+                        'C(atoms, k) sets does not fit in memory or time for large vocabularies)')
+    p.add_argument('--seed', type=int, default=0)
     args = p.parse_args()
 
     clusters = json.loads(args.clusters.read_text())
     atom_ids = sorted(int(c) for c in clusters['clusters'])
+    targets = find_targets(*paper_atom_sets(clusters, args.max_venue_year), args.k)
+    total = math.comb(len(atom_ids), args.k)
+    if args.sample_candidates and total > args.sample_candidates:
+        return sampled_main(args, atom_ids, targets, total)
     candidates = list(combinations(atom_ids, args.k))
     index = {frozenset(c): i for i, c in enumerate(candidates)}
-    targets = find_targets(*paper_atom_sets(clusters, args.max_venue_year), args.k)
 
     if args.scores:
         saved = np.load(args.scores)
@@ -147,6 +156,85 @@ def main():
             print(f'{beta:>5.1f}' + ''.join(
                 f"{cells[g]['hits']:>11,} ({cells[g]['enrichment']:5.1f}x)" for g in names))
     print(f'\nSaved {args.output_dir}/results.json, targets.json and candidate_scores.npz', file=sys.stderr)
+
+
+def sampled_main(args, atom_ids, targets, total):
+    """Estimate the exhaustive test from the targets plus a uniform random sample of sets.
+
+    A set is a hit at top_k when its fused score would rank within the top_k of all
+    ``total`` sets; that threshold is the score at rank top_k * m / total of the m random
+    sets. Z-scores use the random sample's mean and spread. Hits, expected hits and
+    hypergeometric p-values are then computed over ``total`` as in the exhaustive test.
+    """
+    rng = np.random.default_rng(args.seed)
+    pool = np.array(atom_ids)
+    target_sets = [tuple(t['atoms']) for t in targets]
+    seen = {frozenset(t) for t in target_sets}
+    randoms = []
+    while len(randoms) < args.sample_candidates:
+        draw = np.sort(np.stack([rng.choice(pool, args.k, replace=False)
+                                 for _ in range(min(200_000, args.sample_candidates - len(randoms)))]), axis=1)
+        for row in map(tuple, draw.tolist()):
+            if frozenset(row) not in seen:
+                seen.add(frozenset(row))
+                randoms.append(row)
+    m = len(randoms)
+    coherence, unavailability = score_candidates(args, randoms + target_sets)
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(args.output_dir / 'candidate_scores_sampled.npz',
+                        coherence=coherence, unavailability=unavailability, n_random=m)
+
+    t_unavail = unavailability[m:]
+    rows = np.arange(len(targets))
+    exact_new = np.array([not t['recurring'] for t in targets], dtype=bool)
+    def least_available_third(group):
+        ordered = sorted(group, key=lambda i: (t_unavail[i], target_sets[i]))
+        return np.array(np.array_split(ordered, 3)[2], dtype=int) if len(ordered) else np.array([], dtype=int)
+    groups = {
+        'all': rows,
+        'recurring': rows[~exact_new],
+        'exact_new': rows[exact_new],
+        'strictly_novel': rows[np.array([t['strictly_novel'] for t in targets], dtype=bool)],
+        'least_available': least_available_third(rows),
+        'least_available_new': least_available_third(rows[exact_new]),
+    }
+
+    def z(x):
+        ref = x[:m]
+        sd = ref.std()
+        return (x - ref.mean()) / sd if sd > 0 else np.zeros_like(x)
+    z_coherence, z_unavailability = z(coherence), z(unavailability)
+    results = []
+    for beta in args.betas:
+        fused = (1 - beta) * z_coherence + beta * z_unavailability
+        ref = np.sort(fused[:m])[::-1]
+        for top_k in args.top_k:
+            rank = top_k * m / total
+            threshold = ref[min(int(rank), m - 1)] if rank >= 1 else ref[0] + 1e-9 * (1 - rank)
+            selected = fused[m:] >= threshold
+            for name, group in groups.items():
+                hits = int(selected[group].sum())
+                expected = len(group) * top_k / total
+                results.append(dict(beta=beta, top_k=top_k, group=name, targets=len(group), hits=hits,
+                                    enrichment=hits / expected if expected else 0.0,
+                                    p_value=float(hypergeom.sf(hits - 1, total, len(group), top_k)),
+                                    sample_rank_of_threshold=rank))
+
+    counts = {name: len(group) for name, group in groups.items()}
+    summary = dict(candidates=total, scored_random_sample=m, method='sampled', seed=args.seed,
+                   max_venue_year=args.max_venue_year, k=args.k,
+                   later_papers=sum(len(t['papers']) for t in targets), targets=counts)
+    (args.output_dir / 'targets.json').write_text(json.dumps(targets, indent=1))
+    (args.output_dir / 'results.json').write_text(json.dumps(dict(summary=summary, results=results), indent=2))
+    print(f"{total:,} candidate sets (estimated from {m:,} random); {counts['all']:,} later targets "
+          f"({counts['recurring']:,} recurring, {counts['exact_new']:,} exact-new, "
+          f"{counts['strictly_novel']:,} strictly novel)")
+    for top_k in args.top_k:
+        print(f"\nTop {top_k:,}\n{'beta':>5}" + ''.join(f'{name:>20}' for name in groups))
+        for beta in args.betas:
+            cells = {r['group']: r for r in results if r['beta'] == beta and r['top_k'] == top_k}
+            print(f'{beta:>5.1f}' + ''.join(
+                f"{cells[g]['hits']:>11,} ({cells[g]['enrichment']:5.1f}x)" for g in groups))
 
 
 if __name__ == '__main__':
