@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A disaggregated LLM accelerator architecture that employs Dynamic Partial Reconfiguration (DPR) to time-multiplex a specialized attention subsystem on FPGAs. This mechanism separates static compute elements, such as ternary matrix multiplication engines, from a reconfigurable partition that swaps between a compute-heavy, token-parallel prefill engine and a bandwidth-optimized, KV-cache-centric decoding engine to address the prefill-decode asymmetry.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific hardware architecture with identifiable components (static ternary engines vs. reconfigurable prefill/decoding engines) and a clear method (DPR) to solve a specific problem (prefill-decode asymmetry).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A design optimization methodology using a roofline-inspired model and design space exploration to jointly optimize reconfigurable region size, parallelism under reconfiguration constraints, and routability, while hiding reconfiguration latency through overlapping it with computation.",
+      "rationale": "This is a strong technical methodology (Type A). It presents a specific, reusable approach to design space exploration that integrates a mathematical framework (roofline-inspired) with specific hardware constraints (reconfigurability, routability, and latency hiding) to optimize FPGA resources.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhangCQTH26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a specialized FPGA accelerator architecture using Dynamic Partial Reconfiguration (DPR) to optimize hardware logic for different computational phases (prefill and decoding) of LLM inference.",
+    "title": "PD-Swap: Prefill-Decode Logic Swapping for End-to-End LLM Inference on Edge FPGAs via Dynamic Partial Reconfiguration",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yifan Zhang",
+        "display_name": "Yifan Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhiheng Chen",
+        "display_name": "Zhiheng Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ye Qiao",
+        "display_name": "Ye Qiao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhenyu Tang",
+        "display_name": "Zhenyu Tang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Sitao Huang",
+        "display_name": "Sitao Huang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

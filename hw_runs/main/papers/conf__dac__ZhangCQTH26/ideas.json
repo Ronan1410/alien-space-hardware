@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research describes a specialized FPGA accelerator architecture using Dynamic Partial Reconfiguration (DPR) to optimize hardware logic for different computational phases (prefill and decoding) of LLM inference.",
+  "ideas": [
+    "A disaggregated LLM accelerator architecture that employs Dynamic Partial Reconfiguration (DPR) to time-multiplex a specialized attention subsystem on FPGAs. This mechanism separates static compute elements, such as ternary matrix multiplication engines, from a reconfigurable partition that swaps between a compute-heavy, token-parallel prefill engine and a bandwidth-optimized, KV-cache-centric decoding engine to address the prefill-decode asymmetry.",
+    "A design optimization methodology using a roofline-inspired model and design space exploration to jointly optimize reconfigurable region size, parallelism under reconfiguration constraints, and routability, while hiding reconfiguration latency through overlapping it with computation."
+  ]
+}

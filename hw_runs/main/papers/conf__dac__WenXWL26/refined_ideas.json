@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology for conducting resilience analysis on diffusion models to identify error-sensitive network blocks and timesteps, providing a basis for selective hardware protection.",
+      "rationale": "Analytical Contribution. The idea describes a framework for identifying sensitivities, but it is underspecified because it does not explain the technical approach or metrics used to conduct the analysis.",
+      "quality": "medium",
+      "revised_idea": "A resilience analysis framework for diffusion models that identifies error-sensitive network blocks and timesteps to enable targeted hardware protection."
+    },
+    {
+      "idea": "A fine-grained, resilience-aware Dynamic Voltage and Frequency Scaling (DVFS) strategy that selectively protects error-sensitive network components to enable energy savings through voltage underscaling or speedup via overclocking.",
+      "rationale": "Technical Mechanism. This is a concrete hardware control strategy that specifies the mechanism (DVFS), the steering logic (resilience-awareness), and the resulting hardware benefits (underscaling/overclocking).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An algorithm-based fault tolerance (ABFT) mechanism that employs a rollback strategy to adaptively correct critical errors by reverting the model inference to previous timesteps.",
+      "rationale": "Technical Mechanism. It identifies a specific fault-tolerance method (ABFT rollback) and explains how it leverages the specific iterative structure of diffusion models (reverting timesteps).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A memory overhead reduction technique involving the reorganization of data layouts and the optimization of offloading intervals during diffusion model inference.",
+      "rationale": "Technical Mechanism. While it identifies the target (memory overhead) and the levers (layout and offloading), it lacks the specificity of how the reorganization is performed or how the intervals are optimized.",
+      "quality": "medium",
+      "revised_idea": "A memory optimization technique for diffusion model inference that reduces overhead by reorganizing data layouts and optimizing the timing of data offloading intervals."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WenXWL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes an algorithm-architecture co-optimization framework involving Dynamic Voltage and Frequency Scaling (DVFS), algorithm-based fault tolerance (ABFT), and memory layout optimization for hardware accelerators.",
+    "title": "DRIFT: Harnessing Inherent Fault Tolerance for Efficient and Reliable Diffusion Model Inference",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinqi Wen",
+        "display_name": "Jinqi Wen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tong Xie",
+        "display_name": "Tong Xie",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Runsheng Wang",
+        "display_name": "Runsheng Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Meng Li 0004",
+        "display_name": "Meng Li",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

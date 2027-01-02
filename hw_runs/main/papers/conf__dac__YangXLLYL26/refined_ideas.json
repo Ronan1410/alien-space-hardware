@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A mixed-granularity memory grouping strategy for KV cache construction that differentiates between static and dynamic memory components to minimize redundant KV cache recomputation.",
+      "rationale": "This is a technical mechanism (Type A). It specifies a concrete method (mixed-granularity grouping) and a specific technical approach (differentiating static vs. dynamic components) to solve a clear hardware/memory efficiency problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An iterative memory reconstruction mechanism that dynamically identifies critical cross-attention dependencies between different memory groups to efficiently recompute memory interactions.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific algorithmic approach (iterative reconstruction) based on a clear identification logic (cross-attention dependencies) to optimize recomputation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A layer-balanced loading strategy that synchronizes KV cache loading and cross-attention computation across model layers to eliminate resource imbalances during inference.",
+      "rationale": "This is a technical mechanism (Type A). It proposes a specific scheduling/synchronization technique (layer-balanced loading) to manage the interaction between memory access and computation.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__YangXLLYL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a memory management system specifically targeting KV cache efficiency, prefill latency, and time-to-first-token (TTFT), which are critical hardware performance bottlenecks in LLM inference acceleration.",
+    "title": "KEEP: A KV-Cache-Centric Memory Management System for Efficient Embodied Planning",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zebin Yang",
+        "display_name": "Zebin Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tong Xie",
+        "display_name": "Tong Xie",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Baotong Lu",
+        "display_name": "Baotong Lu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shaoshan Liu",
+        "display_name": "Shaoshan Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Bo Yu 0014",
+        "display_name": "Bo Yu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Meng Li 0004",
+        "display_name": "Meng Li",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

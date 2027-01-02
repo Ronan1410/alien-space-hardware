@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A dynamic layer-skipping framework that partitions model layers into 'informative layers,' which are consistently executed, and 'incremental layers,' which can be selectively skipped based on the importance of the current task step.",
+      "rationale": "This is a technical mechanism (Type A) that provides a specific method for structural partitioning of a model into two distinct functional groups to enable conditional execution. It is specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A prior-post skipping guidance mechanism designed to intelligently determine the optimal timing to initiate layer-skipping during inference to balance computational speedup and accuracy.",
+      "rationale": "This represents a technical mechanism (Type A), but it is underspecified. While it names the mechanism ('prior-post skipping guidance'), it does not explain the actual technical logic or algorithm used to determine the timing, making it difficult to understand the 'how' without the paper.",
+      "quality": "medium",
+      "revised_idea": "A prior-post skipping guidance mechanism designed to intelligently determine the optimal timing to initiate layer-skipping during inference to balance computational speedup and accuracy."
+    },
+    {
+      "idea": "A skip-aware two-stage knowledge distillation algorithm used to efficiently transfer knowledge from a standard, full-scale model into a model optimized for dynamic layer-skipping.",
+      "rationale": "This is a technical mechanism (Type A) describing a specific optimization algorithm (two-stage knowledge distillation) applied to a specific architectural goal (skip-aware modeling).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__YangQXYLL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research presents an algorithmic framework for improving the computational efficiency and real-time inference performance of Vision-Language-Action models, specifically addressing the physical/real-time constraints inherent in robotic manipulation.",
+    "title": "DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zebin Yang",
+        "display_name": "Zebin Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yijiahao Qi",
+        "display_name": "Yijiahao Qi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tong Xie",
+        "display_name": "Tong Xie",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Bo Yu 0014",
+        "display_name": "Bo Yu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shaoshan Liu",
+        "display_name": "Shaoshan Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Meng Li 0004",
+        "display_name": "Meng Li",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

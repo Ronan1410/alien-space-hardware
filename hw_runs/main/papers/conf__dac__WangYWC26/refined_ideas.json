@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A formulation of quantum circuit synthesis that directly optimizes for exact T-gate count rather than using AND-count as a proxy, allowing the synthesis process to account for phase cancellation.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific optimization target (exact T-gate count) and a specific technical advantage (accounting for phase cancellation) over existing proxy methods (AND-count).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A technique for canonicalizing Boolean functions under Clifford equivalence to identify functionally equivalent representations that may differ in their T-gate costs.",
+      "rationale": "This is a strong technical mechanism. It describes a specific method (canonicalization under Clifford equivalence) for a clear purpose (identifying cost-varying equivalent representations), which is a reusable algorithmic contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A synthesis framework that utilizes a precomputed library of T-optimal implementations for Boolean functions up to seven variables combined with a customized mapper to reduce T-gate overhead in larger quantum circuits.",
+      "rationale": "This is a technical mechanism, but it is rated medium because the 'customized mapper' is underspecified. While the use of a precomputed library is clear, the actual logic of the mapping process is not described, making the contribution feel more like a description of a system implementation than a detailed method.",
+      "quality": "medium",
+      "revised_idea": "A synthesis framework that reduces T-gate overhead in large quantum circuits by mapping circuit components to a precomputed library of T-optimal implementations for Boolean functions of up to seven variables."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WangYWC26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on quantum circuit synthesis to reduce the count of T gates, which are explicitly linked to the 'space-time cost' and the supply of 'magic states' in fault-tolerant quantum hardware architectures.",
+    "title": "Quantum Circuit Synthesis Using an Exact T Library",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hanyu Wang",
+        "display_name": "Hanyu Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mingfei Yu",
+        "display_name": "Mingfei Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xinrui Wu",
+        "display_name": "Xinrui Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jason Cong",
+        "display_name": "Jason Cong",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

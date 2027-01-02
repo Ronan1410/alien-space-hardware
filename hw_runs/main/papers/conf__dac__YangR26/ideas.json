@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on Inverse Lithography Technology (ILT), which is a critical process in semiconductor fabrication and physical design for creating the photomasks used to pattern integrated circuits.",
+  "ideas": [
+    "Reformulating mask synthesis as a conditional sampling problem, where a generator learns a distribution of potential masks for a given design to provide multiple candidate initializations, helping the optimization process escape local minima in non-convex lithography objectives.",
+    "A hybrid training pipeline for mask generators that utilizes Wasserstein Generative Adversarial Network (WGAN) pre-training with reconstruction loss, followed by fine-tuning via Group Relative Policy Optimization (GRPO) employing an ILT-guided imitation loss.",
+    "A batch-based inference and refinement workflow that samples multiple mask candidates, applies fast batched ILT refinement, and selects the optimal result based on lithography metrics such as Edge Placement Error (EPE) and process window."
+  ]
+}

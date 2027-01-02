@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a memory management system specifically targeting KV cache efficiency, prefill latency, and time-to-first-token (TTFT), which are critical hardware performance bottlenecks in LLM inference acceleration.",
+  "ideas": [
+    "A mixed-granularity memory grouping strategy for KV cache construction that differentiates between static and dynamic memory components to minimize redundant KV cache recomputation.",
+    "An iterative memory reconstruction mechanism that dynamically identifies critical cross-attention dependencies between different memory groups to efficiently recompute memory interactions.",
+    "A layer-balanced loading strategy that synchronizes KV cache loading and cross-attention computation across model layers to eliminate resource imbalances during inference."
+  ]
+}

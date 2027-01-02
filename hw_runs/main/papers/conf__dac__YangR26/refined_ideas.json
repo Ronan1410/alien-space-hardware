@@ -1,0 +1,48 @@
+{
+  "ratings": [
+    {
+      "idea": "Reformulating mask synthesis as a conditional sampling problem, where a generator learns a distribution of potential masks for a given design to provide multiple candidate initializations, helping the optimization process escape local minima in non-convex lithography objectives.",
+      "rationale": "This is a strong technical mechanism. It proposes a specific reformulation of a known problem (mask synthesis) into a conditional sampling task to address a specific technical challenge (local minima in non-convex optimization). The approach is clear and distinct from generic optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hybrid training pipeline for mask generators that utilizes Wasserstein Generative Adversarial Network (WGAN) pre-training with reconstruction loss, followed by fine-tuning via Group Relative Policy Optimization (GRPO) employing an ILT-guided imitation loss.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete, multi-stage training algorithm including specific loss functions (reconstruction loss, ILT-guided imitation loss) and optimization strategies (WGAN, GRPO) tailored for the domain.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A batch-based inference and refinement workflow that samples multiple mask candidates, applies fast batched ILT refinement, and selects the optimal result based on lithography metrics such as Edge Placement Error (EPE) and process window.",
+      "rationale": "This is a medium technical mechanism. While it describes a specific workflow, the process of 'sampling, refining, and selecting the best' is a common pattern in generative AI. The technical contribution here is the integration of batched ILT refinement into that loop, but it is largely an operational detail of the first two ideas.",
+      "quality": "medium",
+      "revised_idea": "A mask synthesis inference framework that integrates generative batch-sampling with parallelized Inverse Lithography Technology (ILT) refinement to optimize candidates based on Edge Placement Error (EPE) and process window metrics."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__YangR26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on Inverse Lithography Technology (ILT), which is a critical process in semiconductor fabrication and physical design for creating the photomasks used to pattern integrated circuits.",
+    "title": "Pushing the Limits of Inverse Lithography with Generative Reinforcement Learning",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Haoyu Yang",
+        "display_name": "Haoyu Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haoxing Ren",
+        "display_name": "Haoxing Ren",
+        "position": 1
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

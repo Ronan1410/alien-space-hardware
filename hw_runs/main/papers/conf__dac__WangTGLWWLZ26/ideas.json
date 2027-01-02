@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on KV cache management to reduce memory overhead and improve throughput in LLMs, addressing physical memory constraints and resource allocation, and was published at DAC, a hardware-centric venue.",
+  "ideas": [
+    "A KV cache categorization mechanism based on an 'answer-first principle' that maps final answer preferences back to the think-stage attention map to distinguish between tokens that maintain reasoning flow (SlipKV) and tokens critical to the correctness of the final answer (CrystalKV).",
+    "An attention-based Least Recently Frequently Used (LRFU) eviction algorithm that selectively removes procedural cache entries (SlipKV) while preserving correctness-critical entries (CrystalKV) to compress the KV cache without disrupting the reasoning process.",
+    "An adaptive cache budget allocation algorithm that dynamically distributes the available KV cache memory across different model layers and attention heads based on the proportion of critical tokens (CrystalKV) present in each, optimizing overall memory utilization."
+  ]
+}

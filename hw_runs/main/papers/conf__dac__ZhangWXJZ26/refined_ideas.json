@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A graph partitioning strategy that segments nodes into bands based on their degree to group low-degree nodes (LDNs) with similar data reuse profiles, allowing for specialized processing of different sparsity levels.",
+      "rationale": "This is a technical mechanism (algorithm/optimization technique) that clearly defines a specific method (degree-based band segmentation) and its objective (grouping nodes by reuse profiles).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A band-segmented dataflow that applies distinct traversal strategies to different graph segments (bands) to adaptively manage diverse sparsity patterns.",
+      "rationale": "This is a technical mechanism (dataflow architecture), but it is underspecified because the 'distinct traversal strategies' are not identified, making it difficult to understand the actual contribution without the paper.",
+      "quality": "medium",
+      "revised_idea": "A band-segmented dataflow that applies distinct traversal strategies to different graph segments (bands) to adaptively manage diverse sparsity patterns."
+    },
+    {
+      "idea": "A band-segmented caching hierarchy that utilizes a specialized caching policy to exploit the reuse potential of low-degree nodes while employing a dedicated pinning mechanism for high-degree nodes (HDNs).",
+      "rationale": "This is a technical mechanism (architecture) that clearly specifies the components of the hierarchy: a specialized policy for LDNs and a pinning mechanism for HDNs.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhangWXJZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the design of a hardware accelerator (BSGCN) featuring a novel dataflow (BSD) and a specialized caching hierarchy (BSC) to optimize memory access and data reuse in graph processing.",
+    "title": "BSGCN: Taming Diverse Sparsities in GCNs via Adaptive Band-Segmentation and Tailored Caching",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shangtong Zhang",
+        "display_name": "Shangtong Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xueyan Wang",
+        "display_name": "Xueyan Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yuan Xu",
+        "display_name": "Yuan Xu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yier Jin",
+        "display_name": "Yier Jin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weisheng Zhao 0001",
+        "display_name": "Weisheng Zhao",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

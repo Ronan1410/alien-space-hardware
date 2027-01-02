@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing I/O efficiency, memory hierarchy management (GPU vs. host memory/storage), and latency hiding through pipelining to address hardware constraints during LLM inference.",
+  "ideas": [
+    "A dispersion-based token selection mechanism that precomputes a compact, query-agnostic subset of important prefix tokens to reduce the volume of KV cache data required for retrieval.",
+    "A sensitivity-guided head classifier that optimizes KV retrieval by categorizing attention heads as either prefix-sensitive or query-sensitive to apply differentiated retrieval policies.",
+    "An overlap-optimized attention pipeline designed to hide I/O offload latency by overlapping the transfer of head-specific KV cache data with ongoing attention computation."
+  ]
+}

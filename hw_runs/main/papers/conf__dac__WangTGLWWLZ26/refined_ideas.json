@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "A KV cache categorization mechanism based on an 'answer-first principle' that maps final answer preferences back to the think-stage attention map to distinguish between tokens that maintain reasoning flow (SlipKV) and tokens critical to the correctness of the final answer (CrystalKV).",
+      "rationale": "This is a Technical Mechanism. It describes a specific method (answer-first principle mapping) to classify data into functional categories, which is a concrete architectural optimization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An attention-based Least Recently Frequently Used (LRFU) eviction algorithm that selectively removes procedural cache entries (SlipKV) while preserving correctness-critical entries (CrystalKV) to compress the KV cache without disrupting the reasoning process.",
+      "rationale": "This is a Technical Mechanism. It describes a specific cache replacement policy (LRFU) that utilizes a previously defined categorization to perform selective eviction, representing a distinct contribution from the categorization itself.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive cache budget allocation algorithm that dynamically distributes the available KV cache memory across different model layers and attention heads based on the proportion of critical tokens (CrystalKV) present in each, optimizing overall memory utilization.",
+      "rationale": "This is a Technical Mechanism. It describes a distinct resource management algorithm (adaptive allocation) focused on memory partitioning based on token criticality, separate from the eviction policy.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WangTGLWWLZ26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on KV cache management to reduce memory overhead and improve throughput in LLMs, addressing physical memory constraints and resource allocation, and was published at DAC, a hardware-centric venue.",
+    "title": "Crystal-KV: Efficient KV Cache Management for Chain-of-Thought LLMs via Answer-First Principle",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Zihan Wang 0030",
+        "display_name": "Zihan Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Cheng Tang 0004",
+        "display_name": "Cheng Tang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lei Gong 0003",
+        "display_name": "Lei Gong",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Cheng Li 0001",
+        "display_name": "Cheng Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chao Wang 0003",
+        "display_name": "Chao Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Teng Wang 0009",
+        "display_name": "Teng Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Wenqi Lou",
+        "display_name": "Wenqi Lou",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xuehai Zhou 0001",
+        "display_name": "Xuehai Zhou",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

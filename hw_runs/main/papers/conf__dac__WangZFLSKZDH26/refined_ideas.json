@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A dispersion-based token selection mechanism that precomputes a compact, query-agnostic subset of important prefix tokens to reduce the volume of KV cache data required for retrieval.",
+      "rationale": "This is a strong technical mechanism (algorithm). It specifies the method (dispersion-based selection), the nature of the data (query-agnostic subset of prefix tokens), and the objective (reducing KV cache retrieval volume).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A sensitivity-guided head classifier that optimizes KV retrieval by categorizing attention heads as either prefix-sensitive or query-sensitive to apply differentiated retrieval policies.",
+      "rationale": "This is a strong technical mechanism (optimization technique). It identifies a specific classification approach (sensitivity-guided) and explains the resulting technical strategy (differentiating retrieval policies based on head sensitivity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An overlap-optimized attention pipeline designed to hide I/O offload latency by overlapping the transfer of head-specific KV cache data with ongoing attention computation.",
+      "rationale": "This is a strong technical mechanism (architectural optimization). It clearly describes the design technique (overlapping I/O transfer with computation) and the target problem (hiding offload latency).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__WangZFLSKZDH26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing I/O efficiency, memory hierarchy management (GPU vs. host memory/storage), and latency hiding through pipelining to address hardware constraints during LLM inference.",
+    "title": "Marlin: I/O-Efficient Prefix KV Cache Retrieval for Long-Prefix LLM Serving",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Guifeng Wang",
+        "display_name": "Guifeng Wang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shengan Zheng",
+        "display_name": "Shengan Zheng",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ji Fang",
+        "display_name": "Ji Fang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yucheng Li",
+        "display_name": "Yucheng Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Shi Shu",
+        "display_name": "Shi Shu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Weihan Kong",
+        "display_name": "Weihan Kong",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Cong Zhou",
+        "display_name": "Cong Zhou",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Kaijiang Deng",
+        "display_name": "Kaijiang Deng",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Linpeng Huang",
+        "display_name": "Linpeng Huang",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

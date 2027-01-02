@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A stage-aware expert management mechanism that detects reasoning stage boundaries in Chain-of-Thought (CoT) traces to exploit predictable, coherent expert activation patterns for optimized expert placement and caching in GPU memory.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies a clear trigger (reasoning stage boundaries in CoT), a specific method (exploiting coherent activation patterns), and a clear objective (optimized expert placement and caching).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Expert-aligned token repacking to reduce kernel fragmentation during Mixture-of-Experts (MoE) inference.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific technique (expert-aligned token repacking) to solve a concrete problem (kernel fragmentation) in a specific context (MoE inference).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "In-situ CPU execution of MoE experts as a strategy to minimize the frequency and volume of weight transfers between CPU and GPU memory.",
+      "rationale": "This is a technical strategy (Type A), but it is underspecified. While it identifies the goal and the general approach, it lacks the specific implementation details or the coordination mechanism required to execute MoE experts in-situ within a hybrid CPU-GPU system.",
+      "quality": "medium",
+      "revised_idea": "An in-situ CPU execution mechanism for Mixture-of-Experts (MoE) designed to minimize the frequency and volume of weight transfers between CPU and GPU memory."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ZhangGM26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a runtime system designed to optimize GPU memory usage and reduce GPU-CPU data transfer overhead for MoE models, directly addressing physical hardware constraints and performance bottlenecks.",
+    "title": "SAEM: Stage-Aware Expert Management for Memory-Efficient MoE Inference in Chain-of-Thought Reasoning",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yujie Zhang 0007",
+        "display_name": "Yujie Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bin Gao 0013",
+        "display_name": "Bin Gao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Tulika Mitra",
+        "display_name": "Tulika Mitra",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
