@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A framework for enabling peripheral Input/Output (I/O) operations within WebAssembly containers, allowing device drivers to be developed and executed as isolated, sandboxed modules.",
+      "rationale": "Technical Mechanism. While it describes a genuine contribution (sandboxed drivers in Wasm), the description is slightly underspecified, framing the contribution more as a goal ('enabling') rather than detailing the specific mechanism used to facilitate those I/O operations.",
+      "quality": "medium",
+      "revised_idea": "A framework that enables the execution of device drivers as isolated, sandboxed modules within WebAssembly containers through a dedicated peripheral Input/Output (I/O) mechanism."
+    },
+    {
+      "idea": "A method for embedding platform-independent peripheral configurations directly within WebAssembly binaries to facilitate hardware interaction.",
+      "rationale": "Technical Mechanism. The idea describes a specific, identifiable technical approach (embedding platform-independent configurations in binaries) to solve the problem of hardware interaction within a portable runtime.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An extended priority model that enables interrupt handling within a WebAssembly environment while maintaining temporal isolation between software components.",
+      "rationale": "Technical Mechanism/Analytical Contribution. It proposes a specific technical artifact (an extended priority model) to resolve a concrete conflict between interrupt handling and temporal isolation in a sandboxed environment.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__SeidlerKU25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses the interface between sandboxed software (WebAssembly) and physical hardware (sensors, actuators, and peripherals), specifically focusing on real-time constraints such as interrupt handling, priority scheduling, and temporal isolation.",
+    "title": "Wasm-IO: Enabling Low-Level Device Interaction in WebAssembly for Industry Automation",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Maximilian Seidler",
+        "display_name": "Maximilian Seidler",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alexander Krause 0003",
+        "display_name": "Alexander Krause",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Peter Ulbrich",
+        "display_name": "Peter Ulbrich",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

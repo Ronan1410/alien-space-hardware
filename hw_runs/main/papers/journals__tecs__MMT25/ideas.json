@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes architectural data placement and partitioning mechanisms (subarray isolation and intra-subarray partitioning with guard rows) within DRAM to mitigate RowHammer vulnerabilities.",
+  "ideas": [
+    "Subarray Isolation (SI), a RowHammer mitigation mechanism that allocates data from different security domains to separate DRAM subarrays to prevent bit flips caused by adjacent row activations.",
+    "Selective Subarray Isolation (SSI), a data placement strategy that allocates only confidential data to separate subarrays while allowing non-confidential data to share subarrays, aiming to mitigate RowHammer while preserving bank-level parallelism.",
+    "Finer Selective Subarray Isolation (FSSI), a granular isolation technique that utilizes partitions protected by guard rows within a single DRAM subarray to segregate confidential data from different domains."
+  ]
+}

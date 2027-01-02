@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A task partitioning and distribution mechanism that maps subsets of a real-time task set to multiple hardware timers to mitigate the frequency of redundant tick interrupts and the reconfiguration overhead associated with single-timer implementations.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific architectural approach (mapping subsets of tasks to multiple hardware timers) to solve a well-defined problem (tick interrupt frequency and reconfiguration overhead) in real-time systems.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Constant-overhead job release procedures designed for both harmonic and non-harmonic task sets to reduce the variability in scheduling overhead and improve the predictability of worst-case execution time (WCET) analysis.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it defines the property of the contribution (constant-overhead) and the target (harmonic/non-harmonic sets), it does not explain the underlying method or logic used to achieve that constant overhead.",
+      "quality": "medium",
+      "revised_idea": "Job release procedures that maintain constant scheduling overhead for both harmonic and non-harmonic task sets to reduce overhead variability and improve the predictability of worst-case execution time (WCET) analysis."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__HeiderHCC25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses operating system scheduling and job release mechanisms by directly interacting with hardware timer constraints, specifically focusing on reducing the overhead of single-timer reconfiguration and managing multiple hardware timers to improve timing predictability.",
+    "title": "LazyTick: Lazy and Efficient Management of Job Release in Real-Time Operating Systems",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Kay Heider",
+        "display_name": "Kay Heider",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christian Hakert",
+        "display_name": "Christian Hakert",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kuan-Hsun Chen",
+        "display_name": "Kuan-Hsun Chen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jian-Jia Chen",
+        "display_name": "Jian-Jia Chen",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

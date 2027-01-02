@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "Subarray Isolation (SI), a RowHammer mitigation mechanism that allocates data from different security domains to separate DRAM subarrays to prevent bit flips caused by adjacent row activations.",
+      "rationale": "This is a technical mechanism (Type A) that clearly defines a hardware-level isolation strategy using subarray allocation for security domain separation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Selective Subarray Isolation (SSI), a data placement strategy that allocates only confidential data to separate subarrays while allowing non-confidential data to share subarrays, aiming to mitigate RowHammer while preserving bank-level parallelism.",
+      "rationale": "This is a technical mechanism (Type A) that describes a specific optimization of the isolation concept, introducing a data placement policy to address the trade-off between security and bank-level parallelism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Finer Selective Subarray Isolation (FSSI), a granular isolation technique that utilizes partitions protected by guard rows within a single DRAM subarray to segregate confidential data from different domains.",
+      "rationale": "This is a technical mechanism (Type A) that introduces a distinct implementation method (intra-subarray partitioning via guard rows) compared to the inter-subarray approaches of SI and SSI.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__MMT25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes architectural data placement and partitioning mechanisms (subarray isolation and intra-subarray partitioning with guard rows) within DRAM to mitigate RowHammer vulnerabilities.",
+    "title": "Selective Subarray Isolation for Mitigating RowHammer Attack",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Praseetha M",
+        "display_name": "Praseetha M",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Madhu Mutyam",
+        "display_name": "Madhu Mutyam",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:T. Venkata Kalyan",
+        "display_name": "T. Venkata Kalyan",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

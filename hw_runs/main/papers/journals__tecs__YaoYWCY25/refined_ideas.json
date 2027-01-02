@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A space management design for bit-alterable NAND flash that couples a data cluster allocation strategy with a dual-granularity reclamation design, utilizing both block-level and page-level erasure to reduce reclamation latency.",
+      "rationale": "This is a Technical Mechanism (Type A). It describes a concrete architectural approach for space management by coupling two specific components (data cluster allocation and dual-granularity reclamation) to achieve a technical goal (reducing reclamation latency). It is specific and provides enough detail to understand the architectural structure.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism to proactively adjust the erase granularity (switching between block-level and page-level erase) based on the observed data update frequency during runtime to suppress tail latency.",
+      "rationale": "This idea is redundant. It describes the specific runtime control logic (the 'how') for the 'dual-granularity reclamation design' already identified in the first idea. Since the first idea is more informative (incorporating both the allocation strategy and the reclamation design), this is a redundant implementation detail.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__YaoYWCY25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes a space management design for bit-alterable NAND flash, focusing on memory architecture and the technical mechanism of erase granularity to reduce storage reclamation latency.",
+    "title": "Large or Small: Harnessing the Erase Duality of Emerging Bit-Alterable NAND Flash to Suppress Tail Latency",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Guangliang Yao",
+        "display_name": "Guangliang Yao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tsun-Yu Yang",
+        "display_name": "Tsun-Yu Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yingjia Wang",
+        "display_name": "Yingjia Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tseng-Yi Chen",
+        "display_name": "Tseng-Yi Chen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ming-Chang Yang",
+        "display_name": "Ming-Chang Yang",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "An architecture designed to transform convolution operations into sparse matrix multiplications to exploit the numerical characteristics of sparse data.",
+      "rationale": "This is a technical mechanism. While it identifies a specific approach (transforming convolution to SpMM), it is phrased more as a design goal than a detailed mechanism, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A hardware architecture that transforms convolution operations into sparse matrix multiplications to exploit data sparsity."
+    },
+    {
+      "idea": "A column-major and element-level parallelization strategy designed to mitigate load imbalance issues inherent in the Gustavson algorithm during sparse matrix computations.",
+      "rationale": "This is a strong technical mechanism. It specifies the target algorithm (Gustavson), the specific problem being solved (load imbalance), and the concrete method used to solve it (column-major and element-level parallelization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Specialized execution units within a RISC-V core that minimize memory access frequency and reduce instruction execution overheads during sparse operations.",
+      "rationale": "This is a weak contribution because it is a generic statement of intended improvement. It describes the goals (minimizing memory access and reducing overhead) but fails to describe the actual mechanism or hardware structure used to achieve them.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A custom instruction set architecture (ISA) extension that supports integration with the C programming language to provide flexible hardware acceleration for embedded DNN inference.",
+      "rationale": "This is a weak contribution. It describes a broad research objective (ISA extension for DNN inference) and a software compatibility feature (C integration), but provides no detail on the actual instructions or the hardware mechanism that enables the acceleration.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__ZhangDJLXC25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research involves the design of a custom RISC-V processor architecture, specialized execution units, and custom instruction sets for the purpose of hardware acceleration.",
+    "title": "Optimizing Sparse Matrix Convolution on RISC-V Core: Custom Instructions for Embedded System",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Huachen Zhang",
+        "display_name": "Huachen Zhang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jianyang Ding",
+        "display_name": "Jianyang Ding",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Bowen Jiang",
+        "display_name": "Bowen Jiang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tianshuo Lu",
+        "display_name": "Tianshuo Lu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wei Xu",
+        "display_name": "Wei Xu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:ZhiLei Chai",
+        "display_name": "ZhiLei Chai",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

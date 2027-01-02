@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "Hardware-aware substitution of complex normalization layers with lightweight alternatives to increase computational efficiency in resource-constrained environments.",
+      "rationale": "Technical Mechanism. The idea describes a specific architectural optimization (substituting normalization layers), but it is underspecified as it does not identify the specific lightweight alternatives or the substitution logic used.",
+      "quality": "medium",
+      "revised_idea": "A method for substituting computationally expensive normalization layers with hardware-efficient lightweight alternatives to reduce resource utilization in constrained environments."
+    },
+    {
+      "idea": "Approximation of computationally expensive mathematical operations, such as SiLU activation and exponentiation, to reduce the hardware complexity of State Space Model (SSM) architectures.",
+      "rationale": "Technical Mechanism. It targets specific operations and a specific architecture (SSM), but it describes the goal (approximation) without specifying the actual approximation mechanism (e.g., LUT, polynomial, or piecewise linear).",
+      "quality": "medium",
+      "revised_idea": "Hardware-efficient approximations of SiLU activation and exponentiation functions specifically designed to reduce the logic complexity of State Space Model (SSM) architectures."
+    },
+    {
+      "idea": "An approximation-aware Neural Architecture Search (NAS) methodology that tunes the learnable parameters used within mathematical function approximations to maintain model accuracy.",
+      "rationale": "Technical Mechanism. This is a strong contribution as it describes a specific methodology (NAS) and a concrete mechanism (tuning learnable parameters within approximations) to solve a clear problem (accuracy loss due to approximation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An end-to-end quantization and deployment pipeline specifically optimized for implementing Mamba-based models on FPGA and ASIC architectures.",
+      "rationale": "Experimental Procedure. This describes an implementation and deployment flow. Without a specific novel quantization algorithm or hardware-scheduling mechanism, a 'pipeline' is an experimental setup/procedure rather than a reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__KimLLKSO025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents an end-to-end hardware acceleration framework for Mamba models, involving hardware-aware architectural modifications, quantization, and physical implementation on both FPGA and ASIC technologies.",
+    "title": "eMamba: Efficient Acceleration Framework for Mamba Models in Edge Computing",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiyong Kim",
+        "display_name": "Jiyong Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaeho Lee",
+        "display_name": "Jaeho Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jiahao Lin",
+        "display_name": "Jiahao Lin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Alish Kanani",
+        "display_name": "Alish Kanani",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Miao Sun",
+        "display_name": "Miao Sun",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ümit Y. Ogras",
+        "display_name": "Ümit Y. Ogras",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jaehyun Park 0005",
+        "display_name": "Jaehyun Park",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

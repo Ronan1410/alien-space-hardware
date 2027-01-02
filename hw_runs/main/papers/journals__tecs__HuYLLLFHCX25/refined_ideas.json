@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A precision-scalable Processing Element (SM-PE) that utilizes Sign-Magnitude (SM) representation instead of two's complement to reduce resource overhead and eliminate invalid '1' bits, enabling flexible support for mixed-precision (2, 4, and 8-bit) and bit-level sparsity within a single layer.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware structure (SM-PE), the exact representation used (Sign-Magnitude vs. two's complement), the specific technical advantage (elimination of invalid '1' bits), and the resulting capability (mixed-precision support for 2, 4, and 8-bit).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bit-level column sparsity (BLCS) technique designed to improve the operational efficiency of sign-magnitude processing elements by leveraging sparsity at the bit-level column granularity.",
+      "rationale": "This is a technical mechanism, but it is rated medium because it is underspecified. While it identifies the target (SM-PEs) and the granularity (bit-level column), it does not explain the actual mechanism of how this sparsity is leveraged to improve efficiency (e.g., through clock gating, skipping cycles, or zero-detection logic).",
+      "quality": "medium",
+      "revised_idea": "A bit-level column sparsity (BLCS) technique that improves the operational efficiency of sign-magnitude processing elements by exploiting sparsity at the granularity of bit-level columns to reduce redundant computations."
+    },
+    {
+      "idea": "A dynamic quantization algorithm, termed DoReFaLike, optimized to enhance the hardware efficiency of processing elements using sign-magnitude data representation.",
+      "rationale": "This is rated weak because it is a generic statement of an objective rather than a described mechanism. It names an algorithm and states that it is 'optimized' and 'dynamic,' but it provides no detail on the mathematical approach or the specific logic that makes it suitable for sign-magnitude hardware.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__HuYLLLFHCX25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and ASIC synthesis of a precision-scalable hardware accelerator, specifically focusing on Processing Element (PE) architecture, data representation formats, and energy efficiency on a CMOS platform.",
+    "title": "A Precision-Scalable Accelerator with Sign-Magnitude Representation and Dual Adder Trees",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xianghong Hu 0001",
+        "display_name": "Xianghong Hu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chaoming Yang",
+        "display_name": "Chaoming Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xueming Li 0001",
+        "display_name": "Xueming Li",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rongfeng Li 0001",
+        "display_name": "Rongfeng Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuanmiao Lin",
+        "display_name": "Yuanmiao Lin",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Shansen Fu",
+        "display_name": "Shansen Fu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Hongmin Huang",
+        "display_name": "Hongmin Huang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shuting Cai",
+        "display_name": "Shuting Cai",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xiaoming Xiong",
+        "display_name": "Xiaoming Xiong",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

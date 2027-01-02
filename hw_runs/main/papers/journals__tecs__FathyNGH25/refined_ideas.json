@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware security detection methodology that utilizes Standard Delay Format (SDF) timing data to identify malicious power-wasting designs in FPGAs. By focusing on timing patterns rather than circuit connectivity, this approach provides a platform-agnostic way to detect anomalies without requiring access to netlists or bitstreams.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete data source (SDF), a specific target (power-wasting designs), and a clear technical advantage (platform-agnosticism by avoiding netlists/bitstreams), making the contribution identifiable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A machine learning-based classification framework that employs decision trees to analyze timing characteristics—specifically propagation delays and setup/hold violations—at the individual FPGA primitive level to identify anomalous power-consuming behavior.",
+      "rationale": "This idea is redundant. It describes the specific machine learning implementation and feature set used to realize the broader methodology described in the first idea. The use of decision trees is an implementation detail rather than a distinct technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A threshold-based voting mechanism for aggregating classification results from individual FPGA components to improve the granularity of hardware security assessments and reduce the incidence of false positives.",
+      "rationale": "This is a technical mechanism for result aggregation. It describes a distinct step in the detection pipeline (transitioning from primitive-level to system-level assessment). However, 'threshold-based voting' is a generic approach and the idea is slightly underspecified regarding how the threshold is determined.",
+      "quality": "medium",
+      "revised_idea": "A threshold-based voting mechanism that aggregates classification results from individual FPGA primitives to determine the overall security status of the device, thereby improving the granularity of the assessment and reducing false positives."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tecs__FathyNGH25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA security, power consumption analysis, and hardware timing characteristics (SDF, propagation delays, and setup/hold violations) at the primitive level.",
+    "title": "Timekeepers: ML-Driven SDF Analysis for Power-Wasters Detection in FPGAs",
+    "conference": "TECS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mohamed Fathy",
+        "display_name": "Mohamed Fathy",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hassan Nassar",
+        "display_name": "Hassan Nassar",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mohamed Abdelghany",
+        "display_name": "Mohamed Abdelghany",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jörg Henkel",
+        "display_name": "Jörg Henkel",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
