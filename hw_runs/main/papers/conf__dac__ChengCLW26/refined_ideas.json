@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A physics-guided Graph Neural Network (GNN) framework for cell characterization that utilizes residual learning. The method establishes a physics-consistent reference by simulating sparse anchor PVT (Process, Voltage, Temperature) corners and then trains a GNN to predict the residual errors between this reference and the target circuit behavior.",
+      "rationale": "This is a strong technical mechanism. It describes a specific, identifiable architecture (physics-guided GNN with residual learning) and a clear method for implementation (sparse anchor PVT simulations as a reference). It is sufficiently detailed to be understood as a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An uncertainty-driven active learning mechanism designed to minimize the computational cost of high-fidelity simulations in surrogate modeling. This approach identifies and queries data points with high model uncertainty to optimize the selection of samples for expensive labeling (e.g., SPICE simulations).",
+      "rationale": "This is a technical mechanism (Active Learning), but it is rated medium because it is underspecified. It describes the general principle of uncertainty-driven active learning without specifying the mechanism used to quantify uncertainty (e.g., Bayesian methods, ensembles) or how it is integrated into the specific surrogate model architecture.",
+      "quality": "medium",
+      "revised_idea": "An uncertainty-driven active learning mechanism for surrogate modeling in circuit characterization that reduces high-fidelity simulation overhead by identifying and querying data points with the highest model uncertainty for SPICE labeling."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChengCLW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on cell library characterization, timing closure, and PVT (Process, Voltage, Temperature) corner analysis, which are core tasks in VLSI physical design and circuit verification.",
+    "title": "PG-GNN: Physics-Guided Graph Neural Network for Cell Timing Library Characterization",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jason W.-Y. Cheng",
+        "display_name": "Jason W.-Y. Cheng",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jeffery Y.-C. Chen",
+        "display_name": "Jeffery Y.-C. Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Aaron C.-W. Liang",
+        "display_name": "Aaron C.-W. Liang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Charles H.-P. Wen",
+        "display_name": "Charles H.-P. Wen",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A methodology to characterize microring-resonator (MR) array noise—specifically fabrication variation, thermal drift, and amplitude noise—and map these measurements into closed-form, activation-dependent variance proxies for attention logits and feed-forward activations.",
+      "rationale": "This is a strong analytical contribution. It provides a specific, reusable framework for translating physical hardware impairments (fabrication, thermal, amplitude noise) into mathematical proxies (closed-form variance) that can be used in higher-level system analysis for transformer architectures.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Chance-Constrained Training (CCT), a training technique that enforces variance-normalized logit margins to bound attention rank flips (errors in attention weighting) caused by device-level noise in transformer architectures.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific training algorithm (CCT) and a clear technical lever (variance-normalized logit margins) to solve a specific hardware-induced failure mode (attention rank flips).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A noise-aware Layer Normalization mechanism designed to stabilize feature statistics in silicon-photonic systems without requiring changes to the underlying optical schedule or additional optical multiply-accumulate (MAC) operations.",
+      "rationale": "This is a medium technical mechanism. While it describes a concrete modification to a standard architectural component (LayerNorm) and specifies critical constraints (no optical schedule changes, no extra MACs), it is underspecified because it does not explain the actual mechanism by which the LayerNorm becomes 'noise-aware'.",
+      "quality": "medium",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChenNZMRINAD26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on modeling physical noise in silicon-photonic hardware (microring-resonator arrays) and developing hardware-aware training mechanisms (CCT and noise-aware LayerNorm) to ensure robust performance on analog photonic accelerators.",
+    "title": "Light-Bound Transformers: Hardware-Anchored Robustness for Silicon-Photonic Computer Vision Systems",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xuming Chen",
+        "display_name": "Xuming Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Deniz Najafi",
+        "display_name": "Deniz Najafi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chengwei Zhou",
+        "display_name": "Chengwei Zhou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pietro Mercati",
+        "display_name": "Pietro Mercati",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Arman Roohi",
+        "display_name": "Arman Roohi",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Mohsen Imani",
+        "display_name": "Mohsen Imani",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Mahdi Nikdast",
+        "display_name": "Mahdi Nikdast",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shaahin Angizi",
+        "display_name": "Shaahin Angizi",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Gourav Datta",
+        "display_name": "Gourav Datta",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

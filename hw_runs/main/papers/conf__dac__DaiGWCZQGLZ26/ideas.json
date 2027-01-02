@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper introduces a system-level inference framework designed to optimize hardware utilization on edge platforms. It proposes a novel scheduling strategy, a specialized operator, and a memory buffer mechanism to mitigate memory-bound constraints in autoregressive decoding, which directly pertains to computer architecture and memory management.",
+  "ideas": [
+    "Cross-Request Pipelining strategy: A scheduling mechanism that redefines Vision-Language-Action (VLA) inference as a macro-pipeline of micro-requests, interleaving memory-bound Decode phases with compute-bound Prefill phases across continuous time steps to maximize hardware utilization.",
+    "Cross-Request State Packed Forward operator and Unified KV Ring Buffer: A memory management and computational fusion mechanism designed to consolidate fragmented memory operations into efficient dense computations to support pipelined inference scheduling."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper focuses on memory architecture optimization (caching/slice-level granularity), quantization schemes for mixed-precision computation, and managing memory/latency constraints for on-device deployment, which are core computer architecture concerns. The venue (DAC) is a premier hardware design and automation conference.",
+  "ideas": [
+    "Dynamic Bit-Sliced Caching (DBSC), a mechanism that caches experts at a slice-level granularity to allow for on-demand precision assignment, which expands the effective capacity of stored experts under specific miss-rate constraints.",
+    "Calibration-Free Asymmetric Matryoshka Quantization (AMAT), a truncation-based quantization scheme that enables mixed-precision support by maintaining compatibility between low-bit and high-bit slices without requiring memory duplication.",
+    "Predictive Cache Warmup (PCW), a technique that reshapes cache contents during the prefill stage of inference to mitigate cold misses during the subsequent early-decode stage."
+  ]
+}

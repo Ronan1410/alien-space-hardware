@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research describes a compiler framework specifically designed to bridge the architectural gap between fine-grained scalar thread models (CUDA) and coarse-grained, 2D tile-based hardware architectures (NPUs).",
+  "ideas": [
+    "Unified Parallelism Abstraction (UPA): A mechanism that transforms the implicit SIMT (Single Instruction, Multiple Threads) parallelism of scalar models into structured, explicit loop nests to make the parallelism analyzable for hardware mapping.",
+    "2D Vectorization Engine: A methodology for systematically selecting optimal pairs of loops from a structured loop nest and mapping them onto 2-D tile-based instructions to maximize hardware utilization on NPU architectures.",
+    "Semantics-preserving vectorization techniques: A set of optimizations, including control-flow management and the vectorization of warp-level intrinsics, designed to maintain functional correctness when translating scalar-based execution models to multi-dimensional vector architectures."
+  ]
+}

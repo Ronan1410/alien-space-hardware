@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-versioning code generation mechanism for Generalized Matrix Chains (GMCs) with symbolic sizes, where multiple potential sequences of kernel calls are generated at compile-time and the optimal variant is selected at run-time once actual matrix dimensions are known.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, identifiable approach to handling symbolic matrix dimensions by shifting the optimization decision to run-time via compile-time multi-versioning.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A theoretical framework for symbolic matrix chain optimization that provides guarantees that the selected kernel sequence remains within a constant factor of the optimal cost for all possible combinations of matrix sizes.",
+      "rationale": "This is an Analytical Contribution. It provides a reusable theoretical bound (constant factor of optimality) for a specific optimization problem, meeting the criteria for a strong analytical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An empirical tuning component integrated into a code generator to bridge the gap between theoretical cost guarantees and practical execution performance for symbolic matrix operations.",
+      "rationale": "This is a Technical Mechanism, but it is underspecified. While it identifies the purpose (bridging theory and practice), it does not explain the mechanism of the 'tuning' (e.g., whether it uses a lookup table, a heuristic, or a regression model).",
+      "quality": "medium",
+      "revised_idea": "An empirical tuning component for a code generator that calibrates theoretical cost models based on measured execution data to improve the practical performance of symbolic matrix operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__LopezKB26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the execution efficiency (FLOPs and execution time) of linear algebra kernels through compiler-driven code generation and multi-versioning, which is a critical technique for maximizing performance on high-performance computing hardware when workloads have variable dimensions.",
+    "title": "Compilation of Generalized Matrix Chains with Symbolic Sizes",
+    "conference": "CGO",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Francisco López",
+        "display_name": "Francisco López",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Lars Karlsson",
+        "display_name": "Lars Karlsson",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Paolo Bientinesi",
+        "display_name": "Paolo Bientinesi",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

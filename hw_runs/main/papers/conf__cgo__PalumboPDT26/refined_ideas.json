@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A metacompilation-based methodology for isolating the performance impact of specific JIT compiler optimizations by generating highly comparable compiler variants, thereby reducing implementation noise and manual engineering effort during empirical evaluation.",
+      "rationale": "This is a technical mechanism (design methodology). While it describes a reusable approach to reducing noise in compiler evaluation, it is phrased more as a research objective and goal than a specific mechanism. It lacks detail on how metacompilation specifically ensures the 'comparability' of the variants.",
+      "quality": "medium",
+      "revised_idea": "A methodology for isolating the performance impact of JIT compiler optimizations by employing metacompilation to generate compiler variants that differ only by the presence or absence of the optimization under test."
+    },
+    {
+      "idea": "A technique for adapting metacompilation frameworks to target both direct translators and abstract interpreters, enabling the comparative analysis of single-pass optimizations such as register allocation, constant propagation, and instruction scheduling.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete modification to a framework (targeting both direct translators and abstract interpreters) and identifies the specific class of problems it solves (single-pass optimizations like register allocation), making it a distinct and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__PalumboPDT26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses JIT (Just-In-Time) compiler optimization techniques—specifically register allocation and instruction scheduling—which directly influence the efficiency of emitted machine code and execution speed on underlying hardware.",
+    "title": "Practical: Are Abstract-Interpreter Baseline JITs Worth It? An Empirical Evaluation through Metacompilation",
+    "conference": "CGO",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Nahuel Palumbo",
+        "display_name": "Nahuel Palumbo",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Guillermo Polito",
+        "display_name": "Guillermo Polito",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Stéphane Ducasse",
+        "display_name": "Stéphane Ducasse",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Pablo Tesone",
+        "display_name": "Pablo Tesone",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

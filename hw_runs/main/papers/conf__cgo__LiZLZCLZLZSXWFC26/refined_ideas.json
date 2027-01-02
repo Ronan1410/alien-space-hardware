@@ -1,0 +1,108 @@
+{
+  "ratings": [
+    {
+      "idea": "Unified Parallelism Abstraction (UPA): A mechanism that transforms the implicit SIMT (Single Instruction, Multiple Threads) parallelism of scalar models into structured, explicit loop nests to make the parallelism analyzable for hardware mapping.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific input (implicit SIMT parallelism), a concrete transformation (to structured, explicit loop nests), and a clear purpose (hardware mapping analysis).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "2D Vectorization Engine: A methodology for systematically selecting optimal pairs of loops from a structured loop nest and mapping them onto 2-D tile-based instructions to maximize hardware utilization on NPU architectures.",
+      "rationale": "This is a strong technical mechanism. It describes a specific mapping methodology (pairing loops for 2D tile instructions) targeted at a specific architecture (NPU) to achieve a concrete objective (hardware utilization).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Semantics-preserving vectorization techniques: A set of optimizations, including control-flow management and the vectorization of warp-level intrinsics, designed to maintain functional correctness when translating scalar-based execution models to multi-dimensional vector architectures.",
+      "rationale": "This is a medium contribution. While it identifies specific technical targets (warp-level intrinsics and control-flow), describing it as a 'set of optimizations' is underspecified. It lists components of a solution without explaining the underlying mechanism used to preserve semantics.",
+      "quality": "medium",
+      "revised_idea": "A semantics-preserving vectorization framework that ensures functional correctness when translating scalar-based execution models to multi-dimensional vector architectures by implementing specialized control-flow management and vectorization methods for warp-level intrinsics."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cgo__LiZLZCLZLZSXWFC26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a compiler framework specifically designed to bridge the architectural gap between fine-grained scalar thread models (CUDA) and coarse-grained, 2D tile-based hardware architectures (NPUs).",
+    "title": "From Threads to Tiles: T2T, a Compiler for CUDA-to-NPU Translation via 2D Vectorization",
+    "conference": "CGO",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Shuaijiang Li",
+        "display_name": "Shuaijiang Li",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiacheng Zhao",
+        "display_name": "Jiacheng Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ying Liu 0055",
+        "display_name": "Ying Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shuoming Zhang",
+        "display_name": "Shuoming Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Lei Chen",
+        "display_name": "Lei Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yijin Li",
+        "display_name": "Yijin Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yangyu Zhang",
+        "display_name": "Yangyu Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Zhicheng Li",
+        "display_name": "Zhicheng Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Runyu Zhou",
+        "display_name": "Runyu Zhou",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xiyu Shi",
+        "display_name": "Xiyu Shi",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Chunwei Xia",
+        "display_name": "Chunwei Xia",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Yuan Wen",
+        "display_name": "Yuan Wen",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Xiaobing Feng 0002",
+        "display_name": "Xiaobing Feng",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Huimin Cui",
+        "display_name": "Huimin Cui",
+        "position": 13
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

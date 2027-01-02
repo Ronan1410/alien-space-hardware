@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a hybrid CPU-storage architecture and a specific in-storage hardware accelerator designed to optimize vector similarity search by exploiting SSD-level parallelism.",
+  "ideas": [
+    "A hybrid CPU-storage architecture for billion-scale vector similarity search that decouples graph traversal and re-ranking workloads, executing traversal on the CPU and offloading re-ranking to an in-storage accelerator that leverages SSD-level parallelism to reduce I/O bottlenecks.",
+    "A speculative re-ranking mechanism that pipelines the graph traversal and re-ranking stages, allowing them to execute concurrently to minimize hardware idle time and reduce end-to-end latency."
+  ]
+}

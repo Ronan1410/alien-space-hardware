@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "Dynamic Bit-Sliced Caching (DBSC), a mechanism that caches experts at a slice-level granularity to allow for on-demand precision assignment, which expands the effective capacity of stored experts under specific miss-rate constraints.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete hardware structure (slice-level caching), the specific operational benefit (on-demand precision assignment), and the resulting system-level impact (increased effective capacity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Calibration-Free Asymmetric Matryoshka Quantization (AMAT), a truncation-based quantization scheme that enables mixed-precision support by maintaining compatibility between low-bit and high-bit slices without requiring memory duplication.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific quantization approach (truncation-based), a unique property (asymmetric Matryoshka/compatibility between slices), and a concrete hardware advantage (no memory duplication).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Predictive Cache Warmup (PCW), a technique that reshapes cache contents during the prefill stage of inference to mitigate cold misses during the subsequent early-decode stage.",
+      "rationale": "This is a technical mechanism, but it is rated medium because the term 'reshapes' is underspecified. While the timing (prefill to early-decode) is clear, the actual mechanism for the prediction or the reshaping process is not described in enough detail to be fully standalone.",
+      "quality": "medium",
+      "revised_idea": "Predictive Cache Warmup (PCW), a technique to mitigate cold misses during the early-decode stage of inference by proactively reshaping cache contents during the prefill stage."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChoiKOPKY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on memory architecture optimization (caching/slice-level granularity), quantization schemes for mixed-precision computation, and managing memory/latency constraints for on-device deployment, which are core computer architecture concerns. The venue (DAC) is a premier hardware design and automation conference.",
+    "title": "SliceMoE: Bit-Sliced Expert Caching under Miss-Rate Constraints for Efficient MoE Inference",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuseon Choi",
+        "display_name": "Yuseon Choi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sangjin Kim",
+        "display_name": "Sangjin Kim",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jungjun Oh",
+        "display_name": "Jungjun Oh",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Gwangtae Park",
+        "display_name": "Gwangtae Park",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Byeongcheol Kim",
+        "display_name": "Byeongcheol Kim",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hoi-Jun Yoo",
+        "display_name": "Hoi-Jun Yoo",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

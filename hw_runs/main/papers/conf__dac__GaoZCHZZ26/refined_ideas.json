@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "Prefix-CSR (PFCSR), a novel sparse matrix format designed to reduce off-chip memory traffic and minimize on-chip storage requirements.",
+      "rationale": "Type A (Technical Mechanism). While it names a specific data format, it provides no information regarding the underlying technical mechanism (the 'how') of the 'Prefix' component that enables the stated benefits.",
+      "quality": "medium",
+      "revised_idea": "Prefix-CSR (PFCSR), a novel sparse matrix format designed to reduce off-chip memory traffic and minimize on-chip storage requirements."
+    },
+    {
+      "idea": "An element-wise out-of-order scheduling scheme for SpGEMM that replaces row-wise sequential execution to adaptively extract runtime sparse patterns and optimize data reuse across arithmetic units.",
+      "rationale": "Type A (Technical Mechanism). It describes a specific, identifiable algorithmic change (element-wise out-of-order vs. row-wise sequential) and its functional purpose (pattern extraction and data reuse).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A spatiotemporal-aware cache replacement policy for distributed caches connected via a ring network, aimed at reducing stalls caused by cache misses.",
+      "rationale": "Type A (Technical Mechanism). It specifies a concrete mechanism (spatiotemporal-aware policy) and a specific architectural context (distributed caches on a ring network).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Specialized arithmetic units tailored for the Prefix-CSR format to eliminate arithmetic dependencies during sparse matrix multiplication.",
+      "rationale": "Type A (Technical Mechanism). It identifies a hardware structure and its functional goal, but it does not explain the actual mechanism or design approach used to eliminate the dependencies.",
+      "quality": "medium",
+      "revised_idea": "Specialized arithmetic units tailored for the Prefix-CSR format to eliminate arithmetic dependencies during sparse matrix multiplication."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__GaoZCHZZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes PFGEMM, a hardware accelerator for Sparse matrix multiplication (SpGEMM), featuring a novel sparse data format, a specific out-of-order scheduling scheme, a distributed cache architecture with a ring network, and specialized arithmetic units.",
+    "title": "PFGEMM: Fully Exploiting the Parallelism of SpGEMM With Element-Wise Out-of-Order Execution Flow and Prefix Decomposition of Indices",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yufeng Gao",
+        "display_name": "Yufeng Gao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Chen Zhang 0075",
+        "display_name": "Chen Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shuyao Cheng",
+        "display_name": "Shuyao Cheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Di Huang",
+        "display_name": "Di Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zhipeng Zhao",
+        "display_name": "Zhipeng Zhao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xuehai Zhou 0001",
+        "display_name": "Xuehai Zhou",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

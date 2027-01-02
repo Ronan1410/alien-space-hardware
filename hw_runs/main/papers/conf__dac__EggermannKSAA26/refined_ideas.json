@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A Near Memory Computing (NMC) architecture that integrates lightweight arithmetic units directly within memory arrays to reduce data movement overhead during DNN inference.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete architectural change (integrating arithmetic units within memory arrays). However, it is rated medium because it lacks specificity regarding the implementation (e.g., whether it uses bit-line computing, a logic layer, or specific circuit modifications), making it slightly too broad to be considered a strong, standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "A Near Memory Computing (NMC) architecture that reduces data movement overhead during DNN inference by integrating lightweight arithmetic units directly within the memory arrays."
+    },
+    {
+      "idea": "A computation mapping strategy that exploits the inherent data parallelism of Deep Neural Network (DNN) models to distribute workloads across multiple compute-capable memory banks.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a generic statement of intent. Exploiting data parallelism and distributing workloads are fundamental properties of almost all DNN accelerators; the idea does not specify the actual mapping algorithm or the logic used to achieve this distribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-software co-design approach that utilizes aggressive model quantization to minimize the computational requirements and hardware area of the integrated near-memory arithmetic units.",
+      "rationale": "This is a Technical Mechanism. However, utilizing quantization to reduce hardware area is a standard design trade-off in VLSI and AI hardware. Without a specific quantization scheme or a novel hardware adaptation mechanism, this is a generic design goal rather than a reusable research contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A system-level integration methodology for incorporating NMC compute-memory arrays into standard System-on-Chip (SoC) architectures to support end-to-end DNN inference.",
+      "rationale": "This is a Technical Mechanism. However, 'integration methodology' is too vague. It describes a broad research objective or a project scope rather than a specific, identifiable technique (such as a new bus protocol, interface, or memory controller logic).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__EggermannKSAA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a Near Memory Computing (NMC) architecture involving the integration of lightweight arithmetic units into memory arrays and their subsequent integration into System-on-Chip (SoC) architectures, which falls directly under memory architectures and hardware accelerators.",
+    "title": "Special Research Session: Co-designed compute memories for ultra-efficient DNN inference",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Grégoire Eggermann",
+        "display_name": "Grégoire Eggermann",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Riselda Kodra",
+        "display_name": "Riselda Kodra",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Amirhossein Shahbazinia",
+        "display_name": "Amirhossein Shahbazinia",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Giovanni Ansaloni",
+        "display_name": "Giovanni Ansaloni",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:David Atienza 0001",
+        "display_name": "David Atienza",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

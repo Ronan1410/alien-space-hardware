@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "A predictive GPU job scheduling mechanism that determines preemption timing based on job-specific and cluster conditions to prevent 'futile preemptions,' which occur when a job is preempted immediately after being loaded but before execution begins.",
+      "rationale": "This is a Technical Mechanism. It identifies a specific problem ('futile preemptions') and proposes a concrete mechanism (predictive timing based on specific conditions) to solve it. The contribution is specific, identifiable, and understandable without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of Bayesian optimization within a GPU cluster scheduler to efficiently explore the scheduling space and adapt preemption policies to diverse job characteristics and cluster hardware configurations.",
+      "rationale": "This is a Technical Mechanism. While it describes a reusable method (Bayesian optimization for policy tuning), it is somewhat underspecified regarding the objective function or the specific integration method, making it a medium contribution rather than a strong one.",
+      "quality": "medium",
+      "revised_idea": "A Bayesian optimization framework for GPU cluster schedulers that adapts preemption policies by efficiently exploring the scheduling space relative to job characteristics and cluster hardware configurations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__GoSKHYY26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GPU cluster scheduling for distributed deep learning, specifically addressing hardware-related inefficiencies such as load-time waste during preemption and the performance impact of scheduling intervals on hardware accelerators.",
+    "title": "Making Sense of Job Preemption for Distributed Deep Learning Acceleration",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Younghun Go",
+        "display_name": "Younghun Go",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Changyong Shin",
+        "display_name": "Changyong Shin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Minchul Kang",
+        "display_name": "Minchul Kang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jae-Hyun Hwang",
+        "display_name": "Jae-Hyun Hwang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Chuck Yoo",
+        "display_name": "Chuck Yoo",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Gyeongsik Yang",
+        "display_name": "Gyeongsik Yang",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

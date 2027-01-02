@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A unified network compression mechanism that integrates pruning and knowledge distillation within a single model architecture. This method utilizes the full network as a dynamic teacher and a pruned sub-network as a student, eliminating the memory overhead required by separate teacher-student networks and enabling co-evolutionary knowledge transfer.",
+      "rationale": "This is a strong Technical Mechanism. It describes a specific architectural approach to network compression that solves a concrete problem (memory overhead of separate teacher-student networks) through a clearly identifiable method (unified model with a dynamic teacher and student).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A gradient-guided mechanism for dynamic student discovery that uses gradient information to identify or optimize the student sub-network within a unified model architecture.",
+      "rationale": "This is a Technical Mechanism, but it is rated medium because it is underspecified. While it identifies the use of gradient information for sub-network discovery, it does not explain the specific mechanism of how the gradients guide the discovery process (e.g., via gradient norms, signs, or a specific optimization objective).",
+      "quality": "medium",
+      "revised_idea": "A gradient-guided mechanism for dynamic student discovery that utilizes gradient information to identify and optimize the structure of the student sub-network within a unified model architecture."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChoAPK26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on network compression and memory efficiency for 3D object detectors, addressing the computational constraints necessary for deploying models on hardware.",
+    "title": "SharedKD: Gradient-Guided Dynamic Student Discovery inside a Single 3D Object Detector",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hyunjoon Cho",
+        "display_name": "Hyunjoon Cho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sangho An",
+        "display_name": "Sangho An",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyunsung Park",
+        "display_name": "Hyunsung Park",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jangho Kim",
+        "display_name": "Jangho Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

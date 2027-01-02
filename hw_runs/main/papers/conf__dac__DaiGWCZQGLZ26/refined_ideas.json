@@ -1,0 +1,77 @@
+{
+  "ratings": [
+    {
+      "idea": "Cross-Request Pipelining strategy: A scheduling mechanism that redefines Vision-Language-Action (VLA) inference as a macro-pipeline of micro-requests, interleaving memory-bound Decode phases with compute-bound Prefill phases across continuous time steps to maximize hardware utilization.",
+      "rationale": "This is a technical mechanism (Type A) that provides a specific scheduling algorithm. It identifies the method (interleaving Decode and Prefill phases via micro-requests) and the objective (maximizing utilization), making it a complete and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Cross-Request State Packed Forward operator and Unified KV Ring Buffer: A memory management and computational fusion mechanism designed to consolidate fragmented memory operations into efficient dense computations to support pipelined inference scheduling.",
+      "rationale": "This is a technical mechanism (Type A) describing specific hardware-software co-design elements (an operator and a buffer). It explains how these components achieve computational fusion and memory consolidation, distinguishing it from the scheduling policy described in the first idea.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__DaiGWCZQGLZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper introduces a system-level inference framework designed to optimize hardware utilization on edge platforms. It proposes a novel scheduling strategy, a specialized operator, and a memory buffer mechanism to mitigate memory-bound constraints in autoregressive decoding, which directly pertains to computer architecture and memory management.",
+    "title": "ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuntao Dai",
+        "display_name": "Yuntao Dai",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hang Gu",
+        "display_name": "Hang Gu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Teng Wang 0009",
+        "display_name": "Teng Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qianyu Cheng",
+        "display_name": "Qianyu Cheng",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yifei Zheng",
+        "display_name": "Yifei Zheng",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhiyong Qiu",
+        "display_name": "Zhiyong Qiu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Lei Gong 0003",
+        "display_name": "Lei Gong",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Wenqi Lou",
+        "display_name": "Wenqi Lou",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Xuehai Zhou 0001",
+        "display_name": "Xuehai Zhou",
+        "position": 8
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A scalable model-space synthesis approach that expands a detector space into a dense family of scaled architectures (e.g., tiny-YOLO) to allow for runtime selection across varying performance requirements.",
+      "rationale": "This is a Technical Mechanism (design method). It describes a specific synthesis approach for creating a family of models. However, it is rated medium because the specific mechanism of how the 'synthesis' is performed (e.g., the rules or algorithms used to scale the architecture) is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A model-space synthesis methodology that generates a dense family of scaled detector architectures from a base model space to enable runtime selection based on performance requirements."
+    },
+    {
+      "idea": "A device-calibrated profiling method that characterizes Accuracy-Complexity-Energy (ACE) trade-offs by analyzing different operating points defined by model architecture, input resolution, and stride.",
+      "rationale": "This is an Analytical Contribution. It defines a systematic framework for profiling hardware-software trade-offs using specific parameters. It is rated medium because while it is a reusable methodology, it leans toward an experimental procedure unless the 'calibration' method is further detailed.",
+      "quality": "medium",
+      "revised_idea": "A device-calibrated profiling framework that characterizes Accuracy-Complexity-Energy (ACE) trade-offs by systematically analyzing operating points across model architecture, input resolution, and stride."
+    },
+    {
+      "idea": "A lightweight runtime controller that dynamically selects an optimal model operating mode based on real-time battery constraints and user-defined performance requirements.",
+      "rationale": "This is a Technical Mechanism. It describes a concrete controller with identifiable inputs (battery, user requirements) and a specific action (selecting operating mode). It is a standalone, reusable architectural component.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A motion-aware Region of Interest (ROI) gating mechanism that uses hand-gesture tracking to crop input data, thereby reducing the computational complexity of the detection process.",
+      "rationale": "This is a Technical Mechanism. It describes a specific optimization technique (ROI gating) triggered by a specific input (hand-gesture tracking) to achieve a concrete hardware/computational goal (reducing complexity).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__BasitRS26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing machine learning deployment for edge devices by managing physical constraints such as battery power, energy consumption, and latency through runtime adaptation and device-specific profiling.",
+    "title": "Scale-Gest: Scalable Model-Space Synthesis and Runtime Selection for On-Device Gesture Detection",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Abdul Basit 0013",
+        "display_name": "Abdul Basit",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Saim Rehman",
+        "display_name": "Saim Rehman",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Muhammad Shafique 0001",
+        "display_name": "Muhammad Shafique",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

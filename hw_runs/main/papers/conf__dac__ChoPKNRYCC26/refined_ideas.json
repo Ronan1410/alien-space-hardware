@@ -1,0 +1,72 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid CPU-storage architecture for billion-scale vector similarity search that decouples graph traversal and re-ranking workloads, executing traversal on the CPU and offloading re-ranking to an in-storage accelerator that leverages SSD-level parallelism to reduce I/O bottlenecks.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware architecture (hybrid CPU-storage) and a clear design principle (decoupling workloads via offloading to an in-storage accelerator) to address a specific technical bottleneck (I/O in vector search).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A speculative re-ranking mechanism that pipelines the graph traversal and re-ranking stages, allowing them to execute concurrently to minimize hardware idle time and reduce end-to-end latency.",
+      "rationale": "This is a strong technical mechanism. It defines a distinct optimization technique (speculative pipelining) that addresses the temporal execution of the workloads. While it complements the first idea, it describes a separate scheduling/concurrency mechanism rather than just a restatement of the architecture.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__ChoPKNRYCC26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a hybrid CPU-storage architecture and a specific in-storage hardware accelerator designed to optimize vector similarity search by exploiting SSD-level parallelism.",
+    "title": "LOHA: A Latency-Optimized CPU-Storage Hybrid Architecture for Billion-Scale Graph-based Vector Similarity Search",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seongjoon Cho",
+        "display_name": "Seongjoon Cho",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Junyoung Park",
+        "display_name": "Junyoung Park",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Donghyun Kang",
+        "display_name": "Donghyun Kang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Moohyeon Nam",
+        "display_name": "Moohyeon Nam",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Hongchan Roh",
+        "display_name": "Hongchan Roh",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Se-Hyun Yang",
+        "display_name": "Se-Hyun Yang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Moo-Kyoung Chung",
+        "display_name": "Moo-Kyoung Chung",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Seungkyu Choi",
+        "display_name": "Seungkyu Choi",
+        "position": 7
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
