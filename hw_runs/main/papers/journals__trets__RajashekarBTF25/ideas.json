@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on the design of a hardware accelerator for Sparse Matrix-Vector Multiplication (SpMV) on HBM-equipped FPGAs, involving architectural innovations in row distribution, accumulation pipelines, and kernel overlays.",
+  "ideas": [
+    "A hybrid row distribution network that combines inter-row and intra-row distribution to balance workloads across parallel Processing Elements (PEs) when processing sparse matrices with imbalanced non-zero distributions.",
+    "A fully pipelined floating-point accumulation mechanism for output vectors that utilizes a combination of an adder chain and a register-based circular buffer to resolve long-distance dependencies.",
+    "An automation framework utilizing Design Space Exploration (DSE) to generate matrix-adaptive hardware configurations, optimizing the accelerator's parameters based on the specific characteristics of the input sparse matrix.",
+    "A unified hardware kernel architecture that incorporates a General Matrix-Vector Multiplication (GeMV) overlay alongside an SpMV accelerator to eliminate kernel-switching overhead in mixed ML workloads."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A stacked NTT architecture that employs high parallelism to maximize the throughput of High-Bandwidth Memory (HBM) during Number Theoretic Transform computations.",
+      "rationale": "This is a high-level summary of the research objective and system architecture rather than a specific, standalone technical contribution. It lacks a unique, identifiable mechanism beyond 'high parallelism' and is largely redundant with the more specific descriptions of the individual modules provided in the other ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized cyclic shuffle module designed to optimize data movement during the matrix transpose phase of a four-step NTT, reducing latency associated with random memory access in external HBM.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific hardware component (cyclic shuffle module), its exact functional context (matrix transpose phase of a four-step NTT), and the specific technical bottleneck it addresses (HBM random access latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reordering module that enables a hardware accelerator to support various decomposed polynomial sizes, increasing the flexibility of the NTT computation.",
+      "rationale": "This is a technical mechanism, but it is underspecified. While it identifies the module (reordering module) and its purpose (supporting various polynomial sizes), it does not explain the underlying technical method or mechanism used to perform the reordering.",
+      "quality": "medium",
+      "revised_idea": "A reordering module designed to enable NTT hardware accelerators to support multiple decomposed polynomial sizes."
+    },
+    {
+      "idea": "An automatic Design Space Exploration (DSE) framework that optimizes four-step decomposition parameters and automatically generates corresponding hardware configurations for NTT acceleration.",
+      "rationale": "This is a strong analytical/design contribution. It describes a specific methodology (DSE framework) with a clearly defined input/optimization target (four-step decomposition parameters) and a functional output (hardware configurations).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__HuWLLL25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design of a specific FPGA-based hardware accelerator, including architectural innovations for memory access (HBM) and a hardware generation framework.",
+    "title": "HiFA: A High-Performance and Flexible Acceleration Framework for Large-Size Number Theoretic Transform",
+    "conference": "TRETS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Qilin Hu",
+        "display_name": "Qilin Hu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Haotian Wang 0006",
+        "display_name": "Haotian Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Chubo Liu",
+        "display_name": "Chubo Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Keqin Li 0001",
+        "display_name": "Keqin Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kenli Li 0001",
+        "display_name": "Kenli Li",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research proposes a specific hardware architecture (TATAA) implemented on an FPGA, featuring a transformable arithmetic unit that switches between systolic array and SIMD modes to support mixed-precision computation.",
+  "ideas": [
+    "A transformable arithmetic architecture capable of switching at runtime between a systolic array mode for 8-bit integer (int8) matrix multiplications and a SIMD mode for vectorized bfloat16 floating-point operations.",
+    "A mixed-precision acceleration strategy for transformers that assigns 8-bit integer arithmetic to linear layers (via post-training quantization) and bfloat16 floating-point arithmetic to non-linear layers to balance computational efficiency with numerical precision.",
+    "An end-to-end compiler designed to map the computational graphs of emerging transformer models onto programmable hardware that supports runtime-switchable arithmetic modes."
+  ]
+}

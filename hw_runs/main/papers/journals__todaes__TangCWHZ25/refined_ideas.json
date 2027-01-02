@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A zero-shot framework for microarchitecture Design Space Exploration (DSE) that leverages Large Language Models (LLMs) to estimate hardware metrics, such as power and clock cycles, eliminating the need for costly VLSI implementation samples to train predictive models.",
+      "rationale": "This is a technical mechanism (framework), but it functions primarily as a high-level objective or a research topic. It describes the 'what' (LLM for DSE) rather than the 'how', and it is redundant as the specific technical contributions are detailed in the subsequent ideas.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A method for generating a 'system context' by analyzing the nature of a target microarchitecture, which provides the necessary prior knowledge to an LLM to improve its estimation of design configurations.",
+      "rationale": "This is a technical mechanism. It describes a specific approach to improve LLM performance via context generation. However, it is rated medium because the actual process of 'analyzing the nature' of the microarchitecture is underspecified, leaving the exact mechanism of context creation vague.",
+      "quality": "medium",
+      "revised_idea": "A method to improve LLM-based hardware metric estimation by generating a 'system context' based on an analysis of the target microarchitecture's characteristics to provide necessary prior knowledge."
+    },
+    {
+      "idea": "The PriorDC sampling algorithm, which identifies representative microarchitecture samples and assigns pseudo-labels relative to a baseline sample (normalized to 1) to facilitate the LLM's estimation of performance and power metrics across the design space.",
+      "rationale": "This is a strong technical mechanism (algorithm). It provides a specific name (PriorDC), a clear objective (identifying representative samples), and a concrete operational mechanism (relative pseudo-labeling normalized to a baseline).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__TangCWHZ25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on Design Space Exploration (DSE) for microarchitectures, specifically targeting power and clock cycle estimation for the RISC-V BOOM processor, which falls under processor architecture and VLSI design automation.",
+    "title": "ChatDSE: A Zero-Shot Microarchitecture Design Space Explorer Powered by GPT4.0",
+    "conference": "TODAES",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Mingxin Tang",
+        "display_name": "Mingxin Tang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Wei Chen 0009",
+        "display_name": "Wei Chen",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Lizhou Wu",
+        "display_name": "Lizhou Wu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Libo Huang 0002",
+        "display_name": "Libo Huang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kun Zeng",
+        "display_name": "Kun Zeng",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

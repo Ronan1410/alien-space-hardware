@@ -1,0 +1,68 @@
+{
+  "ratings": [
+    {
+      "idea": "A transformable arithmetic architecture capable of switching at runtime between a systolic array mode for 8-bit integer (int8) matrix multiplications and a SIMD mode for vectorized bfloat16 floating-point operations.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete architectural feature (transformable architecture), the trigger (runtime switching), the specific hardware configurations (systolic array vs. SIMD), and the target data types (int8 and bfloat16).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mixed-precision acceleration strategy for transformers that assigns 8-bit integer arithmetic to linear layers (via post-training quantization) and bfloat16 floating-point arithmetic to non-linear layers to balance computational efficiency with numerical precision.",
+      "rationale": "This is a technical mechanism (a precision mapping strategy). While the rule is specific (int8 for linear, bfloat16 for non-linear), it describes a policy rather than a detailed mechanism of how the balance is achieved or managed, making it slightly underspecified.",
+      "quality": "medium",
+      "revised_idea": "A mixed-precision execution strategy for transformers that optimizes the trade-off between computational efficiency and numerical precision by assigning 8-bit integer arithmetic to linear layers via post-training quantization and bfloat16 floating-point arithmetic to non-linear layers."
+    },
+    {
+      "idea": "An end-to-end compiler designed to map the computational graphs of emerging transformer models onto programmable hardware that supports runtime-switchable arithmetic modes.",
+      "rationale": "This is a weak contribution. It describes a research objective or a high-level goal (an end-to-end compiler) without specifying any of the underlying technical mechanisms, algorithms, or mapping techniques used to achieve the goal.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__0006SZGLS25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a specific hardware architecture (TATAA) implemented on an FPGA, featuring a transformable arithmetic unit that switches between systolic array and SIMD modes to support mixed-precision computation.",
+    "title": "TATAA: Programmable Mixed-Precision Transformer Acceleration with a Transformable Arithmetic Architecture",
+    "conference": "TRETS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Jiajun Wu 0006",
+        "display_name": "Jiajun Wu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mo Song",
+        "display_name": "Mo Song",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingmin Zhao",
+        "display_name": "Jingmin Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yizhao Gao 0002",
+        "display_name": "Yizhao Gao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Jia Li 0057",
+        "display_name": "Jia Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hayden Kwok-Hay So",
+        "display_name": "Hayden Kwok-Hay So",
+        "position": 5
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

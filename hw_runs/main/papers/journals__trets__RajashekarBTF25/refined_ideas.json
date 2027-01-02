@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid row distribution network that combines inter-row and intra-row distribution to balance workloads across parallel Processing Elements (PEs) when processing sparse matrices with imbalanced non-zero distributions.",
+      "rationale": "This is a technical mechanism (Category A) that describes a specific hardware structure (hybrid inter- and intra-row distribution) to solve a clearly defined problem (load imbalance in sparse matrices). It is specific and identifiable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fully pipelined floating-point accumulation mechanism for output vectors that utilizes a combination of an adder chain and a register-based circular buffer to resolve long-distance dependencies.",
+      "rationale": "This is a technical mechanism (Category A) providing a concrete hardware implementation (adder chain plus circular buffer) to address a specific architectural challenge (long-distance dependencies in pipelined accumulation).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An automation framework utilizing Design Space Exploration (DSE) to generate matrix-adaptive hardware configurations, optimizing the accelerator's parameters based on the specific characteristics of the input sparse matrix.",
+      "rationale": "This is a weak contribution. It describes a generic research objective (optimizing parameters via DSE) without detailing the specific methodology, cost functions, or the mapping between matrix characteristics and hardware parameters. It reads as a description of a design flow rather than a novel technical mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A unified hardware kernel architecture that incorporates a General Matrix-Vector Multiplication (GeMV) overlay alongside an SpMV accelerator to eliminate kernel-switching overhead in mixed ML workloads.",
+      "rationale": "This is a technical mechanism (Category A). It proposes a specific architectural integration (overlaying GeMV onto an SpMV accelerator) to solve a concrete overhead problem (kernel-switching).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__RajashekarBTF25",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on the design of a hardware accelerator for Sparse Matrix-Vector Multiplication (SpMV) on HBM-equipped FPGAs, involving architectural innovations in row distribution, accumulation pipelines, and kernel overlays.",
+    "title": "MAD-HiSpMV: Matrix Adaptive Design with Hybrid Row Distribution for Imbalanced SpMV Acceleration on FPGAs",
+    "conference": "TRETS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Manoj B. Rajashekar",
+        "display_name": "Manoj B. Rajashekar",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Akhil Raj Baranwal",
+        "display_name": "Akhil Raj Baranwal",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xingyu Tian",
+        "display_name": "Xingyu Tian",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhenman Fang",
+        "display_name": "Zhenman Fang",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

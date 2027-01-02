@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A Near-Data Processing (NDP) engine capable of executing a spectrum of database operations—ranging from low-level administrative tasks to high-level SQL execution—directly on a smart storage device.",
+      "rationale": "Type: Research Topic/Objective. The idea describes the functional scope and capabilities of a system rather than a specific technical mechanism, architectural design, or method.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A native storage interface that enables a Database Management System (DBMS) to offload computational operations to storage hardware while maintaining centralized control over the data.",
+      "rationale": "Type: Technical Mechanism. While it identifies a storage interface as a contribution, it is underspecified because it does not explain the technical approach or architectural method used to maintain centralized control during offloading.",
+      "quality": "medium",
+      "revised_idea": "A native storage interface designed to facilitate the offloading of DBMS computational operations to storage hardware while ensuring centralized data control."
+    },
+    {
+      "idea": "An NDP-based execution mechanism that allows hardware-accelerated operations on the storage device to remain synchronized with and observe the host DBMS's concurrency control protocols.",
+      "rationale": "Type: Technical Mechanism. It identifies a synchronization requirement for NDP, but the central technical approach (how the mechanism observes or synchronizes with the protocols) is not detailed.",
+      "quality": "medium",
+      "revised_idea": "An NDP-based execution mechanism for synchronizing hardware-accelerated storage operations with host DBMS concurrency control protocols."
+    },
+    {
+      "idea": "A modular computational storage framework that allows the integration of custom, application-specific hardware accelerators (such as ML inference engines) as NDP operations to process stored data in situ.",
+      "rationale": "Type: Technical Mechanism. It describes a modular framework, but lacks specificity regarding the architectural methods used to achieve modularity or the mechanism for integrating accelerators.",
+      "quality": "medium",
+      "revised_idea": "A modular computational storage framework for integrating application-specific hardware accelerators as near-data processing (NDP) operations."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__TamimiBS0025",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and implementation of a hardware accelerator (DANSEN) on an FPGA with HBM for computational storage and Near-Data Processing (NDP), directly involving hardware architecture and acceleration.",
+    "title": "DANSEN: Database Acceleration on Native Computational Storage by Exploiting NDP",
+    "conference": "TRETS",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Sajjad Tamimi",
+        "display_name": "Sajjad Tamimi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Arthur Bernhardt",
+        "display_name": "Arthur Bernhardt",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Florian Stock",
+        "display_name": "Florian Stock",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ilia Petrov 0001",
+        "display_name": "Ilia Petrov",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Andreas Koch 0001",
+        "display_name": "Andreas Koch",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

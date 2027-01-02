@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A co-optimization framework for quantum logic and layout synthesis that treats the decomposition of multi-controlled Toffoli (MCT) gates as a flexible variable during the mapping process rather than using a fixed pre-decomposition routine.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific change to the traditional quantum synthesis flow—shifting from a fixed pre-decomposition step to a flexible, integrated mapping process—which is a clear and reusable design method.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A qubit mapping checking process designed to achieve SWAP-free layout synthesis by automatically determining the optimal decomposition of each Toffoli gate to satisfy hardware coupling constraints.",
+      "rationale": "This idea is redundant with the first idea. Achieving a SWAP-free layout by determining optimal decomposition is a specific objective/outcome of the co-optimization framework described in the first candidate.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A joint cost-minimization algorithm for quantum layout synthesis that optimizes a combined cost function accounting for both the overhead of different Toffoli gate decomposition methods and the number of SWAP gates required to satisfy hardware constraints.",
+      "rationale": "This idea is redundant with the first idea. The 'joint cost-minimization algorithm' is the implementation detail of the 'co-optimization framework.' The core innovation (trading off decomposition overhead vs. SWAP count) is already captured by the flexible decomposition mechanism mentioned in the first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__todaes__ChenHF25",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research addresses quantum layout synthesis and qubit mapping, which are critical processes for mapping logical quantum circuits to physical hardware based on the constraints of a specific coupling graph.",
+    "title": "Layout Synthesis for Quantum Circuits Considering Toffoli Gate Decomposition",
+    "conference": "TODAES",
+    "venue_year": 2025,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Po-Wei Chen",
+        "display_name": "Po-Wei Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Sheng-Tan Huang",
+        "display_name": "Sheng-Tan Huang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Shao-Yun Fang",
+        "display_name": "Shao-Yun Fang",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}
