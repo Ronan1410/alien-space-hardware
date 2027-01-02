@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on system-level memory management and GPU memory optimization, specifically addressing bottlenecks related to memory bandwidth and the physical memory constraints of consumer-grade GPUs through host-GPU offloading and pipelining.",
+  "ideas": [
+    "A host-offloading memory system for 3D Gaussian Splatting that stores parameters, gradients, and optimizer states in host memory and transfers only the required subsets to the GPU on demand for each forward and backward pass.",
+    "Selective offloading of geometric parameters to the CPU to perform fast frustum culling (filtering out objects outside the view frustum) without needing to transfer the entire Gaussian dataset to the GPU.",
+    "A parameter forwarding mechanism that pipelines CPU-based optimizer updates with GPU computations to overlap processing and mitigate bottlenecks caused by limited CPU compute and memory bandwidth.",
+    "A deferred optimizer update technique that minimizes unnecessary memory accesses by skipping updates for Gaussians with zero gradients."
+  ]
+}

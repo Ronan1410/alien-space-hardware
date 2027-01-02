@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "idea": "Intra-GPU prefill-decode multiplexing: A paradigm for LLM serving that executes prefill and decode phases independently within a single GPU, decoupling compute allocation from memory management to reduce resource idleness and compute redundancy.",
+      "rationale": "This is a strong technical mechanism (A). It provides a clear, identifiable architectural approach (decoupling compute allocation from memory management) to solve a specific problem (resource idleness/redundancy) in a specific context (LLM serving).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Bubble-less multiplex engine: A mechanism designed to interleave prefill and decode tasks on the GPU while eliminating idle gaps (bubbles) to maximize hardware utilization.",
+      "rationale": "This idea is redundant with the first idea. It describes the intended effect (eliminating bubbles) or a generic implementation detail (interleaving) of the multiplexing paradigm already captured in the more informative first idea.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Contention-tolerant estimator: A technical mechanism for predicting performance or resource requirements that accounts for the hardware resource contention occurring when prefill and decode tasks are executed concurrently.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. While it identifies the purpose (predicting requirements under contention), it does not explain the underlying method or model used to achieve this prediction.",
+      "quality": "medium",
+      "revised_idea": "A contention-tolerant estimator that predicts performance or resource requirements by accounting for hardware resource contention during concurrent prefill and decode execution."
+    },
+    {
+      "idea": "SLO-aware dispatcher: A scheduling mechanism that dynamically allocates GPU compute resources between prefill and decode phases to balance the trade-off between high system utilization and strict Service Level Objective (SLO) compliance.",
+      "rationale": "This is a technical mechanism (A), but it is underspecified. It describes the objective of the dispatcher (balancing utilization and SLOs) without specifying the technical approach or algorithm used for the dynamic allocation.",
+      "quality": "medium",
+      "revised_idea": "A scheduling mechanism that dynamically allocates GPU compute resources between prefill and decode phases to balance system utilization and Service Level Objective (SLO) compliance."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ChenCZXFC0SHC26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing the utilization and compute resource allocation of GPUs for LLM serving, specifically addressing hardware-level contention and execution paradigms for different phases of inference.",
+    "title": "Towards High-Goodput LLM Serving with Prefill-decode Multiplexing",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yukang Chen",
+        "display_name": "Yukang Chen",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Weihao Cui",
+        "display_name": "Weihao Cui",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Han Zhao 0005",
+        "display_name": "Han Zhao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ziyi Xu",
+        "display_name": "Ziyi Xu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xiaoze Fan",
+        "display_name": "Xiaoze Fan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Xusheng Chen",
+        "display_name": "Xusheng Chen",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yangjie Zhou 0001",
+        "display_name": "Yangjie Zhou",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Shixuan Sun 0001",
+        "display_name": "Shixuan Sun",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Bingsheng He",
+        "display_name": "Bingsheng He",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Quan Chen 0002",
+        "display_name": "Quan Chen",
+        "position": 9
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

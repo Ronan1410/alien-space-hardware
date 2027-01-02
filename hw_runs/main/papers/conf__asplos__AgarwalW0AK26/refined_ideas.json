@@ -1,0 +1,57 @@
+{
+  "ratings": [
+    {
+      "idea": "A networking configuration strategy that leverages Sub-NUMA Clustering (SNC) to localize packet reception and processing within a single chiplet, thereby reducing memory access latency through improved data locality.",
+      "rationale": "This is a Technical Mechanism. While it describes a specific strategy, it primarily involves the configuration of an existing hardware feature (SNC) to achieve a known goal (locality). It lacks a novel architectural or algorithmic modification, making it a system-level configuration rather than a strong architectural contribution.",
+      "quality": "medium",
+      "revised_idea": "A networking configuration strategy that employs Sub-NUMA Clustering (SNC) to constrain packet reception and processing to the chiplet local to the network interface, minimizing inter-chiplet memory traffic and reducing access latency."
+    },
+    {
+      "idea": "A tiered network buffer architecture (TiNA) that integrates an enhanced Network Interface Card (NIC) and networking stack to perform opportunistic Direct Cache Access (DCA). The architecture mitigates the Last Level Cache (LLC) capacity constraints inherent in localized chiplet processing by dynamically utilizing LLC slices from remote chiplets when detecting long bursts of incoming packets.",
+      "rationale": "This is a Strong Technical Mechanism. It proposes a specific new architecture (TiNA) with a clearly identified mechanism (opportunistic DCA) and a specific trigger/condition (long bursts) to solve a well-defined problem (LLC capacity constraints in chiplet-based localized processing).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__AgarwalW0AK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on chiplet-based CPU architectures, memory hierarchy management (LLC), Network Interface Card (NIC) design, and Direct Cache Access (DCA) mechanisms to optimize networking performance.",
+    "title": "TiNA: Tiered Network Buffer Architecture for Fast Networking in Chiplet-based CPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Siddharth Agarwal",
+        "display_name": "Siddharth Agarwal",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tianchen Wang",
+        "display_name": "Tianchen Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jinghan Huang 0001",
+        "display_name": "Jinghan Huang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Saksham Agarwal",
+        "display_name": "Saksham Agarwal",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nam Sung Kim",
+        "display_name": "Nam Sung Kim",
+        "position": 4
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

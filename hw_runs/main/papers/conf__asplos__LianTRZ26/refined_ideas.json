@@ -1,0 +1,70 @@
+{
+  "ratings": [
+    {
+      "idea": "Adaptive weight offloading for managing memory transfers between an integrated GPU and CPU in a superchip architecture to optimize memory utilization.",
+      "rationale": "Technical mechanism (A). It identifies an optimization approach, but it is underspecified as it does not explain the logic or parameters used to perform the 'adaptive' component.",
+      "quality": "medium",
+      "revised_idea": "An adaptive weight offloading mechanism for managing memory transfers between an integrated GPU and CPU in a superchip architecture to optimize memory utilization."
+    },
+    {
+      "idea": "Bucketization repartitioning as a mechanism to reorganize data groups for more efficient offloading and transfer between heterogeneous components.",
+      "rationale": "Technical mechanism (A). It describes a specific, identifiable method (bucketization repartitioning) for a clear architectural purpose.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Superchip-aware casting, a technique for optimizing data type conversions specifically for the constraints and capabilities of an integrated CPU-GPU package.",
+      "rationale": "Technical mechanism (A). It is underspecified; 'superchip-aware' is a descriptive label that lacks the technical detail of how the casting is actually optimized.",
+      "quality": "medium",
+      "revised_idea": "A data type conversion technique that optimizes casting operations by accounting for the specific constraints and capabilities of an integrated CPU-GPU package."
+    },
+    {
+      "idea": "Speculative execution applied to model offloading to overlap data movement between the CPU and GPU with active computation, reducing latency.",
+      "rationale": "Technical mechanism (A). It provides a clear, identifiable technical approach (speculative execution) and explains exactly how it is applied to solve a specific problem.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware-optimized implementation of the Adam optimizer specifically tailored for the Grace CPU architecture to increase training throughput.",
+      "rationale": "Weak contribution; it describes a specific implementation effort and its objective rather than a reusable technical mechanism or method.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LianTRZ26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing LLM training for a specific tightly coupled heterogeneous architecture (the Superchip) that integrates GPU and CPU on a single package using a high-speed interconnect (NVLink-C2C), directly addressing processor and memory architecture optimization.",
+    "title": "SuperOffload: Unleashing the Power of Large-Scale LLM Training on Superchips",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xinyu Lian",
+        "display_name": "Xinyu Lian",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Masahiro Tanaka",
+        "display_name": "Masahiro Tanaka",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Olatunji Ruwase",
+        "display_name": "Olatunji Ruwase",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Minjia Zhang",
+        "display_name": "Minjia Zhang",
+        "position": 3
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

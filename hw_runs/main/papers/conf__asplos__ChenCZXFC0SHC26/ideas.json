@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing the utilization and compute resource allocation of GPUs for LLM serving, specifically addressing hardware-level contention and execution paradigms for different phases of inference.",
+  "ideas": [
+    "Intra-GPU prefill-decode multiplexing: A paradigm for LLM serving that executes prefill and decode phases independently within a single GPU, decoupling compute allocation from memory management to reduce resource idleness and compute redundancy.",
+    "Bubble-less multiplex engine: A mechanism designed to interleave prefill and decode tasks on the GPU while eliminating idle gaps (bubbles) to maximize hardware utilization.",
+    "Contention-tolerant estimator: A technical mechanism for predicting performance or resource requirements that accounts for the hardware resource contention occurring when prefill and decode tasks are executed concurrently.",
+    "SLO-aware dispatcher: A scheduling mechanism that dynamically allocates GPU compute resources between prefill and decode phases to balance the trade-off between high system utilization and strict Service Level Objective (SLO) compliance."
+  ]
+}

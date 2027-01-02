@@ -1,0 +1,63 @@
+{
+  "ratings": [
+    {
+      "idea": "A caching-based serving mechanism for diffusion models that stores final generated images instead of model-specific internal features, enabling cross-model compatibility and data reuse across different model families.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific, novel approach to cache content—storing final images rather than internal features—and explains the direct technical benefit (cross-model compatibility).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An adaptive serving strategy that employs a mixture of diffusion models with varying computational scales to balance latency and image quality, using smaller models for cache-hit requests and larger models for cache-miss requests.",
+      "rationale": "This is a strong technical mechanism (Type A). It provides a clear, specific logic for a serving strategy (varying model scales based on cache status) to address a specific trade-off (latency vs. quality).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A global monitoring and orchestration mechanism for GPU resource allocation and inference workload balancing designed to maximize throughput and satisfy Service-Level Objectives (SLOs) under fluctuating request rates.",
+      "rationale": "This is a weak idea. It describes a high-level research objective and a generic system component (orchestration/monitoring) without identifying the specific technical method, algorithm, or unique mechanism that differentiates it from standard resource management.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__XiaSY0T26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research describes a system for managing GPU resource allocation and balancing inference workloads to meet Service-Level Objectives (SLOs), which falls under systems and resource management research.",
+    "title": "MoDM: Efficient Serving for Image Generation via Mixture-of-Diffusion Models",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yuchen Xia",
+        "display_name": "Yuchen Xia",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Divyam Sharma",
+        "display_name": "Divyam Sharma",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yichao Yuan",
+        "display_name": "Yichao Yuan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Souvik Kundu 0002",
+        "display_name": "Souvik Kundu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Nishil Talati",
+        "display_name": "Nishil Talati",
+        "position": 4
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

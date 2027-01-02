@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A query packing mechanism that groups requests by shared prefixes to reduce redundant loading of shared KV cache from global memory, thereby mitigating memory bandwidth bottlenecks during LLM decoding.",
+      "rationale": "This is a strong technical mechanism (optimization technique). It specifies the exact method (query packing via shared prefix grouping) and the specific hardware bottleneck it addresses (memory bandwidth during KV cache loading).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A multi-tile kernel execution strategy that replaces one-size-fits-all tiling with customized tiling to optimize on-chip resource utilization and reduce execution bubbles caused by uneven KV lengths.",
+      "rationale": "This is a strong technical mechanism (optimization/scheduling technique). It identifies a specific architectural approach (customized tiling vs. static tiling) and links it to a specific problem (execution bubbles from uneven KV lengths).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A mechanism employing multi-stream forwarding and KV cache splitting to reduce resource bubbles and minimize execution stalls in the hardware pipeline.",
+      "rationale": "This is a strong technical mechanism (architecture/dataflow). It identifies specific, identifiable hardware techniques (multi-stream forwarding and KV cache splitting) used to solve a specific pipeline issue (stalls and bubbles).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__YiZHYSWZZLL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GPU memory bandwidth and on-chip resource utilization (tiling, CTA execution, resource bubbles) for LLM decoding kernels, establishing a direct connection between software implementation and hardware physical constraints.",
+    "title": "PAT: Accelerating LLM Decoding via Prefix-Aware Attention with Resource Efficient Multi-Tile Kernel",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jinjun Yi",
+        "display_name": "Jinjun Yi",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Zhixin Zhao",
+        "display_name": "Zhixin Zhao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Yitao Hu",
+        "display_name": "Yitao Hu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ke Yan",
+        "display_name": "Ke Yan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Weiwei Sun",
+        "display_name": "Weiwei Sun",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hao Wang 0022",
+        "display_name": "Hao Wang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Laiping Zhao",
+        "display_name": "Laiping Zhao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yuhao Zhang 0006",
+        "display_name": "Yuhao Zhang",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Wenxin Li 0001",
+        "display_name": "Wenxin Li",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Keqiu Li",
+        "display_name": "Keqiu Li",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

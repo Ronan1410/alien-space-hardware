@@ -1,0 +1,88 @@
+{
+  "ratings": [
+    {
+      "idea": "A set-associative cache design that increases hash collision probability to improve set fill rates, aimed at reducing application-level write amplification for tiny-object workloads on log-structured flash devices.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific, non-intuitive technical approach (increasing hash collision probability) to solve a clear problem (write amplification in log-structured flash) and provides sufficient context for a researcher to understand the underlying concept.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Bloom filter-based indexing mechanism for flash caches designed to reduce memory overhead while maintaining high memory efficiency and a low miss ratio.",
+      "rationale": "This is a technical mechanism (Type A), but it is rated medium because the description is underspecified. While it identifies the use of Bloom filters for indexing, it does not explain the specific technical novelty or how the Bloom filter is uniquely applied to flash caches to achieve its goals, making it read more like a research objective.",
+      "quality": "medium",
+      "revised_idea": "A Bloom filter-based indexing mechanism for flash caches designed to reduce memory overhead while maintaining high memory efficiency and a low miss ratio."
+    },
+    {
+      "idea": "A hybrid hotness tracking mechanism for flash caches that achieves a low miss ratio without sacrificing memory efficiency.",
+      "rationale": "This is a weak idea because it functions as a research objective or a description of an intended result rather than a concrete technical mechanism. The term 'hybrid hotness tracking' is too generic and lacks the necessary technical detail to distinguish the contribution from existing literature.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__YangTHGLJCLLS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes architectural improvements to set-associative cache designs and indexing mechanisms specifically for flash-based storage devices (SSDs).",
+    "title": "Nemo: A Low-Write-Amplification Cache for Tiny Objects on Log-Structured Flash Devices",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xufeng Yang",
+        "display_name": "Xufeng Yang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tingting Tan",
+        "display_name": "Tingting Tan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jingxin Hu",
+        "display_name": "Jingxin Hu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Congming Gao",
+        "display_name": "Congming Gao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Mingyang Liu",
+        "display_name": "Mingyang Liu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Tianyang Jiang",
+        "display_name": "Tianyang Jiang",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jian Chen",
+        "display_name": "Jian Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Linbo Long",
+        "display_name": "Linbo Long",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Yina Lv",
+        "display_name": "Yina Lv",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jiwu Shu",
+        "display_name": "Jiwu Shu",
+        "position": 9
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

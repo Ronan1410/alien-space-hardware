@@ -1,0 +1,73 @@
+{
+  "ratings": [
+    {
+      "idea": "A Fully Sharded Expert Parallel (FSEP) paradigm that partitions expert parameters across multiple devices and utilizes All-to-All communication to reconstruct partial experts at the expert level, enabling flexible parameter re-layout to mitigate load imbalance.",
+      "rationale": "Technical Mechanism. The idea describes a specific architectural paradigm (FSEP) and details the mechanism (partitioning parameters and using All-to-All communication for reconstruction) to achieve a specific technical goal (mitigating load imbalance via re-layout).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained communication scheduling mechanism designed to minimize the overhead incurred during the re-layout of expert parameters during training.",
+      "rationale": "Technical Mechanism. While it identifies a specific component (communication scheduling) and its objective (minimizing re-layout overhead), it is underspecified as it does not explain the actual scheduling logic or method used to achieve this.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained communication scheduling mechanism designed to minimize the overhead incurred during the re-layout of expert parameters during training."
+    },
+    {
+      "idea": "A load balancing planner that formulates joint strategies for expert parameter re-layout and token routing schemes to manage dynamic workloads in Mixture-of-Experts models.",
+      "rationale": "Technical Mechanism. This represents a specific algorithmic contribution by defining a planner that uses a joint optimization approach (combining re-layout and routing) to handle dynamic workloads.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LiuWF0LL026",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on improving the efficiency of large-scale distributed training by optimizing data sharding (FSEP), communication overhead (communication scheduling), and resource allocation (load balancing planner), which are central topics in high-performance computing and distributed systems architecture.",
+    "title": "LAER-MoE: Load-Adaptive Expert Re-layout for Efficient Mixture-of-Experts Training",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xinyi Liu",
+        "display_name": "Xinyi Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yujie Wang",
+        "display_name": "Yujie Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fangcheng Fu",
+        "display_name": "Fangcheng Fu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Xuefeng Xiao 0001",
+        "display_name": "Xuefeng Xiao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Huixia Li",
+        "display_name": "Huixia Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jiashi Li",
+        "display_name": "Jiashi Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Bin Cui 0001",
+        "display_name": "Bin Cui",
+        "position": 6
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

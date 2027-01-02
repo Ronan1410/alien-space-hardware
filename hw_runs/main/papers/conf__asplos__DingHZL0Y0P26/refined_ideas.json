@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "A GPGPU programming model that supports arbitrary low-precision data types with bit widths ranging from 1 to 8, removing the limitation of power-of-two bit widths common in existing low-precision kernels.",
+      "rationale": "Technical Mechanism. The idea identifies a specific technical capability (1-8 bit widths) and a specific problem it solves (power-of-two limitation). However, it describes the capability of the model rather than the underlying mechanism that enables this support, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A GPGPU programming model that enables the use of arbitrary low-precision data types with bit widths from 1 to 8, bypassing the power-of-two bit-width constraints typical of existing low-precision kernels."
+    },
+    {
+      "idea": "A resource management framework combining a thread-block-level programming model with a hierarchical memory space to enable fine-grained control over GPU register management and memory access patterns.",
+      "rationale": "Technical Mechanism. The idea describes a structural combination of components to achieve a goal. However, 'fine-grained control' is a generic objective and the specific mechanism for how the hierarchical memory space interacts with the thread-block model to manage registers is not explained.",
+      "quality": "medium",
+      "revised_idea": "A resource management framework that integrates a thread-block-level programming model with a hierarchical memory space to provide explicit control over GPU register allocation and memory access patterns."
+    },
+    {
+      "idea": "An algebraic layout system for managing the organization of data in GPU memory, specifically tailored for the efficient handling of low-precision data types.",
+      "rationale": "Technical Mechanism. The term 'algebraic layout system' suggests a specific technical approach to data organization. However, the idea does not explain the algebraic properties or the specific layout rules that make it efficient for low-precision data.",
+      "quality": "medium",
+      "revised_idea": "An algebraic layout system for GPU memory that employs a formal algebraic framework to organize and manage the storage of arbitrary low-precision data types."
+    },
+    {
+      "idea": "A compilation mechanism that utilizes automatic vectorization and instruction selection to map arbitrary low-precision data types into optimized GPU machine code.",
+      "rationale": "Technical Mechanism. The idea identifies the specific compiler techniques used (vectorization and instruction selection). It is rated medium because these are standard compiler techniques; the contribution is their application to this specific data type, but the novelty of the implementation is not detailed.",
+      "quality": "medium",
+      "revised_idea": "A compilation mechanism that employs automatic vectorization and instruction selection to map arbitrary low-precision data types into optimized GPU machine code."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__DingHZL0Y0P26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research introduces a domain-specific language (DSL) specifically designed to optimize GPGPU hardware utilization (register management and memory access patterns) for low-precision computations.",
+    "title": "Tilus: A Tile-Level GPGPU Programming Language for Low-Precision Computation",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yaoyao Ding",
+        "display_name": "Yaoyao Ding",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Bohan Hou",
+        "display_name": "Bohan Hou",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiao Zhang",
+        "display_name": "Xiao Zhang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Allan Lin",
+        "display_name": "Allan Lin",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tianqi Chen 0001",
+        "display_name": "Tianqi Chen",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Cody Hao Yu",
+        "display_name": "Cody Hao Yu",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Yida Wang 0003",
+        "display_name": "Yida Wang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Gennady Pekhimenko",
+        "display_name": "Gennady Pekhimenko",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

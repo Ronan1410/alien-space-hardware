@@ -1,0 +1,233 @@
+{
+  "ratings": [
+    {
+      "idea": "A heterogeneous accelerator architecture that integrates three specialized RISC-V compute tiles—a vector processing tile (VEC) for double-precision HPC, a many-core tile (STX) for stencil and machine learning, and a variable-precision tile (VRP) for iterative numerical solvers—to support diverse workload classes on a single die.",
+      "rationale": "This is a high-level system description rather than a specific technical mechanism. It describes the composition of a chip but does not explain the novel mechanism of integration, scheduling, or data movement that would make the architecture itself a reusable contribution. It is also redundant with the more specific Idea 2.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A variable-precision compute tile (VRP) specifically designed for iterative numerical solvers that require the use of extended floating-point formats.",
+      "rationale": "This is a technical mechanism (hardware structure) targeting a specific class of solvers. It identifies the core approach (extended floating-point formats). It is rated medium because it is underspecified; it does not explain the mechanism by which precision is varied or how the extended formats are handled in hardware.",
+      "quality": "medium",
+      "revised_idea": "A variable-precision compute tile (VRP) that utilizes extended floating-point formats to accelerate iterative numerical solvers."
+    },
+    {
+      "idea": "A chip-level uncore infrastructure utilizing a Coherent Hub Interface (CHI) based network-on-chip (NoC) with a distributed L2 cache system and SerDes links for external memory communication.",
+      "rationale": "This describes a standard hardware configuration using industry-standard interfaces (CHI, SerDes) and common structures (distributed L2). It describes an implementation setup rather than a novel technical contribution or a new architectural mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__MantovaniBVFPML26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes the architecture, physical implementation, and bring-up of a RISC-V-based accelerator chip (EPAC) implemented in 22nm FD-SOI technology, including specific compute tile designs and a network-on-chip.",
+    "title": "EPAC: The Last Dance: Invited Paper",
+    "conference": "CF",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Filippo Mantovani",
+        "display_name": "Filippo Mantovani",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Fabio Banchelli",
+        "display_name": "Fabio Banchelli",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Pablo Vizcaino",
+        "display_name": "Pablo Vizcaino",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Roger Ferrer",
+        "display_name": "Roger Ferrer",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Oscar Palomar",
+        "display_name": "Oscar Palomar",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Francesco Minervini",
+        "display_name": "Francesco Minervini",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Jesus Labarta",
+        "display_name": "Jesus Labarta",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Mauro Olivieri",
+        "display_name": "Mauro Olivieri",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Sebastiano Pomata",
+        "display_name": "Sebastiano Pomata",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Pedro Marcuello",
+        "display_name": "Pedro Marcuello",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Jordi Cortina",
+        "display_name": "Jordi Cortina",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Alberto Moreno-Conde",
+        "display_name": "Alberto Moreno-Conde",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Josep Sans",
+        "display_name": "Josep Sans",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Roger Espasa",
+        "display_name": "Roger Espasa",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Vassilis Papaefstathiou",
+        "display_name": "Vassilis Papaefstathiou",
+        "position": 14
+      },
+      {
+        "author_id": "dblp:Nikolaos Dimou",
+        "display_name": "Nikolaos Dimou",
+        "position": 15
+      },
+      {
+        "author_id": "dblp:Giorgos Ieronymakis",
+        "display_name": "Giorgos Ieronymakis",
+        "position": 16
+      },
+      {
+        "author_id": "dblp:Antonis Psathakis",
+        "display_name": "Antonis Psathakis",
+        "position": 17
+      },
+      {
+        "author_id": "dblp:Michalis Giaourtas",
+        "display_name": "Michalis Giaourtas",
+        "position": 18
+      },
+      {
+        "author_id": "dblp:Iasonas Mastorakis",
+        "display_name": "Iasonas Mastorakis",
+        "position": 19
+      },
+      {
+        "author_id": "dblp:Manolis Marazakis",
+        "display_name": "Manolis Marazakis",
+        "position": 20
+      },
+      {
+        "author_id": "dblp:Eric Guthmuller",
+        "display_name": "Eric Guthmuller",
+        "position": 21
+      },
+      {
+        "author_id": "dblp:Andrea Bocco",
+        "display_name": "Andrea Bocco",
+        "position": 22
+      },
+      {
+        "author_id": "dblp:Jérôme Fereyre",
+        "display_name": "Jérôme Fereyre",
+        "position": 23
+      },
+      {
+        "author_id": "dblp:César Fuguet Tortolero",
+        "display_name": "César Fuguet Tortolero",
+        "position": 24
+      },
+      {
+        "author_id": "dblp:Mate Kovac",
+        "display_name": "Mate Kovac",
+        "position": 25
+      },
+      {
+        "author_id": "dblp:Mario Kovac",
+        "display_name": "Mario Kovac",
+        "position": 26
+      },
+      {
+        "author_id": "dblp:Luka Mrkovic",
+        "display_name": "Luka Mrkovic",
+        "position": 27
+      },
+      {
+        "author_id": "dblp:Josip Ramljak",
+        "display_name": "Josip Ramljak",
+        "position": 28
+      },
+      {
+        "author_id": "dblp:Luca Bertaccini",
+        "display_name": "Luca Bertaccini",
+        "position": 29
+      },
+      {
+        "author_id": "dblp:Tim Fischer 0001",
+        "display_name": "Tim Fischer",
+        "position": 30
+      },
+      {
+        "author_id": "dblp:Frank K. Gürkaynak",
+        "display_name": "Frank K. Gürkaynak",
+        "position": 31
+      },
+      {
+        "author_id": "dblp:Paul Scheffler",
+        "display_name": "Paul Scheffler",
+        "position": 32
+      },
+      {
+        "author_id": "dblp:Luca Benini",
+        "display_name": "Luca Benini",
+        "position": 33
+      },
+      {
+        "author_id": "dblp:Bhavishya Goel",
+        "display_name": "Bhavishya Goel",
+        "position": 34
+      },
+      {
+        "author_id": "dblp:Madhavan Manivannan",
+        "display_name": "Madhavan Manivannan",
+        "position": 35
+      },
+      {
+        "author_id": "dblp:Tiago Rocha",
+        "display_name": "Tiago Rocha",
+        "position": 36
+      },
+      {
+        "author_id": "dblp:Nuno Neves 0002",
+        "display_name": "Nuno Neves",
+        "position": 37
+      },
+      {
+        "author_id": "dblp:Jens Krüger 0004",
+        "display_name": "Jens Krüger",
+        "position": 38
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

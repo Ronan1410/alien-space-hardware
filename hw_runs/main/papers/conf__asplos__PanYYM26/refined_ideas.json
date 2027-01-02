@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "An adaptive mixed-precision framework for large language model training that supports subbyte precision by periodically collecting statistics on activations, gradients, and optimizer states.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific technical goal (subbyte precision for LLM training) and a concrete method to achieve it (periodically collecting statistics on activations, gradients, and optimizer states).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A precision-loss assessment methodology that utilizes two metrics: forward-pass loss divergence (quantization-induced increases in training loss) and backward-pass weight divergence (error propagation through gradients affecting model updates).",
+      "rationale": "This is a strong analytical contribution. It proposes a reusable methodology for assessing precision loss by defining two specific, identifiable technical metrics (forward-pass loss divergence and backward-pass weight divergence).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An Integer Linear Programming (ILP) optimization mechanism that determines layerwise numerical precision by minimizing overall quality loss while satisfying specific computational efficiency targets.",
+      "rationale": "This is a strong technical mechanism. It specifies a concrete optimization approach (ILP) to solve a specific problem (layerwise precision determination) with clear objectives (minimizing loss) and constraints (efficiency targets).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__PanYYM26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a framework to optimize mixed-precision training using subbyte precision, directly addressing the management of computational efficiency and numerical stability in hardware-accelerated machine learning workloads.",
+    "title": "SNIP: An Adaptive Mixed Precision Framework for Subbyte Large Language Model Training",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yunjie Pan",
+        "display_name": "Yunjie Pan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yongyi Yang",
+        "display_name": "Yongyi Yang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hanmei Yang",
+        "display_name": "Hanmei Yang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Scott A. Mahlke",
+        "display_name": "Scott A. Mahlke",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

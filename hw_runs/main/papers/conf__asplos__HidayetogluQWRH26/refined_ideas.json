@@ -1,0 +1,62 @@
+{
+  "ratings": [
+    {
+      "idea": "Adaptation of Sequence Parallelism (SP)—originally a training technique—for LLM inference to provide the high-throughput benefits of data parallelism while maintaining KV cache invariance.",
+      "rationale": "This is a Technical Mechanism (A). It proposes a specific application of a training technique to an inference context with a defined constraint (KV cache invariance). It is rated medium because while the objective and the technique are clear, the specific mechanism of 'adaptation' is underspecified.",
+      "quality": "medium",
+      "revised_idea": "A method for adapting Sequence Parallelism (SP) for LLM inference to achieve high throughput—similar to data parallelism—while ensuring KV cache invariance."
+    },
+    {
+      "idea": "Shift Parallelism, a dynamic orchestration mechanism that switches an LLM inference system between Tensor Parallelism (TP) to minimize response latency during low-traffic periods and Sequence Parallelism (SP) to maximize throughput during high-traffic periods.",
+      "rationale": "This is a Technical Mechanism (A). It describes a concrete, identifiable orchestration mechanism with clear triggers (traffic volume) and specific operational modes (TP vs SP) to optimize for conflicting metrics (latency vs throughput).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__HidayetogluQWRH26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GPU communication and parallelism strategies (Tensor, Data, and Sequence Parallelism) to improve the latency and throughput of LLM inference on hardware accelerators, which directly relates to hardware performance and resource utilization.",
+    "title": "Shift Parallelism: Low-Latency, High-Throughput LLM Inference for Dynamic Workloads",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mert Hidayetoglu",
+        "display_name": "Mert Hidayetoglu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Aurick Qiao",
+        "display_name": "Aurick Qiao",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Michael Wyatt",
+        "display_name": "Michael Wyatt",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jeff Rasley",
+        "display_name": "Jeff Rasley",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuxiong He",
+        "display_name": "Yuxiong He",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Samyam Rajbhandari",
+        "display_name": "Samyam Rajbhandari",
+        "position": 5
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "ratings": [
+    {
+      "idea": "A computation abstraction mechanism that decomposes LLM workloads into unified, fine-grained meta primitives to smooth out variability caused by dynamic input-output lengths on tile-based hardware accelerators.",
+      "rationale": "This is a Technical Mechanism. It describes a framework for workload decomposition to handle dynamic shapes. However, it is rated medium because it remains somewhat abstract; it identifies the 'what' (decomposition into meta primitives) but lacks the 'how' (the specific logic or method of decomposition).",
+      "quality": "medium",
+      "revised_idea": "A computation abstraction mechanism that decomposes LLM workloads into unified, fine-grained meta primitives to mitigate performance variability caused by dynamic input-output lengths on tile-based hardware accelerators."
+    },
+    {
+      "idea": "An architecture-aware meta-kernel for Attention layers that optimizes the GEMM-Softmax-GEMM computational pattern by utilizing tile sizes tailored to the underlying hardware architecture.",
+      "rationale": "This is rated weak because the central technical approach—tailoring tile sizes to the underlying architecture—is a standard optimization practice in hardware acceleration and does not constitute a novel or specific research contribution in this context.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A virtual padding scheme for Linear layers that enables the use of high-efficiency GEMM primitives with fixed tile sizes while adapting to dynamic shape changes in the workload.",
+      "rationale": "This is a Strong Technical Mechanism. It describes a specific, identifiable technique (virtual padding) used to solve a concrete problem (reconciling fixed-tile hardware efficiency with dynamic workload shapes) in a way that is understandable and reusable without the full paper.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__SongTHLWMXSJY0L26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on optimizing LLM serving for AI accelerators (specifically DSAs and NPUs) by designing kernel abstractions and padding schemes that map computations to tile-based hardware programming models.",
+    "title": "XY-Serve: End-to-End Versatile Production Serving for Dynamic LLM Workloads",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mingcong Song",
+        "display_name": "Mingcong Song",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xinru Tang",
+        "display_name": "Xinru Tang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Fengfan Hou",
+        "display_name": "Fengfan Hou",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Jing Li",
+        "display_name": "Jing Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Wei Wei",
+        "display_name": "Wei Wei",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yipeng Ma",
+        "display_name": "Yipeng Ma",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Runqiu Xiao",
+        "display_name": "Runqiu Xiao",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Hongjie Si",
+        "display_name": "Hongjie Si",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Dingcheng Jiang",
+        "display_name": "Dingcheng Jiang",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Shouyi Yin",
+        "display_name": "Shouyi Yin",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yang Hu 0001",
+        "display_name": "Yang Hu",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Guoping Long",
+        "display_name": "Guoping Long",
+        "position": 11
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

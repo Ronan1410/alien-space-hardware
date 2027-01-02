@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research focuses on optimizing LLM serving for AI accelerators (specifically DSAs and NPUs) by designing kernel abstractions and padding schemes that map computations to tile-based hardware programming models.",
+  "ideas": [
+    "A computation abstraction mechanism that decomposes LLM workloads into unified, fine-grained meta primitives to smooth out variability caused by dynamic input-output lengths on tile-based hardware accelerators.",
+    "An architecture-aware meta-kernel for Attention layers that optimizes the GEMM-Softmax-GEMM computational pattern by utilizing tile sizes tailored to the underlying hardware architecture.",
+    "A virtual padding scheme for Linear layers that enables the use of high-efficiency GEMM primitives with fixed tile sizes while adapting to dynamic shape changes in the workload."
+  ]
+}

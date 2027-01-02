@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a wafer-scale SRAM-based Computing-in-Memory (CIM) architecture and specific hardware-level mechanisms for pipelining, memory management, and core mapping on a network-on-wafer.",
+  "ideas": [
+    "A wafer-scale SRAM-based Computing-in-Memory (CIM) architecture that performs LLM operations in situ within the first-level SRAM to eliminate off-chip data migration.",
+    "Token-grained pipelining, a fine-grained pipeline mechanism that operates at the token level rather than the sequence level to mitigate utilization losses caused by varying input sequence lengths.",
+    "Distributed dynamic KV cache management that decouples compute assignment from memory allocation, utilizing fragmented SRAM CIM memory within already-allocated cores to store the KV cache and reduce dedicated memory overhead.",
+    "A communication-aware and fault-tolerant core mapping strategy for network-on-wafer architectures that optimizes the placement of transformer blocks to minimize inter-stage communication and maintain intra-stage locality while accounting for core-level hardware defects."
+  ]
+}

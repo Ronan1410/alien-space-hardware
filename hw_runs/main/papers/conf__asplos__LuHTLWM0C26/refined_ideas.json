@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "Step-level sequence parallelism: A mechanism to dynamically adjust the degree of sequence parallelism for individual requests at each computational step, allowing resource allocation to be tailored to specific request deadlines.",
+      "rationale": "This is a strong technical mechanism. It specifies the granularity (step-level), the action (dynamically adjusting the degree of parallelism), and the objective (deadline-tailored resource allocation), making it a distinct and understandable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Round-based scheduling mechanism: A scheduling framework that discretizes time into fixed rounds to make deadline-aware scheduling computationally tractable for iterative, high-cost workloads.",
+      "rationale": "This is a strong technical mechanism. It defines a concrete approach (discretization of time into fixed rounds) to solve a specific problem (computational tractability of deadline-aware scheduling for iterative workloads).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Joint request packing: A mechanism for grouping heterogeneous requests to minimize the frequency of late completions and improve Service Level Objective (SLO) attainment.",
+      "rationale": "This is a technical mechanism, but it is rated medium because 'grouping heterogeneous requests' is a relatively generic approach (similar to standard batching or packing). It lacks the specific technical detail or heuristic used to perform the packing that would make it a strong, standalone contribution.",
+      "quality": "medium",
+      "revised_idea": "Joint request packing: A mechanism for grouping heterogeneous requests into batches based on their specific constraints to minimize late completions and improve Service Level Objective (SLO) attainment."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LuHTLWM0C26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on optimizing GPU utilization and managing hardware resource allocation through advanced scheduling and dynamic parallelism strategies (specifically sequence parallelism) for iterative transformer-based workloads.",
+    "title": "TetriServe: Efficiently Serving Mixed DiT Workloads",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Runyu Lu",
+        "display_name": "Runyu Lu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shiqi He",
+        "display_name": "Shiqi He",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Wenxuan Tan",
+        "display_name": "Wenxuan Tan",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shenggui Li",
+        "display_name": "Shenggui Li",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Ruofan Wu 0001",
+        "display_name": "Ruofan Wu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jeff J. Ma",
+        "display_name": "Jeff J. Ma",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Ang Chen 0001",
+        "display_name": "Ang Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Mosharaf Chowdhury",
+        "display_name": "Mosharaf Chowdhury",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

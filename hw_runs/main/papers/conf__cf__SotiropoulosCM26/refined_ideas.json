@@ -1,0 +1,47 @@
+{
+  "ratings": [
+    {
+      "idea": "Argument Fusion, a technique that merges multiple independent kernel arguments into a single contiguous buffer to reduce the overhead of frequent allocation, transfer, and deallocation operations during host-device communication.",
+      "rationale": "This is a Technical Mechanism. It describes a specific, identifiable optimization technique (merging independent arguments into a contiguous buffer) and the specific problem it solves (overhead of allocation and transfer), making it a standalone and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Argument Fusion+, an optimization method that integrates buffer fusion with the use of pinned memory and asynchronous CUDA transfers to improve data movement efficiency in heterogeneous computing environments.",
+      "rationale": "This is a Technical Mechanism, but it is redundant. It describes the same underlying mechanism as the first idea (buffer fusion) combined with standard, well-known CUDA features (pinned memory and asynchronous transfers). It does not provide a genuinely distinct technical method beyond the initial fusion technique.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__SotiropoulosCM26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes software-level techniques (Argument Fusion) to optimize host-device communication and interconnect utilization, directly addressing hardware-related data movement bottlenecks in heterogeneous GPU systems.",
+    "title": "Evaluating the benefits of Argument Fusion: Optimizing host-device communication",
+    "conference": "CF",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dionisis-Odysseas Sotiropoulos",
+        "display_name": "Dionisis-Odysseas Sotiropoulos",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Alessandro Capotondi",
+        "display_name": "Alessandro Capotondi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Andrea Marongiu",
+        "display_name": "Andrea Marongiu",
+        "position": 2
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

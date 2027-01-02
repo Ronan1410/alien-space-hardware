@@ -1,0 +1,84 @@
+{
+  "ratings": [
+    {
+      "idea": "A wafer-scale SRAM-based Computing-in-Memory (CIM) architecture that performs LLM operations in situ within the first-level SRAM to eliminate off-chip data migration.",
+      "rationale": "Technical Mechanism. It describes a concrete hardware architecture (wafer-scale CIM) and a specific placement (L1 SRAM) to solve a well-defined problem (off-chip data migration for LLMs).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Token-grained pipelining, a fine-grained pipeline mechanism that operates at the token level rather than the sequence level to mitigate utilization losses caused by varying input sequence lengths.",
+      "rationale": "Technical Mechanism. It identifies a specific scheduling/pipelining granularity (token-level vs. sequence-level) and the technical objective it achieves (mitigating utilization loss).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Distributed dynamic KV cache management that decouples compute assignment from memory allocation, utilizing fragmented SRAM CIM memory within already-allocated cores to store the KV cache and reduce dedicated memory overhead.",
+      "rationale": "Technical Mechanism. It describes a specific resource management strategy (decoupling compute from memory) and a concrete implementation method (using fragmented CIM memory) to reduce overhead.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A communication-aware and fault-tolerant core mapping strategy for network-on-wafer architectures that optimizes the placement of transformer blocks to minimize inter-stage communication and maintain intra-stage locality while accounting for core-level hardware defects.",
+      "rationale": "Technical Mechanism. It describes a specific mapping algorithm/strategy for a network-on-wafer system with clear constraints (communication, locality, and fault tolerance).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__LiuP0ZZ00026",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a wafer-scale SRAM-based Computing-in-Memory (CIM) architecture and specific hardware-level mechanisms for pipelining, memory management, and core mapping on a network-on-wafer.",
+    "title": "Ouroboros: Wafer-Scale SRAM CIM with Token-Grained Pipelining for Large Language Model Inference",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yiqi Liu",
+        "display_name": "Yiqi Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yudong Pan",
+        "display_name": "Yudong Pan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mengdi Wang 0004",
+        "display_name": "Mengdi Wang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shixin Zhao",
+        "display_name": "Shixin Zhao",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haonan Zhu",
+        "display_name": "Haonan Zhu",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yinhe Han 0001",
+        "display_name": "Yinhe Han",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Lei Zhang 0008",
+        "display_name": "Lei Zhang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ying Wang 0001",
+        "display_name": "Ying Wang",
+        "position": 7
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

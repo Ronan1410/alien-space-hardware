@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes a compiler and specialized data formats to optimize sparse computations specifically for GPU hardware, explicitly targeting the utilization of Tensor Cores.",
+  "ideas": [
+    "A method for representing sparse computations using indirect Einsums, which rewrites format-agnostic Einsums into format-conscious operations that map sparse data and metadata onto dense tensor operations via indirect indexing.",
+    "A compiler extension for the PyTorch compiler that enables the generation of GPU code specifically optimized for Tensor Core-accelerated indirect Einsums.",
+    "Two fixed-length sparse tensor formats, GroupCOO and BlockGroupCOO, designed to align with indirect Einsum operations to facilitate efficient execution on GPU hardware."
+  ]
+}

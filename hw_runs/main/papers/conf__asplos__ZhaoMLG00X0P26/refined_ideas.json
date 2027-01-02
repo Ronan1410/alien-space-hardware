@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A memory management strategy that overcomes GPU memory capacity limitations by offloading datasets to CPU memory and loading them into the GPU only when required for processing.",
+      "rationale": "This is a Technical Mechanism (A), but it describes a generic research objective or a well-known technique (demand paging/swapping) rather than a specific, novel mechanism. It lacks detail on how the offloading is managed.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A pipelining mechanism that utilizes application-specific memory access patterns to overlap CPU-GPU communication with concurrent CPU and GPU computations.",
+      "rationale": "This is a Technical Mechanism (A). It identifies a specific approach (pipelining based on access patterns) to achieve a technical goal (overlapping communication and computation). It is rated medium because it is underspecified regarding how the patterns are utilized to drive the pipeline.",
+      "quality": "medium",
+      "revised_idea": "A pipelining mechanism that utilizes application-specific memory access patterns to schedule data transfers, thereby overlapping CPU-GPU communication with concurrent CPU and GPU computations."
+    },
+    {
+      "idea": "A communication optimization technique that leverages insights into memory access patterns to reduce the total volume of data transferred between the CPU and GPU.",
+      "rationale": "This is a Technical Mechanism (A), but it is a generic statement of intended improvement. 'Leveraging insights' is not a concrete mechanism; it does not explain how the data volume is reduced (e.g., through compression, tiling, or caching).",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__ZhaoMLG00X0P26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on managing memory hierarchy constraints (GPU vs. CPU memory capacity) and optimizing CPU-GPU communication through pipelining and data transfer reduction, which are central themes in computer architecture and systems research.",
+    "title": "CLM: Removing the GPU Memory Barrier for 3D Gaussian Splatting",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Hexu Zhao",
+        "display_name": "Hexu Zhao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiwen Min",
+        "display_name": "Xiwen Min",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Xiaoteng Liu",
+        "display_name": "Xiaoteng Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Moonjun Gong",
+        "display_name": "Moonjun Gong",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yiming Li 0003",
+        "display_name": "Yiming Li",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Ang Li 0006",
+        "display_name": "Ang Li",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Saining Xie",
+        "display_name": "Saining Xie",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Jinyang Li 0001",
+        "display_name": "Jinyang Li",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Aurojit Panda",
+        "display_name": "Aurojit Panda",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A method for representing sparse computations using indirect Einsums, which rewrites format-agnostic Einsums into format-conscious operations that map sparse data and metadata onto dense tensor operations via indirect indexing.",
+      "rationale": "This is a strong technical mechanism. It identifies a specific method (indirect Einsums) and explains the underlying mechanism (rewriting format-agnostic to format-conscious operations using indirect indexing) to achieve the goal of mapping sparse data to dense operations.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A compiler extension for the PyTorch compiler that enables the generation of GPU code specifically optimized for Tensor Core-accelerated indirect Einsums.",
+      "rationale": "This is a weak contribution. It describes a tool (a compiler extension) and a goal (optimized code for Tensor Cores), but it fails to specify the technical mechanism or optimization technique used to achieve that performance. It is essentially a statement of intended improvement.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "Two fixed-length sparse tensor formats, GroupCOO and BlockGroupCOO, designed to align with indirect Einsum operations to facilitate efficient execution on GPU hardware.",
+      "rationale": "This is a technical mechanism (data structure design). It introduces specific new formats (GroupCOO and BlockGroupCOO), but it is rated medium because the internal structure and layout of these formats are not described, making it underspecified.",
+      "quality": "medium",
+      "revised_idea": "Two fixed-length sparse tensor formats, GroupCOO and BlockGroupCOO, structured to align with indirect Einsum operations to facilitate efficient GPU execution."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__WonAAE26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a compiler and specialized data formats to optimize sparse computations specifically for GPU hardware, explicitly targeting the utilization of Tensor Cores.",
+    "title": "Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Jaeyeon Won",
+        "display_name": "Jaeyeon Won",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Willow Ahrens",
+        "display_name": "Willow Ahrens",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Saman P. Amarasinghe",
+        "display_name": "Saman P. Amarasinghe",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joel S. Emer",
+        "display_name": "Joel S. Emer",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

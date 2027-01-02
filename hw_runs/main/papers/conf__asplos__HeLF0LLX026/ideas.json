@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The paper proposes a systems-level optimization for GPU utilization in LLM reinforcement learning, introducing a speculative decoding inference engine and a workload scheduling strategy to mitigate hardware underutilization (GPU bubbles).",
+  "ideas": [
+    "A speculative decoding inference engine that utilizes the similarity of token sequences from historical rollout iterations to generate accurate draft sequences, accelerating the generation process during the rollout stage of reinforcement learning.",
+    "A two-tier scheduling strategy that leverages historical rollout distribution data to balance workloads among rollout workers, reducing GPU underutilization (bubbles) caused by imbalances in rollout lengths within the same batch."
+  ]
+}

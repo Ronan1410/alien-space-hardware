@@ -1,0 +1,64 @@
+{
+  "ratings": [
+    {
+      "idea": "A host-offloading memory system for 3D Gaussian Splatting that stores parameters, gradients, and optimizer states in host memory and transfers only the required subsets to the GPU on demand for each forward and backward pass.",
+      "rationale": "Technical Mechanism: It describes a specific architectural memory management approach, identifying the data types involved (parameters, gradients, optimizer states) and the mechanism (on-demand subset transfer) for both forward and backward passes.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "Selective offloading of geometric parameters to the CPU to perform fast frustum culling (filtering out objects outside the view frustum) without needing to transfer the entire Gaussian dataset to the GPU.",
+      "rationale": "Weak: This is a redundant restatement of the first idea, describing a specific functional application (frustum culling) of the broader memory offloading mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parameter forwarding mechanism that pipelines CPU-based optimizer updates with GPU computations to overlap processing and mitigate bottlenecks caused by limited CPU compute and memory bandwidth.",
+      "rationale": "Technical Mechanism: It identifies a specific scheduling/concurrency mechanism (parameter forwarding/pipelining) to overlap distinct CPU and GPU tasks to address bandwidth and compute constraints.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A deferred optimizer update technique that minimizes unnecessary memory accesses by skipping updates for Gaussians with zero gradients.",
+      "rationale": "Technical Mechanism: It describes a specific algorithmic optimization (deferred updates) that uses a clear condition (zero gradients) to reduce memory traffic.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__0005JLY26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research focuses on system-level memory management and GPU memory optimization, specifically addressing bottlenecks related to memory bandwidth and the physical memory constraints of consumer-grade GPUs through host-GPU offloading and pipelining.",
+    "title": "GS-Scale: Unlocking Large-Scale 3D Gaussian Splatting Training via Host Offloading",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Donghyun Lee 0005",
+        "display_name": "Donghyun Lee",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dawoon Jeong 0001",
+        "display_name": "Dawoon Jeong",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jae W. Lee",
+        "display_name": "Jae W. Lee",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Hongil Yoon",
+        "display_name": "Hongil Yoon",
+        "position": 3
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

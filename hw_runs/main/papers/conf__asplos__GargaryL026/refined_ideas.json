@@ -1,0 +1,59 @@
+{
+  "ratings": [
+    {
+      "idea": "A JSON parsing algorithm optimized for GPU architectures that minimizes branching and maximizes parallelism to mitigate the performance penalties typically associated with branch-heavy parsing on SIMT hardware.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak because it is a generic statement of optimization goals. Minimizing branching and maximizing parallelism are standard objectives for GPU programming and do not describe a specific, novel method or algorithm.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A parallelized parsing pipeline that decomposes the JSON parsing task into three specialized phases—UTF validation, tokenization, and nesting structure recognition—optimized via GPU intrinsic functions and CUDA libraries.",
+      "rationale": "This is a Strong Technical Mechanism. It identifies a concrete architectural approach (a three-phase decomposed pipeline) and specifies the exact components of that pipeline, making the contribution identifiable and reusable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A specialized output format designed to facilitate the parallel construction of parsed JSON data structures on a GPU.",
+      "rationale": "This is a Technical Mechanism. While it identifies a specific contribution (a specialized data format), it is rated medium because it does not describe the characteristics of the format or how it enables parallelism, leaving it underspecified.",
+      "quality": "medium",
+      "revised_idea": "A specialized output format for parsed JSON data designed to enable the parallel construction of data structures on GPU hardware."
+    },
+    {
+      "idea": "A dependency-breaking mechanism for JSON parsing that enables the parallel processing of a single large JSON file by reducing the sequential constraints inherent in the parsing process.",
+      "rationale": "This is a Technical Mechanism, but it is rated weak as it describes a research objective (breaking dependencies/reducing sequential constraints) rather than a concrete mechanism or algorithm used to achieve that goal.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__asplos__GargaryL026",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research presents an algorithm specifically tailored to exploit GPU architectures by minimizing branching and maximizing parallelism, directly addressing the hardware-specific constraints of SIMT (Single Instruction, Multiple Threads) execution models.",
+    "title": "cuJSON: A Highly Parallel JSON Parser for GPUs",
+    "conference": "ASPLOS",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ashkan Vedadi Gargary",
+        "display_name": "Ashkan Vedadi Gargary",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Soroosh Safari Loaliyan",
+        "display_name": "Soroosh Safari Loaliyan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhijia Zhao 0001",
+        "display_name": "Zhijia Zhao",
+        "position": 2
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

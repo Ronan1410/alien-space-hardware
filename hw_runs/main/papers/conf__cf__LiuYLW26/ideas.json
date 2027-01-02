@@ -1,0 +1,8 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research explicitly addresses the memory bottleneck created by Key/Value (KV) caches in long-context language models and proposes architectural changes to improve training throughput and inference latency, which are direct hardware performance metrics.",
+  "ideas": [
+    "A hierarchical attention mechanism that organizes Key/Value (KV) caches into multi-level tiers (local, session, and long-term) and employs dynamic routing to manage attention across these levels to reduce memory overhead.",
+    "A broadcast-routed memory fusion technique (FastMKA) that aggregates multiple memory sources before the attention computation is performed, aimed at reducing runtime overhead and increasing training throughput."
+  ]
+}

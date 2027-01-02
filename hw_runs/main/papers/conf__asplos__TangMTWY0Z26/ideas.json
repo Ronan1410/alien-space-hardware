@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research focuses on optimizing distributed computation (tensor parallelism) and memory bandwidth utilization (KV cache reduction) for large-scale model inference, which are critical system-level and hardware-efficiency concerns.",
+  "ideas": [
+    "A tensor parallelism scheme (TPLA) that partitions both the latent representation and each attention head's input dimension across multiple devices, performing independent attention on each shard and aggregating results via all-reduce to reduce per-device KV cache memory.",
+    "Orthogonal reparameterizations of RMSNorm and softmax, instantiated using Hadamard and PCA transforms, designed to mitigate numerical discrepancies that arise when slicing latent vectors across multiple devices.",
+    "A prefill-decode separation scheme that optimizes inference by utilizing standard Multi-Head Latent Attention (MLA) during the compute-bound prefill phase and switching to the TPLA scheme during the memory-bound decoding phase."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A hierarchical attention mechanism that organizes Key/Value (KV) caches into multi-level tiers (local, session, and long-term) and employs dynamic routing to manage attention across these levels to reduce memory overhead.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific architectural structure (multi-level KV cache tiers) and a concrete implementation method (dynamic routing) to achieve a specific goal (reducing memory overhead), making it a complete and standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A broadcast-routed memory fusion technique (FastMKA) that aggregates multiple memory sources before the attention computation is performed, aimed at reducing runtime overhead and increasing training throughput.",
+      "rationale": "This is a technical mechanism (Type A). It names a specific technique (FastMKA) and describes its functional operation (broadcast-routed memory fusion for source aggregation) to improve performance, which is sufficiently specific to be a standalone contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__cf__LiuYLW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research explicitly addresses the memory bottleneck created by Key/Value (KV) caches in long-context language models and proposes architectural changes to improve training throughput and inference latency, which are direct hardware performance metrics.",
+    "title": "MKA: Memory-Keyed Attention for Efficient Long-Context Reasoning",
+    "conference": "CF",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Dong Liu 0049",
+        "display_name": "Dong Liu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yanxuan Yu",
+        "display_name": "Yanxuan Yu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ben Lengerich",
+        "display_name": "Ben Lengerich",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ying Nian Wu",
+        "display_name": "Ying Nian Wu",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
