@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper proposes a new 3D NAND-centric hardware architecture (NVLLM) involving wafer-to-wafer stacking, the integration of CMOS logic with multi-plane 3D NAND, and specific microarchitectural components like error correction code (ECC) units and out-of-order processing element (PE) lanes.",
+  "ideas": [
+    "A hybrid LLM inference workload partitioning strategy that offloads Feed-Forward Network (FFN) computations into 3D NAND flash while executing attention operations on lightweight CMOS logic with external DRAM to minimize DRAM-bound weight movement.",
+    "A 3D NAND-centric hardware integration technique using wafer-to-wafer stacking to tightly integrate multi-plane 3D NAND with compute pipelines, error correction code (ECC) units, and buffers, enabling page-level weight access without traversing DRAM.",
+    "A microarchitectural execution mechanism that decomposes GEMM/GEMV operations into dot-product primitives executed by out-of-order processing element (PE) lanes that operate directly on raw NAND reads with integrated ECC.",
+    "A KV-cache-aware scheduler designed to sustain inference throughput as the context length of the Large Language Model increases."
+  ]
+}

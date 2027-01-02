@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "Selective Gaussian Sorting (SGS), an algorithmic technique that reduces rendering overhead by reusing sorted results from previous frames and utilizing periodic corrections to maintain image quality.",
+      "rationale": "This is a strong technical mechanism (Type A). It clearly identifies the central approach (temporal reuse of sorted results combined with periodic corrections) and provides enough detail to understand the method without the original paper.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fine-grained hardware pipeline designed to hide the latency associated with the sorting stage in 4D Gaussian Splatting rendering.",
+      "rationale": "This represents a technical mechanism (Type A), but it is underspecified. While it identifies the goal (hiding latency) and the structure (fine-grained pipeline), it does not explain the specific mechanism by which the latency is hidden, making it a medium-quality contribution.",
+      "quality": "medium",
+      "revised_idea": "A fine-grained hardware pipeline architecture designed to hide the latency of the sorting stage within the 4D Gaussian Splatting rendering process."
+    },
+    {
+      "idea": "A parallel rasterization unit that reduces computational operations through a parameter sharing mechanism.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the hardware component (parallel rasterization unit) and the specific method used to achieve the optimization (parameter sharing mechanism), making it a distinct and identifiable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KimKJR26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes an algorithm-hardware co-design for a 4D Gaussian Splatting accelerator, explicitly proposing architectural components such as a fine-grained pipeline and a parallel rasterization unit.",
+    "title": "Relay-GS: Reusing Temporal Sort Information for 4D Gaussian Splatting Acceleration",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Yeonggeon Kim",
+        "display_name": "Yeonggeon Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seongmin Ki",
+        "display_name": "Seongmin Ki",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sangkyu Jeon",
+        "display_name": "Sangkyu Jeon",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sungju Ryu",
+        "display_name": "Sungju Ryu",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

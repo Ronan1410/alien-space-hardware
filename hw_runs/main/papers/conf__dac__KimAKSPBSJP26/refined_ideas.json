@@ -1,0 +1,83 @@
+{
+  "ratings": [
+    {
+      "idea": "A CXL-based near-memory processing (NMP) architecture designed to offload Approximate Nearest Neighbor (ANN) search pipelines, addressing the scalability and latency limitations of CPU, GPU, and SSD-based architectures.",
+      "rationale": "This is a Technical Mechanism. It identifies the specific interconnect (CXL) and the deployment model (NMP) for a specific workload (ANN). However, it is rated medium because it describes the system-level objective and integration rather than the specific internal mechanism that makes the architecture novel.",
+      "quality": "medium",
+      "revised_idea": "A near-memory processing (NMP) architecture utilizing the CXL protocol to offload Approximate Nearest Neighbor (ANN) search pipelines, aimed at reducing latency and increasing scalability compared to CPU, GPU, or SSD-centric designs."
+    },
+    {
+      "idea": "A fine-grained, deeply pipelined dataflow architecture that transforms the ANN search pipeline to maximize throughput for fine-grained data access patterns.",
+      "rationale": "This is a Technical Mechanism. It specifies the design approach (deeply pipelined dataflow) and the target optimization (throughput for fine-grained access). It is rated medium because the term 'transforms the ANN search pipeline' is underspecified—it does not explain how the transformation is achieved.",
+      "quality": "medium",
+      "revised_idea": "A deeply pipelined dataflow architecture designed to maximize throughput for Approximate Nearest Neighbor (ANN) search by optimizing the pipeline for fine-grained data access patterns."
+    },
+    {
+      "idea": "An asynchronous hashing mechanism that employs speculative execution to hide hash-check latency, preventing pipeline stalls during the search process.",
+      "rationale": "This is a Strong Technical Mechanism. It clearly identifies the mechanism (asynchronous hashing), the specific technique used (speculative execution), the problem being solved (hash-check latency), and the resulting hardware benefit (preventing pipeline stalls). It is specific and standalone.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KimAKSPBSJP26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research proposes a near-memory processing (NMP) architecture implemented on CXL hardware, focusing on hardware acceleration, dataflow architecture design, and speculative execution mechanisms to optimize memory-centric workloads.",
+    "title": "CANNON: A CXL-Based Near-Memory Processing Architecture for Approximate Nearest Neighbor Search on Real Hardware",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ganghyun Kim",
+        "display_name": "Ganghyun Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Hyeonjun An",
+        "display_name": "Hyeonjun An",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Hyunjoon Kim",
+        "display_name": "Hyunjoon Kim",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Rathijit Sen",
+        "display_name": "Rathijit Sen",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Kangkyu Park",
+        "display_name": "Kangkyu Park",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Jinho Baek",
+        "display_name": "Jinho Baek",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Kwangsik Shin",
+        "display_name": "Kwangsik Shin",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Youngpyo Joo",
+        "display_name": "Youngpyo Joo",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Kwanghyun Park 0001",
+        "display_name": "Kwanghyun Park",
+        "position": 8
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

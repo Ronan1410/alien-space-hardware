@@ -1,0 +1,52 @@
+{
+  "ratings": [
+    {
+      "idea": "A hardware-aware dynamic routing framework for multi-LLM serving that utilizes real-time hardware telemetry—including queue lengths, KV-cache utilization, and recent latency metrics (TTFT/TPOT)—to replace static cost modeling and improve service-level objective (SLO) attainment.",
+      "rationale": "This is a technical mechanism (Type A). It identifies a specific architectural approach (dynamic routing) and defines the exact methodology (replacing static cost models with real-time telemetry) along with the specific telemetry parameters used (queue length, KV-cache, TTFT/TPOT).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A lightweight latency prediction mechanism that estimates per-model-per-GPU serving time by fusing model-specific features (such as architecture, size, and input length) with dynamic hardware-level performance metrics.",
+      "rationale": "This is a technical mechanism (Type A). It describes a specific algorithmic approach (feature fusion) for a distinct task (latency prediction) and specifies the categories of features being fused (model-specific vs. hardware-level). While related to the routing framework in the first idea, it describes a distinct technical component (the estimator).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KabirXZL26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes a routing framework that optimizes software-level model selection by incorporating real-time hardware-specific metrics, such as GPU utilization, KV-cache usage, and hardware-dependent latency (TTFT/TPOT), to manage resource contention and performance.",
+    "title": "HW-Router: Hardware-Aware Routing for Scalable Multi-LLM Serving",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Ahasan Kabir",
+        "display_name": "Ahasan Kabir",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jiaqi Xue",
+        "display_name": "Jiaqi Xue",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Mengxin Zheng",
+        "display_name": "Mengxin Zheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Qian Lou",
+        "display_name": "Qian Lou",
+        "position": 3
+      }
+    ],
+    "idea_count": 2,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

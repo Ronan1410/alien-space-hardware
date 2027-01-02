@@ -1,0 +1,9 @@
+{
+  "paper_relevance": "hardware_adjacent",
+  "relevance_rationale": "The research proposes an inference system specifically designed to manage physical memory constraints of GPU devices by optimizing CPU-to-GPU offloading and scheduling for Mixture-of-Experts (MoE) models.",
+  "ideas": [
+    "A transformer-based routing path predictor that estimates expert usage across all Mixture-of-Experts (MoE) layers in a single forward pass, enabling the system to anticipate memory requirements before execution.",
+    "A token scheduling mechanism that groups tokens with similar predicted routing paths to improve expert utilization and reduce the frequency of expert loading operations between CPU and GPU memory.",
+    "A predictive expert caching system that proactively loads required expert modules into GPU memory based on predictor output and incorporates a runtime correction mechanism to handle mispredictions."
+  ]
+}

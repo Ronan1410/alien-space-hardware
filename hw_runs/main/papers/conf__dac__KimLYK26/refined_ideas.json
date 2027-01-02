@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A stage-wise multi-precision quantization scheme (utilizing MXINT8, MXINT4, and MXINT2) that dynamically assigns bit-widths based on the spatial and semantic importance of the data.",
+      "rationale": "This is a strong technical mechanism. It specifies the exact precision formats used (MXINT8/4/2) and the logic for the dynamic assignment (spatial and semantic importance), making it a concrete and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hardware accelerator architecture incorporating a block-wise multi-precision compute engine and a dedicated mask management unit to handle variable-precision operations and the spatial requirements of masked diffusion.",
+      "rationale": "This is a strong technical mechanism. It describes a specific hardware architecture with identifiable components (block-wise multi-precision compute engine, mask management unit) and clearly defines their purpose within the system.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A timestep-aware scheduling strategy designed to optimize the execution flow and reduce computational redundancy during the iterative process of masked diffusion.",
+      "rationale": "This is a technical mechanism, but it is rated medium because the specific implementation of the 'scheduling strategy' is underspecified. While it identifies the trigger (timestep-awareness) and the goal (reduce redundancy), it lacks the detail of how the scheduling is actually performed compared to the previous two ideas.",
+      "quality": "medium",
+      "revised_idea": "A timestep-aware scheduling strategy that optimizes execution flow and reduces computational redundancy by adapting the scheduling of operations to the specific requirements of each iteration in the masked diffusion process."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KimLYK26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a hardware-software co-designed accelerator featuring a specific compute engine architecture and a mask management unit for image generation.",
+    "title": "MASQ: Accelerating Masked Diffusion via Stage-Wise Multi-Precision Quantization",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seeyeon Kim",
+        "display_name": "Seeyeon Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jaehun Lee",
+        "display_name": "Jaehun Lee",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Sungyeob Yoo",
+        "display_name": "Sungyeob Yoo",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Joo-Young Kim 0001",
+        "display_name": "Joo-Young Kim",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

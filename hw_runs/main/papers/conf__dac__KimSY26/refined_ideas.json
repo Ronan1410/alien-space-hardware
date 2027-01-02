@@ -1,0 +1,53 @@
+{
+  "ratings": [
+    {
+      "idea": "A TDX-aware function snapshotting mechanism that records a verified function state associated with its Trust Domain (TD) to allow on-demand restoration, bypassing the full initialization latency of Confidential Virtual Machines (CVMs).",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies the mechanism (function snapshotting), the specific technical approach (recording verified state associated with a TD), and the technical benefit (bypassing CVM initialization latency).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A snapshot-bounded attestation mechanism designed to maintain the security isolation properties of Intel TDX during the restoration of function snapshots.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. While it identifies the goal (maintaining security isolation), it does not explain the specific technical approach or logic used to perform 'snapshot-bounded' attestation.",
+      "quality": "medium",
+      "revised_idea": "A snapshot-bounded attestation mechanism for maintaining Intel TDX security isolation during the restoration of function snapshots."
+    },
+    {
+      "idea": "A TD-aware working-set identification technique used to determine the minimal required state for a function within a Trust Domain to reduce the amount of data restored during a cold start.",
+      "rationale": "This is a technical mechanism (Type A), but it is underspecified. It identifies the objective (reducing restoration data), but the specific method or algorithm for identifying the working set is not explained.",
+      "quality": "medium",
+      "revised_idea": "A TD-aware working-set identification technique to determine the minimal required state for a function within a Trust Domain to reduce data restored during a cold start."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__KimSY26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research specifically targets the performance bottlenecks of Intel TDX (Trust Domain Extensions), a hardware-based Trusted Execution Environment (TEE), by designing system mechanisms that interact with Trust Domain (TD) state and isolation properties.",
+    "title": "TDSnap: Enabling Secure Function-as-a-Service with Trusted Domain Snapshots",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Seong-Joong Kim",
+        "display_name": "Seong-Joong Kim",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Seungwon Shin 0001",
+        "display_name": "Seungwon Shin",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Myoungsung You",
+        "display_name": "Myoungsung You",
+        "position": 2
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "idea": "SDCBench: A benchmarking framework for Synopsys Design Constraint (SDC) generation that provides aligned triples of natural language specifications, hardware design files (RTL), and testbenches to evaluate automated constraint generation tools.",
+      "rationale": "Contribution Type: D (Experimental Procedure). This is a benchmarking dataset and evaluation framework rather than a novel technical mechanism or analytical contribution. While datasets can be contributions, this describes an experimental setup and test harness, making it a weak standalone research contribution in computer architecture/VLSI.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A hierarchical multi-agent framework for SDC generation that decomposes the task into specialized agents for extracting timing-relevant information, performing domain-specific retrieval-augmented generation (RAG), and synthesizing constraints.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a concrete system architecture and algorithmic framework utilizing specialized multi-agent roles and RAG for hardware constraint generation. It is sufficiently specific and outlines a clear technical methodology.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A constraint synthesis mechanism that maps hardware specifications to static timing constraints by combining Large Language Models (LLMs) with expert-curated templates to ensure syntactic correctness and semantic fidelity.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This outlines a specific hybrid approach combining LLMs with expert templates for constraint synthesis. However, it strongly overlaps with the comprehensive multi-agent framework described in the second idea, making it a less specific or redundant instantiation of constraint generation. Retained as medium because it highlights a specific template-based mapping mechanism.",
+      "quality": "medium",
+      "revised_idea": "A template-guided constraint synthesis mechanism that combines Large Language Models with expert-curated templates to map hardware specifications to static timing constraints while enforcing syntactic and semantic correctness."
+    },
+    {
+      "idea": "A verification-guided pipeline for the automated discovery of dynamic timing exceptions, such as false paths, which uses simulation or verification feedback to identify constraints that cannot be determined through static analysis alone.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This presents a concrete verification-guided pipeline utilizing simulation feedback to discover dynamic timing exceptions. It defines a distinct technical method addressing a specific limitation in static analysis.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__HanLLLYY26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper focuses on the automated generation of Synopsys Design Constraints (SDCs), which are essential for logic synthesis, timing analysis, and the physical design of digital circuits.",
+    "title": "LLM4SDC: Leveraging Multi-Agent System for Automated SDC Generation and Benchmarking",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Peiyi Han",
+        "display_name": "Peiyi Han",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Yuntao Lu",
+        "display_name": "Yuntao Lu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haiyang Liu",
+        "display_name": "Haiyang Liu",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Fangzhou Liu 0005",
+        "display_name": "Fangzhou Liu",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Xufeng Yao",
+        "display_name": "Xufeng Yao",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Yuyang Ye 0001",
+        "display_name": "Yuyang Ye",
+        "position": 5
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3-flash-preview",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "ratings": [
+    {
+      "idea": "The Pillar CSR sparse matrix storage format, which organizes non-zero elements into column-based 'Pillar' units and packs all associated metadata into two integers to eliminate a level of pointer chasing and enable single vectorized loads.",
+      "rationale": "This is a Technical Mechanism. It describes a specific data structure (Pillar CSR), its organizational principle (column-based units), a concrete implementation detail (metadata packed into two integers), and the specific hardware benefit it enables (elimination of pointer chasing and vectorized loads).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A high-speed format conversion algorithm utilizing parallel primitives to minimize matrix format conversion overhead for unstructured sparse tensors.",
+      "rationale": "This is a Technical Mechanism. While it identifies the goal and the use of parallel primitives, it is underspecified. It does not explain which parallel primitives are used or the specific algorithmic approach that makes it 'high-speed' compared to existing conversion methods.",
+      "quality": "medium",
+      "revised_idea": "A format conversion algorithm for unstructured sparse tensors that utilizes parallel primitives to minimize conversion overhead."
+    },
+    {
+      "idea": "Co-designed SpMM and SDDMM execution kernels that employ a warp-specialized producer-consumer pipeline alongside a tensor memory accelerator for hardware-efficient processing on Tensor Cores.",
+      "rationale": "This is a Technical Mechanism. It specifies a concrete architectural approach (warp-specialized producer-consumer pipeline) and a specific hardware component (tensor memory accelerator) to optimize specific operations (SpMM and SDDMM) on a target architecture (Tensor Cores).",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__GuWXLWGDW26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The paper focuses on accelerating sparse matrix operations (SpMM and SDDMM) on Tensor Cores through specialized sparse matrix storage formats, metadata packing, and hardware-co-designed execution pipelines involving warp specialization and tensor memory accelerators.",
+    "title": "PillarSparse: Rethinking Unstructured Sparse Formats for Tensor Cores",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Junyu Gu",
+        "display_name": "Junyu Gu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Jue Wang 0013",
+        "display_name": "Jue Wang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zhikuang Xin",
+        "display_name": "Zhikuang Xin",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhiqiang Liang",
+        "display_name": "Zhiqiang Liang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Zongguo Wang",
+        "display_name": "Zongguo Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Hongyu Gao",
+        "display_name": "Hongyu Gao",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Peng Di",
+        "display_name": "Peng Di",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yangang Wang 0002",
+        "display_name": "Yangang Wang",
+        "position": 7
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

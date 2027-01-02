@@ -1,0 +1,93 @@
+{
+  "ratings": [
+    {
+      "idea": "A transformer-based routing path predictor that estimates expert usage across all Mixture-of-Experts (MoE) layers in a single forward pass, enabling the system to anticipate memory requirements before execution.",
+      "rationale": "This is a Technical Mechanism. It defines a specific architecture (transformer-based predictor) and a specific operational optimization (single forward pass for all layers) to solve a concrete problem (memory anticipation). It is sufficiently specific and understandable.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A token scheduling mechanism that groups tokens with similar predicted routing paths to improve expert utilization and reduce the frequency of expert loading operations between CPU and GPU memory.",
+      "rationale": "This is a Technical Mechanism. It describes a specific scheduling algorithm (grouping by predicted routing paths) and identifies the hardware-level benefit (reducing CPU-GPU memory traffic), making it a distinct and reusable contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A predictive expert caching system that proactively loads required expert modules into GPU memory based on predictor output and incorporates a runtime correction mechanism to handle mispredictions.",
+      "rationale": "This is a Technical Mechanism. It describes a system for memory management that couples a proactive loading strategy with a specific error-handling component (runtime correction mechanism). It is distinct from the predictor and the scheduler.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__HeZTSWZTCYTO26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research proposes an inference system specifically designed to manage physical memory constraints of GPU devices by optimizing CPU-to-GPU offloading and scheduling for Mixture-of-Experts (MoE) models.",
+    "title": "ExpertFlow: Efficient Mixture-of-Experts Inference via Predictive Expert Caching and Token Scheduling",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Xin He 0019",
+        "display_name": "Xin He",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Shunkang Zhang",
+        "display_name": "Shunkang Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Kaijie Tang",
+        "display_name": "Kaijie Tang",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Shaohuai Shi",
+        "display_name": "Shaohuai Shi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yuxin Wang 0003",
+        "display_name": "Yuxin Wang",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zihao Zeng",
+        "display_name": "Zihao Zeng",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Zhenheng Tang",
+        "display_name": "Zhenheng Tang",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Xiaowen Chu 0001",
+        "display_name": "Xiaowen Chu",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Haiyan Yin",
+        "display_name": "Haiyan Yin",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Ivor W. Tsang",
+        "display_name": "Ivor W. Tsang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Yew-Soon Ong",
+        "display_name": "Yew-Soon Ong",
+        "position": 10
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemma-4-31b-it"
+    }
+  }
+}

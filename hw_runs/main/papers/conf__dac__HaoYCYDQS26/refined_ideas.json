@@ -1,0 +1,79 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid LLM inference workload partitioning strategy that offloads Feed-Forward Network (FFN) computations into 3D NAND flash while executing attention operations on lightweight CMOS logic with external DRAM to minimize DRAM-bound weight movement.",
+      "rationale": "Technical mechanism. It describes a specific workload partitioning strategy, identifying exactly which components (FFN vs. attention) are moved to which hardware (3D NAND vs. CMOS/DRAM) to achieve a specific architectural goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 3D NAND-centric hardware integration technique using wafer-to-wafer stacking to tightly integrate multi-plane 3D NAND with compute pipelines, error correction code (ECC) units, and buffers, enabling page-level weight access without traversing DRAM.",
+      "rationale": "Technical mechanism. It provides a specific hardware integration method (wafer-to-wafer stacking) and describes the resulting architecture (NAND integrated with compute, ECC, and buffers) at the integration level.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A microarchitectural execution mechanism that decomposes GEMM/GEMV operations into dot-product primitives executed by out-of-order processing element (PE) lanes that operate directly on raw NAND reads with integrated ECC.",
+      "rationale": "Technical mechanism. It describes a specific microarchitectural method (decomposing GEMM into dot-product primitives) and the operational context (out-of-order PE lanes processing raw NAND reads).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A KV-cache-aware scheduler designed to sustain inference throughput as the context length of the Large Language Model increases.",
+      "rationale": "Weak. This is a research topic and a statement of objective. It fails to describe the actual technical mechanism or the specific scheduling algorithm used to manage the KV-cache.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "conf__dac__HaoYCYDQS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper proposes a new 3D NAND-centric hardware architecture (NVLLM) involving wafer-to-wafer stacking, the integration of CMOS logic with multi-plane 3D NAND, and specific microarchitectural components like error correction code (ECC) units and out-of-order processing element (PE) lanes.",
+    "title": "NVLLM: A 3D NAND-Centric Architecture Enabling Edge on-Device LLM Inference",
+    "conference": "DAC",
+    "venue_year": 2026,
+    "venue_track": "conference",
+    "authors": [
+      {
+        "author_id": "dblp:Mingbo Hao",
+        "display_name": "Mingbo Hao",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Changwei Yan",
+        "display_name": "Changwei Yan",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haoyu Cui",
+        "display_name": "Haoyu Cui",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhihao Yan",
+        "display_name": "Zhihao Yan",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Yizhi Ding",
+        "display_name": "Yizhi Ding",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhangrui Qian",
+        "display_name": "Zhangrui Qian",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Weiwei Shan",
+        "display_name": "Weiwei Shan",
+        "position": 6
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}
