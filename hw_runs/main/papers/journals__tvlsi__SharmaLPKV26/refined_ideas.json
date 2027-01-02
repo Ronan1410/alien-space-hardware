@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "A dual-precision (4/8-bit) SIMD multiply-accumulate (DQ-MAC) unit that uses most-significant-digit-first (MSDF) shift-and-add computation and run-time bit truncation to enable variable-precision operations and increase throughput without hardware duplication.",
+      "rationale": "This is a strong technical mechanism (Type A). It identifies a specific unit (DQ-MAC), the precise computation method (MSDF shift-and-add), and the optimization technique (run-time bit truncation) used to achieve the stated goal.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A structured hardware-aware reductive pruning (SHARP) strategy co-designed with a SIMD datapath to enable structured sparsity while maintaining full multiply-accumulate (MAC) unit utilization.",
+      "rationale": "This is a strong technical mechanism (Type A). It describes a specific co-design strategy (SHARP) between an algorithm (pruning) and a hardware structure (SIMD datapath) to solve a specific technical problem (MAC utilization during sparsity).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reconfigurable CORDIC-based nonlinear activation function (RQ-NAF) core that utilizes a 9-stage pipeline and time-multiplexing to support multiple activation functions (such as Sigmoid, Tanh, and ReLU) through high hardware reuse.",
+      "rationale": "This is a strong technical mechanism (Type A). It specifies the core type (CORDIC-based), the implementation details (9-stage pipeline, time-multiplexing), and the functional outcome (reconfigurability for multiple activation functions).",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A 1D array-based accelerator architecture that employs layer-wise hardware reuse to minimize silicon area and control complexity for edge-AI workloads.",
+      "rationale": "This is a medium technical mechanism (Type A). While it identifies an architecture and a technique (layer-wise hardware reuse), the specific implementation of how that reuse is achieved (e.g., through scheduling, dataflow, or memory management) is underspecified compared to the other ideas.",
+      "quality": "medium",
+      "revised_idea": "A 1D array-based accelerator architecture that employs layer-wise hardware reuse to minimize silicon area and control complexity for edge-AI workloads."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__SharmaLPKV26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research presents a specific VLSI architecture (TREA) featuring specialized circuit components (DQ-MAC, RQ-NAF), a hardware-aware pruning strategy, and a 1D array datapath designed for edge-AI acceleration.",
+    "title": "TREA: Low-Precision Time-Multiplexed, Resource-Efficient Edge Accelerator for Object Detection and Classification",
+    "conference": "TVLSI",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Vijay Pratap Sharma",
+        "display_name": "Vijay Pratap Sharma",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Mukul Lokhande",
+        "display_name": "Mukul Lokhande",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Ratko Pilipovic",
+        "display_name": "Ratko Pilipovic",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Omkar Kokane",
+        "display_name": "Omkar Kokane",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Santosh Kumar Vishvakarma",
+        "display_name": "Santosh Kumar Vishvakarma",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A causal spectro-temporal reconstruction network (CSTRN) that utilizes causal depthwise-separable temporal convolutions optimized for INT8 quantized execution.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea presents a specific network architecture and optimization approach (causal depthwise-separable temporal convolutions mapped to INT8 quantization) that constitutes a reusable technical mechanism in hardware-software co-design. It is sufficiently specific to be understood and evaluated as an algorithmic/architectural component.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A scatter-aware ring-buffered ConvTranspose2D decoder that adapts the classical overlap-add primitive to transposed-convolution scatter dataflow, significantly reducing the memory required for decoder partial-sum materialization.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This idea describes a concrete architectural dataflow and buffering technique (scatter-aware ring-buffered ConvTranspose2D decoder utilizing an adapted overlap-add primitive) aimed at solving a specific hardware memory bottleneck (partial-sum materialization). It is clear, distinct, and meets all criteria for a strong hardware architecture contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A heterogeneous processing system/programmable logic (PS–PL) pipeline that employs DMA-orchestrated tensor movement to integrate STFT, encoder, decoder, and ISTFT stages into a unified streaming hardware target.",
+      "rationale": "Contribution Type: A (Technical Mechanism). This describes a system-level integration and orchestration mechanism (DMA-orchestrated tensor movement across a PS-PL boundary for a multi-stage streaming pipeline). Although somewhat high-level, it outlines a clear architectural integration pattern for FPGA/SoC design. However, given it borders on a system description, it fits well as a medium-quality contribution due to potential overlap with overall system integration, but can stand as a valid architecture choice. Let's classify it as medium because the specific details of the DMA orchestration or scheduling are omitted, though it remains a clear architectural concept.",
+      "quality": "medium",
+      "revised_idea": "A heterogeneous processing system/programmable logic (PS–PL) streaming pipeline utilizing DMA-orchestrated tensor movement to integrate STFT, encoder, decoder, and ISTFT hardware accelerators into a unified execution target."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__NiXAA26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA-accelerated hardware-software co-design, specifically targeting memory reduction through new decoder dataflows, INT8 quantization optimization, and DMA-orchestrated PS-PL pipelines.",
+    "title": "A Real-Time FPGA-Accelerated Causal Spectro-Temporal Reconstruction Network for Speech Enhancement in Hearing Aids",
+    "conference": "TVLSI",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Xianpo Ni",
+        "display_name": "Xianpo Ni",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Dongkun Xu",
+        "display_name": "Dongkun Xu",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Usman Anwar",
+        "display_name": "Usman Anwar",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Tughrul Arslan",
+        "display_name": "Tughrul Arslan",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemma-4-26b-a4b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

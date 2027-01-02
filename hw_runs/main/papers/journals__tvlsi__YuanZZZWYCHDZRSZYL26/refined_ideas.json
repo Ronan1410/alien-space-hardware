@@ -1,0 +1,113 @@
+{
+  "ratings": [
+    {
+      "idea": "An explicit data reuse neural rendering architecture featuring a four-stage scheduler that clusters rays via Z-order, prioritizes lagging rays during divergence, reorders ray packets based on spatial proximity, and issues samples out-of-order according to on-chip feature data availability to minimize external memory accesses and cache misses.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Strong. This idea clearly outlines a concrete hardware architecture and a multi-stage scheduling mechanism with specific operational details (Z-order ray clustering, divergence handling, spatial reordering, out-of-order sample issuing) targeted at a well-defined hardware bottleneck (external memory access and cache misses). It is self-contained, highly specific, and distinct.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A four-tier hierarchical ray marching technique combined with axis-aligned bounding boxes to facilitate spatial skipping, reducing redundant computations and improving execution throughput.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Medium. It describes a recognizable algorithmic/hardware-software co-design mechanism (hierarchical ray marching with bounding boxes for spatial skipping), but lacks sufficient internal detail regarding how the four tiers interact or are structured to be fully understandable as a standalone microarchitectural contribution without consulting the source paper.",
+      "quality": "medium",
+      "revised_idea": "A four-tier hierarchical ray marching technique combined with axis-aligned bounding boxes to facilitate spatial skipping for reducing redundant computations and improving execution throughput."
+    },
+    {
+      "idea": "A balanced allocation strategy for feature storage designed to mitigate on-chip SRAM bank conflicts.",
+      "rationale": "Contribution Type: A (Technical Mechanism). Rating: Weak. This idea is excessively brief and underspecified. It names a high-level objective (mitigating SRAM bank conflicts) and a general approach (balanced allocation strategy) without revealing any structural, algorithmic, or mapping details that would distinguish it as a concrete, reusable technical contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__YuanZZZWYCHDZRSZYL26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents an explicit data reuse neural rendering (EDR-NR) hardware architecture, detailing custom scheduling mechanisms, hierarchical ray marching, memory allocation strategies, and chip fabrication details in a 40-nm process.",
+    "title": "An Energy-Efficient Edge Coprocessor for Neural Rendering With Explicit Data Reuse Strategies",
+    "conference": "TVLSI",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Binzhe Yuan",
+        "display_name": "Binzhe Yuan",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Xiangyu Zhang 0002",
+        "display_name": "Xiangyu Zhang",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Zeyu Zheng",
+        "display_name": "Zeyu Zheng",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Yuefeng Zhang",
+        "display_name": "Yuefeng Zhang",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Haochuan Wan",
+        "display_name": "Haochuan Wan",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Zhechen Yuan",
+        "display_name": "Zhechen Yuan",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Junsheng Chen",
+        "display_name": "Junsheng Chen",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Yunxiang He",
+        "display_name": "Yunxiang He",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Junran Ding",
+        "display_name": "Junran Ding",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Xiaoming Zhang",
+        "display_name": "Xiaoming Zhang",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Chaolin Rao",
+        "display_name": "Chaolin Rao",
+        "position": 10
+      },
+      {
+        "author_id": "dblp:Wenyan Su",
+        "display_name": "Wenyan Su",
+        "position": 11
+      },
+      {
+        "author_id": "dblp:Pingqiang Zhou",
+        "display_name": "Pingqiang Zhou",
+        "position": 12
+      },
+      {
+        "author_id": "dblp:Jingyi Yu 0001",
+        "display_name": "Jingyi Yu",
+        "position": 13
+      },
+      {
+        "author_id": "dblp:Xin Lou 0001",
+        "display_name": "Xin Lou",
+        "position": 14
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.5-flash-lite",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

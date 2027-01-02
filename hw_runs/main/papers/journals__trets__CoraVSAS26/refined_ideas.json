@@ -1,0 +1,69 @@
+{
+  "ratings": [
+    {
+      "idea": "An extension to an accelerator's Instruction Set Architecture (ISA) that implements runtime self-tests to detect structural faults within a systolic array during inference.",
+      "rationale": "Category: A (Technical Mechanism). This is a well-defined architectural proposal. It specifies the integration point (ISA) and the target mechanism (runtime self-tests for systolic arrays), providing a clear direction for implementation.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A dual-mode execution strategy for AI accelerators featuring a zero-overhead 'plain mode' and a 'testing mode' that employs checksum validation during matrix multiplications to identify hardware faults.",
+      "rationale": "Category: A (Technical Mechanism). This describes a specific, reusable architectural strategy. While 'zero-overhead' is an ambitious claim, the mechanism (dual-mode execution with checksum validation) is a concrete technical contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A fault recovery mechanism utilizing dynamic partial reconfiguration (DPR) where a host processor reconfigures only the faulty region of an accelerator upon notification, preserving the execution state to allow inference to resume from the last correct step.",
+      "rationale": "Category: A (Technical Mechanism). This provides a specific systemic approach to fault recovery. It specifies the technology (DPR) and the state-management policy (resuming from the last correct step), which is a distinct, reusable design contribution.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A reliability assessment methodology that combines fault-injection campaigns with space-environment modeling to estimate the Mean Time To Failure (MTTF) of FPGA-based AI accelerators under mission-specific conditions.",
+      "rationale": "Category: D (Experimental Procedure). While this sounds complex, it describes an experimental setup/methodology rather than a reusable circuit or architectural mechanism. It is a workflow for testing rather than a technical contribution to the hardware design itself.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__CoraVSAS26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research focuses on FPGA-based AI accelerator architectures, systolic arrays, ISA extensions for hardware fault detection, and the use of Dynamic Partial Reconfiguration (DPR) for hardware recovery.",
+    "title": "Fast SEU Detection and Recovery in FPGA-Based AI Accelerators",
+    "conference": "TRETS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Giorgio Cora",
+        "display_name": "Giorgio Cora",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Eleonora Vacca",
+        "display_name": "Eleonora Vacca",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Corrado De Sio",
+        "display_name": "Corrado De Sio",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Sarah Azimi",
+        "display_name": "Sarah Azimi",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Luca Sterpone",
+        "display_name": "Luca Sterpone",
+        "position": 4
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

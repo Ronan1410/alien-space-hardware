@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The paper presents a methodology for optimizing FPGA-based dataflow neural network accelerators by reducing resource footprint through static analysis and architectural adaptation.",
+  "ideas": [
+    "Scaled-Integer Range Analysis (SIRA) is a static analysis technique using interval arithmetic to determine the range, scale, and bias parameters for tensors in quantized neural networks.",
+    "A bitwidth adaptation mechanism for FPGA dataflow accelerators that optimizes accumulator and downstream operation precision based on SIRA-derived tensor parameters to reduce resource utilization.",
+    "A transformation technique for FPGA accelerators that aggregates scales and biases, and converts consecutive elementwise operations into thresholding operations to optimize non-matrix-multiply computations.",
+    "An analytical modeling approach for identifying and selecting implementation styles for non-matrix-multiply layers in hardware, providing a framework to guide resource-efficient architectural design."
+  ]
+}

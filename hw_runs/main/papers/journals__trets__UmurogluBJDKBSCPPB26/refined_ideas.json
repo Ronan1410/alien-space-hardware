@@ -1,0 +1,99 @@
+{
+  "ratings": [
+    {
+      "idea": "Scaled-Integer Range Analysis (SIRA) is a static analysis technique using interval arithmetic to determine the range, scale, and bias parameters for tensors in quantized neural networks.",
+      "rationale": "Technical Mechanism (Algorithm). It describes a specific static analysis method (SIRA) that employs interval arithmetic to derive necessary quantization parameters.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A bitwidth adaptation mechanism for FPGA dataflow accelerators that optimizes accumulator and downstream operation precision based on SIRA-derived tensor parameters to reduce resource utilization.",
+      "rationale": "Technical Mechanism (Hardware Optimization). It details a concrete mechanism for bitwidth adaptation in FPGA accelerators that uses specific analysis outputs to drive precision optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A transformation technique for FPGA accelerators that aggregates scales and biases, and converts consecutive elementwise operations into thresholding operations to optimize non-matrix-multiply computations.",
+      "rationale": "Technical Mechanism (Optimization Technique). It specifies a clear mathematical and structural transformation (scale/bias aggregation and elementwise-to-thresholding conversion) for hardware optimization.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "An analytical modeling approach for identifying and selecting implementation styles for non-matrix-multiply layers in hardware, providing a framework to guide resource-efficient architectural design.",
+      "rationale": "Analytical Contribution. While it describes a framework for architectural selection, it is underspecified as it does not state the underlying mathematical or formal method used for the modeling.",
+      "quality": "medium",
+      "revised_idea": "An analytical modeling approach for identifying and selecting implementation styles for non-matrix-multiply layers in hardware, providing a framework to guide resource-efficient architectural design."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__trets__UmurogluBJDKBSCPPB26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper presents a methodology for optimizing FPGA-based dataflow neural network accelerators by reducing resource footprint through static analysis and architectural adaptation.",
+    "title": "SIRA: Scaled-Integer Range Analysis for Optimizing FPGA Dataflow Neural Network Accelerators",
+    "conference": "TRETS",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yaman Umuroglu",
+        "display_name": "Yaman Umuroglu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Christoph Berganski",
+        "display_name": "Christoph Berganski",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Felix Paul Jentzsch",
+        "display_name": "Felix Paul Jentzsch",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Michal Danilowicz",
+        "display_name": "Michal Danilowicz",
+        "position": 3
+      },
+      {
+        "author_id": "dblp:Tomasz Kryjak",
+        "display_name": "Tomasz Kryjak",
+        "position": 4
+      },
+      {
+        "author_id": "dblp:Charalampos Bezaitis",
+        "display_name": "Charalampos Bezaitis",
+        "position": 5
+      },
+      {
+        "author_id": "dblp:Magnus Själander",
+        "display_name": "Magnus Själander",
+        "position": 6
+      },
+      {
+        "author_id": "dblp:Ian Colbert",
+        "display_name": "Ian Colbert",
+        "position": 7
+      },
+      {
+        "author_id": "dblp:Thomas B. Preußer",
+        "display_name": "Thomas B. Preußer",
+        "position": 8
+      },
+      {
+        "author_id": "dblp:Jakoba Petri-Koenig",
+        "display_name": "Jakoba Petri-Koenig",
+        "position": 9
+      },
+      {
+        "author_id": "dblp:Michaela Blott",
+        "display_name": "Michaela Blott",
+        "position": 10
+      }
+    ],
+    "idea_count": 4,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

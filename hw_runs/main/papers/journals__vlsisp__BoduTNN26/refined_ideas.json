@@ -1,0 +1,70 @@
+{
+  "ratings": [
+    {
+      "idea": "A mechanism for multi-point sensing that maps spatial information from multiple sample locations into the time domain using optical fibers of incrementally increasing lengths, allowing a single SPAD array to be reused across all measurement points without increasing sensor area.",
+      "rationale": "Type A (Technical Mechanism). The core approach is clearly defined: using optical fibers of incrementally increasing lengths to map spatial information into the time domain, enabling hardware reuse of a single SPAD array. It is specific, understandable, and represents a concrete architectural mechanism.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A digital depth sweeping technique for single-photon imaging that employs a digitally selectable narrow time window to accumulate photon hits and iteratively shifts the window across successive time bins to resolve depth.",
+      "rationale": "Type A (Technical Mechanism). The technique describes a clear algorithmic and digital control mechanism (iteratively shifting a digitally selectable narrow time window across time bins) for resolving depth in single-photon imaging. It is sufficiently specific and operational.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "The integration of a Delay Locked Loop (DLL) to stabilize delay elements within a time-to-digital converter (TDC), maintaining consistent timing resolution across process, voltage, and temperature (PVT) variations.",
+      "rationale": "Type A (Technical Mechanism). This describes a standard circuit-level integration (using a DLL to stabilize TDC delay elements against PVT variations). While technically sound, it represents a well-known, standard circuit design practice rather than a novel or uniquely specified architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "The use of integrated TDCs to implement digital time gating, which filters out unwanted signals such as fluorescence to improve the signal-to-noise ratio (SNR) in photon counting applications.",
+      "rationale": "Type A / C. This describes a high-level application of TDCs for digital time gating to filter signals and improve SNR. It lacks sufficient specificity regarding the novel mechanism of the gating technique itself, making it a general functional description rather than a distinct architectural contribution.",
+      "quality": "weak",
+      "revised_idea": null
+    },
+    {
+      "idea": "A methodology for characterizing timing errors in D flip-flops (DFF) operating within the setup/hold violation region by using Cumulative Distribution Function (CDF)-derived analysis to determine timing error standard deviation.",
+      "rationale": "Type A/B (Technical Methodology/Analytical Contribution). The idea details a specific methodology using CDF-derived analysis to characterize DFF timing errors in the setup/hold violation region and extract standard deviation. This provides a reusable, identifiable analytical/characterization technique.",
+      "quality": "strong",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__BoduTNN26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The research describes the design and post-layout simulation of a CMOS Single Photon Avalanche Diode (SPAD) sensor, integrated time-to-digital converters (TDCs), and a delay-locked loop (DLL), which falls under VLSI and analog/digital circuit design.",
+    "title": "Time-resolved Single-photon Counting IC for Flash Raman Imaging and Single-point Depth Imaging",
+    "conference": "VLSISP",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Leeladhar Bodu",
+        "display_name": "Leeladhar Bodu",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Tuomo Talala",
+        "display_name": "Tuomo Talala",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Jan Nissinen",
+        "display_name": "Jan Nissinen",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Ilkka Nissinen",
+        "display_name": "Ilkka Nissinen",
+        "position": 3
+      }
+    ],
+    "idea_count": 5,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.5-flash-lite"
+    }
+  }
+}

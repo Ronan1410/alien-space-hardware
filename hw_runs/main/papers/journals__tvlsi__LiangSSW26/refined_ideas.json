@@ -1,0 +1,58 @@
+{
+  "ratings": [
+    {
+      "idea": "A hybrid quantization scheme (W2A8KV4) that utilizes 2-bit weights, 8-bit activations, and 4-bit KV cache values to reduce memory footprint and bandwidth requirements for long-sequence LLM generation.",
+      "rationale": "Technical mechanism (A). The idea is strong because it provides a specific, identifiable quantization scheme (W2A8KV4) with concrete bit-width parameters for weights, activations, and the KV cache, clearly defining the technical approach.",
+      "quality": "strong",
+      "revised_idea": null
+    },
+    {
+      "idea": "A Λ-shaped attention mechanism integrated at the algorithmic level to facilitate efficient processing of long-context sequences within resource-constrained environments.",
+      "rationale": "Technical mechanism (A). The idea identifies a specific algorithmic structure (Λ-shaped attention), but it is underspecified because it does not explain the mathematical or structural mechanism that defines the 'Λ-shape' or how it achieves efficiency.",
+      "quality": "medium",
+      "revised_idea": "A Λ-shaped attention mechanism integrated at the algorithmic level to facilitate efficient processing of long-context sequences within resource-constrained environments."
+    },
+    {
+      "idea": "An FPGA-based accelerator architecture featuring a reconfigurable computing engine designed to flexibly support and map the varied computational operations required by the integrated pruning and quantization algorithms.",
+      "rationale": "Weak. The idea is a generic description of an architecture's objective. Stating that an FPGA uses a reconfigurable engine to support varied operations is a fundamental characteristic of FPGA design rather than a specific, identifiable technical contribution or mechanism.",
+      "quality": "weak",
+      "revised_idea": null
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__tvlsi__LiangSSW26",
+    "paper_relevance": "direct_hardware",
+    "relevance_rationale": "The paper describes a hardware-software co-design approach involving the development of a dedicated FPGA-based accelerator with a reconfigurable computing engine specifically for long-context LLM inference.",
+    "title": "AccLLM: Accelerating Long-Context LLM Inference via Algorithm-Hardware Co-Design",
+    "conference": "TVLSI",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Yanbiao Liang",
+        "display_name": "Yanbiao Liang",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Huihong Shi",
+        "display_name": "Huihong Shi",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Haikuo Shao",
+        "display_name": "Haikuo Shao",
+        "position": 2
+      },
+      {
+        "author_id": "dblp:Zhongfeng Wang 0001",
+        "display_name": "Zhongfeng Wang",
+        "position": 3
+      }
+    ],
+    "idea_count": 3,
+    "models": {
+      "extraction": "gemini/gemini-3.1-flash-lite",
+      "rating": "gemini/gemma-4-26b-a4b-it"
+    }
+  }
+}

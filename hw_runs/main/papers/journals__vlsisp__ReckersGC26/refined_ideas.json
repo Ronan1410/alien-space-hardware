@@ -1,0 +1,41 @@
+{
+  "ratings": [
+    {
+      "idea": "A multi-agent pipeline architecture for embedded code generation that decomposes the generation process into distinct reasoning stages executed by small, locally hosted Large Language Models (LLMs) to minimize energy and memory overhead.",
+      "rationale": "This idea represents a technical mechanism (Category A). It identifies a clear architectural strategy: decomposing a complex generation task into specialized stages to fit within embedded constraints (memory/energy). While the implementation details of the 'agents' are abstract, the architectural pattern of multi-stage decomposition for LLM-based embedded systems is a distinct, reusable design principle.",
+      "quality": "medium",
+      "revised_idea": "A multi-agent pipeline architecture for embedded code generation that decomposes the task into distinct reasoning stages executed by specialized, locally hosted small LLMs, designed to reduce memory footprint and energy consumption by limiting the active parameters required for any single stage."
+    }
+  ],
+  "_metadata": {
+    "paper_id": "journals__vlsisp__ReckersGC26",
+    "paper_relevance": "hardware_adjacent",
+    "relevance_rationale": "The research explicitly evaluates the energy and memory consumption of running local LLMs on hardware for the purpose of embedded code generation, focusing on the physical resource constraints of the executing system.",
+    "title": "Software Generation for Embedded Systems with Low-Cost LLMs: An Energy Evaluation Discussion",
+    "conference": "VLSISP",
+    "venue_year": 2026,
+    "venue_track": "journal",
+    "authors": [
+      {
+        "author_id": "dblp:Marcos L. K. Reckers",
+        "display_name": "Marcos L. K. Reckers",
+        "position": 0
+      },
+      {
+        "author_id": "dblp:Nathan Guimarães",
+        "display_name": "Nathan Guimarães",
+        "position": 1
+      },
+      {
+        "author_id": "dblp:Luigi Carro",
+        "display_name": "Luigi Carro",
+        "position": 2
+      }
+    ],
+    "idea_count": 1,
+    "models": {
+      "extraction": "gemini/gemma-4-31b-it",
+      "rating": "gemini/gemini-3.1-flash-lite"
+    }
+  }
+}

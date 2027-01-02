@@ -1,0 +1,10 @@
+{
+  "paper_relevance": "direct_hardware",
+  "relevance_rationale": "The research presents a specific VLSI architecture (TREA) featuring specialized circuit components (DQ-MAC, RQ-NAF), a hardware-aware pruning strategy, and a 1D array datapath designed for edge-AI acceleration.",
+  "ideas": [
+    "A dual-precision (4/8-bit) SIMD multiply-accumulate (DQ-MAC) unit that uses most-significant-digit-first (MSDF) shift-and-add computation and run-time bit truncation to enable variable-precision operations and increase throughput without hardware duplication.",
+    "A structured hardware-aware reductive pruning (SHARP) strategy co-designed with a SIMD datapath to enable structured sparsity while maintaining full multiply-accumulate (MAC) unit utilization.",
+    "A reconfigurable CORDIC-based nonlinear activation function (RQ-NAF) core that utilizes a 9-stage pipeline and time-multiplexing to support multiple activation functions (such as Sigmoid, Tanh, and ReLU) through high hardware reuse.",
+    "A 1D array-based accelerator architecture that employs layer-wise hardware reuse to minimize silicon area and control complexity for edge-AI workloads."
+  ]
+}
